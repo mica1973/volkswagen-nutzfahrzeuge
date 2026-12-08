@@ -1,0 +1,201 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-meine-bestellungen-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-meine-bestellungen-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2130,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 18083,
+  "pct": 0.59,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-meine-bestellungen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 4.52,
+  "textBoxes": 69,
+  "textPixels": 328734,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2130,
+      "pct": 0.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.28,
+    "differingPixels": 8693,
+    "compared": {
+      "width": 1440,
+      "height": 2132,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1484,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1867,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 1953,
+        "shift": 1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 3,
+    "insertedRows": 2,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2130,
+        "pct": 0,
+        "unaligned": 0.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-meine-bestellungen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 21,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/meine-bestellungen",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/meine-bestellungen",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/meine-bestellungen.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f6b1d9f79d82e56e",
+      "reference": "df360f8cf96090c2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "3c540564ca09d7a0",
+      "instruments": "d6218edebfcf3990",
+      "page content": "4de0b7a9daf941d9",
+      "shared code": "f5cdeaeeeb66526e",
+      "block accordion": "dee1df90b7f7b9af",
+      "block action-bar": "92d4db9831d26de8",
+      "block breadcrumb": "33775f5585325542",
+      "block single-column": "3c70fecf8290ea0f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 60,
+          "controls": 45,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 192,
+          "controls": 175,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:00:05.480Z"
+  }
+}

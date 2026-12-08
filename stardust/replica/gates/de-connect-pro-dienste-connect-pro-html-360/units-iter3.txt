@@ -1,0 +1,55 @@
+unit-geometry @ 360px, tol 4px — https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html vs http://localhost:8791/de-connect-pro-dienste-connect-pro-html-proposed.html
+unit 1 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 40,2112 280×315 vs served 40,2112 280×315 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 280×315 | 0,0 280×315 | 0 | 0 | 0 | 0 | ✓ |
+| heading "flotte zentral im blick" | 24,24 232×27 | 24,24 232×27 | 0 | 0 | 0 | 0 | ✓ |
+| text "behalten sie wichtige fahrzeugdaten " | 24,71 232×192 | 24,71 232×192 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 40,2447 280×363 vs served 40,2447 280×363 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 280×363 | 0,0 280×363 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fahrzeugstatus prüfen" | 24,24 232×27 | 24,24 232×27 | 0 | 0 | 0 | 0 | ✓ |
+| text "erkennen sie wartungsbedarfe frühzei" | 24,71 232×240 | 24,71 232×240 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 40,2829 280×315 vs served 40,2829 280×315 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 280×315 | 0,0 280×315 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fahrzeuge lokalisieren" | 24,24 232×27 | 24,24 232×27 | 0 | 0 | 0 | 0 | ✓ |
+| text "sehen sie fahrzeugstandorte nahezu i" | 24,71 232×192 | 24,71 232×192 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 40,3164 280×365 vs served 40,3164 280×365 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 280×365 | 0,0 280×365 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fahrzeugfunktionen zentral steuern" | 24,24 232×53 | 24,24 232×53 | 0 | 0 | 0 | 0 | ✓ |
+| text "aktivieren sie ausgewählte vw connec" | 24,97 232×216 | 24,97 232×216 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 30,5870 300×76 vs served 30,5870 300×76 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "was ist connect pro von volkswagen n" | 0,0 300×75 | 0,0 300×75 | 0 | 0 | 0 | 0 | ✓ |
+| text "was ist connect pro von ?" | 4,15 240×44 | 4,15 240×44 | 0 | 0 | 0 | 0 | ✓ |
+| heading "was ist connect pro von volkswagen n" | 4,16 248×43 | 4,16 248×43 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 272,16 24×24 | 272,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "volkswagen" | 4,37 100×22 | 4,37 100×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "nutzfahrzeuge" | 109,37 122×22 | 109,37 122×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 30,5946 300×76 vs served 30,5946 300×76 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "für wen eignet sich connect pro?" | 0,0 300×75 | 0,0 300×75 | 0 | 0 | 0 | 0 | ✓ |
+| heading "für wen eignet sich connect pro?" | 4,16 248×43 | 4,16 248×43 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 272,16 24×24 | 272,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 30,6023 300×76 vs served 30,6023 300×76 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "welche fahrzeugdaten kann ich in con" | 0,0 300×75 | 0,0 300×75 | 0 | 0 | 0 | 0 | ✓ |
+| heading "welche fahrzeugdaten kann ich in con" | 4,16 248×43 | 4,16 248×43 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 272,16 24×24 | 272,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 30,6099 300×76 vs served 30,6099 300×76 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "kann ich fahrzeuge in connect pro or" | 0,0 300×75 | 0,0 300×75 | 0 | 0 | 0 | 0 | ✓ |
+| heading "kann ich fahrzeuge in connect pro or" | 4,16 248×43 | 4,16 248×43 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 272,16 24×24 | 272,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+div[class*="editorial-teaser__StyledColumn"]=.et__col: no visible unit on the origin side (4 / 3 DOM matches)
+Units: 8 compared; elements within 27, off 0, hidden 0, missing 0; 1 selector error(s) → FAIL
+json → stardust/replica/gates/de-connect-pro-dienste-connect-pro-html-360/units-iter3.json

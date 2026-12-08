@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T06-36-35-792Z",
+          "at": "2026-12-08T07:45:15.403Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.679Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 round 1 (2026-12-08T07-45-15), decided before the cap — no fix exists in this unit: unaligned 36.55% (aligner rejected), Δh +6021 of 39880 (15%; reference frozen with --force, 3 self-varying regions masked), content MISSING 10, units missing 6 — the conversions feature app (featureappsection_17, Umbaulösungen results list, no settled source, dynamic-features.md) and the session dealer frame (mydealermovingframe) are not delivered; same classes as the 1440 accept-residual; clip 0",
+          "at": "2026-12-08T08:07:45.222Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

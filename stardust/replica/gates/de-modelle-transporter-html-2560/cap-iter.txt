@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html
+  modules  3 sections: capped 1337 ×1, 517 ×1, 250 ×1 · full-bleed ×0
+  contentMaxWidth fluid · shellMaxWidth fluid · root div.sc-gQzfVk.kfvPIY > div.sc-ggpjZQ.dNifKf > div.sc-dUevpl.hlZuFz > main.sc-fYXIxC.enZeUu
+build  http://localhost:8791/de-modelle-transporter-html-proposed.html
+  modules  3 sections: capped 1337 ×1, 517 ×1, 250 ×1 · full-bleed ×0
+  contentMaxWidth fluid · shellMaxWidth fluid · root body.vwn > main.page-main.main
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+  ✓ module 1/3: 250px = 250px
+  ✓ module 2/3: 517px = 517px
+  ✓ module 3/3: 1337px = 1337px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/de-modelle-transporter-html-2560/cap-iter.json)

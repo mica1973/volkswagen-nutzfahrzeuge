@@ -1,0 +1,239 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7240,
+    "mode": "overlap"
+  },
+  "heightDelta": -8,
+  "differingPixels": 1510735,
+  "pct": 14.49,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 21.9,
+  "textBoxes": 236,
+  "textPixels": 953906,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 34.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 49.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 22.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 16.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 6.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 21.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 3.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 27
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7240,
+      "pct": 3.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.01,
+    "differingPixels": 943388,
+    "compared": {
+      "width": 1440,
+      "height": 7271,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1997,
+        "shift": 14,
+        "cumulative": 14
+      },
+      {
+        "y": 3470,
+        "shift": 17,
+        "cumulative": 31
+      },
+      {
+        "y": 4436,
+        "shift": -3,
+        "cumulative": 28
+      },
+      {
+        "y": 5278,
+        "shift": -19,
+        "cumulative": 9
+      },
+      {
+        "y": 7239,
+        "shift": -1,
+        "cumulative": 8
+      }
+    ],
+    "maxOffset": 31,
+    "totalShift": 54,
+    "insertedRows": 31,
+    "deletedRows": 23,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 34.6,
+        "unaligned": 34.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 50.7,
+        "unaligned": 49.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.4,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.7,
+        "unaligned": 7.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.5,
+        "unaligned": 16.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.9,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 21.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 5.1,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 19.9,
+        "unaligned": 27
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.8,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.4,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7240,
+        "pct": 0.4,
+        "unaligned": 3.9
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 72,
+    "totalShift": 54,
+    "pass": true
+  },
+  "reason": null
+}

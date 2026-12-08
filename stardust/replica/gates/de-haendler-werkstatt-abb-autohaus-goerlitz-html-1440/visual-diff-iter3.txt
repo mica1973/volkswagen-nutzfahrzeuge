@@ -1,0 +1,935 @@
+[live-session] waiting to pace live navigations to www.volkswagen-nutzfahrzeuge.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-1440/vdiff-iter3/
+
+build red flags (advisory): 
+  • CONTENT GAP: source 20 headings / 12 content-boxes / main 6351px vs build 16 / 12 / 6271px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+  • HEADING FACE: <h1> "ABB Autohaus Görlitz" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Unsere Leistungen im Überblick" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Unsere Service Leistungen" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Servicetermin bequem online anfr" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Unsere weiteren Leistungen für S" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Ihre Ansprechpartner" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "VERKAUF ABB AUTOHAUS GÖRLITZ GMB" is 16px Liberation Sans in build vs 16px vw-text in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Volkswagen Highlights" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Das könnte Sie auch interessiere" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "24/7 Hilfe bei Pannen und Unfäll" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Entspannt in die Werkstatt mit d" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Und was dürfen wir für Sie tun?" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Das könnte Sie auch interessiere" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "24/7 Hilfe bei Pannen und Unfäll" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Entspannt in die Werkstatt mit d" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Und was dürfen wir für Sie tun?" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • STRETCHED IMAGE: svg%3E natural 300x126 → rendered 66x26. Image aspect ratio differs from its natural ratio — constrain one dimension (e.g. height:auto), or use the source's object-fit when it crops.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6351,
+  "textLen": 3920,
+  "images": [
+   {
+    "src": "stage-service-only-1?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTgwMCZoZWk9NDUwJmJmYz1vZmYmZjBjOQ==",
+    "natural": "777x437",
+    "rendered": "840x472",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-service-only-1?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTMyMCZoZWk9MzIwJmJmYz1vZmYmNzYxMA==",
+    "natural": "187x187",
+    "rendered": "120x120",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Inspektion-HT?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTEyODAmaGVpPTcyMCZiZmM9b2ZmJjNiMTQ=",
+    "natural": "1195x672",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Volkswagen_Nutzfahrzeuge_UVV_Siegel_HT-2027?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmJmYz1vZmYmYTZlYQ==",
+    "natural": "398x224",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Raeder-Reifen-HT?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTEyODAmaGVpPTcyMCZiZmM9b2ZmJjNiMTQ=",
+    "natural": "1195x672",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Glasreparatur-Service-HT?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTEyODAmaGVpPTcyMCZiZmM9b2ZmJjNiMTQ=",
+    "natural": "1195x672",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tbo-key-visual-4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "864x486",
+    "rendered": "840x472",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "caradvisor_logo_1024px?Zml0PWNyb3AlMkMxJndpZD0xMDI0JmhlaT0xNTEmZm10PXBuZy1hbHBoYSZiZmM9b2ZmJmY2YTg=",
+    "natural": "1024x151",
+    "rendered": "92x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "PKW-Pylon?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTY4MCZoZWk9MzgzJmJmYz1vZmYmMjliMg==",
+    "natural": "662x373",
+    "rendered": "359x202",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as0451-vw-roadside-assistance?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as1117-vw-service-packages?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as0775-vw-service-mechanic-customer?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic?ttd_pid=ttsiekw&ttd_tpi=1&ttd_puid=c8fTGKPVda2Oj21aJDOaa040mtMhagB&ttd_puid=DzUuVfBUBARIhVNfIoAsXGC0D5fyq2J&ttd_puid=YLfIDyke8ANKHTN5FI7MLuI01KA7ZXS",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic?ttd_pid=ttsiekw&ttd_tpi=1&ttd_puid=c8fTGKPVda2Oj21aJDOaa040mtMhagB&ttd_puid=DzUuVfBUBARIhVNfIoAsXGC0D5fyq2J&ttd_puid=YLfIDyke8ANKHTN5FI7MLuI01KA7ZXS",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic?ttd_pid=ttsiekw&ttd_tpi=1&ttd_puid=c8fTGKPVda2Oj21aJDOaa040mtMhagB&ttd_puid=DzUuVfBUBARIhVNfIoAsXGC0D5fyq2J&ttd_puid=YLfIDyke8ANKHTN5FI7MLuI01KA7ZXS",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "generic?ttd_pid=ttsiekw&ttd_tpi=1&ttd_puid=c8fTGKPVda2Oj21aJDOaa040mtMhagB&ttd_puid=DzUuVfBUBARIhVNfIoAsXGC0D5fyq2J&ttd_puid=YLfIDyke8ANKHTN5FI7MLuI01KA7ZXS",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "ABB Autohaus Görlitz",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere Leistungen im Überblick",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Aktuelle Highlights und Angebote",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Aktuelle Highlights und Angebote",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Gebrauchtwagen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Unsere Service Leistungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Servicetermin bequem online anfr",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere weiteren Leistungen für S",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihre Ansprechpartner",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "VERKAUF ABB AUTOHAUS GÖRLITZ GMB",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "16px",
+    "family": "vw-text",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Highlights",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "24/7 Hilfe bei Pannen und Unfäll",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Entspannt in die Werkstatt mit d",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Und was dürfen wir für Sie tun?",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "24/7 Hilfe bei Pannen und Unfäll",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Entspannt in die Werkstatt mit d",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Und was dürfen wir für Sie tun?",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "sc-ghmHFB",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-bKsZGH",
+    "width": 1198,
+    "left": 120
+   },
+   {
+    "sel": "sc-dCFHLb",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-dCFHLb",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-dCFHLb",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-fROACx",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "myd-container",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "myd-container",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "AppContainer-sc-1dgnpro",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "OverallRatingContainer-sc-n4vs38",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-hycvKr",
+    "width": 960,
+    "left": 240
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6271,
+  "textLen": 4023,
+  "images": [
+   {
+    "src": "stage-service-only-1?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTgwMCZoZWk9NDUwJmJmYz1vZmYmZjBjOQ==",
+    "natural": "777x437",
+    "rendered": "840x472",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-service-only-1?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTMyMCZoZWk9MzIwJmJmYz1vZmYmNzYxMA==",
+    "natural": "187x187",
+    "rendered": "120x120",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Inspektion-HT?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTEyODAmaGVpPTcyMCZiZmM9b2ZmJjNiMTQ=",
+    "natural": "1195x672",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Volkswagen_Nutzfahrzeuge_UVV_Siegel_HT-2027?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmJmYz1vZmYmYTZlYQ==",
+    "natural": "398x224",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Raeder-Reifen-HT?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTEyODAmaGVpPTcyMCZiZmM9b2ZmJjNiMTQ=",
+    "natural": "1195x672",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Glasreparatur-Service-HT?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTEyODAmaGVpPTcyMCZiZmM9b2ZmJjNiMTQ=",
+    "natural": "1195x672",
+    "rendered": "387x218",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tbo-key-visual-4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "864x486",
+    "rendered": "840x472",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141971!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=30889",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141970!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=62494",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141970!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=8517",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141972!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=76378",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141971!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=107983",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141972!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=130355",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141972!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=41456",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141970!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=104666",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141971!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=73061",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141969!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=70801",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141973!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=121867",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141973!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=98750",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141971!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=54006",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141972!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=22401",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141969!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=28629",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141973!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=44773",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141968!3i87560!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=50080",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141969!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=105723",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141973!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=9851",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141968!3i87559!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=7908",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141969!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=51746",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141970!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=85611",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141968!3i87558!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=85002",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i18!2i141968!3i87557!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750&key=AIzaSyCe9TTPH-LOsf8R_H3kkxaLXFr-bwSM5t0&token=31025",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "300x126",
+    "rendered": "66x26",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "caradvisor_logo_1024px?Zml0PWNyb3AlMkMxJndpZD0xMDI0JmhlaT0xNTEmZm10PXBuZy1hbHBoYSZiZmM9b2ZmJmY2YTg=",
+    "natural": "1024x151",
+    "rendered": "92x14",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "PKW-Pylon?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTY4MCZoZWk9MzgzJmJmYz1vZmYmMjliMg==",
+    "natural": "662x373",
+    "rendered": "360x203",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as0451-vw-roadside-assistance?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as1117-vw-service-packages?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as0775-vw-service-mechanic-customer?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as0451-vw-roadside-assistance?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as1117-vw-service-packages?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "as0775-vw-service-mechanic-customer?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmJjODk=",
+    "natural": "170x127",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "ABB Autohaus Görlitz",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere Leistungen im Überblick",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Unsere Service Leistungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Servicetermin bequem online anfr",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere weiteren Leistungen für S",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihre Ansprechpartner",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "VERKAUF ABB AUTOHAUS GÖRLITZ GMB",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Highlights",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "24/7 Hilfe bei Pannen und Unfäll",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Entspannt in die Werkstatt mit d",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Und was dürfen wir für Sie tun?",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "24/7 Hilfe bei Pannen und Unfäll",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Entspannt in die Werkstatt mit d",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Und was dürfen wir für Sie tun?",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "dl-stage__grid",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "dl-over",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "dl-offers",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "dl-tease",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "dl-more",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "dl-people",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "dl-map",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "dl-rev__score",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "dl-rev__count",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "dl-review",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "dl-review",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "dl-ed__track",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}

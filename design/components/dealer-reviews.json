@@ -1,0 +1,161 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dealer-reviews",
+  "title": "Dealer reviews",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".dealer-reviews .dealer-reviews-head",
+      "description": "small bold centred heading"
+    },
+    {
+      "part": "score",
+      "selector": ".dealer-reviews .dealer-reviews-score",
+      "description": "average + star"
+    },
+    {
+      "part": "count",
+      "selector": ".dealer-reviews .dealer-reviews-count",
+      "description": "count + info"
+    },
+    {
+      "part": "cats",
+      "selector": ".dealer-reviews .dealer-reviews-cat",
+      "description": "category averages",
+      "repeats": true
+    },
+    {
+      "part": "bars",
+      "selector": ".dealer-reviews .dealer-reviews-bar",
+      "description": "star distribution bars",
+      "repeats": true
+    },
+    {
+      "part": "powered",
+      "selector": ".dealer-reviews .dealer-reviews-powered",
+      "description": "powered-by logo"
+    },
+    {
+      "part": "filters",
+      "selector": ".dealer-reviews .dealer-reviews-filters",
+      "description": "category radios + stars listbox"
+    },
+    {
+      "part": "review",
+      "selector": ".dealer-reviews .dealer-reviews-item",
+      "description": "stars, date, category tag, text",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "richtext",
+      "part": "head",
+      "description": "row [heading]"
+    },
+    {
+      "name": "score",
+      "type": "text",
+      "part": "score",
+      "description": "row [average | count]"
+    },
+    {
+      "name": "categories",
+      "type": "list",
+      "part": "cats",
+      "description": "rows [category | average]",
+      "of": [
+        {
+          "name": "category",
+          "type": "text",
+          "part": "cats",
+          "description": "name"
+        },
+        {
+          "name": "average",
+          "type": "text",
+          "part": "cats",
+          "description": "number"
+        }
+      ]
+    },
+    {
+      "name": "distribution",
+      "type": "list",
+      "part": "bars",
+      "description": "rows [label | share %]",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "part": "bars",
+          "description": "e.g. 5 Sterne"
+        },
+        {
+          "name": "share",
+          "type": "text",
+          "part": "bars",
+          "description": "e.g. 85.7%"
+        }
+      ]
+    },
+    {
+      "name": "powered",
+      "type": "image",
+      "part": "powered",
+      "description": "row [text | picture]"
+    },
+    {
+      "name": "filters",
+      "type": "list",
+      "part": "filters",
+      "description": "row [category list (first = all) | star list (first = all)]",
+      "of": [
+        {
+          "name": "option",
+          "type": "text",
+          "part": "filters",
+          "description": "list item"
+        }
+      ]
+    },
+    {
+      "name": "reviews",
+      "type": "list",
+      "part": "review",
+      "description": "rows [stars 1-5 | date | category | text]",
+      "of": [
+        {
+          "name": "stars",
+          "type": "text",
+          "part": "review",
+          "description": "1-5"
+        },
+        {
+          "name": "date",
+          "type": "text",
+          "part": "review",
+          "description": "date"
+        },
+        {
+          "name": "category",
+          "type": "text",
+          "part": "review",
+          "description": "tag"
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "part": "review",
+          "description": "review text"
+        }
+      ]
+    }
+  ]
+}

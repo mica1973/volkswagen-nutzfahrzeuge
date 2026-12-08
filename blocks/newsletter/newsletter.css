@@ -1,0 +1,48 @@
+/* newsletter — dark band (source: nl) */
+.newsletter {
+  background: var(--c-ink);
+  color: var(--c-white);
+}
+
+.newsletter .newsletter-inner {
+  padding-block: var(--s270);
+  text-align: center;
+}
+
+.newsletter .newsletter-head {
+  padding-inline: var(--g2);
+  padding-block-end: var(--s100);
+}
+
+.newsletter .newsletter-head :is(h2, h3) {
+  color: var(--c-white);
+  font-size: var(--fs-h1);
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.newsletter .newsletter-head strong {
+  font-weight: 700;
+}
+
+.newsletter .newsletter-copy {
+  padding-inline: var(--g2);
+  padding-block-end: var(--s130);
+  color: var(--c-white);
+}
+
+.newsletter .newsletter-cta a.button {
+  max-width: 100%;
+}
+
+@media (width >= 1280px) {
+  .newsletter .newsletter-head,
+  .newsletter .newsletter-copy {
+    padding-inline: var(--g4);
+  }
+}
+
+/* variant `cta` (heading + button, no copy): the source keeps its empty copy slot (s130 below) */
+.newsletter.cta .newsletter-head {
+  padding-block-end: calc(var(--s100) + var(--s130));
+}

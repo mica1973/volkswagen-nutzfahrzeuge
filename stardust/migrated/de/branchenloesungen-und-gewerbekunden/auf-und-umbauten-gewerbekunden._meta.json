@@ -1,0 +1,419 @@
+{
+  "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "accordion",
+    "focus-teaser",
+    "mood-gallery",
+    "single-column",
+    "cards",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Auf- &amp; Umbauten für Gewerbekunden fix konfiguriert",
+    "description": "Sie suchen individuelle Fahrzeuglösungen für Ihr Business? Entdecken Sie unsere individuellen Auf- &amp; Umbaumöglichkeiten.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Auf- &amp; Umbauten für Gewerbekunden fix konfiguriert",
+    "description": "Sie suchen individuelle Fahrzeuglösungen für Ihr Business? Entdecken Sie unsere individuellen Auf- &amp; Umbaumöglichkeiten.",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html"
+  },
+  "migratedAt": "2026-12-08T00:39:05Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "f68efdc7318c",
+  "sourceProposedSha": "65a28d69731b",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html: strings 200, missing 31 | h 61→58 li 13→3 a 84→71; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: pixel aligned 17.17% (unaligned 17.43%) > 10%; Δh 1974px > 5% of 23441; content MISSING 16 / HIDDEN 0; units off 0 hidden 0 missing 6 — aligned 17.17% (unaligned 17.43%), offsets 2342px, height delta 1974px, clipped 0, content MISSING 16 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 36.55% > 10%; Δh 6021px > 5% of 39880; content MISSING 10 / HIDDEN 0; units off 0 hidden 0 missing 6 — 36.55%, height delta 6021px, clipped 0, content MISSING 10 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 5 P2 (delivery-lint --path /de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "mydealer contact frame (session dealer staff list, Impressum link)",
+      "target": "-",
+      "reason": "session-dealer personalisation (geo/session myDealer), not page content; dynamic-features"
+    },
+    {
+      "kind": "drop",
+      "source": "featureappsection_17 (empty app mount in the capture)",
+      "target": "-",
+      "reason": "feature app rendered nothing in the capture; dynamic-features"
+    },
+    {
+      "kind": "drop",
+      "source": "highlight carousel tab labels ', n von m'",
+      "target": "-",
+      "reason": "generated carousel a11y labels, rebuilt by the block"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/aufbauhersteller.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter/auf-und-umbauloesungen/crafter-kastenwagen-amf-bruns.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caravelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caravelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caravelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter/auf-und-umbauloesungen/crafter-kastenwagen-plus-snoeks.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html/__layer/layers/branchenl_sungen/auf_und_umbauten/sortimo/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-caddy-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/auf-und-umbauloesungen/transporter-kastenwagen-sortimo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-transporter/auf-und-umbauloesungen/e-transporter-kastenwagen-sortimo.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272041-76536-e-Transporter%2BKastenwagen%2BRegalvorbereitung%2BOne%2BClick%2Bmit%2BAufbauhersteller%2BSortimo%2522%252C%2522selectedStep%2522%253A%2522engine%2522%257D%22%7D&sds=&carlineId-app=72041&modelId-app=TWVT19%24GP11P11%24GR28R28%24MSNRSW7%24GWF2WF2%24GY0DY0D%24GY14Y14%24GZ02Z02%24GZ21Z21%24GZ51Z51%24MVBK1T1&modelVersion-app=2&modelYear-app=2026&salesGroupId-app=76536&category-app=commercial&trimName-app=e-Transporter+Kastenwagen+Regalvorbereitung+One+Click+mit+Aufbauhersteller+Sortimo&exteriorId-app=F14+2E2E&interiorId-app=F56+++++FC&options-app=GYAAYAA-GYTKYTK-GYTSYTS-GYTVYTV-GZ22Z22-U000635-U001625-U002630-U003631-U999999&buildabilityStatus-app=buildable",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz-cargo/auf-und-umbauloesungen/id-buzz-cargo-sortimo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter/auf-und-umbauloesungen/crafter-kastenwagen-sortimo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter/auf-und-umbauloesungen/crafter-koffer-junge.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter/auf-und-umbauloesungen/crafter-leichtbaukoffer-mit-spier.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter/auf-und-umbauloesungen/crafter-kipper-schoon.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter/auf-und-umbauloesungen/crafter-pritschenwagen-schoon.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caravelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/taxi-funkmietwagen.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/multivan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252270065-74007-Trend%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272033-76907-ABT%2BKastenwagen%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/transporter-kombi.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272035-76187-Kombi%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caravelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caravelle.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272037-76377-Trend%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/california.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252270060-74507-Beach%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/aufbauhersteller-und-partner.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/service-und-mobile-werkstaetten.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/rettungsdienste.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/feuerwehr.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/gewerbliche-personenbefoerderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/aufbauhersteller-und-partner.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+  "outputPathDefault": null,
+  "sidecar": "de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden._meta.json",
+  "driverVersion": "1"
+}

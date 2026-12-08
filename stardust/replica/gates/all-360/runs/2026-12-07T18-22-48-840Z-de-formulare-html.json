@@ -1,0 +1,401 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T18:22:48.840Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-formulare-html",
+      "de-modelle-transporter-modelle-html",
+      "de-elektrisch-und-autonom-id-buzz-storys-html"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 3,
+    "failClip": 0,
+    "failContent": 2,
+    "failUnits": 0,
+    "unitsNotDeclared": 3,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-formulare-html",
+      "path": "/de/formulare",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.68,
+      "textPct": 14.32,
+      "heightDelta": 370,
+      "originH": 3096,
+      "edsH": 2726,
+      "alignedPct": 4.68,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "height"
+      ],
+      "unwaived": [
+        "height"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "Δh 370px > 5% of 3096"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-formulare-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-transporter-modelle-html",
+      "path": "/de/modelle/transporter-modelle",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 33.31,
+      "textPct": 30.87,
+      "heightDelta": 902,
+      "originH": 11813,
+      "edsH": 10911,
+      "alignedPct": 25.43,
+      "alignedUsed": true,
+      "totalShift": 1286,
+      "steps": [
+        {
+          "y": 1333,
+          "shift": -142,
+          "cumulative": -142
+        },
+        {
+          "y": 2708,
+          "shift": -5,
+          "cumulative": -147
+        },
+        {
+          "y": 3531,
+          "shift": -20,
+          "cumulative": -167
+        },
+        {
+          "y": 4339,
+          "shift": 4,
+          "cumulative": -163
+        },
+        {
+          "y": 4725,
+          "shift": -1,
+          "cumulative": -164
+        },
+        {
+          "y": 5192,
+          "shift": 4,
+          "cumulative": -160
+        },
+        {
+          "y": 5653,
+          "shift": -24,
+          "cumulative": -184
+        },
+        {
+          "y": 6671,
+          "shift": 184,
+          "cumulative": 0
+        },
+        {
+          "y": 10532,
+          "shift": -374,
+          "cumulative": -374
+        },
+        {
+          "y": 11285,
+          "shift": -528,
+          "cumulative": -902
+        }
+      ],
+      "offsetBound": 118,
+      "offsetTolerance": 590,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 25.43% (unaligned 33.31%) > 10%",
+        "Δh 902px > 5% of 11813",
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 5,
+        "hiddenButtons": 0,
+        "findings": 10,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 556,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.38%)",
+      "reference": "stardust/replica/gates/all-360/de-modelle-transporter-modelle-html",
+      "noiseFloor": 0.38,
+      "variableRows": 556,
+      "hint": null,
+      "hotBands": [
+        "500-1000:15.3%",
+        "1000-1500:19%",
+        "1500-2000:55.7%",
+        "2000-2500:33.4%",
+        "2500-3000:67.4%",
+        "3500-4000:53.1%",
+        "4000-4500:27.5%",
+        "4500-5000:37%",
+        "5000-5500:34.2%",
+        "5500-6000:73%",
+        "6000-6500:80%",
+        "6500-7000:21.1%",
+        "7500-8000:54.6%",
+        "8000-8500:16.1%",
+        "8500-9000:60.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+      "path": "/de/elektrisch-und-autonom/id-buzz-storys",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 37.87,
+      "textPct": 36.65,
+      "heightDelta": -464,
+      "originH": 8284,
+      "edsH": 8748,
+      "alignedPct": 30.25,
+      "alignedUsed": true,
+      "totalShift": 740,
+      "steps": [
+        {
+          "y": 956,
+          "shift": 38,
+          "cumulative": 38
+        },
+        {
+          "y": 2892,
+          "shift": 73,
+          "cumulative": 111
+        },
+        {
+          "y": 3881,
+          "shift": 226,
+          "cumulative": 337
+        },
+        {
+          "y": 4856,
+          "shift": -138,
+          "cumulative": 199
+        },
+        {
+          "y": 5104,
+          "shift": 201,
+          "cumulative": 400
+        },
+        {
+          "y": 8284,
+          "shift": 64,
+          "cumulative": 464
+        }
+      ],
+      "offsetBound": 83,
+      "offsetTolerance": 414,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 30.25% (unaligned 37.87%) > 10%",
+        "Δh -464px > 5% of 8284",
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-elektrisch-und-autonom-id-buzz-storys-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:18.5%",
+        "500-1000:16.4%",
+        "1000-1500:35%",
+        "1500-2000:18.2%",
+        "2000-2500:40.3%",
+        "2500-3000:42.7%",
+        "3000-3500:52.6%",
+        "3500-4000:64.9%",
+        "4000-4500:56.8%",
+        "4500-5000:55.3%",
+        "5000-5500:74.8%",
+        "5500-6000:67.3%",
+        "6000-6500:63.6%"
+      ],
+      "error": null
+    }
+  ]
+}

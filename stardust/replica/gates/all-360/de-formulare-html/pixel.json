@@ -1,0 +1,119 @@
+{
+  "a": "stardust/replica/gates/all-360/de-formulare-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-formulare-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2726,
+    "mode": "overlap"
+  },
+  "heightDelta": 370,
+  "differingPixels": 45951,
+  "pct": 4.68,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-formulare-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 14.32,
+  "textBoxes": 83,
+  "textPixels": 189838,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9
+    },
+    {
+      "y0": 2500,
+      "y1": 2726,
+      "pct": 7.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 4.68,
+    "differingPixels": 45951,
+    "compared": {
+      "width": 360,
+      "height": 2726,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.5,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 9,
+        "unaligned": 9
+      },
+      {
+        "y0": 2500,
+        "y1": 2726,
+        "pct": 7.2,
+        "unaligned": 7.2
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 12.75,
+      "steps": 14,
+      "totalShift": 384
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null
+}

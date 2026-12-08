@@ -1,0 +1,120 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T10:44:25.016Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 31405,
+  "settle": true,
+  "chunks": 35,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 30,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 152,
+    "intervals": 4,
+    "chains": 148,
+    "delays": [
+      2000,
+      2500,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 31384,
+    "pct": 3.3,
+    "heightDelta": -21
+  },
+  "captures": 2,
+  "heights": [
+    31405,
+    31445
+  ],
+  "noiseFloor": 4.18,
+  "heightSpread": 40,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 23852,
+      "h": 976,
+      "pct": 67.7
+    },
+    {
+      "y": 25052,
+      "h": 56,
+      "pct": 40.9
+    },
+    {
+      "y": 25332,
+      "h": 1176,
+      "pct": 92.7
+    },
+    {
+      "y": 26552,
+      "h": 276,
+      "pct": 12.8
+    },
+    {
+      "y": 26872,
+      "h": 1196,
+      "pct": 58.2
+    },
+    {
+      "y": 28132,
+      "h": 356,
+      "pct": 8.8
+    },
+    {
+      "y": 28592,
+      "h": 716,
+      "pct": 8.4
+    },
+    {
+      "y": 29372,
+      "h": 776,
+      "pct": 72.1
+    },
+    {
+      "y": 30292,
+      "h": 536,
+      "pct": 6.3
+    },
+    {
+      "y": 30852,
+      "h": 476,
+      "pct": 12.6
+    }
+  ],
+  "variableShare": 20.82,
+  "maskArg": "23852:976,25052:56,25332:1176,26552:276,26872:1196,28132:356,28592:716,29372:776,30292:536,30852:476",
+  "stable": false,
+  "reason": "heights 31405 vs 31445",
+  "frozenAt": "2026-12-08T10:46:21.059Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

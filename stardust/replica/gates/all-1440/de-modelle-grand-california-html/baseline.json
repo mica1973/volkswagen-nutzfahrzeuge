@@ -1,0 +1,81 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-07T23:10:20.985Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 20552,
+  "settle": true,
+  "chunks": 23,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 63,
+    "intervals": 4,
+    "chains": 59,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 20552,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    20552,
+    20552
+  ],
+  "noiseFloor": 0.01,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 8732,
+      "h": 56,
+      "pct": 0.9
+    },
+    {
+      "y": 8872,
+      "h": 36,
+      "pct": 0.6
+    }
+  ],
+  "variableShare": 0.45,
+  "maskArg": "8732:56,8872:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-07T23:11:38.708Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

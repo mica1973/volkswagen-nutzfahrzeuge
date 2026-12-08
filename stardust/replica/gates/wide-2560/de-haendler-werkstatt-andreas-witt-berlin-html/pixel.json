@@ -1,0 +1,229 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-andreas-witt-berlin-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-andreas-witt-berlin-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7966,
+    "mode": "overlap"
+  },
+  "heightDelta": 676,
+  "differingPixels": 5395248,
+  "pct": 26.46,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-andreas-witt-berlin-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 15.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 29.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 24.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 46.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 19.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 36
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 10.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 31.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 31.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 10.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 17.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 37.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 54.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 54
+    },
+    {
+      "y0": 7500,
+      "y1": 7966,
+      "pct": 1.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 26.46,
+    "differingPixels": 5395248,
+    "compared": {
+      "width": 2560,
+      "height": 7966,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.4,
+        "unaligned": 15.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 29.2,
+        "unaligned": 29.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 24.7,
+        "unaligned": 24.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 46.4,
+        "unaligned": 46.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 19.4,
+        "unaligned": 19.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 36,
+        "unaligned": 36
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 10.6,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 31.6,
+        "unaligned": 31.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 31.3,
+        "unaligned": 31.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 10.3,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 17.5,
+        "unaligned": 17.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 37.6,
+        "unaligned": 37.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 54.5,
+        "unaligned": 54.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 54,
+        "unaligned": 54
+      },
+      {
+        "y0": 7500,
+        "y1": 7966,
+        "pct": 1.7,
+        "unaligned": 1.7
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 29.26,
+      "steps": 2,
+      "totalShift": 676
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 26.46% > 10%"
+}

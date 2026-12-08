@@ -1,0 +1,92 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/de-formulare-probefahrtanfrage-html-1440/vdiff-iter3/
+
+build red flags (advisory): 
+  • HEADING FACE ×2: "vw-head" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1498,
+  "textLen": 773,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Probefahrtanfrage",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Wählen Sie ein Modell*",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "14.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-eyvILC",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-bKsZGH",
+    "width": 896,
+    "left": 272
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1516,
+  "textLen": 843,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Probefahrtanfrage",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Wählen Sie ein Modell*",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "14.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "pf__sub",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "pf__cols",
+    "width": 896,
+    "left": 272
+   }
+  ]
+ }
+}

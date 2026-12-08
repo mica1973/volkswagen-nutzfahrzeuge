@@ -1,0 +1,229 @@
+/* mood-gallery — mosaic of images and cinemagraphs (source: mood gallery section) */
+.mood-gallery .mood-gallery-list {
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0 15px;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 15px;
+  scrollbar-width: none;
+}
+
+.mood-gallery .mood-gallery-item {
+  flex: 0 0 300px;
+  scroll-snap-align: start;
+}
+
+.mood-gallery .mood-gallery-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+}
+
+.mood-gallery .mood-gallery-media :is(p, picture) {
+  display: block;
+  margin: 0;
+}
+
+.mood-gallery .mood-gallery-media :is(img, video) {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.mood-gallery .mood-gallery-discl {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 16px;
+  color: var(--c-white);
+}
+
+.mood-gallery .mood-gallery-discl ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mood-gallery .mood-gallery-discl :is(li, p) {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 150%;
+}
+
+.mood-gallery .mood-gallery-discl ~ .media-refs {
+  display: none;
+}
+
+@media (width >= 960px) {
+  .mood-gallery .mood-gallery-list {
+    display: grid;
+    grid-template-columns: repeat(24, 1fr);
+    gap: 0;
+    max-width: 2560px;
+    margin: auto;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .mood-gallery .mood-gallery-lentils {
+    display: none;
+  }
+
+  .mood-gallery .mood-gallery-item {
+    grid-row: 2;
+    align-self: start;
+  }
+
+  .mood-gallery .mood-gallery-media {
+    border-radius: 0;
+    background: none;
+  }
+
+  .mood-gallery .mood-gallery-media :is(img, video) {
+    height: auto;
+  }
+
+  /* 5 items: [side | centre | side] over [two halves] */
+  .mood-gallery.mg-5 .mood-gallery-item:nth-child(1) { grid-area: 1 / 1 / 2 / 7; align-self: end; }
+  .mood-gallery.mg-5 .mood-gallery-item:nth-child(2) { grid-area: 1 / 7 / 2 / 19; }
+  .mood-gallery.mg-5 .mood-gallery-item:nth-child(3) { grid-area: 1 / 19 / 2 / 25; align-self: end; }
+  .mood-gallery.mg-5 .mood-gallery-item:nth-child(4) { grid-area: 2 / 5 / 3 / 13; }
+  .mood-gallery.mg-5 .mood-gallery-item:nth-child(5) { grid-area: 2 / 13 / 3 / 21; }
+
+  /* 4 items: [wide | narrow] over [two] */
+  .mood-gallery.mg-4 .mood-gallery-item:nth-child(1) { grid-area: 1 / 1 / 2 / 17; }
+  .mood-gallery.mg-4 .mood-gallery-item:nth-child(2) { grid-area: 1 / 17 / 2 / 25; align-self: end; }
+  .mood-gallery.mg-4 .mood-gallery-item:nth-child(3) { grid-area: 2 / 7 / 3 / 13; }
+  .mood-gallery.mg-4 .mood-gallery-item:nth-child(4) { grid-area: 2 / 13 / 3 / 22; }
+
+  /* 3 items: [wide | narrow] over [one] */
+  .mood-gallery.mg-3 .mood-gallery-item:nth-child(1) { grid-area: 1 / 1 / 2 / 17; }
+  .mood-gallery.mg-3 .mood-gallery-item:nth-child(2) { grid-area: 1 / 17 / 2 / 25; align-self: end; }
+  .mood-gallery.mg-3 .mood-gallery-item:nth-child(3) { grid-area: 2 / 7 / 3 / 19; }
+
+  /* 2 items: wide, then offset half */
+  .mood-gallery.mg-2 .mood-gallery-item:nth-child(1) { grid-area: 1 / 1 / 2 / 19; }
+  .mood-gallery.mg-2 .mood-gallery-item:nth-child(2) { grid-area: 2 / 13 / 3 / 25; }
+}
+
+/* section-group head (foundation request: canon .sg__head not lifted) — scoped override */
+main .section:has(.mood-gallery) > .default-content-wrapper {
+  padding-inline: var(--g2);
+}
+
+main .section:has(.mood-gallery) > .default-content-wrapper h2 {
+  color: var(--c-ink);
+  font-size: var(--fs-h1);
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+main .section:has(.mood-gallery) > .default-content-wrapper strong {
+  font-weight: 700;
+}
+
+main .section:has(.mood-gallery) > div + div {
+  margin-top: var(--s130);
+}
+
+@media (width >= 1280px) {
+  main .section:has(.mood-gallery) > .default-content-wrapper {
+    padding-inline: var(--g4);
+  }
+}
+
+/* image items open the gallery layer (source: mood gallery image buttons) */
+.mood-gallery .mood-gallery-zoom {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.mood-gallery .mood-gallery-zoom:focus-visible {
+  outline: 2px solid var(--c-white);
+  outline-offset: -4px;
+}
+
+.mood-gallery .mood-gallery-zoom ~ :is(.mood-gallery-discl, .media-refs) {
+  z-index: 1;
+}
+
+.mood-gallery .mood-gallery-layer {
+  width: min(100vw - 32px, 1440px);
+  max-height: calc(100vh - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: #000;
+}
+
+.mood-gallery .mood-gallery-layer::backdrop {
+  background: rgb(0 0 0 / 80%);
+}
+
+.mood-gallery .mood-gallery-layer .mood-gallery-layer-media img {
+  display: block;
+  width: 100%;
+  max-height: calc(100vh - 32px);
+  object-fit: contain;
+}
+
+.mood-gallery .mood-gallery-layer .mood-gallery-layer-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--c-white);
+  cursor: pointer;
+}
+
+.mood-gallery .mood-gallery-layer .mood-gallery-layer-close::before,
+.mood-gallery .mood-gallery-layer .mood-gallery-layer-close::after {
+  content: "";
+  position: absolute;
+  top: 21px;
+  left: 12px;
+  width: 20px;
+  height: 2px;
+  background: var(--c-ink);
+  transform: rotate(45deg);
+}
+
+.mood-gallery .mood-gallery-layer .mood-gallery-layer-close::after {
+  transform: rotate(-45deg);
+}
+
+/* variant `right` (program 3-item mosaic, 2x1 / 2x1 / 3x2): row 1 wide + narrow at 2:1, the third
+   item in the right half of row 2 at 3:2, top-aligned */
+@media (width >= 960px) {
+  .mood-gallery.mg-3.right .mood-gallery-item:nth-child(-n + 2) .mood-gallery-media :is(img, video) {
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+  }
+
+  .mood-gallery.mg-3.right .mood-gallery-item:nth-child(3) {
+    grid-area: 2 / 13 / 3 / 25;
+    padding-right: var(--g3);
+  }
+
+  .mood-gallery.mg-3.right .mood-gallery-item:nth-child(3) .mood-gallery-media :is(img, video) {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+}

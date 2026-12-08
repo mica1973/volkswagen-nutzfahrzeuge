@@ -1,0 +1,95 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "form",
+  "title": "Form",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "test-drive",
+      "class": "test-drive",
+      "description": "four-step test-drive request wizard (source forms feature app); submission not wired"
+    },
+    {
+      "name": "accordion",
+      "class": "accordion",
+      "description": "quote request as numbered collapsible steps (source accordion forms app): first step open, later steps unlock in order; gray disabled next button until required fields are set; submission not wired"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "steps",
+      "selector": ".form .form-steps",
+      "description": "sticky step navigation; tabs scroll horizontally below 768 with a scroll-forward button"
+    },
+    {
+      "part": "step",
+      "selector": ".form .form-tabs li",
+      "description": "one step label in a pill; current step bold on a sand pill, done steps clickable",
+      "repeats": true
+    },
+    {
+      "part": "panel",
+      "selector": ".form .form-cols",
+      "description": "one step panel: fields column (+ vehicle placeholder visual from 768 on step 1)",
+      "repeats": true
+    },
+    {
+      "part": "field",
+      "selector": ".form :is(.form-select, .form-input)",
+      "description": "50 px field, 8 px radius, 1 px muted ring; placeholder floats up once filled",
+      "repeats": true
+    },
+    {
+      "part": "bar",
+      "selector": ".form .form-bar",
+      "description": "sticky bottom action bar with a rule: back (from step 2) and next / submit pill"
+    },
+    {
+      "part": "accordion-item",
+      "selector": ".form.accordion .form-acc-item",
+      "description": "one step: head (24px numbered circle, 16px bold title, chevron) + region, 1px line below",
+      "repeats": true
+    },
+    {
+      "part": "dealer-search",
+      "selector": ".form.accordion .form-dealer",
+      "description": "dealer selector controls around the authored search field (locate, suggestions, List/Map, zoom); service not wired"
+    }
+  ],
+  "properties": [
+    {
+      "name": "steps",
+      "type": "list",
+      "part": "step",
+      "description": "one ordered list in one cell, one item per step label",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "part": "step",
+          "description": "step label, e.g. 1. Fahrzeugauswahl"
+        }
+      ]
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "part": "panel",
+      "description": "an h2 row starts an authored step panel"
+    },
+    {
+      "name": "select",
+      "type": "text",
+      "part": "field",
+      "description": "row [label | list of option labels]; [label | select] = dependent select enabled by the previous one"
+    },
+    {
+      "name": "next",
+      "type": "text",
+      "part": "bar",
+      "description": "row [label | button]: the step's next button label"
+    }
+  ]
+}

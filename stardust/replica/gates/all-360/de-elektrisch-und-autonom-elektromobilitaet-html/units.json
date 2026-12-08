@@ -1,0 +1,1090 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T09:36:07.502Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet.html",
+  "at": "2026-12-08T07:34:16.906Z",
+  "docH": 16921
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/elektromobilitaet",
+  "at": "2026-12-08T09:36:07.441Z",
+  "docH": 17276
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card.eyebrow"
+     },
+     "rows": [
+      {
+       "key": "text:kosten",
+       "role": "text",
+       "text": "kosten",
+       "edsText": "kosten",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": -17,
+        "w": 71,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 0,
+        "w": 71,
+        "h": 34,
+        "sel": "p.cards-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 492
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 280,
+        "h": 494,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "heading:förderung, steuervorteile & niedrige bet",
+       "role": "heading",
+       "text": "förderung, steuervorteile & niedrige betriebskosten",
+       "edsText": "förderung, steuervorteile & niedrige betriebskosten",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 256,
+        "h": 80
+       },
+       "eds": {
+        "x": 12,
+        "y": 29,
+        "w": 256,
+        "h": 80,
+        "sel": "h3#förderung-steuervorteile--niedrige-betriebskosten",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:privatkunden können beim kauf oder leasi",
+       "role": "text",
+       "text": "privatkunden können beim kauf oder leasing eines e-autos von",
+       "edsText": "privatkunden können beim kauf oder leasing eines e-autos von",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 112,
+        "w": 256,
+        "h": 244
+       },
+       "eds": {
+        "x": 12,
+        "y": 129,
+        "w": 256,
+        "h": 216,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": -28,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:staatlichen zuschuss von bis zu 6.000 €",
+       "role": "text",
+       "text": "staatlichen zuschuss von bis zu 6.000 €",
+       "edsText": "staatlichen zuschuss von bis zu 6.000 €⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 162,
+        "w": 216,
+        "h": 48
+       },
+       "eds": {
+        "x": 12,
+        "y": 179,
+        "w": 216,
+        "h": 44,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 64,
+        "y": 184,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 64,
+        "y": 200,
+        "w": 7,
+        "h": 15,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 16,
+       "dw": -17,
+       "dh": -9,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/0/700"
+       }
+      },
+      {
+       "key": "text:75 % sonderabschreibung im ersten jahr.",
+       "role": "text",
+       "text": "75 % sonderabschreibung im ersten jahr.",
+       "edsText": "75 % sonderabschreibung im ersten jahr.",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 238,
+        "w": 248,
+        "h": 44
+       },
+       "eds": {
+        "x": 12,
+        "y": 251,
+        "w": 242,
+        "h": 44,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 13,
+       "dw": -6,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:zum kostensimulator",
+       "role": "link",
+       "text": "zum kostensimulator",
+       "edsText": "zum kostensimulator",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 376,
+        "w": 149,
+        "h": 24
+       },
+       "eds": {
+        "x": 12,
+        "y": 367,
+        "w": 146,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -9,
+       "dw": -3,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:mehr zur staatlichen förderung",
+       "role": "link",
+       "text": "mehr zur staatlichen förderung",
+       "edsText": "mehr zur staatlichen förderung",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 416,
+        "w": 216,
+        "h": 24
+       },
+       "eds": {
+        "x": 12,
+        "y": 409,
+        "w": 256,
+        "h": 44,
+        "sel": "a.button.primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -7,
+       "dw": 40,
+       "dh": 20,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:mehr zur sonderabschreibung",
+       "role": "link",
+       "text": "mehr zur sonderabschreibung",
+       "edsText": "mehr zur sonderabschreibung",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 456,
+        "w": 205,
+        "h": 24
+       },
+       "eds": {
+        "x": 12,
+        "y": 475,
+        "w": 204,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 19,
+       "dw": -1,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "sup",
+       "sel": "sup.Richtext__StyledSup-sc-876e0f66-0.bXKBwy",
+       "text": "⁠",
+       "boxed": false,
+       "x": 64,
+       "y": 188,
+       "w": 24,
+       "h": 15,
+       "absY": 7293,
+       "hidden": false,
+       "fs": 12,
+       "lh": 0,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:⁠"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7106,
+       "w": 280,
+       "h": 492
+      },
+      "eds": {
+       "x": 40,
+       "y": 7120,
+       "w": 280,
+       "h": 511
+      },
+      "dx": 0,
+      "dy": 14,
+      "dw": 0,
+      "dh": 19
+     },
+     "summary": {
+      "elements": 11,
+      "within": 0,
+      "off": 5,
+      "displaced": 5,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card.eyebrow"
+     },
+     "rows": [
+      {
+       "key": "text:laden",
+       "role": "text",
+       "text": "laden",
+       "edsText": "laden",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": -17,
+        "w": 66,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 0,
+        "w": 66,
+        "h": 34,
+        "sel": "p.cards-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 275
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 280,
+        "h": 281,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 6,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:flexibles laden",
+       "role": "heading",
+       "text": "flexibles laden",
+       "edsText": "flexibles laden",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 256,
+        "h": 27
+       },
+       "eds": {
+        "x": 12,
+        "y": 29,
+        "w": 256,
+        "h": 27,
+        "sel": "h3#flexibles-laden",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:schließen sie ihr elektro- oder hybridfa",
+       "role": "text",
+       "text": "schließen sie ihr elektro- oder hybridfahrzeug komfortabel z",
+       "edsText": "schließen sie ihr elektro- oder hybridfahrzeug komfortabel z",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 59,
+        "w": 256,
+        "h": 120
+       },
+       "eds": {
+        "x": 12,
+        "y": 76,
+        "w": 256,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:ladelösungen für privatkunden",
+       "role": "link",
+       "text": "ladelösungen für privatkunden",
+       "edsText": "ladelösungen für privatkunden",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 199,
+        "w": 216,
+        "h": 24
+       },
+       "eds": {
+        "x": 12,
+        "y": 218,
+        "w": 213,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 19,
+       "dw": -3,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:ladelösungen für gewerbekunden",
+       "role": "link",
+       "text": "ladelösungen für gewerbekunden",
+       "edsText": "ladelösungen für gewerbekunden",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 239,
+        "w": 236,
+        "h": 24
+       },
+       "eds": {
+        "x": 12,
+        "y": 262,
+        "w": 234,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 23,
+       "dw": -2,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7618,
+       "w": 280,
+       "h": 275
+      },
+      "eds": {
+       "x": 40,
+       "y": 7650,
+       "w": 280,
+       "h": 298
+      },
+      "dx": 0,
+      "dy": 32,
+      "dw": 0,
+      "dh": 23
+     },
+     "summary": {
+      "elements": 6,
+      "within": 0,
+      "off": 2,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card.eyebrow"
+     },
+     "rows": [
+      {
+       "key": "text:sauberkeit",
+       "role": "text",
+       "text": "sauberkeit",
+       "edsText": "sauberkeit",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": -17,
+        "w": 96,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 0,
+        "w": 96,
+        "h": 34,
+        "sel": "p.cards-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 312
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 280,
+        "h": 314,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "heading:lokal ohne abgasemissionen im fahrbetrie",
+       "role": "heading",
+       "text": "lokal ohne abgasemissionen im fahrbetrieb",
+       "edsText": "lokal ohne abgasemissionen im fahrbetrieb",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 256,
+        "h": 80
+       },
+       "eds": {
+        "x": 12,
+        "y": 29,
+        "w": 256,
+        "h": 80,
+        "sel": "h3#lokal-ohne-abgasemissionen-im-fahrbetrieb",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:unsere vollelektrischen modelle erzeugen",
+       "role": "text",
+       "text": "unsere vollelektrischen modelle erzeugen lokal beim fahren k",
+       "edsText": "unsere vollelektrischen modelle erzeugen lokal beim fahren k",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 112,
+        "w": 256,
+        "h": 144
+       },
+       "eds": {
+        "x": 12,
+        "y": 129,
+        "w": 256,
+        "h": 144,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:mehr zur vollelektrischen modellen",
+       "role": "link",
+       "text": "mehr zur vollelektrischen modellen",
+       "edsText": "mehr zur vollelektrischen modellen",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 276,
+        "w": 240,
+        "h": 24
+       },
+       "eds": {
+        "x": 12,
+        "y": 295,
+        "w": 238,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 19,
+       "dw": -2,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "sub",
+       "sel": "sub",
+       "text": "2",
+       "boxed": false,
+       "x": 256,
+       "y": 145,
+       "w": 7,
+       "h": 15,
+       "absY": 8057,
+       "hidden": false,
+       "fs": 12,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:2"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7912,
+       "w": 280,
+       "h": 312
+      },
+      "eds": {
+       "x": 40,
+       "y": 7968,
+       "w": 280,
+       "h": 331
+      },
+      "dx": 0,
+      "dy": 56,
+      "dw": 0,
+      "dh": 19
+     },
+     "summary": {
+      "elements": 6,
+      "within": 0,
+      "off": 1,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card.eyebrow"
+     },
+     "rows": [
+      {
+       "key": "text:flexibilität",
+       "role": "text",
+       "text": "flexibilität",
+       "edsText": "flexibilität",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": -17,
+        "w": 96,
+        "h": 34
+       },
+       "eds": {
+        "x": 20,
+        "y": 0,
+        "w": 96,
+        "h": 34,
+        "sel": "p.cards-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 283
+       },
+       "eds": {
+        "x": 0,
+        "y": 17,
+        "w": 280,
+        "h": 285,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "heading:flexibilität",
+       "role": "heading",
+       "text": "flexibilität",
+       "edsText": "flexibilität",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 256,
+        "h": 27
+       },
+       "eds": {
+        "x": 12,
+        "y": 29,
+        "w": 256,
+        "h": 27,
+        "sel": "h3#flexibilität",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:erleben sie die freiheit, sowohl elektri",
+       "role": "text",
+       "text": "erleben sie die freiheit, sowohl elektrisch als auch mit kra",
+       "edsText": "erleben sie die freiheit, sowohl elektrisch als auch mit kra",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 59,
+        "w": 256,
+        "h": 168
+       },
+       "eds": {
+        "x": 12,
+        "y": 76,
+        "w": 256,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 17,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "link:zum reichweitensimulator",
+       "role": "link",
+       "text": "zum reichweitensimulator",
+       "edsText": "zum reichweitensimulator",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 247,
+        "w": 187,
+        "h": 24
+       },
+       "eds": {
+        "x": 12,
+        "y": 266,
+        "w": 184,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 19,
+       "dw": -3,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "ladeinfrastruktur",
+       "boxed": false,
+       "x": 50,
+       "y": 157,
+       "w": 119,
+       "h": 20,
+       "absY": 8482,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:ladeinfrastruktur"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 8325,
+       "w": 280,
+       "h": 283
+      },
+      "eds": {
+       "x": 40,
+       "y": 8442,
+       "w": 280,
+       "h": 302
+      },
+      "dx": 0,
+      "dy": 117,
+      "dw": 0,
+      "dh": 19
+     },
+     "summary": {
+      "elements": 6,
+      "within": 0,
+      "off": 1,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 0,
+  "off": 9,
+  "hidden": 0,
+  "missing": 3,
+  "errors": 0,
+  "requiredOff": 12
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T17-24-12-134Z",
+          "at": "2026-12-07T17:33:57.042Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T17-35-52-857Z",
+          "at": "2026-12-07T17:46:26.967Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-47-02-811Z",
+          "at": "2026-12-07T17:52:14.248Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-06-57-632Z",
+          "at": "2026-12-07T18:08:53.975Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T19-02-46-258Z",
+          "at": "2026-12-07T19:05:08.030Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.313Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "video stage frames differ; quick-available offers carousel (row 3/10) not rebuilt; FAQ heading + stage CTAs added in fix round; height delta from usp/teaser rhythm",
+          "at": "2026-12-07T18:23:28.988Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

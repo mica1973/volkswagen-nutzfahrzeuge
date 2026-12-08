@@ -1,0 +1,22 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-75d90c",
+  "title": "simple-stage",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "breadcrumb",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

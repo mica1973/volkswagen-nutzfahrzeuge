@@ -1,0 +1,436 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T10:22:28.819Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.live",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.live",
+    "only": [
+      "de-html",
+      "de-marke-html",
+      "de-modelle-html"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 3,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-html",
+      "path": "/de",
+      "template": "de-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.6,
+      "textPct": 16.81,
+      "heightDelta": -27,
+      "originH": 21150,
+      "edsH": 21177,
+      "alignedPct": 18.6,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 18.6% > 10%",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 14 hidden 0 missing 31"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 39,
+        "variable": [
+          "[data-testid=\"stage-slide-wrapper\"]=.hero"
+        ]
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 90,
+        "off": 14,
+        "hidden": 0,
+        "missing": 31,
+        "errors": 0,
+        "requiredOff": 45
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "session state on the live origin, not a delivery defect: (1) stage carousel — the frozen origin holds another slide than the served page (live start slide varies per session; served auto-rotates every 5 s, captureState restoreAtDelivery), its h1 is the only content miss at 1440; (2) model recommendations — personalised order/models per session (360 origin shows \"Der ID. Buzz\" first; captureState feature apps). Units: origin text runs split by .nb no-break spans and footnote <button>s that the DA pipeline does not carry (spans unwrapped, footnotes authored as <sup>), plus the ID. Buzz electric badge icon (no /icons entry; foundation request).",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 36,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.04%)",
+      "reference": "stardust/replica/gates/de-html-360",
+      "noiseFloor": 0.04,
+      "variableRows": 36,
+      "hint": null,
+      "hotBands": [
+        "0-500:42.4%",
+        "2500-3000:19%",
+        "3500-4000:34.1%",
+        "4000-4500:42.7%",
+        "4500-5000:36%",
+        "5000-5500:24.5%",
+        "5500-6000:40%",
+        "6000-6500:22.6%",
+        "7000-7500:18.4%",
+        "7500-8000:30.7%",
+        "8000-8500:30.5%",
+        "8500-9000:21.7%",
+        "9000-9500:31.9%",
+        "9500-10000:27.2%",
+        "10500-11000:40.7%",
+        "11000-11500:20%",
+        "12500-13000:19.5%",
+        "13000-13500:42.3%",
+        "14500-15000:26.7%",
+        "15000-15500:15.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-marke-html",
+      "path": "/de/marke",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 33.07,
+      "textPct": 26.21,
+      "heightDelta": -384,
+      "originH": 18733,
+      "edsH": 19117,
+      "alignedPct": 17.03,
+      "alignedUsed": true,
+      "totalShift": 792,
+      "steps": [
+        {
+          "y": 3279,
+          "shift": 64,
+          "cumulative": 64
+        },
+        {
+          "y": 3821,
+          "shift": 11,
+          "cumulative": 75
+        },
+        {
+          "y": 4417,
+          "shift": 1,
+          "cumulative": 76
+        },
+        {
+          "y": 4755,
+          "shift": 4,
+          "cumulative": 80
+        },
+        {
+          "y": 5092,
+          "shift": -80,
+          "cumulative": 0
+        },
+        {
+          "y": 8184,
+          "shift": 161,
+          "cumulative": 161
+        },
+        {
+          "y": 11323,
+          "shift": 9,
+          "cumulative": 170
+        },
+        {
+          "y": 12047,
+          "shift": 43,
+          "cumulative": 213
+        },
+        {
+          "y": 12130,
+          "shift": -2,
+          "cumulative": 211
+        },
+        {
+          "y": 14127,
+          "shift": 156,
+          "cumulative": 367
+        },
+        {
+          "y": 14271,
+          "shift": -68,
+          "cumulative": 299
+        },
+        {
+          "y": 14695,
+          "shift": -47,
+          "cumulative": 252
+        }
+      ],
+      "offsetBound": 187,
+      "offsetTolerance": 936,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "units"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 17.03% (unaligned 33.07%) > 10%",
+        "units off 1 hidden 0 missing 2 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 32,
+        "hiddenButtons": 0,
+        "findings": 54,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 8,
+        "off": 1,
+        "hidden": 0,
+        "missing": 2,
+        "errors": 2,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units: the vehicle-finder (lifestyle filter) result-count buttons read the live inventory count (\"2 Treffer anzeigen\" on the frozen reference, \"0\" on another capture of the same reference); the served page authors the static result-count label as on /de (search not wired, dynamic-features). The other roster families (cartile, expand-collapse) have no origin match on this page.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 1660,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.96%)",
+      "reference": "stardust/replica/gates/all-360/de-marke-html",
+      "noiseFloor": 1.96,
+      "variableRows": 1660,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:36.2%",
+        "2500-3000:25.2%",
+        "3500-4000:21.8%",
+        "4000-4500:45.4%",
+        "4500-5000:46.6%",
+        "5000-5500:23.8%",
+        "6500-7000:23%",
+        "7000-7500:72%",
+        "7500-8000:18.4%",
+        "8000-8500:20.6%",
+        "8500-9000:36.1%",
+        "9000-9500:57.8%",
+        "9500-10000:33.9%",
+        "10000-10500:59.6%",
+        "11000-11500:60.1%",
+        "11500-12000:51%",
+        "12500-13000:76.8%",
+        "13000-13500:38.3%",
+        "13500-14000:30.8%",
+        "14500-15000:43.5%",
+        "15000-15500:50.5%",
+        "15500-16000:79.6%",
+        "16000-16500:73.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-html",
+      "path": "/de/modelle",
+      "template": "de-modelle-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.73,
+      "textPct": 16.75,
+      "heightDelta": 16,
+      "originH": 10116,
+      "edsH": 10100,
+      "alignedPct": 0.63,
+      "alignedUsed": true,
+      "totalShift": 16,
+      "steps": [
+        {
+          "y": 1922,
+          "shift": -8,
+          "cumulative": -8
+        },
+        {
+          "y": 6853,
+          "shift": -8,
+          "cumulative": -16
+        }
+      ],
+      "offsetBound": 101,
+      "offsetTolerance": 505,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 61,
+        "hiddenButtons": 0,
+        "findings": 64,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 43,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/de-modelle-html-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

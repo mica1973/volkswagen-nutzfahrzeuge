@@ -1,0 +1,74 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-07T19:22:40.317Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/ecommerce/vielen-dank.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 2450,
+  "settle": true,
+  "chunks": 3,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 11,
+    "intervals": 4,
+    "chains": 7,
+    "delays": [
+      2000,
+      2500,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 2450,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    2450,
+    2450
+  ],
+  "noiseFloor": 0.02,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 12,
+      "h": 36,
+      "pct": 2.9
+    }
+  ],
+  "variableShare": 1.47,
+  "maskArg": "12:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-07T19:23:10.406Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

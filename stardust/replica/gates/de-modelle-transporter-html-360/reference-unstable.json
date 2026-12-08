@@ -1,0 +1,111 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T10:07:11.114Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html",
+  "width": 360,
+  "vh": 900,
+  "height": 31267,
+  "settle": true,
+  "chunks": 35,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 44,
+    "intervals": 4,
+    "chains": 40,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 31203,
+    "pct": 16.68,
+    "heightDelta": -64
+  },
+  "captures": 2,
+  "heights": [
+    31267,
+    31229
+  ],
+  "noiseFloor": 14.67,
+  "heightSpread": 38,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 10672,
+      "h": 2196,
+      "pct": 78.4
+    },
+    {
+      "y": 12972,
+      "h": 896,
+      "pct": 82.5
+    },
+    {
+      "y": 13892,
+      "h": 556,
+      "pct": 82.9
+    },
+    {
+      "y": 14472,
+      "h": 6656,
+      "pct": 100
+    },
+    {
+      "y": 21212,
+      "h": 316,
+      "pct": 72.1
+    },
+    {
+      "y": 21612,
+      "h": 316,
+      "pct": 69.8
+    },
+    {
+      "y": 21972,
+      "h": 4056,
+      "pct": 100
+    },
+    {
+      "y": 26072,
+      "h": 5096,
+      "pct": 14.4
+    }
+  ],
+  "variableShare": 64.32,
+  "maskArg": "10672:2196,12972:896,13892:556,14472:6656,21212:316,21612:316,21972:4056,26072:5096",
+  "stable": false,
+  "reason": "heights 31267 vs 31229",
+  "frozenAt": "2026-12-08T10:08:25.895Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

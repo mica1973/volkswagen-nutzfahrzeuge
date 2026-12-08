@@ -1,0 +1,102 @@
+{
+  "slug": "de-formulare-angebotsanfrage-accordion-html",
+  "type": "form",
+  "renderBranch": "A'",
+  "template": "de-formulare-probefahrtanfrage-html",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "form"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "cf7e9f6e0f10",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Angebotsanfrage: Fordern Sie jetzt Ihr Angebot an",
+    "description": "Sichern Sie sich Ihr maßgeschneidertes Angebot: Geben Sie Ihre Wünsche an und erhalten Sie Ihr individuelles Angebot.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Angebotsanfrage: Fordern Sie jetzt Ihr Angebot an",
+    "description": "Sichern Sie sich Ihr maßgeschneidertes Angebot: Geben Sie Ihre Wünsche an und erhalten Sie Ihr individuelles Angebot.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/angebotsanfrage-accordion.html"
+  },
+  "migratedAt": "2026-12-08T00:35:19Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "c5dc5836a3d9",
+  "sourceProposedSha": "f20d4c7e5d38",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-formulare-probefahrtanfrage-html",
+  "archetypeSha": null,
+  "variants": [
+    "form.accordion hero.headline"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "2.37%, height delta -64px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 1.79% (unaligned 6.54%), offsets 40px, height delta -40px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "content-count": "content-diff: 259 (0 structural 🔴) (form-cdiff-accordion.log)",
+    "media-reconcile": "n/a: no delivered content file yet (content/de/formulare/angebotsanfrage-accordion.html) — media-reconcile runs in the delivery chain (row C)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/formulare/angebotsanfrage-accordion)",
+    "content-fidelity": "gen-form-sib.mjs from the hydrated capture: headings, copy, field labels, options, placeholders, button labels and links verbatim (ZWSP kept); dropped only hCaptcha/recaptcha response fields (dynamic-features rows 8/16) and empty paragraphs; content-diff looks-same 0 / nothing-lost 0 (form-cdiff-*.log)",
+    "variance-probe": "■ https://www.volkswagen-nutzfahrzeuge.de/de/formulare/angebotsanfrage-accordion.html: ✓ matches the archetype — variants [form.accordion hero.headline] (form-variance2.log)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/formulare/angebotsanfrage-accordion.html",
+  "outputPathDefault": null,
+  "sidecar": "de/formulare/angebotsanfrage-accordion._meta.json",
+  "driverVersion": "1"
+}

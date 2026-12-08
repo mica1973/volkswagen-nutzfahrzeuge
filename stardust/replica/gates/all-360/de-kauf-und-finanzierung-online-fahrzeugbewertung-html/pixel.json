@@ -1,0 +1,217 @@
+{
+  "a": "stardust/replica/gates/all-360/de-kauf-und-finanzierung-online-fahrzeugbewertung-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-kauf-und-finanzierung-online-fahrzeugbewertung-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 6473,
+    "mode": "overlap"
+  },
+  "heightDelta": -12,
+  "differingPixels": 126652,
+  "pct": 5.44,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-kauf-und-finanzierung-online-fahrzeugbewertung-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.39,
+  "textBoxes": 172,
+  "textPixels": 605397,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 13.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 10
+    },
+    {
+      "y0": 6000,
+      "y1": 6473,
+      "pct": 6.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.92,
+    "differingPixels": 91610,
+    "compared": {
+      "width": 360,
+      "height": 6492,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4172,
+        "shift": 18,
+        "cumulative": 18
+      },
+      {
+        "y": 4654,
+        "shift": -1,
+        "cumulative": 17
+      },
+      {
+        "y": 4776,
+        "shift": 1,
+        "cumulative": 18
+      },
+      {
+        "y": 5471,
+        "shift": -4,
+        "cumulative": 14
+      },
+      {
+        "y": 5510,
+        "shift": -2,
+        "cumulative": 12
+      }
+    ],
+    "maxOffset": 18,
+    "totalShift": 26,
+    "insertedRows": 19,
+    "deletedRows": 7,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.9,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.9,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.3,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 13.3,
+        "unaligned": 13.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7,
+        "unaligned": 7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 7.4,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.5,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.4,
+        "unaligned": 10
+      },
+      {
+        "y0": 6000,
+        "y1": 6473,
+        "pct": 0,
+        "unaligned": 6.9
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-kauf-und-finanzierung-online-fahrzeugbewertung-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 65,
+    "totalShift": 26,
+    "pass": true
+  },
+  "reason": null
+}

@@ -1,0 +1,49 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T03:48:33.586Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html",
+  "at": "2026-12-08T02:41:56.514Z",
+  "docH": 5442
+ },
+ "eds": {
+  "url": "https://cluster-article--0c262195--aemcoder.aem.page/de/kontakt/hilfe-und-dialogcenter",
+  "at": "2026-12-08T03:48:33.495Z",
+  "docH": 5974
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 2,
+  "requiredOff": 0
+ }
+}

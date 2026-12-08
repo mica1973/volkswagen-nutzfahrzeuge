@@ -1,0 +1,67 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dealer-contacts",
+  "title": "Dealer contacts",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "hotline",
+      "selector": ".dealer-contacts .dealer-contacts-hotline",
+      "description": "central phone link"
+    },
+    {
+      "part": "tabs",
+      "selector": ".dealer-contacts .dealer-contacts-tablist",
+      "description": "department tabs (role=tab)"
+    },
+    {
+      "part": "panel",
+      "selector": ".dealer-contacts .dealer-contacts-panel",
+      "description": "one panel per department",
+      "repeats": true
+    },
+    {
+      "part": "person",
+      "selector": ".dealer-contacts .dealer-contacts-person",
+      "description": "avatar, name, role, phone, e-mail",
+      "repeats": true
+    },
+    {
+      "part": "dots",
+      "selector": ".dealer-contacts .dealer-contacts-dots",
+      "description": "slider dots below 960"
+    }
+  ],
+  "properties": [
+    {
+      "name": "hotline",
+      "type": "link",
+      "part": "hotline",
+      "description": "first row: phone link paragraph"
+    },
+    {
+      "name": "departments",
+      "type": "list",
+      "part": "panel",
+      "description": "a row with one plain paragraph starts a department; person rows follow",
+      "of": [
+        {
+          "name": "department",
+          "type": "text",
+          "part": "tabs",
+          "description": "tab label"
+        },
+        {
+          "name": "person",
+          "type": "richtext",
+          "part": "person",
+          "description": "row [bold name, role, phone link, e-mail link]"
+        }
+      ]
+    }
+  ]
+}

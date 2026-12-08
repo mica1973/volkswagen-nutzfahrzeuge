@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta property="og:title" content="{{ogtitle}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="{{ogimage}}">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="canon.css">
+<link rel="stylesheet" href="de-haendlersuche-html-proposed.css">
+</head>
+<body class="vwn">
+{{sprite}}
+<div class="topbar-sticky topbar--scrolled topbar--solid" id="topbar">
+ <header class="topbar" role="banner">
+  <div class="topbar__shim"></div>
+  <nav class="topbar__nav" aria-label="Topbar Menü">
+   <div class="topbar__left">
+    <div class="topbar__brand">
+     <span class="topbar__logo"><a href="/de.html" aria-label="Volkswagen Nutzfahrzeuge"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><title>Volkswagen Nutzfahrzeuge</title><use href="#i-logo"/></svg></a></span>
+     <span class="topbar__wordmark">Nutzfahrzeuge</span>
+    </div>
+    <ul class="topbar__menu">
+     <li><button type="button"><span>Menü</span></button></li>
+     <li><a href="/de/modelle.html">Modelle</a></li>
+     <li><a href="/de/konfigurator.html">Konfigurieren</a></li>
+     <li><a href="/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html">Schnell verfügbare Fahrzeuge</a></li>
+    </ul>
+   </div>
+   <ul class="topbar__actions">
+    <li class="topbar__dealer"><button class="topbar__btn" type="button" aria-label="Ausschließlich Service"><span class="topbar__dealer-name">ABB Autohaus Görlitz</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="#i-dealer"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Suche"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="#i-search"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Anmelden"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="#i-user"/></svg></button></li>
+    <li class="topbar__burger"><button class="topbar__btn" type="button" aria-label="Menü"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="#i-burger"/></svg></button></li>
+   </ul>
+  </nav>
+ </header>
+</div>
+
+<main class="page-main hs">
+ <nav class="bc" aria-label="Breadcrumb-Navigation"><ol>
+  <li><a href="/de.html"><span>Startseite</span></a></li>
+  <li aria-current="page"><span>Händlersuche</span></li>
+ </ol></nav>
+
+ <!-- DEALER SEARCH APP (feature app, settled DOM as content: geo-resolved dealer selected, map at zoom 18) -->
+ <section class="hs-app">
+  <div class="hs-map">
+   <button type="button" class="hs-map__kbdbtn" aria-label="Kurzbefehle" title="Kurzbefehle"></button>
+   <div class="hs-map__region" role="region" aria-label="Karte" aria-roledescription="Karte">
+   <div class="hs-map__kbd"><table><thead class="hs-sr"><tr><th scope="col">Tastenanschlag</th><th scope="col">Aktion</th></tr></thead><tbody>
+    <tr><td><kbd aria-label="Linkspfeil">←</kbd></td><td aria-label="Nach links.">Nach links</td></tr>
+    <tr><td><kbd aria-label="Rechtspfeil">→</kbd></td><td aria-label="Nach rechts.">Nach rechts</td></tr>
+    <tr><td><kbd aria-label="Aufwärtspfeil">↑</kbd></td><td aria-label="Nach oben.">Nach oben</td></tr>
+    <tr><td><kbd aria-label="Abwärtspfeil">↓</kbd></td><td aria-label="Nach unten.">Nach unten</td></tr>
+    <tr><td><kbd>+</kbd></td><td aria-label="Heranzoomen.">Heranzoomen</td></tr>
+    <tr><td><kbd>-</kbd></td><td aria-label="Herauszoomen.">Herauszoomen</td></tr>
+    <tr><td><kbd>Pos1</kbd></td><td aria-label="Um 75&nbsp;% nach links.">Um 75&nbsp;% nach links</td></tr>
+    <tr><td><kbd>Ende</kbd></td><td aria-label="Um 75&nbsp;% nach rechts.">Um 75&nbsp;% nach rechts</td></tr>
+    <tr><td><kbd>Bild auf</kbd></td><td aria-label="Um 75&nbsp;% nach oben.">Um 75&nbsp;% nach oben</td></tr>
+    <tr><td><kbd>Bild ab</kbd></td><td aria-label="Um 75&nbsp;% nach unten.">Um 75&nbsp;% nach unten</td></tr>
+   </tbody></table></div>
+   <div class="hs-map__tiles" aria-hidden="true">
+{{tiles}}
+   </div>
+   <span class="hs-map__aria">Um den Modus zum Ziehen mit der Tastatur zu aktivieren, drückst du Alt&nbsp;+ Eingabetaste. Wenn du den Modus aktiviert hast, kannst du die Markierung mit den Pfeiltasten verschieben. Nachdem du sie an die gewünschte Stelle gezogen bzw. verschoben hast, drückst du einfach die Eingabetaste. Durch Drücken der Esc-Taste kannst du den Vorgang abbrechen.</span>
+   <div class="hs-pin" role="button" aria-label="ABB Autohaus Görlitz GmbH" title="ABB Autohaus Görlitz GmbH">
+    <div class="hs-pin__label"><div>ABB Autohaus Görlitz GmbH</div></div>
+    <svg class="hs-pin__body" viewBox="0 0 32 44" aria-hidden="true"><path d="M16 44C16 44 32 26.0254 32 16.2838C32 6.54216 25.6508 0 16 0C6.34921 0 0 6.54216 0 16.2838C0 26.0254 16 44 16 44Z"/><g fill="#fff"><path fill-rule="evenodd" clip-rule="evenodd" d="M15.4533 8.88669H22.48C23.0139 8.88669 23.4467 9.31939 23.4467 9.85329V20.2733C23.4467 20.8072 23.0139 21.24 22.48 21.24H20.2L20.4 22.2533C20.4508 22.5083 20.3879 22.7728 20.2278 22.9777C20.0678 23.1825 19.8264 23.3075 19.5667 23.32C17.88 23.4 16.18 23.44 14.4867 23.44C12.7933 23.44 11.0933 23.4 9.40667 23.32C9.14697 23.3075 8.90559 23.1825 8.74552 22.9777C8.58546 22.7728 8.52259 22.5083 8.57334 22.2533L9.08667 19.7133C9.22889 18.9935 9.73323 18.3984 10.42 18.14L11.6733 17.6667L12 18.4733L10.7333 18.94C10.3332 19.0932 10.039 19.4402 9.95334 19.86L9.44667 22.4267C9.94001 22.48 10.4333 22.48 10.9333 22.48L11.1333 20.94L12 21.06L11.84 22.5267C13.5933 22.5667 15.3533 22.5667 17.1067 22.5267L16.9133 21.06L17.7933 20.94L18 22.4933L19.56 22.4667L19.0533 19.8867C18.9701 19.4657 18.675 19.1177 18.2733 18.9667L17.02 18.5L17.3333 17.6667L18.5333 18.1133C19.2232 18.3673 19.7293 18.9645 19.8667 19.6867L20 20.3533H22.48C22.5216 20.3498 22.5535 20.315 22.5533 20.2733V9.85329C22.5533 9.81279 22.5205 9.77999 22.48 9.77999H15.4533C15.4328 9.77809 15.4124 9.78499 15.3971 9.79899C15.3819 9.81289 15.3733 9.83269 15.3733 9.85329V12.3333C16.8623 12.8061 17.7353 14.3464 17.3761 15.8667C17.0169 17.3871 15.5468 18.3737 14.0037 18.1301C12.4606 17.8864 11.366 16.4948 11.4927 14.9378C11.6193 13.3807 12.9245 12.1843 14.4867 12.1933V9.85329C14.4867 9.31939 14.9195 8.88669 15.4533 8.88669ZM14.4822 17.16C15.608 17.1624 16.523 16.2524 16.5267 15.1267C16.5267 13.9989 15.6144 13.0837 14.4867 13.08C13.3609 13.08 12.4479 13.992 12.4467 15.1178C12.4455 16.2436 13.3565 17.1575 14.4822 17.16Z"/><path d="M18.3333 11.2466H21.32V12.1333H18.3333V11.2466Z"/><path d="M18.3333 13.2733H21.32V14.16H18.3333V13.2733Z"/></g></svg>
+    <svg class="hs-pin__dot" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+   </div>
+   </div>
+   <button type="button" class="hs-map__full" aria-label="Vollbildansicht ein/aus" title="Vollbildansicht ein/aus" aria-pressed="false"></button>
+   <a class="hs-map__logo" href="https://maps.google.com/maps?ll=51.17305,14.96751&amp;z=18&amp;t=m&amp;hl=de-DE&amp;gl=DE&amp;mapclient=apiv3" target="_blank" rel="noopener" title="Dieses Gebiet in Google Maps öffnen (in neuem Fenster)" aria-label="Dieses Gebiet in Google Maps öffnen (in neuem Fenster)"><img src="https://maps.gstatic.com/mapfiles/api-3/images/google_white5_hdpi.png" alt="Google" width="66" height="26"></a>
+   <div class="hs-map__cc">
+    <div><button type="button" aria-label="Kurzbefehle" title="Kurzbefehle">Kurzbefehle</button></div>
+    <button type="button" class="hs-map__hidden" aria-label="Kartendaten" title="Kartendaten">Kartendaten</button>
+    <span class="hs-map__data">Kartendaten ©2026 GeoBasis-DE/BKG (©2009), Google</span>
+    <div class="hs-map__hidden"><div>Kartendaten ©2026 GeoBasis-DE/BKG (©2009), Google</div></div>
+    <button type="button" class="hs-map__hidden" aria-label="Skalierung der Karte: 20&nbsp;m pro 53&nbsp;Pixel" title="Skalierung der Karte: 20&nbsp;m pro 53&nbsp;Pixel"><span>20 m&nbsp;</span><span>Klicken, um zwischen metrischen und angloamerikanischen Maßeinheiten zu wechseln</span></button>
+    <div><a href="https://www.google.com/intl/de-DE_DE/help/terms_maps.html" target="_blank" rel="noopener" aria-label="Nutzungsbedingungen (wird in neuem Tab geöffnet)">Nutzungsbedingungen</a></div>
+    <div><a href="https://www.google.com/maps/@51.17305,14.96751,18z/data=!10m1!1e1!12b1?source=apiv3&amp;rapsrc=apiv3" target="_blank" rel="noopener" title="Google falsche Straßenkarte oder Bilder melden" aria-label="Fehler bei Google Maps melden (wird in neuem Tab geöffnet)">Fehler bei Google Maps melden</a></div>
+   </div>
+   <div class="hs-zoom">
+    <button type="button" class="hs-zoom__btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="einzoomen"><use href="assets/icons/MagnifierPlus/default.svg#main"/></svg></button>
+    <button type="button" class="hs-zoom__btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="auszoomen"><use href="assets/icons/MagnifierMinus/default.svg#main"/></svg></button>
+   </div>
+  </div>
+
+  <div class="hs-panel">
+   <div class="hs-head">
+    <div class="hs-title"><span><strong>Händlersuche</strong></span></div>
+    <div class="hs-search" role="search">
+     <label class="hs-field"><span>PLZ, Ort oder Name</span><input type="text" name="search-input" value="ABB Autohaus Görlitz GmbH" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="suggestion-list"></label>
+     <div class="hs-sr" aria-live="polite" aria-atomic="true">: 1</div>
+     <button type="button" class="hs-clear"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M10.47 2.47 9.53 1.53 6 5.06 2.47 1.53l-.94.94L5.06 6 1.53 9.53l.94.94L6 6.94l3.53 3.53.94-.94L6.94 6z"/></svg></button>
+     <ul class="hs-suggest" id="suggestion-list" role="listbox">
+      <li><div role="group" aria-label="list"><button type="button" class="hs-link" aria-label="Standort ermitteln, suggestion 1 of 1"><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><use href="assets/icons/Locate/default.svg#main"/></svg><span aria-hidden="true">Standort ermitteln</span></button></div></li>
+     </ul>
+    </div>
+    <div class="hs-filters"><button type="button" class="hs-filter" aria-label="Filterauswahl"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" role="img" aria-label="Filterauswahl"><use href="assets/icons/Filter/small.svg#main"/></svg><span>Filterauswahl</span></button></div>
+    <div class="hs-views"><button type="button" class="is-active" aria-selected="true" aria-label="List"><span>List</span></button><button type="button" aria-selected="false" aria-label="Map"><span>Map</span></button></div>
+   </div>
+   <div class="hs-list" aria-label="Händlerliste">
+    <div class="hs-cardwrap">
+     <div class="hs-card" role="group" aria-label="ABB Autohaus Görlitz GmbH, selected" aria-selected="true">
+      <div class="hs-card__head">
+       <div class="hs-card__row" aria-label="ABB Autohaus Görlitz GmbH, selected"><div class="hs-card__name">ABB Autohaus Görlitz GmbH</div><div class="hs-card__check"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M11.506 3.05 5.277 9.57a1.165 1.165 0 0 1-1.676.01L.528 6.43l.952-.929 2.954 3.027 6.11-6.396z" clip-rule="evenodd"/></svg></div></div>
+       <div class="hs-card__tags"><div class="hs-tag"><div>Service</div></div></div>
+      </div>
+      <div class="hs-card__sec hs-card__addr">
+       <p>Nieskyer Straße 913 
+02828 Görlitz</p>
+       <a class="hs-link" href="https://google.de/maps/dir//Nieskyer%20Stra%C3%9Fe%20913%20%0A02828%20G%C3%B6rlitz/@51.17305,14.96751,18z?hl=de" target="_blank" rel="noopener"><span>Routenplanung</span></a>
+      </div>
+      <div class="hs-card__sec"><div class="hs-card__open"><span class="hs-dot" aria-hidden="true"></span>Geöffnet bis 18:00</div></div>
+      <div class="hs-card__sec"><div class="hs-card__rating">
+       <div class="hs-stars"><span class="hs-sr">4.7 von 5</span>{{stars}}<div class="hs-score">4.7</div></div>
+       <div class="hs-reviews"><p>7 Bewertungen</p><button type="button" class="hs-info"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="assets/icons/Info/default.svg#main"/></svg></button></div>
+      </div></div>
+      <div class="hs-card__sec"><div class="hs-card__cta">
+       <div class="hs-favwrap"><button type="button" class="hs-fav"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="bookmark"><use href="assets/icons/Bookmark/default.svg#main"/></svg></button></div>
+       <button type="button" class="hs-link" aria-label="Kontaktinformationen anzeigen ABB Autohaus Görlitz GmbH"><span>Kontaktinformationen anzeigen</span></button>
+      </div></div>
+      <button type="button" class="hs-sr" tabindex="-1">Back to dealer list</button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <button type="button" class="hs-hide"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="List Tools"><use href="assets/icons/ChevronLeft/default.svg#main"/></svg></button>
+ </section>
+</main>
+
+<footer class="footer">
+ <div class="footer__wrap">
+  <div class="footer__body">
+   <div class="footer__main">
+    <nav><h2>Über Volkswagen</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-newsroom.com/de"><span>News</span></a></li>
+     <li><a class="footer__link" href="/de/unternehmen.html"><span>Unternehmen</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-karriere.de/de.html"><span>Karriere</span></a></li>
+     <li><a class="footer__link" href="/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"><span>Großkunden</span></a></li>
+     <li><a class="footer__link" href="/de/unternehmen/erklaerung-zur-barrierefreiheit.html"><span>Erklärung zur Barrierefreiheit</span></a></li>
+    </ul></nav>
+    <nav><h2>Konzern</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de"><span>Volkswagen Konzern</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/investoren-15766"><span>Investor Relations</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/integritaet-und-compliance-15705"><span>Compliance im Konzern</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/kontakt-cyber-security.html"><span>Kontakt Cyber Security</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen.de/de.sso.html"><span>Volkswagen PKW</span></a></li>
+    </ul></nav>
+    <nav><h2>Social Media</h2><ul>
+     <li><a class="footer__link" href="https://www.facebook.com/VolkswagenNutzfahrzeuge"><span>Facebook</span></a></li>
+     <li><a class="footer__link" href="https://www.instagram.com/volkswagen_nutzfahrzeuge"><span>Instagram</span></a></li>
+     <li><a class="footer__link" href="http://www.youtube.com/c/vwnutzfahrzeuge"><span>YouTube</span></a></li>
+     <li><a class="footer__link" href="https://www.tiktok.com/@volkswagen_nutzfahrzeuge"><span>TikTok</span></a></li>
+     <li><a class="footer__link" href="https://www.linkedin.com/company/volkswagen-commercial-vehicles-/"><span>LinkedIn</span></a></li>
+    </ul></nav>
+   </div>
+   <nav class="footer__bottom" aria-label="Zusätzliche Navigation im Seitenfuß">
+    <div class="footer__lang"><nav aria-label="Sprache wechseln"></nav></div>
+    <ul class="footer__legal">
+     <li><a class="footer__link" href="/de/rechtliches/impressum.html"><span>Impressum</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/nutzungsbedingungen.html"><span>Nutzungsbedingungen</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/datenschutzerklaerungen.html"><span>Datenschutzerklärungen</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/cookie.html"><span>Cookie-Richtlinie</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/lizenzhinweise-dritter.html"><span>Lizenzhinweise Dritter</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/digital-service-act.html"><span>Angaben zum Digital Service Act (DSA)</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/eu-data-act.html"><span>EU Data Act</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/produktsicherheitsinformationen.html"><span>Produktsicherheitsinformationen</span></a></li>
+     <li><a class="footer__link" href="/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"><span>Rückrufe</span></a></li>
+     <li><a class="footer__link" href="/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"><span>Vorschriften</span></a></li>
+     <li><a class="footer__link" href="/de/kontakt/hilfe-und-dialogcenter.html"><span>Kontakt</span></a></li>
+     <li><a class="footer__link" href="/de/haendlersuche.html"><span>Händlersuche</span></a></li>
+     <li><a class="footer__link" href="/de/kontakt/newsletter.html"><span>Newsletter</span></a></li>
+     <li><a class="footer__link is-withdraw" href="https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"><span>VERTRAG WIDERRUFEN</span></a></li>
+    </ul>
+   </nav>
+   <div class="footer__copy"><div><div>© Volkswagen 2026</div></div></div>
+  </div>
+  <div class="footer__discl">
+   <section>
+    <h2>Disclaimer von Volkswagen AG</h2>
+    <div class="footer__discl-list">
+     <ol>
+      <li><span></span><div>Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzelnen Details vom aktuellen deutschen Lieferprogramm abweichen. Abgebildet sind teilweise Sonderausstattungen der Fahrzeuge gegen Mehrpreis.<br>Bitte beachten Sie auch unseren Konfigurator für eine Übersicht der aktuell verfügbaren Modelle und Ausstattungen.<br><br>Die angegebenen Verbrauchs- und Emissionswerte beziehen sich nicht auf ein einzelnes Fahrzeug und sind nicht Bestandteil des Angebots, sondern dienen allein Vergleichszwecken zwischen den verschiedenen Fahrzeugtypen. Zusatzausstattungen und Zubehör (Anbauteile, Reifenformat usw.) können relevante Fahrzeugparameter, wie <span class="nb">z.&nbsp;B.</span> Gewicht, Rollwiderstand und Aerodynamik verändern und neben Witterungs- und Verkehrsbedingungen sowie dem individuellen Fahrverhalten den Kraftstoffverbrauch, den Stromverbrauch, die CO₂-Emissionen&nbsp;und die Fahrleistungswerte eines Fahrzeugs beeinflussen.<br><br>Weitere Informationen zum offiziellen Kraftstoffverbrauch und den offiziellen spezifischen CO₂-Emissionen&nbsp;neuer Personenkraftwagen können dem „Leitfaden über den Kraftstoffverbrauch, die CO₂-Emissionen&nbsp;und den Stromverbrauch neuer Personenkraftwagen“ entnommen werden, der an allen Verkaufsstellen und bei der DAT Deutsche Automobil Treuhand GmbH, Hellmuth-Hirth-Str. 1, D-73760 Ostfildern oder unter <a href="https://www.dat.de/co2"><span>www.dat.de/co2</span></a> erhältlich ist.</div></li>
+     </ol>
+    </div>
+   </section>
+  </div>
+ </div>
+</footer>
+</body>
+</html>

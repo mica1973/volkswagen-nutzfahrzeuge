@@ -1,0 +1,30 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 116 text nodes — 0 headings, 0 eyebrows, 21 CTAs, 95 body; 10 img
+  build: 117 text nodes — 0 headings, 0 eyebrows, 22 CTAs, 95 body; 9 img
+  editable texts (outermost h*/p/ul/ol): source 35 / build 35
+  attributes (placeholder/aria-label/title): source 24 / build 23; icons: source 20 / build 20
+  accepted (invisible, nothing lost): 3 SAME IMAGE — "counter(orderedlistcounter, decimal-leading-zero) ↔ counter(olc, decimal-leading-zero)", "counter(orderedlistcounter, decimal-leading-zero) ↔ counter(olc, decimal-leading-zero)", "counter(orderedlistcounter, decimal-leading-zero) ↔ counter(olc, decimal-leading-zero)"
+root "header"
+  source: 5 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 2 body; 0 img
+  build: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 2
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 5 / build 5
+root "footer"
+  source: 46 text nodes — 4 headings, 0 eyebrows, 32 CTAs, 10 body; 0 img
+  build: 46 text nodes — 4 headings, 0 eyebrows, 32 CTAs, 10 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 10 / build 10
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+
+Findings: 9 (1 structural 🔴)
+Tiers: looks-same 🔴 1 · nothing-lost 🟡 1 · accepted 🟢 3 (owner 0, auto 3) · advisory 7
+  🔴 MISSING ICON [main]: source inline svg 0 0 24 24 / 1 shape(s) (24×24) at "video starten ein boxenteam an der renns" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [main]: build cta "ONE Business ID erstellen" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [main]: source body "Brauche ich für Connect Pro eine ONE ID?"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Business"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [main]: build body "Brauche ich für Connect Pro eine ONE" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Business ID?" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Video starten Ein Boxenteam an der Rennstrecke b" has no build <button> with that aria-label (build <button> aria-labels: "Fußnoten-Nummerierung anzeigen 1", "Video starten", "Zeitfortschritt"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "one business id erstellen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [header]: build body "ABB Autohaus Görlitz" has no source source — Build copy with no source — invented/placeholder; confirm intended.

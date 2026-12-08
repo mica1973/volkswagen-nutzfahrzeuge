@@ -1,0 +1,369 @@
+{
+  "slug": "de-modelle-grand-california-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "tech-data",
+    "focus-teaser",
+    "single-column",
+    "usp",
+    "columns",
+    "content-slider",
+    "mood-gallery",
+    "teaser",
+    "feature-app",
+    "accordion",
+    "cards",
+    "newsletter",
+    "action-bar",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "36c06429cb0b",
+    "footer": "203076f2a95d",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der neue Grand California: Komfort für Abenteurer",
+    "description": "Fürs nächste Abenteuer: viel Platz, moderne Ausstattung, maximale Flexibilität. Hier den neuen Grand California erleben!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der neue Grand California: Komfort für Abenteurer",
+    "description": "Fürs nächste Abenteuer: viel Platz, moderne Ausstattung, maximale Flexibilität. Hier den neuen Grand California erleben!",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html"
+  },
+  "migratedAt": "2026-12-07T22:12:25Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e75e5e62c114",
+  "sourceProposedSha": "b81c3f817b97",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "accordion.media action-bar.release cards.related columns.wide-first feature-app.band.config feature-app.saved feature-app.visualizer focus-teaser.media-left hero.basic.notes-below mood-gallery.right single-column.medium.toolbar teaser.heading"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 15 / HIDDEN 0; units off 3 hidden 0 missing 16 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 6.84% (unaligned 30.35%), offsets 492px, height delta -180px, clipped 0, content MISSING 15 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 26.41% > 10%; content MISSING 9 / HIDDEN 0; units off 2 hidden 0 missing 9 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — 26.41%, height delta 100px, clipped 0, content MISSING 9 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 5 P2 (delivery-lint --path /de/modelle/grand-california)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "mydealer contact frame (session dealer's staff list)",
+      "target": "-",
+      "reason": "session-dealer personalisation (geo/session myDealer), not page content; same class as the header dealer name (foundation request); dynamic-features"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-grand-california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__ui/technische-daten/model/70166/tenant/commercial.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-grand-california/cr002098movde-64s-16x9-v2-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-grand-california/usp-bathroom-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-grand-california/standardmodelle/der-grand-california-600.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252270166-78065-Grand%2BCalifornia%2B600%2522%252C%2522selectedStep%2522%253A%2522engine%2522%257D%22%7D&category-app=commercial&carlineId-app=70166&salesGroupId-app=78065&trimName-app=Grand+California+600&modelId-app=SCBB6B%24MRUFNZ2%24MTVEQV3%24GR23R23%24MSNRSR5%24GWF2WF2%24GY0DY0D%24GY7CY7C%24GZ65Z65%24MVBK1T9&modelVersion-app=0&modelYear-app=2025",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-grand-california/standardmodelle/der-grand-california-680.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252270166-78065-Grand%2BCalifornia%2B680%2522%252C%2522selectedStep%2522%253A%2522engine%2522%257D%22%7D&category-app=commercial&carlineId-app=70166&salesGroupId-app=78065&trimName-app=Grand+California+680&modelId-app=SCCB6B%24MRUFNZ2%24MALGQE4%24MTVEQV3%24GR23R23%24MSNRSR5%24GWF2WF2%24GY0DY0D%24GY7CY7C%24GZ65Z65%24MVBK1T9&modelVersion-app=0&modelYear-app=2025",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Schlafbereich/sectiongroup_2104184/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/K%C3%BCche/sectiongroup_2104184/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Duschbad/sectiongroup_2104184/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Wohnbereich/sectiongroup_2104184/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Optionale%20Thermomatten/sectiongroup_2104184/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Wassertank/sectiongroup_2104184/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Optionale%20Markise%20und%20Campingm%C3%B6bel/sectiongroup_2104184/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Dachluke/sectiongroup_2104184/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Optionale%20SAT-Anlage%20von%20Kathrein%20f%C3%BCr%20TV-Empfang/sectiongroup_4570006/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Elektrische%20Trittstufe/sectiongroup_4570006/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Heizsysteme/sectiongroup_4570006/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Klimaanlagen/sectiongroup_4570006/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Smart%20Camping/sectiongroup_4570006/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Ledermultifunktionslenkrad/sectiongroup_4570006/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Digital%20Cockpit%20Pro/sectiongroup_4570006/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Optionaler%20Sprachassistent%20IDA/sectiongroup_4570006/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Fahrerassistenzsysteme/sectiongroup_4570006/groupParsys/contentslidersection/9.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Parkhilfen/sectiongroup_4570006/groupParsys/contentslidersection/10.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/VW%20Connect%20Dienste/sectiongroup_7830187/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Details%20zur%20California%20App/sectiongroup_7830187/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__cslider/Volkswagen%20App/sectiongroup_7830187/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-grand-california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-grand-california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche?lat-app=53.55000&lng-app=9.980000&services-app=California-Profi-Partner&zoom-app=10",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche?lat-app=53.55000&lng-app=9.980000&services-app=California-Profi-Partner&zoom-app=10",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche?lat-app=53.55000&lng-app=9.980000&services-app=California-Profi-Partner&zoom-app=10",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__layer/layers/awards/grand-california/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html/__layer/layers/awards/grand-california/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-california.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-california.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/california.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/california.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung/gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung/gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-grand-california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/grand-california.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/grand-california._meta.json",
+  "driverVersion": "1"
+}

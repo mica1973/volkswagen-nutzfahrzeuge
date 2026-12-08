@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.volkswagen-nutzfahrzeuge.de/de.html
+  modules  3 sections: capped 1163 ×1, 990 ×1 · full-bleed ×1
+  contentMaxWidth 1163px (module) · shellMaxWidth fluid · root div.sc-gQzfVk.kfvPIY > div.sc-ggpjZQ.dNifKf > div.sc-dUevpl.hlZuFz > main.sc-fYXIxC.enZeUu
+build  http://localhost:8791/de-html-proposed.html
+  modules  3 sections: capped 1163 ×1, 990 ×1 · full-bleed ×1
+  contentMaxWidth 1163px (module) · shellMaxWidth fluid · root body.vwn > main.page-main
+rows
+  ✓ content cap: live 1163px = build 1163px (±20, shared module cap)
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: 1163px = 1163px
+  ✓ module 3/3: 990px = 990px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/de-html-2560/cap-iter.json)

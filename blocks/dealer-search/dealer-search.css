@@ -1,0 +1,758 @@
+/* dealer-search — dealer map + list (source: dl-map). Mobile first (List / Map switch), map band ≥ 960. */
+.dealer-search {
+  --ds-phone: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M9.5 23.1c-.9 0-1.7-.2-2.4-.5-1-.5-2.8-1.5-3.2-2.9-.2-.8.6-2.9 1.1-4.1l.1-.1c1-1.3 2.8-1.7 5.2-1l2.6-5.3C11.4 7.8 10 6 10.8 4.3c.4-.7 1.6-2.8 2.6-3.2 1.3-.4 2.8-.2 4 .6 1.1.6 2.1 1.6 2.5 2.9.4 1.4.1 2.7-.6 3.9L13.7 20c-.7 1.7-2.2 2.9-4.1 3.1zm-3.3-6.9c-.6 1.4-1.1 2.8-1 3.2.2.6 1.1 1.4 2.4 2 .6.3 1.3.4 2 .4 1.3-.2 2.4-1 2.9-2.3l5.7-11.7c.5-.9.7-1.9.5-2.8-.3-.9-1-1.6-1.9-2.1-.9-.6-1.9-.7-2.9-.5-.3.2-1.2 1.3-1.9 2.5-.3.8.5 2.1 2.2 3.6l.4.3L11 16l-.5-.2c-1.3-.3-3.3-.8-4.3.4%22/%3E%3C/svg%3E");
+  --ds-web: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M15.764 20.892a14.12 14.12 0 0 0 2.65-8.234h3.21a9.67 9.67 0 0 1-5.86 8.234M2.377 12.658h3.208c0 2.954.927 5.834 2.65 8.234a9.67 9.67 0 0 1-5.858-8.234m5.858-9.55a14.1 14.1 0 0 0-2.65 8.22H2.377a9.67 9.67 0 0 1 5.858-8.22m4.43 8.22V2.453c2.154.592 4.242 3.983 4.42 8.875zm0 10.219v-8.89h4.42c-.175 4.9-2.264 8.298-4.42 8.89m-1.33-8.89v8.89c-2.156-.592-4.246-3.99-4.42-8.89zm0-10.204v8.875h-4.42c.178-4.892 2.266-8.284 4.42-8.875m10.29 8.875h-3.21a14.1 14.1 0 0 0-2.65-8.22 9.67 9.67 0 0 1 5.857 8.22zM12.003 1.014a10.986 10.986 0 1 0 10.983 10.988c.001-6.067-4.916-10.987-10.983-10.988%22/%3E%3C/svg%3E");
+
+  position: relative;
+  height: 900px;
+  margin-top: 64px;
+  padding: 76px 24px 0;
+  color: var(--c-ink);
+}
+
+.dealer-search p {
+  margin: 0;
+}
+
+/* List / Map switch */
+.dealer-search .dealer-search-switch {
+  display: flex;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+.dealer-search .dealer-search-switch button {
+  flex: 1;
+  height: 38px;
+  margin: 0;
+  padding: 8px 16px;
+  border: 1px solid rgb(217 205 189);
+  background: none;
+  color: var(--c-ink-3);
+  font-family: var(--font-text);
+  font-size: 0.88rem;
+  line-height: 1.2;
+  letter-spacing: var(--ls);
+  cursor: pointer;
+}
+
+.dealer-search .dealer-search-switch button:first-child {
+  border-right: 0;
+  border-radius: 4px 0 0 4px;
+}
+
+.dealer-search .dealer-search-switch button:last-child {
+  border-left: 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.dealer-search .dealer-search-switch button.is-on {
+  background: rgb(217 205 189);
+  color: var(--c-ink);
+}
+
+/* map canvas */
+.dealer-search .dealer-search-canvas {
+  position: relative;
+  display: none;
+  overflow: hidden;
+  background: rgb(229 227 223);
+}
+
+.dealer-search .dealer-search-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.dealer-search .dealer-search-pin {
+  position: absolute;
+  top: calc(50% - 106px);
+  left: calc(50% - 118px);
+  width: 236px;
+  height: 111px;
+  pointer-events: none;
+}
+
+.dealer-search .dealer-search-pin-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 236px;
+  height: 36px;
+  padding-top: 9px;
+  border-radius: 50px;
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: var(--font-head);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.dealer-search .dealer-search-pin-label::after {
+  content: attr(data-label);
+}
+
+.dealer-search .dealer-search-marker svg {
+  position: absolute;
+  top: 45px;
+  left: 98px;
+  width: 40px;
+  height: 55px;
+  fill: var(--c-ink-2);
+}
+
+.dealer-search .dealer-search-open {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.dealer-search .dealer-search-open:focus-within {
+  bottom: 24px;
+  left: 24px;
+  width: auto;
+  height: auto;
+  padding: 4px 8px;
+  clip-path: none;
+  background: var(--c-white);
+}
+
+/* list panel */
+.dealer-search .dealer-search-panel {
+  margin-top: 12px;
+  padding: 0 2px;
+}
+
+.dealer-search .dealer-search-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dealer-search .dealer-search-fold {
+  display: none;
+}
+
+.dealer-search.is-map-view .dealer-search-canvas {
+  display: block;
+  height: calc(100% - 52px);
+  margin-top: 12px;
+}
+
+.dealer-search.is-map-view .dealer-search-panel {
+  display: none;
+}
+
+/* dealer card */
+.dealer-search .dealer-search-card {
+  position: relative;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--c-white);
+}
+
+.dealer-search .dealer-search-card[aria-current="true"] {
+  box-shadow: var(--c-hover-line) 0 0 0 2px inset;
+}
+
+.dealer-search .dealer-search-name {
+  width: fit-content;
+  margin-top: 6px;
+}
+
+.dealer-search .dealer-search-name p {
+  font-family: var(--font-head);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+}
+
+.dealer-search .dealer-search-sel {
+  position: absolute;
+  top: 16px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--c-hover-line);
+  border-radius: 50%;
+  background: var(--c-hover);
+  color: var(--c-white);
+}
+
+.dealer-search .dealer-search-sel svg {
+  display: block;
+  width: 12px;
+  height: 12px;
+}
+
+.dealer-search .dealer-search-tags ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 9px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dealer-search .dealer-search-tags li {
+  padding: 1.44px 8px;
+  border-radius: 100px;
+  background: var(--c-line-2);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  letter-spacing: var(--ls);
+}
+
+.dealer-search .dealer-search-addr {
+  position: relative;
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--c-muted);
+}
+
+.dealer-search .dealer-search-addr > p:not(.dealer-search-link) {
+  width: fit-content;
+  padding-right: 4px;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.dealer-search .dealer-search-addr .dealer-search-link {
+  margin-top: 8px;
+}
+
+.dealer-search .dealer-search-addr a {
+  display: inline-block;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.dealer-search .dealer-search-bookmark {
+  position: absolute;
+  top: 8px;
+  right: 4px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-ink);
+}
+
+.dealer-search .dealer-search-bookmark svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.dealer-search .dealer-search-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--c-muted);
+}
+
+.dealer-search .dealer-search-links a {
+  display: flex;
+  align-items: center;
+  color: var(--c-ink);
+  font-size: 1rem;
+  line-height: 1.5;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.dealer-search .dealer-search-links a::before {
+  content: "";
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin-right: 4px;
+  background: currentcolor;
+  mask: var(--ds-web) center / 24px 24px no-repeat;
+}
+
+.dealer-search .dealer-search-links .is-tel a::before {
+  mask-image: var(--ds-phone);
+}
+
+@media (width >= 960px) {
+  .dealer-search {
+    height: 720px;
+    margin: 88px var(--g2) 0;
+    padding: 0;
+  }
+
+  .dealer-search .dealer-search-switch {
+    display: none;
+  }
+
+  .dealer-search .dealer-search-canvas,
+  .dealer-search.is-map-view .dealer-search-canvas {
+    position: absolute;
+    inset: 0;
+    display: block;
+    height: auto;
+    margin: 0;
+  }
+
+  .dealer-search .dealer-search-panel,
+  .dealer-search.is-map-view .dealer-search-panel {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    display: block;
+    width: 390px;
+    height: 672px;
+    margin: 0;
+    padding: 116px 28px 0;
+    border-radius: 10px;
+    background: var(--c-bg);
+    transition: transform 0.3s var(--ease-vw);
+  }
+
+  .dealer-search.is-folded .dealer-search-panel {
+    transform: translateX(-414px);
+  }
+
+  /* several dealers: the list scrolls inside the panel (source: the list panel never outgrows the map) */
+  .dealer-search .dealer-search-list {
+    max-height: 556px;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .dealer-search .dealer-search-fold {
+    position: absolute;
+    top: 0;
+    right: -59px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 100px;
+    background: var(--c-ink-2);
+    color: var(--c-white);
+    cursor: pointer;
+  }
+
+  .dealer-search .dealer-search-fold svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+
+  .dealer-search.is-folded .dealer-search-fold svg {
+    transform: rotate(180deg);
+  }
+}
+
+/* app: the dealer search page's app shell (source: hs-app) — list view below 960px, map with
+   the overlaid list panel from 960px; the page carries header-style: solid */
+main > .section:has(.dealer-search.app) {
+  margin-bottom: 0;
+}
+
+.dealer-search.app {
+  height: auto;
+  min-height: 900px;
+  margin: 1px 0 0;
+  padding: 0;
+  font-family: var(--font-text);
+}
+
+.dealer-search.app .dealer-search-head {
+  padding: 12px 24px 0;
+}
+
+.dealer-search.app .dealer-search-title {
+  display: flex;
+  height: 24px;
+}
+
+.dealer-search.app .dealer-search-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: var(--c-ink);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.dealer-search.app .dealer-search-searchbox {
+  position: relative;
+  margin-top: 16px;
+  padding: 2px;
+}
+
+.dealer-search.app .dealer-search-field {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 50px;
+  box-sizing: border-box;
+  padding: 4px 16px 8px;
+  border-radius: 8px;
+  box-shadow: var(--c-muted) 0 0 0 1px;
+}
+
+.dealer-search.app .dealer-search-field p {
+  font-size: 12px;
+  line-height: 13.8px;
+}
+
+.dealer-search.app .dealer-search-field input {
+  display: block;
+  width: 100%;
+  height: 24px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 2px 34px 2px 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--c-ink);
+  font: 400 16px/18.4px var(--font-text);
+}
+
+.dealer-search.app .dealer-search-suggest {
+  position: absolute;
+  z-index: 2;
+  top: 100%;
+  right: 2px;
+  left: 2px;
+  display: flex;
+  flex-direction: column;
+  min-height: 51.39px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 12px;
+  list-style: none;
+  background: var(--c-bg);
+  box-shadow: rgb(27 34 54 / 10%) 0 8px 16px 0, rgb(27 34 54 / 5%) 0 8px 16px 0;
+}
+
+.dealer-search.app .dealer-search-option,
+.dealer-search.app .dealer-search-filter {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--c-ink-2);
+  cursor: pointer;
+}
+
+.dealer-search.app .dealer-search-option p {
+  font-size: 1rem;
+  line-height: 18.4px;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.dealer-search.app .dealer-search-icon {
+  display: flex;
+  flex: none;
+}
+
+.dealer-search.app .dealer-search-icon svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.dealer-search.app .dealer-search-filters {
+  display: flex;
+  margin-top: 16px;
+  padding: 2px;
+}
+
+.dealer-search.app .dealer-search-filter {
+  gap: 8px;
+  height: 32px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border: 1px solid var(--c-muted);
+  border-radius: 8px;
+  background: var(--c-white);
+  color: var(--c-ink);
+}
+
+.dealer-search.app .dealer-search-filter svg {
+  width: 12px;
+  height: 12px;
+}
+
+.dealer-search.app .dealer-search-filter p {
+  font-size: 0.88rem;
+  line-height: 16.9px;
+  letter-spacing: var(--ls);
+}
+
+.dealer-search.app .dealer-search-switch {
+  height: 38px;
+  margin: 18px 2px 0;
+  padding: 0;
+  border-radius: 4px;
+  outline: 1px solid rgb(217 205 189);
+  outline-offset: -1px;
+}
+
+.dealer-search.app .dealer-search-switch button {
+  height: 38px;
+  padding: 0;
+  border: 0;
+  line-height: 16.9px;
+}
+
+.dealer-search.app .dealer-search-switch button:last-child {
+  border-radius: 0 4px 4px 0;
+}
+
+.dealer-search.app .dealer-search-panel {
+  margin: 0;
+  padding: 0;
+}
+
+.dealer-search.app .dealer-search-list {
+  gap: 8px;
+  padding: 14px 26px 0;
+}
+
+.dealer-search.app.is-map-view .dealer-search-canvas {
+  height: 600px;
+}
+
+/* app card: one ruled section per fact */
+.dealer-search.app .dealer-search-card[aria-current="true"] {
+  box-shadow: var(--c-hover-line) 0 0 0 2px inset;
+}
+
+.dealer-search.app .dealer-search-sec {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--c-muted);
+}
+
+.dealer-search.app .dealer-search-sec p {
+  font-size: 1rem;
+  line-height: 19.2px;
+}
+
+.dealer-search.app .is-addr .dealer-search-link {
+  margin-top: 8px;
+}
+
+.dealer-search.app .is-addr a {
+  display: inline-block;
+  height: 24px;
+  color: var(--c-ink);
+  font-size: 1rem;
+  line-height: 24px;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.dealer-search.app .dealer-search-sec.is-open {
+  flex-direction: row;
+}
+
+.dealer-search.app .is-open p {
+  margin-top: 4px;
+  line-height: 18.4px;
+}
+
+.dealer-search.app .dealer-search-dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin: 9px 15px 0 0;
+  border-radius: 5px;
+  background: rgb(2 125 53);
+}
+
+.dealer-search.app .dealer-search-sec.is-rating {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.dealer-search.app .dealer-search-stars,
+.dealer-search.app .dealer-search-reviews {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 24px;
+  margin-top: 4px;
+}
+
+.dealer-search.app .dealer-search-stars-row {
+  display: flex;
+  gap: 4px;
+  color: rgb(255 209 0);
+}
+
+.dealer-search.app .dealer-search-stars-row svg {
+  display: block;
+  width: 12px;
+  height: 12px;
+}
+
+.dealer-search.app .dealer-search-info {
+  display: flex;
+  color: var(--c-ink-2);
+}
+
+.dealer-search.app .dealer-search-info svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.dealer-search.app .dealer-search-sec.is-cta {
+  flex-direction: row;
+  min-height: 27.39px;
+}
+
+.dealer-search.app .is-cta .dealer-search-bookmark {
+  position: static;
+  width: 28px;
+  height: 24px;
+  margin-top: 4px;
+  color: var(--c-ink-2);
+}
+
+.dealer-search.app .is-cta .dealer-search-link {
+  margin-top: 9px;
+}
+
+.dealer-search.app .is-cta a {
+  color: var(--c-ink-2);
+  font-size: 1rem;
+  line-height: 18.4px;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+/* the list header starts one pixel under the 64px bar below 560px (live: 65) */
+@media (width >= 560px) {
+  .dealer-search.app {
+    margin-top: 0;
+  }
+}
+
+@media (width >= 960px) {
+  .dealer-search.app {
+    height: 721px;
+    min-height: 0;
+    margin: 0;
+  }
+
+  .dealer-search.app .dealer-search-canvas,
+  .dealer-search.app.is-map-view .dealer-search-canvas {
+    inset: 1px 0 0;
+    height: auto;
+  }
+
+  .dealer-search.app .dealer-search-panel,
+  .dealer-search.app.is-map-view .dealer-search-panel {
+    top: 25px;
+    box-sizing: border-box;
+    padding: 24px;
+  }
+
+  .dealer-search.app .dealer-search-head {
+    padding: 0;
+  }
+
+  .dealer-search.app .dealer-search-list {
+    max-height: 520px;
+    padding: 12px 4px 0;
+  }
+
+  .dealer-search.app .dealer-search-pin-label {
+    display: flex;
+    align-items: center;
+    width: auto;
+    padding: 0 20px;
+    font-family: var(--font-text);
+    font-size: 1rem;
+    line-height: 24px;
+    letter-spacing: normal;
+    white-space: nowrap;
+  }
+
+  .dealer-search.app .dealer-search-marker svg {
+    top: 45px;
+    fill: rgb(39 64 105);
+  }
+
+  .dealer-search.app .dealer-search-pin::after {
+    content: "";
+    position: absolute;
+    top: 102px;
+    left: 114px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgb(39 64 105);
+  }
+}
+
+/* details: the dealer detail page's app (source: DealerDetailAppContainer) in its settled empty
+   state as captured — information column and map aside render nothing without a dealer in the
+   session; main ends at the 900px viewport (breadcrumb 65px from 560px) — less the s270 gap
+   main keeps below its last band */
+main > .section:has(.dealer-search.details) {
+  margin-bottom: 0;
+}
+
+.dealer-search.details {
+  height: auto;
+  min-height: calc(836px - var(--s270));
+  margin: 0;
+  padding: 0;
+}
+
+@media (width >= 560px) {
+  .dealer-search.details {
+    min-height: calc(771px - var(--s270));
+  }
+}
+
+.dealer-search.details .dealer-search-info > * {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

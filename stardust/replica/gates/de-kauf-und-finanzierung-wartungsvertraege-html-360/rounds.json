@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T06-36-35-792Z",
+          "at": "2026-12-08T07:45:15.405Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T08-06-12-618Z",
+          "at": "2026-12-08T08:16:27.276Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.682Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "after 2 counted rounds (r1 14.37% Δh 1803; fix round with the comparison-table row-header column and columns dash lists: 14.02%, Δh 911 of 15090 = 6.0%, clip 0): 695 px of the Δh and the hottest bands (10000–11500: 46–59%) are the session dealer contact frame ('Ihre Ansprechpartner im Autohaus Amann', mydealermovingframe, restoreAtDelivery — personalisation, the 1440 override class) — without it Δh 216 px (1.4%); the aligner rejects the map past that band, so the unaligned % carries the shift. Content MISSING 7: the dealer frame's h3/links (6) and the FAQ h2 split by a .nb safe-word span ('volkswagen -wartungsverträgen'); units off 2: one accordion question wraps one line less (-44 px) because of the same span",
+          "at": "2026-12-08T08:21:25.235Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

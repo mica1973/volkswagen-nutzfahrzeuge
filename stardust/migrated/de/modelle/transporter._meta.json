@@ -1,0 +1,640 @@
+{
+  "slug": "de-modelle-transporter-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "teaser",
+    "usp",
+    "carousel",
+    "feature-app",
+    "cards",
+    "video",
+    "newsletter",
+    "columns",
+    "accordion"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "fab-anchor",
+    "top",
+    "page-sections__in"
+  ],
+  "canonShas": {
+    "header": "36c06429cb0b",
+    "footer": "203076f2a95d",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der Transporter – Modelle &amp; Infos",
+    "description": "Ob als Pritschenwagen oder Kombi – der Transporter setzt Maßstäbe und bietet Ihnen zahlreiche Möglichkeiten. ",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der Transporter – Modelle &amp; Infos",
+    "description": "Ob als Pritschenwagen oder Kombi – der Transporter setzt Maßstäbe und bietet Ihnen zahlreiche Möglichkeiten. ",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html"
+  },
+  "migratedAt": "2026-12-07T15:00:02Z",
+  "designSha": "db1e1a490ff5",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "ff640bd25ab2",
+  "sourceProposedSha": "3c66cf07701e",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 5 / HIDDEN 0; units off 6 hidden 0 missing 28 — aligned 6.50% (unaligned 28.90%), offsets 175px, height delta 89px, clipped 0, content MISSING 5 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: content MISSING 6 / HIDDEN 0; units off 6 hidden 0 missing 18 — aligned 6.61% (unaligned 26.20%), offsets 330px, height delta 78px, clipped 0, content MISSING 6 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "content-count": "OPEN: content-diff: 212 (25 structural 🔴) — looks-same 🔴 25 · nothing-lost 🟡 38 · accepted 🟢 0 (owner 0, auto 0) · advisory 149 (de-modelle-transporter-html-360-iter3.log)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/modelle/transporter)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/konfigurator.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__layer/layers/modelle/transporter/technische-daten/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__layer/layers/angebote_und_finanzp/aktionen_und_angebot/relax-paket/transporter-kastenwagen-leasing/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Laderaumvolumen%20und%20-fl%C3%A4che/sectiongroup_2117688770/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Laderaumvolumen%20und%20-fl%C3%A4che/sectiongroup_2117688770/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Laderaumvolumen%20und%20-fl%C3%A4che/sectiongroup_2117688770/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Ladungssicherung/sectiongroup_2117688770/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Ladungssicherung/sectiongroup_2117688770/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Ladungssicherung/sectiongroup_2117688770/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Anh%C3%A4ngevorrichtungen/sectiongroup_2117688770/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Anh%C3%A4ngevorrichtungen/sectiongroup_2117688770/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Anh%C3%A4ngevorrichtungen/sectiongroup_2117688770/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Lackierungen/sectiongroup_2117688770/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Lackierungen/sectiongroup_2117688770/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Lackierungen/sectiongroup_2117688770/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/R%C3%A4der/sectiongroup_2117688770/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/R%C3%A4der/sectiongroup_2117688770/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/R%C3%A4der/sectiongroup_2117688770/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Lichtdesign/sectiongroup_2117688770/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Lichtdesign/sectiongroup_2117688770/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Lichtdesign/sectiongroup_2117688770/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Fahrerarbeitsplatz/sectiongroup_2117688770/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Fahrerarbeitsplatz/sectiongroup_2117688770/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Fahrerarbeitsplatz/sectiongroup_2117688770/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Innenraum/sectiongroup_2117688770/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Innenraum/sectiongroup_2117688770/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Innenraum/sectiongroup_2117688770/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Digital%20Cockpit/sectiongroup_574128728/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Digital%20Cockpit/sectiongroup_574128728/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Digital%20Cockpit/sectiongroup_574128728/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Radio%20und%20Navigation/sectiongroup_574128728/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Radio%20und%20Navigation/sectiongroup_574128728/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Radio%20und%20Navigation/sectiongroup_574128728/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Schnittstellen%20und%20Anschl%C3%BCsse/sectiongroup_574128728/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Schnittstellen%20und%20Anschl%C3%BCsse/sectiongroup_574128728/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Schnittstellen%20und%20Anschl%C3%BCsse/sectiongroup_574128728/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Klimatisierung/sectiongroup_574128728/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Klimatisierung/sectiongroup_574128728/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Klimatisierung/sectiongroup_574128728/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Digitaler%20Innenspiegel/sectiongroup_574128728/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Digitaler%20Innenspiegel/sectiongroup_574128728/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Digitaler%20Innenspiegel/sectiongroup_574128728/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Antriebe/sectiongroup_574128728/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Antriebe/sectiongroup_574128728/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Antriebe/sectiongroup_574128728/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Fahrerassistenzsysteme/sectiongroup_574128728/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Fahrerassistenzsysteme/sectiongroup_574128728/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Fahrerassistenzsysteme/sectiongroup_574128728/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Parkhilfen/sectiongroup_574128728/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Parkhilfen/sectiongroup_574128728/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Parkhilfen/sectiongroup_574128728/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/kosten-und-foerderung/kostensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/haendler-kontakt.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/rettungsdienste.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caravelle.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/gewerbliche-personenbefoerderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Connect%20Pro/sectiongroup_433771668/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Connect%20Pro/sectiongroup_433771668/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Connect%20Pro/sectiongroup_433771668/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/myVolkswagen%20Business/sectiongroup_433771668/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/myVolkswagen%20Business/sectiongroup_433771668/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/myVolkswagen%20Business/sectiongroup_433771668/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/VW%20Connect%20Dienste/sectiongroup_433771668/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/VW%20Connect%20Dienste/sectiongroup_433771668/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/VW%20Connect%20Dienste/sectiongroup_433771668/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Volkswagen%20App/sectiongroup_433771668/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Volkswagen%20App/sectiongroup_433771668/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter.html/__cslider/Volkswagen%20App/sectiongroup_433771668/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/idhub/content/dam/onehub_master/cv/models/neuer-transporter-1ton/TR200132MOVDE-47s-16x9.txt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/transporter-kastenwagen/kastenwagen.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/transporter-kastenwagen-plus/kastenwagen-plus.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/transporter-kastenwagen-trennwand/kastenwagen-mit-l-trennwand.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/ki-berater.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/transporter-kombi/standardmodelle/kombi.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/transporter-pritschenwagen/standardmodell/pritschenwagen-doppelkabine.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/transporter-kastenwagen.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/transporter-kastenwagen/kastenwagen.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/transporter-kastenwagen-plus/kastenwagen-plus.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter/transporter-kastenwagen/transporter-kastenwagen-edition.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/crafter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/crafter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/crafter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/crafter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/crafter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/crafter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/marke.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/marke.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/marke.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/marke.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/marke.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/transporter.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/transporter._meta.json",
+  "driverVersion": "1"
+}

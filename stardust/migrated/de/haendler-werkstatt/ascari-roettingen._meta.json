@@ -1,0 +1,851 @@
+{
+  "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+  "type": "dealer",
+  "renderBranch": "A'",
+  "template": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+  "modules": [
+    "cards",
+    "carousel",
+    "dealer-contacts",
+    "dealer-profile",
+    "dealer-search",
+    "dealer-services",
+    "teaser",
+    "default-content"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "span"
+  ],
+  "canonShas": {
+    "header": "dda60eb60efd",
+    "footer": "c2d55e6977c4",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "ascari",
+    "description": null,
+    "canonical": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/ascari-roettingen.html",
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.volkswagen-nutzfahrzeuge.de#website",
+        "name": "Volkswagen Nutzfahrzeuge Deutschland",
+        "alternateName": "Volkswagen Commercial Vehicles Germany",
+        "url": "https://www.volkswagen-nutzfahrzeuge.de",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.volkswagen-nutzfahrzeuge.de#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.volkswagen-nutzfahrzeuge.de#organization",
+        "name": "Volkswagen Nutzfahrzeuge Deutschland",
+        "alternateName": "Volkswagen Commercial Vehicles Germany",
+        "url": "https://www.volkswagen-nutzfahrzeuge.de",
+        "sameAs": [
+          "https://www.facebook.com/VolkswagenNutzfahrzeuge",
+          "https://www.instagram.com/volkswagen_nutzfahrzeuge",
+          "https://www.youtube.com/c/vwnutzfahrzeuge",
+          "https://www.tiktok.com/@volkswagen_nutzfahrzeuge",
+          "https://www.linkedin.com/company/volkswagen-commercial-vehicles-/",
+          "https://de.wikipedia.org/wiki/Volkswagen_Nutzfahrzeuge",
+          "https://www.wikidata.org/wiki/Q699709"
+        ],
+        "parentOrganization": {
+          "@type": "Corporation",
+          "name": "Volkswagen AG",
+          "alternateName": "Volkswagen Group",
+          "url": "https://www.volkswagen-group.com",
+          "email": "vw@volkswagen.de",
+          "vatID": "DE 115235681",
+          "sameAs": [
+            "https://de.wikipedia.org/wiki/Volkswagen_AG",
+            "https://www.wikidata.org/wiki/Q156578"
+          ]
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "Volkswagen",
+          "sameAs": [
+            "https://de.wikipedia.org/wiki/Volkswagen",
+            "https://www.wikidata.org/wiki/Q246"
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "email": "nutzfahrzeuge@volkswagen.de",
+            "telephone": "+498008655792436",
+            "contactType": "customer service",
+            "contactOption": "TollFree",
+            "areaServed": "DE",
+            "name": "Volkswagen Nutzfahrzeuge Kundenbetreuung Deutschland"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+49800897378423",
+            "contactType": "emergency service",
+            "contactOption": "TollFree",
+            "areaServed": "DE",
+            "name": "Volkswagen Pannenhilfe Deutschland"
+          }
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Mecklenheidestraße 74",
+          "addressLocality": "Hannover",
+          "postalCode": "30419",
+          "addressCountry": "DE",
+          "addressRegion": "Niedersachsen"
+        },
+        "logo": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/img/vw-logo-2x.png"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/ascari-roettingen.html#webpage",
+        "name": "ascari-roettingen",
+        "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/ascari-roettingen.html",
+        "datePublished": "2024-06-06T15:41:46.405Z",
+        "dateModified": "2026-07-06T07:07:54.051Z",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/ascari-roettingen.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Startseite",
+              "item": "https://www.volkswagen-nutzfahrzeuge.de/de.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "ascari-roettingen",
+              "item": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/ascari-roettingen.html"
+            }
+          ]
+        },
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://www.volkswagen-nutzfahrzeuge.de#website"
+        },
+        "author": {
+          "@type": "Organization",
+          "@id": "https://www.volkswagen-nutzfahrzeuge.de#organization"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.volkswagen-nutzfahrzeuge.de#organization"
+        }
+      }
+    ]
+  },
+  "migratedAt": "2026-12-07T17:33:04Z",
+  "designSha": "b4b54c4404ce",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "baf6150fe6b1",
+  "sourceProposedSha": "1573f784bfcf",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+  "archetypeSha": "3e08bd901a07",
+  "variants": [],
+  "gatesPassed": [
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 3 / HIDDEN 0 — aligned 4.57% (unaligned 8.48%), offsets 109px, height delta 65px, clipped 0, content MISSING 3 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 4.66% (unaligned 10.06%), offsets 158px, height delta 8px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /de/haendler-werkstatt/ascari-roettingen)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/modelle/nutzfahrzeugkategorien.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/konfiguration-laden.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/vergleichen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/kommunen-und-behoerden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/journalisten.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/sportvereine.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/menschen-mit-behinderung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/gewerbliche-personenbefoerderung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/service-und-mobile-werkstaetten.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/feuerwehr.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/branchenloesungen/rettungsdienste.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/connect-pro-dienste.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/connect-pro-dienste/proactive-service.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/connect-pro-dienste/fleet-interface-data.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/connect-pro-dienste/myvolkswagen-business.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fahrzeugsuche-und-marktplatz.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/online-fahrzeugbewertung.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/privatkunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/gewerbekunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/relax-paket.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/sondermodelle-generation.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/gebrauchtwagen/zertifizierte-gebrauchtwagen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/finanzierung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/finanzierung/privatkunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/finanzierung/gewerbekunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/leasing.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/leasing/privatkunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/leasing/gewerbekunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien/kfz-versicherung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien/restschuldversicherung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/vorteile.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/serviceplus.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/economy-service.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/raeder-und-reifen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/kosten-und-foerderung/services-pflege-wartung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/ersatzfahrzeuge.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/digitale-extras.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/digitale-extras/volkswagen-apps-login-und-shop.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/digitale-extras/handy-und-fahrzeug-verbinden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/digitale-extras/neueste-id-software.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/digitale-extras/updates-fuer-software-karten-und-radio.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/digitales-bordbuch.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/fahrerassistenz-und-sicherheitssysteme.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kontrollleuchten.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kurzfahrprofile-und-oelverduennung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/batterieverordnung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/xtl-dieselkraftstoff.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen-business.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/klimafreundlicher-strom.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/reichweitensimulator.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladezeitensimulator.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladeloesungen-privatkunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladeloesungen-gewerbekunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/wallbox-und-ladekabel.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/bidirektionales-laden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/kosten-und-foerderung.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/kosten-und-foerderung/foerdermoeglichkeiten-privatkunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/kosten-und-foerderung/foerdermoeglichkeiten-gewerbekunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/kosten-und-foerderung/kostensimulator.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/autonomes-fahren.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet/online-beratung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-club.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/california-welt/california-magazin/vanlife.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-magazin/ratgeber.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-magazin/routen-und-reisen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-erlebnisse.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/california-app.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-zubehoer.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/unternehmen/karriere.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/unternehmen/karriere/autohaus.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/nachhaltigkeit.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/unternehmen/nachhaltigkeit/kunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/nachhaltigkeit/gesellschaft.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/nachhaltigkeit/natur.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/events.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/events/rueckblick-vw-bus-festival-2023.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/75-jahre-bulli.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/unternehmen/75-jahre-bulli/bulli-magazin.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/fahrzeugabholung.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/haendler-werkstatt/ascari-roettingen/impressum.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendler-werkstatt/ascari-roettingen/impressum.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#inspektion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#inspektion",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#uvv",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#uvv",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/raeder-und-reifen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/raeder-und-reifen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#glasreparatur",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#glasreparatur",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/software-konnektivitaet-und-apps.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=21918",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html?myDealerId=21918",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "${baseElement.getAttribute('data-' + type + '-linkref')}",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz.html",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "de/haendler-werkstatt/ascari-roettingen.html",
+  "outputPathDefault": null,
+  "sidecar": "de/haendler-werkstatt/ascari-roettingen._meta.json",
+  "driverVersion": "1"
+}

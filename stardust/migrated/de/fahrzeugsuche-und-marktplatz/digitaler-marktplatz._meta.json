@@ -1,0 +1,205 @@
+{
+  "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "columns",
+    "single-column",
+    "newsletter",
+    "accordion",
+    "focus-teaser",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Digitaler Marktplatz",
+    "description": "Entdecken Sie Fahrzeuge, Zubehör, Produkte rund um Pflege und Service sowie vieles mehr: Jetzt auf dem digitalen Marktplatz stöbern!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Digitaler Marktplatz",
+    "description": "Entdecken Sie Fahrzeuge, Zubehör, Produkte rund um Pflege und Service sowie vieles mehr: Jetzt auf dem digitalen Marktplatz stöbern!",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "f3aff1567454",
+  "sourceProposedSha": "d4357ae78c0c",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html: strings 66, missing 0 | h 23→23 li 12→2 a 27→27; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "aligned 6.24% (unaligned 25.99%), offsets 180px, height delta 104px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 5.02% (unaligned 34.75%), offsets 227px, height delta 193px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 4 P2 (delivery-lint --path /de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "premiere section second copy + countdown unit labels (Tag(e), Stunde(n), Minute(n), Sekunde(n))",
+      "target": "-",
+      "reason": "the source renders the premiere section twice (breakpoint variants); the countdown is app chrome with no values in the capture"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_manuf-app=BQ&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_cartype-app=N&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_cartype-app=U&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?campaignID=701QF00001SNs0kYAD&pageIndex-app=1&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz#faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz/vwn-klick-fahren-landingpage-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?campaignID=701QF00001SNs0kYAD&pageIndex-app=1&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz#faq",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/connect-pro.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/serviceplus.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/online-fahrzeugbewertung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen/hilfe-zum-online-fahrzeugkauf.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_manuf-app=BQ&sort-app=DEFAULT&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/angebotsanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html",
+  "outputPathDefault": null,
+  "sidecar": "de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz._meta.json",
+  "driverVersion": "1"
+}

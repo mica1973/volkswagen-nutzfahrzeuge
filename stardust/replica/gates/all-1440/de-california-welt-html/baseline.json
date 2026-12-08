@@ -1,0 +1,74 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-07T17:20:17.048Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 12775,
+  "settle": true,
+  "chunks": 15,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 36,
+    "intervals": 4,
+    "chains": 32,
+    "delays": [
+      2000,
+      2500,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 12775,
+    "pct": 2.13,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    12775,
+    12775
+  ],
+  "noiseFloor": 2.13,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 0,
+      "h": 628,
+      "pct": 88.5
+    }
+  ],
+  "variableShare": 4.92,
+  "maskArg": "0:628",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-07T17:21:46.349Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

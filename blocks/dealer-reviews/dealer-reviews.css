@@ -1,0 +1,331 @@
+/* dealer-reviews — customer reviews (source: dl-rev, car.advisor feature app settled) */
+.dealer-reviews {
+  --dr-off: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M12 21.17a9.17 9.17 0 1 0 0-18.34 9.17 9.17 0 0 0 0 18.34m0 1.33c5.799 0 10.5-4.701 10.5-10.5S17.799 1.5 12 1.5 1.5 6.201 1.5 12 6.2 22.5 12 22.5%22 clip-rule=%22evenodd%22/%3E%3C/svg%3E");
+  --dr-on: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill-rule=%22evenodd%22 d=%22M12 22.5c5.799 0 10.5-4.701 10.5-10.5S17.799 1.5 12 1.5 1.5 6.201 1.5 12 6.201 22.5 12 22.5m0-5a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11%22 clip-rule=%22evenodd%22/%3E%3C/svg%3E");
+  --dr-yellow: rgb(255 209 0);
+
+  display: flex;
+  flex-direction: column;
+  margin-top: 68px;
+  padding: 0 var(--g2);
+  color: var(--c-ink);
+}
+
+.dealer-reviews p {
+  margin: 0;
+}
+
+.dealer-reviews svg {
+  display: block;
+  flex: none;
+}
+
+.dealer-reviews .dealer-reviews-head :is(h2, h3, h4) {
+  font-family: var(--font-text);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.dealer-reviews .dealer-reviews-score {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  height: 27.39px;
+  margin-top: 20px;
+}
+
+.dealer-reviews .dealer-reviews-score p {
+  font-family: var(--font-head);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 120%;
+  text-align: center;
+}
+
+.dealer-reviews .dealer-reviews-star {
+  color: var(--dr-yellow);
+}
+
+.dealer-reviews .dealer-reviews-star svg {
+  width: 24px;
+  height: 24px;
+}
+
+.dealer-reviews .dealer-reviews-count {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+}
+
+.dealer-reviews .dealer-reviews-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 0 0 1px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--c-ink);
+  cursor: pointer;
+}
+
+.dealer-reviews .dealer-reviews-info svg {
+  width: 24px;
+  height: 24px;
+}
+
+.dealer-reviews .dealer-reviews-cat {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dealer-reviews .dealer-reviews-cat p {
+  line-height: 1.2;
+}
+
+.dealer-reviews .dealer-reviews-cat-value {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.dealer-reviews .dealer-reviews-cat-star svg {
+  width: 12px;
+  height: 12px;
+  color: var(--dr-yellow);
+}
+
+.dealer-reviews .dealer-reviews-bars {
+  margin-top: 20px;
+}
+
+.dealer-reviews .dealer-reviews-bar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+
+.dealer-reviews .dealer-reviews-bar + .dealer-reviews-bar {
+  margin-top: 12px;
+}
+
+.dealer-reviews .dealer-reviews-bar p {
+  font-size: 0.88rem;
+  line-height: 1.2;
+}
+
+.dealer-reviews .dealer-reviews-bar-track {
+  grid-column: 1 / -1;
+  height: 16px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--c-line);
+}
+
+.dealer-reviews .dealer-reviews-bar-track div {
+  height: 100%;
+  background: var(--dr-yellow);
+}
+
+.dealer-reviews .dealer-reviews-powered {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.dealer-reviews .dealer-reviews-powered p {
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.dealer-reviews .dealer-reviews-powered :is(p, picture):has(img) {
+  line-height: 0;
+}
+
+.dealer-reviews .dealer-reviews-powered img {
+  width: 92px;
+  height: 14px;
+}
+
+/* category radios */
+.dealer-reviews .dealer-reviews-radios ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dealer-reviews .dealer-reviews-radios li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  font-size: 1rem;
+  line-height: 1.5;
+  letter-spacing: var(--ls);
+  cursor: pointer;
+}
+
+.dealer-reviews .dealer-reviews-radios li + li {
+  margin-top: 16px;
+}
+
+.dealer-reviews .dealer-reviews-radios li::before {
+  content: "";
+  flex: none;
+  width: 24px;
+  height: 24px;
+  background: currentcolor;
+  mask: var(--dr-off) center / 24px 24px no-repeat;
+}
+
+.dealer-reviews .dealer-reviews-radios li[aria-checked="true"]::before {
+  mask-image: var(--dr-on);
+}
+
+.dealer-reviews .dealer-reviews-radios li:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 2px;
+}
+
+/* star filter (listbox styled as the source select) */
+.dealer-reviews .dealer-reviews-select {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 300px;
+  max-width: 100%;
+  height: 50px;
+  margin-top: 16px;
+  padding: 0 16px;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: var(--c-muted) 0 0 0 1px;
+  cursor: pointer;
+}
+
+.dealer-reviews .dealer-reviews-select ul {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+  line-height: 1.15;
+  letter-spacing: var(--ls);
+}
+
+.dealer-reviews .dealer-reviews-select li[aria-selected="false"] {
+  display: none;
+}
+
+.dealer-reviews .dealer-reviews-select.is-open ul {
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  padding: 8px 0;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: var(--c-muted) 0 0 0 1px;
+}
+
+.dealer-reviews .dealer-reviews-select.is-open li {
+  display: block;
+  padding: 8px 16px;
+}
+
+.dealer-reviews .dealer-reviews-select.is-open li:hover {
+  background: var(--c-bg);
+}
+
+.dealer-reviews .dealer-reviews-chev {
+  position: absolute;
+  top: 13px;
+  right: 16px;
+  pointer-events: none;
+}
+
+.dealer-reviews .dealer-reviews-chev svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* reviews */
+.dealer-reviews .dealer-reviews-list {
+  margin-top: 20px;
+}
+
+.dealer-reviews .dealer-reviews-item {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--c-muted);
+}
+
+.dealer-reviews .dealer-reviews-item[hidden] {
+  display: none;
+}
+
+.dealer-reviews .dealer-reviews-top {
+  display: flex;
+  align-items: center;
+  height: 24px;
+}
+
+.dealer-reviews .dealer-reviews-top p {
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.dealer-reviews .dealer-reviews-rating {
+  display: flex;
+  margin-right: 4px;
+}
+
+.dealer-reviews .dealer-reviews-rating p {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.dealer-reviews .dealer-reviews-stars {
+  display: flex;
+  gap: 4px;
+  color: var(--dr-yellow);
+}
+
+.dealer-reviews .dealer-reviews-stars svg {
+  width: 12px;
+  height: 12px;
+}
+
+.dealer-reviews .dealer-reviews-tag {
+  margin-left: auto;
+  padding: 1.44px 8px;
+  border-radius: 100px;
+  background: var(--c-line-2);
+}
+
+.dealer-reviews .dealer-reviews-text p {
+  margin-top: 16px;
+}
+
+@media (width >= 960px) {
+  .dealer-reviews {
+    margin-top: 92px;
+    padding: 0 var(--g4);
+  }
+
+  .dealer-reviews .dealer-reviews-head {
+    margin: 0 calc(var(--g2) - var(--g4));
+  }
+}

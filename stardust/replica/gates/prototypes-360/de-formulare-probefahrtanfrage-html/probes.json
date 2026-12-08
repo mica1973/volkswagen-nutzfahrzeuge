@@ -1,0 +1,54 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T14:58:28.114Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 4,
+   "textNodes": 55,
+   "controls": 43,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ol.pf__tabs",
+    "path": "div.pf__steps-bar > div.pf__steps-in > ol.pf__tabs > li#navbar-tab-1",
+    "text": "2. händlerauswahl",
+    "cutMin": 63,
+    "cutMax": 63
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ol.pf__tabs",
+    "path": "ol.pf__tabs > li#navbar-tab-1 > span.pf__tab > span.pf__pill",
+    "text": "2. händlerauswahl",
+    "cutMin": 47,
+    "cutMax": 47
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "span.pf__ph",
+    "path": "div.pf__fields > label.pf__select.is-disabled > div.pf__select-in > span.pf__ph",
+    "text": "wählen sie die gewünschte ausstattungsvariante",
+    "cutMin": 76,
+    "cutMax": 76
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

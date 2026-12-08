@@ -1,0 +1,75 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T02:47:12.042Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/california.html",
+  "width": 360,
+  "vh": 900,
+  "height": 16112,
+  "settle": true,
+  "chunks": 18,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 28,
+    "intervals": 4,
+    "chains": 24,
+    "delays": [
+      2000,
+      2500,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 16112,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    16112,
+    16112
+  ],
+  "noiseFloor": 1.27,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3872,
+      "h": 296,
+      "pct": 88.7
+    }
+  ],
+  "variableShare": 1.84,
+  "maskArg": "3872:296",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-08T02:48:05.552Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

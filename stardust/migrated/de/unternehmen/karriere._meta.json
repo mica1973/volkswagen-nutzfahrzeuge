@@ -1,0 +1,133 @@
+{
+  "slug": "de-unternehmen-karriere-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "focus-teaser",
+    "cards",
+    "default-content"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Zukunft starten: Karriere bei VW Nutzfahrzeuge",
+    "description": "Karriere bei VW Nutzfahrzeuge: Teil eines innovativen Unternehmens werden &amp; die eigene Zukunft sichern. Jetzt bewerben!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Zukunft starten: Karriere bei VW Nutzfahrzeuge",
+    "description": "Karriere bei VW Nutzfahrzeuge: Teil eines innovativen Unternehmens werden &amp; die eigene Zukunft sichern. Jetzt bewerben!",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "5a18269074c1",
+  "sourceProposedSha": "04ae55777919",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/unternehmen/karriere.html: strings 20, missing 0 | h 12→8 li 3→3 a 26→12; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-unternehmen-karriere-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "1.02%, height delta -80px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 8.37% (unaligned 9.52%), offsets 65px, height delta -55px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 5 P2 (delivery-lint --path /de/unternehmen/karriere)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere/autohaus/stellenangebote.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere/autohaus/stellenangebote.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/unternehmen/karriere.html",
+  "outputPathDefault": null,
+  "sidecar": "de/unternehmen/karriere._meta.json",
+  "driverVersion": "1"
+}

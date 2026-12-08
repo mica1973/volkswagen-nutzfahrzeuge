@@ -1,0 +1,113 @@
+{
+  "slug": "de-haendlersuche-details-html",
+  "type": "unique",
+  "renderBranch": "A'",
+  "template": "de-haendlersuche-html",
+  "modules": [
+    "breadcrumb",
+    "dealer-search"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "bc",
+    "dd"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "31a352c56c49",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Händlersuche –&nbsp;Detailansicht | Volkswagen Nutzfahrzeuge",
+    "description": "Nutzen Sie unsere Händlersuche: Finden Sie einen Händler in Ihrer Nähe und profitieren Sie von Top-Serviceangeboten.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Händlersuche –&nbsp;Detailansicht | Volkswagen Nutzfahrzeuge",
+    "description": "Nutzen Sie unsere Händlersuche: Finden Sie einen Händler in Ihrer Nähe und profitieren Sie von Top-Serviceangeboten.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche/details.html"
+  },
+  "migratedAt": "2026-12-07T22:04:19Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "a731d527aaa4",
+  "sourceProposedSha": "e00c1ade51ee",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-haendlersuche-html",
+  "archetypeSha": "8198aeb9a16a",
+  "variants": [
+    "dealer-search.details"
+  ],
+  "gatesPassed": [
+    "content-fidelity",
+    "delivery-lint",
+    "variance-probe",
+    "content-count",
+    "media-reconcile",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "breadcrumb verbatim (query myDealerId dropped = session state); empty settled app as captured; deviation added-h1 logged",
+    "pixel-gate-1440": "0.14%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "0.00%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/haendlersuche/details)",
+    "variance-probe": "OPEN: no verdict (exit 1) (cu-variance.log)",
+    "content-count": "gate-all content probe MISSING 0 / HIDDEN 0 at 1440 and 360 (cu-gate3.log); headings/CTAs/images equal capture→render",
+    "media-reconcile": "media-reconcile: no images"
+  },
+  "contentDeviations": [
+    {
+      "kind": "added-h1",
+      "source": "no heading (dealer detail app empty without a dealer in session)",
+      "target": "<h1>Händlersuche – Detailansicht</h1> visually hidden",
+      "reason": "delivery contract one h1; text = page title lead"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/haendlersuche/details.html",
+  "outputPathDefault": null,
+  "sidecar": "de/haendlersuche/details._meta.json",
+  "driverVersion": "1"
+}

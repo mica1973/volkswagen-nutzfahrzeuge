@@ -1,0 +1,272 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T10:07:24.679Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 4,
+   "missingLinks": 4,
+   "hiddenLinks": 0,
+   "movedLinks": 2,
+   "extraLinks": 30,
+   "missingButtons": 36,
+   "hiddenButtons": 1,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 72,
+   "structural": 4,
+   "missing": 4,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 6,
+   "horizontal": 45,
+   "offPage": 405,
+   "textNodes": 660,
+   "controls": 301,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 9,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > ul > li",
+    "text": "zwei schiebetüren",
+    "cutMin": 103,
+    "cutMax": 161
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 6,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "16. id. buzz pro mit langem radstand - energieverbrauch komb",
+    "cutMin": 8,
+    "cutMax": 12
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > div.ft-row > p",
+    "text": "ab inkl. mwst.",
+    "cutMin": 17,
+    "cutMax": 160
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der multivan",
+    "cutMin": 44,
+    "cutMax": 242
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der multivan",
+    "cutMin": 44,
+    "cutMax": 170
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zum lichtdesign",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.tech-data-list",
+    "path": "ul.tech-data-list > li > div.tech-data-label > p",
+    "text": "wltp-reichweite langer radstand:",
+    "cutMin": 39,
+    "cutMax": 140
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "interieur (7)",
+    "cutMin": 45,
+    "cutMax": 149
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "interieur (7)",
+    "cutMin": 33,
+    "cutMax": 137
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > p.ft-eff",
+    "text": "verbrauch kombiniert 21,0 - 19,1 kwh/100 km",
+    "cutMin": 116,
+    "cutMax": 136
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zum-lichtdesign",
+    "text": "details zum",
+    "cutMin": 80,
+    "cutMax": 80
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-radio-und-navigation",
+    "text": "details zu",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.mood-gallery-media.media",
+    "path": "ul.mood-gallery-list > li.mood-gallery-item > div.mood-gallery-media.media > button.mood-gallery-zoom",
+    "text": "vw id. buzz parkt an einem bach in den bergen. zwei wanderer",
+    "cutMin": 273,
+    "cutMax": 273
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zur-wellness-in-car-app",
+    "text": "details zur",
+    "cutMin": 70,
+    "cutMax": 70
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > h3#pro-kurzer-radstand",
+    "text": "pro kurzer radstand",
+    "cutMin": 132,
+    "cutMax": 132
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > div.ft-cta",
+    "text": "serienausstattung anzeigen",
+    "cutMin": 161,
+    "cutMax": 161
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#die-id-modelle-von-volkswagen-entdecken > a > strong",
+    "text": "die id. modelle",
+    "cutMin": 105,
+    "cutMax": 105
+   }
+  ],
+  "origin": {
+   "textClipped": 9,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 32,
+   "scrollHidden": 11,
+   "horizontal": 55,
+   "offPage": 592,
+   "textNodes": 1204,
+   "controls": 544,
+   "total": 9
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 17,
+   "within": 152,
+   "off": 11,
+   "hidden": 0,
+   "missing": 38,
+   "errors": 0,
+   "requiredOff": 49
+  },
+  "required": true,
+  "errors": []
+ }
+}

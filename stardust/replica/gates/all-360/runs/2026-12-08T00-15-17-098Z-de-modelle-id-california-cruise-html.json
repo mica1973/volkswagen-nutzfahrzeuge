@@ -1,0 +1,219 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T00:15:17.097Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.live",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.live",
+    "only": [
+      "de-modelle-id-california-cruise-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-modelle-id-california-cruise-html",
+      "path": "/de/modelle/id-california-cruise",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 27.35,
+      "textPct": 25.23,
+      "heightDelta": 184,
+      "originH": 13620,
+      "edsH": 13436,
+      "alignedPct": 9.57,
+      "alignedUsed": true,
+      "totalShift": 300,
+      "steps": [
+        {
+          "y": 1092,
+          "shift": -32,
+          "cumulative": -32
+        },
+        {
+          "y": 1206,
+          "shift": -48,
+          "cumulative": -80
+        },
+        {
+          "y": 1669,
+          "shift": -2,
+          "cumulative": -82
+        },
+        {
+          "y": 1754,
+          "shift": -1,
+          "cumulative": -83
+        },
+        {
+          "y": 1830,
+          "shift": -2,
+          "cumulative": -85
+        },
+        {
+          "y": 2026,
+          "shift": -6,
+          "cumulative": -91
+        },
+        {
+          "y": 2064,
+          "shift": 1,
+          "cumulative": -90
+        },
+        {
+          "y": 2555,
+          "shift": -2,
+          "cumulative": -92
+        },
+        {
+          "y": 2639,
+          "shift": -1,
+          "cumulative": -93
+        },
+        {
+          "y": 3976,
+          "shift": -62,
+          "cumulative": -155
+        },
+        {
+          "y": 4418,
+          "shift": -1,
+          "cumulative": -156
+        },
+        {
+          "y": 4870,
+          "shift": 1,
+          "cumulative": -155
+        }
+      ],
+      "offsetBound": 136,
+      "offsetTolerance": 681,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 4 / HIDDEN 0",
+        "units off 2 hidden 0 missing 8 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 300px total, largest step 62px (strict bound 136px, tolerance 681px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 15,
+        "hiddenButtons": 0,
+        "findings": 28,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 32,
+        "off": 2,
+        "hidden": 0,
+        "missing": 8,
+        "errors": 1,
+        "requiredOff": 10
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "DA transport + encoder classes shared with the archetype override (de-modelle-transporter-html), not delivery defects: footnote reference <button>s inside the h1 / teaser headings and links on the origin (\"Der ID. California Cruise⁠1⁠2\", \"bis zu 6.000 €⁠11\") are authored as <sup>n</sup>; the slider title \"Details zum California-Look\" is split by a safe-word span on the origin (probe reads \"california -look\"; the served h4 carries the same words); the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow paragraph (archetype encoder). Units: footnote pills / no-break spans, same class.",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-modelle-id-california-cruise-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:17%",
+        "3000-3500:62.5%",
+        "3500-4000:43.1%",
+        "4000-4500:41.5%",
+        "4500-5000:40.9%",
+        "5000-5500:70.6%",
+        "5500-6000:61.7%",
+        "6500-7000:20.1%",
+        "7000-7500:84.6%",
+        "7500-8000:58.1%",
+        "8000-8500:82.5%",
+        "8500-9000:48.5%"
+      ],
+      "error": null
+    }
+  ]
+}

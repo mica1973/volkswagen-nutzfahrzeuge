@@ -1,0 +1,11 @@
+{
+ "cache-control": "max-age=3300, stale-while-revalidate=300, s-maxage=3600",
+ "content-security-policy": "default-src https: 'unsafe-eval' 'unsafe-inline'; script-src https: 'unsafe-eval' 'unsafe-inline'; style-src https: 'unsafe-eval' 'unsafe-inline'; img-src https: data: blob: *; media-src https: data: blob: *; object-src 'none'; frame-ancestors 'self'; connect-src * data: blob: ; base-uri 'self'; upgrade-insecure-requests; font-src https: 'unsafe-inline' data: 'unsafe-inline'; worker-src * blob:;",
+ "strict-transport-security": "max-age=31536000",
+ "x-content-type-options": "nosniff",
+ "x-frame-options": "DENY",
+ "x-served-by": "cache-bur-kbur8200165-BUR, cache-bur-kbur8200165-BUR, cache-bur-kbur8200172-BUR",
+ "x-timer": "S1796643129.132022,VS0,VS0,VE618",
+ "x-vhost": "publish",
+ "x-xss-protection": "1; mode=block"
+}

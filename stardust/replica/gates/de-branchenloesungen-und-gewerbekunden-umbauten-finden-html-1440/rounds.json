@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T17-52-15-426Z",
+          "at": "2026-12-07T17:54:23.698Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T18-06-57-632Z",
+          "at": "2026-12-07T18:08:53.975Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.306Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "conversion search results are randomised by the source (reference-unstable) — conversions feature-app snapshot; dealer contact panel and load-more list not rebuilt",
+          "at": "2026-12-07T18:23:29.242Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

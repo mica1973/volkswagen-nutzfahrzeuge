@@ -1,0 +1,161 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T05:38:49.082Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 18556,
+  "settle": true,
+  "chunks": 21,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 65,
+    "intervals": 4,
+    "chains": 61,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 18522,
+    "pct": 11.12,
+    "heightDelta": -34
+  },
+  "captures": 2,
+  "heights": [
+    18556,
+    18510
+  ],
+  "noiseFloor": 10.28,
+  "heightSpread": 46,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 7092,
+      "h": 836,
+      "pct": 63.1
+    },
+    {
+      "y": 8072,
+      "h": 796,
+      "pct": 100
+    },
+    {
+      "y": 8892,
+      "h": 1816,
+      "pct": 100
+    },
+    {
+      "y": 11152,
+      "h": 116,
+      "pct": 5.4
+    },
+    {
+      "y": 11572,
+      "h": 96,
+      "pct": 0.6
+    },
+    {
+      "y": 11732,
+      "h": 356,
+      "pct": 87.2
+    },
+    {
+      "y": 12112,
+      "h": 76,
+      "pct": 12.4
+    },
+    {
+      "y": 12272,
+      "h": 216,
+      "pct": 25.9
+    },
+    {
+      "y": 12512,
+      "h": 76,
+      "pct": 19.9
+    },
+    {
+      "y": 12612,
+      "h": 176,
+      "pct": 85.1
+    },
+    {
+      "y": 12832,
+      "h": 176,
+      "pct": 9.7
+    },
+    {
+      "y": 13032,
+      "h": 576,
+      "pct": 36.9
+    },
+    {
+      "y": 14292,
+      "h": 596,
+      "pct": 40.6
+    },
+    {
+      "y": 14912,
+      "h": 236,
+      "pct": 24.6
+    },
+    {
+      "y": 15232,
+      "h": 536,
+      "pct": 76.4
+    },
+    {
+      "y": 15792,
+      "h": 436,
+      "pct": 100
+    },
+    {
+      "y": 16252,
+      "h": 596,
+      "pct": 70.9
+    },
+    {
+      "y": 16912,
+      "h": 1536,
+      "pct": 14.7
+    }
+  ],
+  "variableShare": 49.96,
+  "maskArg": "7092:836,8072:796,8892:1816,11152:116,11572:96,11732:356,12112:76,12272:216,12512:76,12612:176,12832:176,13032:576,14292:596,14912:236,15232:536,15792:436,16252:596,16912:1536",
+  "stable": false,
+  "reason": "heights 18556 vs 18510",
+  "frozenAt": "2026-12-08T05:40:04.045Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

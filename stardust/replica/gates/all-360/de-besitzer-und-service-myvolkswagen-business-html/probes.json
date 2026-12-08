@@ -1,0 +1,172 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:27:29.625Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 1,
+   "extraLinks": 3,
+   "missingButtons": 2,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 7,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 12,
+   "offPage": 34,
+   "textNodes": 121,
+   "controls": 94,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "branchenlösungen und gewerbekunden",
+    "cutMin": 187,
+    "cutMax": 230
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "branchenlösungen und gewerbekunden",
+    "cutMin": 115,
+    "cutMax": 230
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "volkswagen partner (1)",
+    "cutMin": 99,
+    "cutMax": 99
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "volkswagen partner (1)",
+    "cutMin": 87,
+    "cutMax": 87
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "automatisch erstellt: schnell zum nachfolge-fahrzeug",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#automatisch-erstellt-schnell-zum-nachfolge-fahrzeug",
+    "text": "automatisch erstellt: schnell zum",
+    "cutMin": 240,
+    "cutMax": 240
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#automatisch-erstellt-schnell-zum-nachfolge-fahrzeug > strong",
+    "text": "nachfolge-fahrzeug",
+    "cutMin": 154,
+    "cutMax": 154
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#starke-lösungen-für-ihre-branche > a > strong",
+    "text": "für ihre branche",
+    "cutMin": 37,
+    "cutMax": 37
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 12,
+   "offPage": 35,
+   "textNodes": 320,
+   "controls": 226,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 4,
+   "within": 12,
+   "off": 0,
+   "hidden": 0,
+   "missing": 2,
+   "errors": 0,
+   "requiredOff": 2
+  },
+  "required": true,
+  "errors": []
+ }
+}

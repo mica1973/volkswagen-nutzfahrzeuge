@@ -1,0 +1,213 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-rechtliches-digital-service-act-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-rechtliches-digital-service-act-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3166,
+    "mode": "overlap"
+  },
+  "heightDelta": 135,
+  "differingPixels": 97838,
+  "pct": 2.15,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-rechtliches-digital-service-act-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 5.89,
+  "textBoxes": 92,
+  "textPixels": 617891,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3166,
+      "pct": 5.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.15,
+    "differingPixels": 97838,
+    "compared": {
+      "width": 1440,
+      "height": 3166,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.9,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3166,
+        "pct": 5.3,
+        "unaligned": 5.3
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 5.15,
+      "steps": 2,
+      "totalShift": 135
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/digital-service-act",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/digital-service-act",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f6b1d9f79d82e56e",
+      "reference": "882fb2c1f3db1736",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "1a54104e1156f52b",
+      "instruments": "d6218edebfcf3990",
+      "page content": "10c4b191ed3f57a9",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block feature-app": "205889315d78422a",
+      "block hero": "588ba99ffeb7b3d6",
+      "block single-column": "3c70fecf8290ea0f",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 74,
+          "controls": 41,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 211,
+          "controls": 172,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:16:23.035Z"
+  }
+}

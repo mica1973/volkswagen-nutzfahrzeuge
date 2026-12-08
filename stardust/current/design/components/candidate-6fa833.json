@@ -1,0 +1,22 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-6fa833",
+  "title": "mood-gallery",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

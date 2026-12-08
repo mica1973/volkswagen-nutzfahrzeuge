@@ -1,0 +1,77 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/de-modelle-transporter-html-360/diff-iter1.png",
+    "json": "stardust/replica/gates/de-modelle-transporter-html-360/pixel-iter1.json",
+    "pct": 6.22,
+    "alignedPct": 3.06,
+    "alignedUsed": true,
+    "totalShift": 121,
+    "steps": [
+      {
+        "y": 8769,
+        "shift": 20,
+        "cumulative": 20
+      },
+      {
+        "y": 8806,
+        "shift": 12,
+        "cumulative": 32
+      },
+      {
+        "y": 10804,
+        "shift": -32,
+        "cumulative": 0
+      },
+      {
+        "y": 31108,
+        "shift": 32,
+        "cumulative": 32
+      },
+      {
+        "y": 31205,
+        "shift": 25,
+        "cumulative": 57
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 19408,
+    "noiseFloor": 8.66,
+    "reason": "offsets: 5 step(s), 121px total — +20px at y=8769, +12px at y=8806, −32px at y=10804, +32px at y=31108, +25px at y=31205 (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-07T13:50:38.724Z",
+    "primed": true,
+    "stable": false,
+    "maskArg": "3952:156,10712:156,10912:56,10992:1816,12932:876,13852:396,14272:96,14432:336,14812:76,14912:176,15112:1496,16632:476,17132:1376,18532:1296,19852:476,20372:356,20752:356,21172:336,21572:276,21872:36,21952:396,22372:736,23152:1556,24732:36,24792:336,25152:36,25212:516,25772:136,25932:36,26032:236,26292:196,26512:676,27212:3896"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-modelle-transporter-html-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-modelle-transporter-html-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/de-modelle-transporter-html-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/de-modelle-transporter-html-360/clip-iter1.txt"
+    },
+    "unit-geometry": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/de-modelle-transporter-html-360/units-iter1.txt"
+    }
+  },
+  "structural": 37,
+  "nothingLost": 42,
+  "at": "2026-12-07T14:08:37.302Z"
+}

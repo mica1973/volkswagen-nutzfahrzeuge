@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-07T15:00:03Z
+  page:             Die Händlersuche: Finden Sie Ihren Partner vor Ort
+  slug:             de-haendlersuche-html
+  pagePath:         migrated/de/haendlersuche.html
+  renderBranch:     A
+  sourceProposed:   stardust/prototypes/de-haendlersuche-html-proposed.html
+  sourceCurrent:    stardust/current/pages/de-haendlersuche-html.json
+  againstDirection: stardust/direction.md (Active)
+  design:           design/ (sha: db1e1a490ff5)
+  migrationJson:    stardust/migration.json (sha: 9528d382f1b6)
+  directionJson:    stardust/direction.json (sha: null)
+  canonShas:        header:53915c4c97d1 footer:31a352c56c49 css:c3f113ea7cfd
+  decisionTrace:    haendlersuche._meta.json
+  brokenInternalLinks: 18
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --font-head: vw-head, Arimo, "Liberation Sans", sans-serif;
+  --font-text: vw-text, Arimo, "Liberation Sans", sans-serif;
+
+  /* colours (source palette) */
+  --c-ink: rgb(27, 34, 54);
+  --c-ink-2: rgb(41, 48, 67);
+  --c-ink-3: rgb(72, 78, 95);
+  --c-bg: rgb(246, 245, 242);
+  --c-white: rgb(255, 255, 255);
+  --c-line: rgb(208, 209, 213);
+  --c-line-2: rgb(231, 232, 234);
+  --c-muted: rgb(161, 164, 172);
+  --c-overlay: rgba(17, 25, 46, 0.6);
+  --c-hover: rgb(204, 189, 171);
+  --c-focus: rgb(240, 130, 3);
+  --c-withdraw: rgb(115, 62, 1);
+
+  /* grid gutters (grid001..grid006) */
+  --g1: min(4.16vw, 106.66px);
+  --g2: min(8.33vw, 213.33px);
+  --g3: min(12.5vw, 320px);
+  --g4: min(16.66vw, 426.66px);
+  --g5: min(20.83vw, 533.33px);
+  --g6: min(25vw, 640px);
+
+  /* dynamic spacing (size-dynamicNNNN), <560 tier */
+  --s020: 4px; --s040: 12px; --s050: 12px; --s100: 20px; --s120: 24px; --s130: 24px;
+  --s140: 28px; --s150: 28px; --s200: 32px; --s250: 44px; --s270: 56px; --s300: 72px;
+  --s350: 100px; --s450: 156px;
+
+  /* type ramp (clamp values lifted verbatim) */
+  --fs-h1: clamp(2.5rem, 2.19rem + 0.88vw, 3.25rem);
+  --fs-h2: clamp(1.75rem, 1.49rem + 0.74vw, 2.38rem);
+  --fs-h3: clamp(1.38rem, 1.22rem + 0.44vw, 1.75rem);
+  --fs-h4: clamp(1.13rem, 1.13rem + 0vw, 1.13rem);
+  --fs-lead: clamp(1.13rem, 1.02rem + 0.29vw, 1.38rem);
+  --ls: calc(-0.02em + 0.02rem);
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Die Händlersuche: Finden Sie Ihren Partner vor Ort","description":"Nutzen Sie unsere Händlersuche: Finden Sie einen Händler in Ihrer Nähe und profitieren Sie von Top-Serviceangeboten.","url":"https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Händlersuche: Finden Sie Ihren Partner vor Ort</title>
+<meta name="description" content="Nutzen Sie unsere Händlersuche: Finden Sie einen Händler in Ihrer Nähe und profitieren Sie von Top-Serviceangeboten.">
+<meta property="og:title" content="Die Händlersuche: Finden Sie Ihren Partner vor Ort">
+<meta property="og:description" content="Nutzen Sie unsere Händlersuche: Finden Sie einen Händler in Ihrer Nähe und profitieren Sie von Top-Serviceangeboten.">
+<meta property="og:image" content="https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/img/vw-logo-2x.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/canon.css">
+<link rel="stylesheet" href="../assets/de-haendlersuche-html-proposed.css">
+</head>
+<body class="vwn">
+<div class="topbar-sticky topbar--scrolled topbar--solid" id="topbar">
+ <header class="topbar" role="banner">
+  <div class="topbar__shim"></div>
+  <nav class="topbar__nav" aria-label="Topbar Menü">
+   <div class="topbar__left">
+    <div class="topbar__brand">
+     <span class="topbar__logo"><a href="../de.html" aria-label="Volkswagen Nutzfahrzeuge"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><title>Volkswagen Nutzfahrzeuge</title><path d="M12 22.586c-5.786 0-10.543-4.8-10.543-10.586 0-1.2.214-2.357.6-3.471l6.172 12c.085.171.171.3.385.3.215 0 .3-.129.386-.3l2.871-6.386q.064-.129.129-.129c.086 0 .086.086.129.129l2.914 6.386c.086.171.171.3.386.3.214 0 .3-.129.385-.3l6.172-12c.385 1.071.6 2.228.6 3.471-.043 5.786-4.8 10.586-10.586 10.586m0-13.329c-.086 0-.086-.086-.129-.128l-3.3-7.115a10.12 10.12 0 0 1 6.858 0l-3.3 7.115c-.043.042-.043.128-.129.128m-3.471 7.714c-.086 0-.086-.085-.129-.128L3 6.47c.943-1.542 2.314-2.828 3.9-3.728l3.814 8.228c.086.172.172.215.3.215h1.972c.128 0 .214-.043.3-.215l3.771-8.228c1.586.9 2.957 2.186 3.9 3.728L15.6 16.843q-.065.128-.129.128c-.085 0-.085-.085-.128-.128L13.286 12.3c-.086-.171-.172-.214-.3-.214h-1.972c-.128 0-.214.043-.3.214l-2.057 4.543c-.043.043-.043.128-.128.128M12 24c6.643 0 12-5.357 12-12S18.643 0 12 0 0 5.357 0 12s5.357 12 12 12"/></svg></a></span>
+     <span class="topbar__wordmark">Nutzfahrzeuge</span>
+    </div>
+    <ul class="topbar__menu">
+     <li><button type="button"><span>Menü</span></button></li>
+     <li><a href="../de/modelle.html">Modelle</a></li>
+     <li><a href="https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html" data-broken-link="true">Konfigurieren</a></li>
+     <li><a href="https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html" data-broken-link="true">Schnell verfügbare Fahrzeuge</a></li>
+    </ul>
+   </div>
+   <ul class="topbar__actions">
+    <li class="topbar__dealer"><button class="topbar__btn" type="button" aria-label="Ausschließlich Service"><span class="topbar__dealer-name">ABB Autohaus Görlitz</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.998.953c-2.344 0-4.606.714-6.3 2.135-1.715 1.437-2.792 3.554-2.792 6.209 0 1.415.537 2.908 1.265 4.292.737 1.4 1.715 2.777 2.704 3.984a30.5 30.5 0 0 0 2.84 3.032c.415.381.796.701 1.114.933.158.114.318.22.47.303.104.055.375.199.699.199.32 0 .588-.14.692-.195.153-.081.313-.186.471-.3.318-.228.7-.545 1.115-.922a30 30 0 0 0 2.843-3.01c.99-1.202 1.969-2.577 2.706-3.983.729-1.392 1.264-2.896 1.264-4.333 0-2.668-1.076-4.787-2.792-6.221C16.6 1.658 14.339.953 11.997.953M4.906 9.297c0-2.068.819-3.622 2.076-4.676 1.277-1.071 3.06-1.668 5.016-1.668 1.957 0 3.74.591 5.016 1.657 1.255 1.05 2.075 2.603 2.075 4.687 0 .973-.374 2.142-1.036 3.405-.654 1.247-1.546 2.507-2.478 3.639a28 28 0 0 1-2.644 2.802c-.379.344-.696.605-.93.773a11 11 0 0 1-.932-.783c-.761-.7-1.715-1.69-2.647-2.828-.934-1.14-1.826-2.403-2.48-3.647-.664-1.26-1.036-2.416-1.036-3.361m6.816 10.796q0-.002.022-.01zm.534-.009.022.01q0 .001-.022-.01m3.057-13.852-3.8 4.896L9.345 8.61 7.829 9.914l2.705 3.143.006.006.005.006c.077.09.469.54 1.108.482l.01-.001.01-.001c.467-.052.759-.366.802-.412l.005-.005.044-.044 4.369-5.63zm-3.269 5.514.002.002z"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Suche"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22.771 21.601l-5.591-5.979a9.06 9.06 0 001.837-5.624 8.723 8.723 0 00-9-9 8.699 8.699 0 00-9 9 8.69 8.69 0 009 9 9.18 9.18 0 005.764-1.944l5.53 5.913zm-12.754-4.603a6.697 6.697 0 01-7-7 6.697 6.697 0 017-7 6.697 6.697 0 017 7 6.697 6.697 0 01-7 7z"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Anmelden"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.72 3.004C6.61 3.134 3 6.836 3 12c0 5.257 3.743 9 9 9s9-3.743 9-9c0-5.164-3.61-8.866-8.72-8.996L12 3zm.582-2C18.508 1.147 23 5.738 23 12c0 6.362-4.638 11-11 11S1 18.362 1 12C1 5.739 5.492 1.148 11.698 1.003L12 1l.302.003z"/><path d="M11.825 7.005C10.439 7.082 9.5 8.078 9.5 9.5c0 1.481 1.019 2.5 2.5 2.5s2.5-1.019 2.5-2.5c0-1.422-.939-2.418-2.325-2.495L12 7zm.395-2c2.474.105 4.28 1.983 4.28 4.495 0 2.586-1.914 4.5-4.5 4.5s-4.5-1.914-4.5-4.5c0-2.512 1.807-4.39 4.28-4.495L12 5zM8.936 14.113l.784 1.84-1.332.562-.495.217-.279.128c-1.209.567-1.676.985-1.786 1.54l-.077.397-.077.41-1.967-.361.16-.836c.266-1.342 1.168-2.149 2.898-2.96l.368-.169.926-.398zM14.47 14.113l-.784 1.84 1.51.64.46.204.136.063c1.209.567 1.676.985 1.786 1.54l.154.807 1.967-.361a60 60 0 0 0-.159-.836c-.266-1.342-1.168-2.149-2.898-2.96l-.368-.169-.425-.186z"/></svg></button></li>
+    <li class="topbar__burger"><button class="topbar__btn" type="button" aria-label="Menü"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M0 4h24v2H0zM0 11h14v2H0zM0 18h20v2H0z"/></svg></button></li>
+   </ul>
+  </nav>
+ </header>
+</div>
+
+<main class="page-main hs" data-template="de-haendlersuche-html">
+ <nav class="bc" aria-label="Breadcrumb-Navigation" data-section="1"><ol>
+  <li><a href="../de.html"><span>Startseite</span></a></li>
+  <li aria-current="page"><span>Händlersuche</span></li>
+ </ol></nav>
+
+ <!-- DEALER SEARCH APP (feature app, settled DOM as content: geo-resolved dealer selected, map at zoom 18) -->
+ <section class="hs-app" data-section="2">
+  <div class="hs-map">
+   <button type="button" class="hs-map__kbdbtn" aria-label="Kurzbefehle" title="Kurzbefehle"></button>
+   <div class="hs-map__region" role="region" aria-label="Karte" aria-roledescription="Karte">
+   <div class="hs-map__kbd"><table><thead class="hs-sr"><tr><th scope="col">Tastenanschlag</th><th scope="col">Aktion</th></tr></thead><tbody>
+    <tr><td><kbd aria-label="Linkspfeil">←</kbd></td><td aria-label="Nach links.">Nach links</td></tr>
+    <tr><td><kbd aria-label="Rechtspfeil">→</kbd></td><td aria-label="Nach rechts.">Nach rechts</td></tr>
+    <tr><td><kbd aria-label="Aufwärtspfeil">↑</kbd></td><td aria-label="Nach oben.">Nach oben</td></tr>
+    <tr><td><kbd aria-label="Abwärtspfeil">↓</kbd></td><td aria-label="Nach unten.">Nach unten</td></tr>
+    <tr><td><kbd>+</kbd></td><td aria-label="Heranzoomen.">Heranzoomen</td></tr>
+    <tr><td><kbd>-</kbd></td><td aria-label="Herauszoomen.">Herauszoomen</td></tr>
+    <tr><td><kbd>Pos1</kbd></td><td aria-label="Um 75&nbsp;% nach links.">Um 75&nbsp;% nach links</td></tr>
+    <tr><td><kbd>Ende</kbd></td><td aria-label="Um 75&nbsp;% nach rechts.">Um 75&nbsp;% nach rechts</td></tr>
+    <tr><td><kbd>Bild auf</kbd></td><td aria-label="Um 75&nbsp;% nach oben.">Um 75&nbsp;% nach oben</td></tr>
+    <tr><td><kbd>Bild ab</kbd></td><td aria-label="Um 75&nbsp;% nach unten.">Um 75&nbsp;% nach unten</td></tr>
+   </tbody></table></div>
+   <div class="hs-map__tiles" aria-hidden="true">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141971!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:718px;top:281px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141970!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:462px;top:281px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141971!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:718px;top:25px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141970!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:462px;top:25px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141972!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:974px;top:25px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141972!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:974px;top:281px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141972!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:974px;top:537px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141971!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:718px;top:537px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141969!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:206px;top:281px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141969!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:206px;top:537px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141970!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:462px;top:537px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141971!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:718px;top:-231px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141969!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:206px;top:-231px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141972!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:974px;top:-231px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141973!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:1230px;top:-231px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141969!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:206px;top:25px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141970!3i87557!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:462px;top:-231px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141973!3i87559!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:1230px;top:281px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141973!3i87558!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:1230px;top:25px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141973!3i87560!4i256!2m3!1e0!2sm!3i805573038!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:1230px;top:537px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141968!3i87560!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:-50px;top:537px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141968!3i87559!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:-50px;top:281px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141968!3i87558!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:-50px;top:25px" decoding="async">
+    <img src="https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i18!2i141968!3i87557!4i256!2m3!1e0!2sm!3i805572966!3m18!2sde-DE!3sDE!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy50OjMzfHMuZTpsfHAudjpvZmY!4e0!5m1!1e3!23i46991212!23i47054750" alt="" width="256" height="256" style="left:-50px;top:-231px" decoding="async">
+   </div>
+   <span class="hs-map__aria">Um den Modus zum Ziehen mit der Tastatur zu aktivieren, drückst du Alt&nbsp;+ Eingabetaste. Wenn du den Modus aktiviert hast, kannst du die Markierung mit den Pfeiltasten verschieben. Nachdem du sie an die gewünschte Stelle gezogen bzw. verschoben hast, drückst du einfach die Eingabetaste. Durch Drücken der Esc-Taste kannst du den Vorgang abbrechen.</span>
+   <div class="hs-pin" role="button" aria-label="ABB Autohaus Görlitz GmbH" title="ABB Autohaus Görlitz GmbH">
+    <div class="hs-pin__label"><div>ABB Autohaus Görlitz GmbH</div></div>
+    <svg class="hs-pin__body" viewBox="0 0 32 44" aria-hidden="true"><path d="M16 44C16 44 32 26.0254 32 16.2838C32 6.54216 25.6508 0 16 0C6.34921 0 0 6.54216 0 16.2838C0 26.0254 16 44 16 44Z"/><g fill="#fff"><path fill-rule="evenodd" clip-rule="evenodd" d="M15.4533 8.88669H22.48C23.0139 8.88669 23.4467 9.31939 23.4467 9.85329V20.2733C23.4467 20.8072 23.0139 21.24 22.48 21.24H20.2L20.4 22.2533C20.4508 22.5083 20.3879 22.7728 20.2278 22.9777C20.0678 23.1825 19.8264 23.3075 19.5667 23.32C17.88 23.4 16.18 23.44 14.4867 23.44C12.7933 23.44 11.0933 23.4 9.40667 23.32C9.14697 23.3075 8.90559 23.1825 8.74552 22.9777C8.58546 22.7728 8.52259 22.5083 8.57334 22.2533L9.08667 19.7133C9.22889 18.9935 9.73323 18.3984 10.42 18.14L11.6733 17.6667L12 18.4733L10.7333 18.94C10.3332 19.0932 10.039 19.4402 9.95334 19.86L9.44667 22.4267C9.94001 22.48 10.4333 22.48 10.9333 22.48L11.1333 20.94L12 21.06L11.84 22.5267C13.5933 22.5667 15.3533 22.5667 17.1067 22.5267L16.9133 21.06L17.7933 20.94L18 22.4933L19.56 22.4667L19.0533 19.8867C18.9701 19.4657 18.675 19.1177 18.2733 18.9667L17.02 18.5L17.3333 17.6667L18.5333 18.1133C19.2232 18.3673 19.7293 18.9645 19.8667 19.6867L20 20.3533H22.48C22.5216 20.3498 22.5535 20.315 22.5533 20.2733V9.85329C22.5533 9.81279 22.5205 9.77999 22.48 9.77999H15.4533C15.4328 9.77809 15.4124 9.78499 15.3971 9.79899C15.3819 9.81289 15.3733 9.83269 15.3733 9.85329V12.3333C16.8623 12.8061 17.7353 14.3464 17.3761 15.8667C17.0169 17.3871 15.5468 18.3737 14.0037 18.1301C12.4606 17.8864 11.366 16.4948 11.4927 14.9378C11.6193 13.3807 12.9245 12.1843 14.4867 12.1933V9.85329C14.4867 9.31939 14.9195 8.88669 15.4533 8.88669ZM14.4822 17.16C15.608 17.1624 16.523 16.2524 16.5267 15.1267C16.5267 13.9989 15.6144 13.0837 14.4867 13.08C13.3609 13.08 12.4479 13.992 12.4467 15.1178C12.4455 16.2436 13.3565 17.1575 14.4822 17.16Z"/><path d="M18.3333 11.2466H21.32V12.1333H18.3333V11.2466Z"/><path d="M18.3333 13.2733H21.32V14.16H18.3333V13.2733Z"/></g></svg>
+    <svg class="hs-pin__dot" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4"/></svg>
+   </div>
+   </div>
+   <button type="button" class="hs-map__full" aria-label="Vollbildansicht ein/aus" title="Vollbildansicht ein/aus" aria-pressed="false"></button>
+   <a class="hs-map__logo" href="https://maps.google.com/maps?ll=51.17305,14.96751&amp;z=18&amp;t=m&amp;hl=de-DE&amp;gl=DE&amp;mapclient=apiv3" target="_blank" rel="noopener" title="Dieses Gebiet in Google Maps öffnen (in neuem Fenster)" aria-label="Dieses Gebiet in Google Maps öffnen (in neuem Fenster)"><img src="https://maps.gstatic.com/mapfiles/api-3/images/google_white5_hdpi.png" alt="Google" width="66" height="26"></a>
+   <div class="hs-map__cc">
+    <div><button type="button" aria-label="Kurzbefehle" title="Kurzbefehle">Kurzbefehle</button></div>
+    <button type="button" class="hs-map__hidden" aria-label="Kartendaten" title="Kartendaten">Kartendaten</button>
+    <span class="hs-map__data">Kartendaten ©2026 GeoBasis-DE/BKG (©2009), Google</span>
+    <div class="hs-map__hidden"><div>Kartendaten ©2026 GeoBasis-DE/BKG (©2009), Google</div></div>
+    <button type="button" class="hs-map__hidden" aria-label="Skalierung der Karte: 20&nbsp;m pro 53&nbsp;Pixel" title="Skalierung der Karte: 20&nbsp;m pro 53&nbsp;Pixel"><span>20 m&nbsp;</span><span>Klicken, um zwischen metrischen und angloamerikanischen Maßeinheiten zu wechseln</span></button>
+    <div><a href="https://www.google.com/intl/de-DE_DE/help/terms_maps.html" target="_blank" rel="noopener" aria-label="Nutzungsbedingungen (wird in neuem Tab geöffnet)">Nutzungsbedingungen</a></div>
+    <div><a href="https://www.google.com/maps/@51.17305,14.96751,18z/data=!10m1!1e1!12b1?source=apiv3&amp;rapsrc=apiv3" target="_blank" rel="noopener" title="Google falsche Straßenkarte oder Bilder melden" aria-label="Fehler bei Google Maps melden (wird in neuem Tab geöffnet)">Fehler bei Google Maps melden</a></div>
+   </div>
+   <div class="hs-zoom">
+    <button type="button" class="hs-zoom__btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="einzoomen"><use href="../assets/icons/MagnifierPlus/default.svg#main"/></svg></button>
+    <button type="button" class="hs-zoom__btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="auszoomen"><use href="../assets/icons/MagnifierMinus/default.svg#main"/></svg></button>
+   </div>
+  </div>
+
+  <div class="hs-panel">
+   <div class="hs-head">
+    <div class="hs-title"><span><strong>Händlersuche</strong></span></div>
+    <div class="hs-search" role="search">
+     <label class="hs-field"><span>PLZ, Ort oder Name</span><input type="text" name="search-input" value="ABB Autohaus Görlitz GmbH" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="suggestion-list"></label>
+     <div class="hs-sr" aria-live="polite" aria-atomic="true">: 1</div>
+     <button type="button" class="hs-clear"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M10.47 2.47 9.53 1.53 6 5.06 2.47 1.53l-.94.94L5.06 6 1.53 9.53l.94.94L6 6.94l3.53 3.53.94-.94L6.94 6z"/></svg></button>
+     <ul class="hs-suggest" id="suggestion-list" role="listbox">
+      <li><div role="group" aria-label="list"><button type="button" class="hs-link" aria-label="Standort ermitteln, suggestion 1 of 1"><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><use href="../assets/icons/Locate/default.svg#main"/></svg><span aria-hidden="true">Standort ermitteln</span></button></div></li>
+     </ul>
+    </div>
+    <div class="hs-filters"><button type="button" class="hs-filter" aria-label="Filterauswahl"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" role="img" aria-label="Filterauswahl"><use href="../assets/icons/Filter/small.svg#main"/></svg><span>Filterauswahl</span></button></div>
+    <div class="hs-views"><button type="button" class="is-active" aria-selected="true" aria-label="List"><span>List</span></button><button type="button" aria-selected="false" aria-label="Map"><span>Map</span></button></div>
+   </div>
+   <div class="hs-list" aria-label="Händlerliste">
+    <div class="hs-cardwrap">
+     <div class="hs-card" role="group" aria-label="ABB Autohaus Görlitz GmbH, selected" aria-selected="true">
+      <div class="hs-card__head">
+       <div class="hs-card__row" aria-label="ABB Autohaus Görlitz GmbH, selected"><div class="hs-card__name">ABB Autohaus Görlitz GmbH</div><div class="hs-card__check"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M11.506 3.05 5.277 9.57a1.165 1.165 0 0 1-1.676.01L.528 6.43l.952-.929 2.954 3.027 6.11-6.396z" clip-rule="evenodd"/></svg></div></div>
+       <div class="hs-card__tags"><div class="hs-tag"><div>Service</div></div></div>
+      </div>
+      <div class="hs-card__sec hs-card__addr">
+       <p>Nieskyer Straße 913 
+02828 Görlitz</p>
+       <a class="hs-link" href="https://google.de/maps/dir//Nieskyer%20Stra%C3%9Fe%20913%20%0A02828%20G%C3%B6rlitz/@51.17305,14.96751,18z?hl=de" target="_blank" rel="noopener"><span>Routenplanung</span></a>
+      </div>
+      <div class="hs-card__sec"><div class="hs-card__open"><span class="hs-dot" aria-hidden="true"></span>Geöffnet bis 18:00</div></div>
+      <div class="hs-card__sec"><div class="hs-card__rating">
+       <div class="hs-stars"><span class="hs-sr">4.7 von 5</span><div class="hs-stars__row"><span><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><use href="../assets/icons/StarFilled/small.svg#main"/></svg></span><span><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><use href="../assets/icons/StarFilled/small.svg#main"/></svg></span><span><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><use href="../assets/icons/StarFilled/small.svg#main"/></svg></span><span><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><use href="../assets/icons/StarFilled/small.svg#main"/></svg></span><span><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><use href="../assets/icons/StarFilled/small.svg#main"/></svg></span></div><div class="hs-score">4.7</div></div>
+       <div class="hs-reviews"><p>7 Bewertungen</p><button type="button" class="hs-info"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="../assets/icons/Info/default.svg#main"/></svg></button></div>
+      </div></div>
+      <div class="hs-card__sec"><div class="hs-card__cta">
+       <div class="hs-favwrap"><button type="button" class="hs-fav"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="bookmark"><use href="../assets/icons/Bookmark/default.svg#main"/></svg></button></div>
+       <button type="button" class="hs-link" aria-label="Kontaktinformationen anzeigen ABB Autohaus Görlitz GmbH"><span>Kontaktinformationen anzeigen</span></button>
+      </div></div>
+      <button type="button" class="hs-sr" tabindex="-1">Back to dealer list</button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <button type="button" class="hs-hide"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img" aria-label="List Tools"><use href="../assets/icons/ChevronLeft/default.svg#main"/></svg></button>
+ </section>
+</main>
+
+<footer class="footer">
+ <div class="footer__wrap">
+  <div class="footer__body">
+   <div class="footer__main">
+    <nav><h2>Über Volkswagen</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-newsroom.com/de"><span>News</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen.html" data-broken-link="true"><span>Unternehmen</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-karriere.de/de.html"><span>Karriere</span></a></li>
+     <li><a class="footer__link" href="../de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html" data-broken-link="true"><span>Großkunden</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/erklaerung-zur-barrierefreiheit.html" data-broken-link="true"><span>Erklärung zur Barrierefreiheit</span></a></li>
+    </ul></nav>
+    <nav><h2>Konzern</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de"><span>Volkswagen Konzern</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/investoren-15766"><span>Investor Relations</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/integritaet-und-compliance-15705"><span>Compliance im Konzern</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/kontakt-cyber-security.html" data-broken-link="true"><span>Kontakt Cyber Security</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen.de/de.sso.html"><span>Volkswagen PKW</span></a></li>
+    </ul></nav>
+    <nav><h2>Social Media</h2><ul>
+     <li><a class="footer__link" href="https://www.facebook.com/VolkswagenNutzfahrzeuge"><span>Facebook</span></a></li>
+     <li><a class="footer__link" href="https://www.instagram.com/volkswagen_nutzfahrzeuge"><span>Instagram</span></a></li>
+     <li><a class="footer__link" href="http://www.youtube.com/c/vwnutzfahrzeuge"><span>YouTube</span></a></li>
+     <li><a class="footer__link" href="https://www.tiktok.com/@volkswagen_nutzfahrzeuge"><span>TikTok</span></a></li>
+     <li><a class="footer__link" href="https://www.linkedin.com/company/volkswagen-commercial-vehicles-/"><span>LinkedIn</span></a></li>
+    </ul></nav>
+   </div>
+   <nav class="footer__bottom" aria-label="Zusätzliche Navigation im Seitenfuß">
+    <div class="footer__lang"><nav aria-label="Sprache wechseln"></nav></div>
+    <ul class="footer__legal">
+     <li><a class="footer__link" href="../de/rechtliches/impressum.html"><span>Impressum</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/nutzungsbedingungen.html" data-broken-link="true"><span>Nutzungsbedingungen</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutzerklaerungen.html" data-broken-link="true"><span>Datenschutzerklärungen</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html" data-broken-link="true"><span>Cookie-Richtlinie</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html" data-broken-link="true"><span>Lizenzhinweise Dritter</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html" data-broken-link="true"><span>Angaben zum Digital Service Act (DSA)</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html" data-broken-link="true"><span>EU Data Act</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html" data-broken-link="true"><span>Produktsicherheitsinformationen</span></a></li>
+     <li><a class="footer__link" href="../de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html" data-broken-link="true"><span>Rückrufe</span></a></li>
+     <li><a class="footer__link" href="../de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html" data-broken-link="true"><span>Vorschriften</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html" data-broken-link="true"><span>Kontakt</span></a></li>
+     <li><a class="footer__link" href="../de/haendlersuche.html"><span>Händlersuche</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html" data-broken-link="true"><span>Newsletter</span></a></li>
+     <li><a class="footer__link is-withdraw" href="../de/formulare/withdrawal.html" data-broken-link="true"><span>VERTRAG WIDERRUFEN</span></a></li>
+    </ul>
+   </nav>
+   <div class="footer__copy"><div><div>© Volkswagen 2026</div></div></div>
+  </div>
+  <div class="footer__discl">
+   <section>
+    <h2>Disclaimer von Volkswagen AG</h2>
+    <div class="footer__discl-list">
+     <ol>
+      <li><span></span><div>Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzelnen Details vom aktuellen deutschen Lieferprogramm abweichen. Abgebildet sind teilweise Sonderausstattungen der Fahrzeuge gegen Mehrpreis.<br>Bitte beachten Sie auch unseren Konfigurator für eine Übersicht der aktuell verfügbaren Modelle und Ausstattungen.<br><br>Die angegebenen Verbrauchs- und Emissionswerte beziehen sich nicht auf ein einzelnes Fahrzeug und sind nicht Bestandteil des Angebots, sondern dienen allein Vergleichszwecken zwischen den verschiedenen Fahrzeugtypen. Zusatzausstattungen und Zubehör (Anbauteile, Reifenformat usw.) können relevante Fahrzeugparameter, wie <span class="nb">z.&nbsp;B.</span> Gewicht, Rollwiderstand und Aerodynamik verändern und neben Witterungs- und Verkehrsbedingungen sowie dem individuellen Fahrverhalten den Kraftstoffverbrauch, den Stromverbrauch, die CO₂-Emissionen&nbsp;und die Fahrleistungswerte eines Fahrzeugs beeinflussen.<br><br>Weitere Informationen zum offiziellen Kraftstoffverbrauch und den offiziellen spezifischen CO₂-Emissionen&nbsp;neuer Personenkraftwagen können dem „Leitfaden über den Kraftstoffverbrauch, die CO₂-Emissionen&nbsp;und den Stromverbrauch neuer Personenkraftwagen“ entnommen werden, der an allen Verkaufsstellen und bei der DAT Deutsche Automobil Treuhand GmbH, Hellmuth-Hirth-Str. 1, D-73760 Ostfildern oder unter <a href="https://www.dat.de/co2"><span>www.dat.de/co2</span></a> erhältlich ist.</div></li>
+     </ol>
+    </div>
+   </section>
+  </div>
+ </div>
+</footer>
+</body>
+</html>

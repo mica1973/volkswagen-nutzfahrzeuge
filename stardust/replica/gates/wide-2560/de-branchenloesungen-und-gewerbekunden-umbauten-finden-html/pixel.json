@@ -1,0 +1,141 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-branchenloesungen-und-gewerbekunden-umbauten-finden-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-branchenloesungen-und-gewerbekunden-umbauten-finden-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3761,
+    "mode": "overlap"
+  },
+  "heightDelta": 1356,
+  "differingPixels": 2266811,
+  "pct": 23.54,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-branchenloesungen-und-gewerbekunden-umbauten-finden-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 47.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 26.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 42.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 24.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.1
+    },
+    {
+      "y0": 3500,
+      "y1": 3761,
+      "pct": 2.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 23.54,
+    "differingPixels": 2266811,
+    "compared": {
+      "width": 2560,
+      "height": 3761,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 47.3,
+        "unaligned": 47.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 26.3,
+        "unaligned": 26.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 42.7,
+        "unaligned": 42.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 25.1,
+        "unaligned": 25.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 24.8,
+        "unaligned": 24.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 7.1,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 3500,
+        "y1": 3761,
+        "pct": 2.4,
+        "unaligned": 2.4
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 43.8,
+      "steps": 1,
+      "totalShift": 1356
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 23.54% > 10%"
+}

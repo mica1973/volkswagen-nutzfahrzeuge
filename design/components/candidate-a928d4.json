@@ -1,0 +1,43 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-a928d4",
+  "title": "site-footer",
+  "properties": [
+    {
+      "name": "link-columns",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "legal-links",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "disclaimers",
+      "type": "richtext"
+    }
+  ]
+}

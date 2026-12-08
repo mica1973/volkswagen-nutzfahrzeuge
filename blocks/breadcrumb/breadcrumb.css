@@ -1,0 +1,82 @@
+/* breadcrumb — page trail (source: breadcrumb, hidden below 960px) */
+main > .section:has(.breadcrumb) {
+  margin-bottom: 0;
+}
+
+.breadcrumb {
+  display: none;
+  padding: 12px var(--g2) 20px;
+}
+
+.breadcrumb :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 720px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.breadcrumb li {
+  display: flex;
+  align-items: baseline;
+  margin: 0 8px 0 0;
+  color: var(--c-ink);
+  font-family: var(--font-text);
+  font-size: 0.88rem;
+  line-height: 150%;
+  letter-spacing: var(--ls);
+}
+
+.breadcrumb li + li::before {
+  content: "";
+  align-self: center;
+  width: 0;
+  height: 0;
+  margin-right: 8px;
+  border-style: solid;
+  border-width: 4px 0 4px 6px;
+  border-color: transparent transparent transparent var(--c-ink);
+}
+
+.breadcrumb a:any-link {
+  color: var(--c-ink-2);
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.breadcrumb a:hover {
+  color: var(--c-withdraw);
+}
+
+.breadcrumb li[aria-current] {
+  font-weight: 700;
+}
+
+@media (width >= 960px) {
+  .breadcrumb {
+    display: block;
+    padding: 20px var(--g2) 24px;
+  }
+}
+
+/* from-560: shown from 560 px (static template breadcrumb; listing hides it below 960) */
+@media (width >= 560px) {
+  .breadcrumb.from-560 {
+    display: block;
+    padding: 20px var(--g2) 24px;
+  }
+}
+
+/* covered: a page without a stage whose source paints the trail at the top of main, under the
+   solid bar (order portal) — out of flow at y 0, behind the 64px header */
+.breadcrumb.covered {
+  position: absolute;
+  inset: 0 0 auto;
+}
+
+@media (width >= 560px) {
+  .breadcrumb.from-560.covered {
+    padding: 24px var(--g2) 0;
+  }
+}

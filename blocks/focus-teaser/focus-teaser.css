@@ -1,0 +1,154 @@
+/* focus-teaser — media beside teaser text (source: focus teaser section) */
+.focus-teaser .focus-teaser-inner {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 2560px;
+  margin-inline: auto;
+}
+
+.focus-teaser .focus-teaser-img {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+/* image footnotes: the source's disclaimer layer over the picture */
+.focus-teaser .discl-scroll {
+  min-height: 0;
+}
+
+.focus-teaser .discl li {
+  display: block;
+}
+
+.focus-teaser .discl li p {
+  margin: 0;
+  color: var(--c-line);
+  font-size: 0.88rem;
+}
+
+.focus-teaser .discl ~ .media-refs,
+.focus-teaser .media-refs:has(~ .discl) {
+  display: none;
+}
+
+.focus-teaser .focus-teaser-img :is(p, picture) {
+  display: block;
+  margin: 0;
+}
+
+.focus-teaser .focus-teaser-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.focus-teaser .focus-teaser-text {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 16px var(--g1) 32px;
+  color: var(--c-ink);
+}
+
+.focus-teaser .focus-teaser-kicker p,
+.focus-teaser .focus-teaser-link p {
+  margin: 0;
+}
+
+.focus-teaser .focus-teaser-heading :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--c-ink);
+  font-size: var(--fs-h3);
+  font-weight: 200;
+  line-height: 120%;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.focus-teaser .focus-teaser-heading strong {
+  font-weight: 700;
+}
+
+.focus-teaser .focus-teaser-heading a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.focus-teaser .focus-teaser-copy {
+  margin-top: 20px;
+  hyphens: auto;
+}
+
+.focus-teaser .focus-teaser-copy p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 150%;
+}
+
+.focus-teaser .focus-teaser-link {
+  margin-top: 20px;
+}
+
+@media (width >= 960px) {
+  .focus-teaser .focus-teaser-inner {
+    flex-direction: row-reverse;
+  }
+
+  .focus-teaser.media-left .focus-teaser-inner {
+    flex-direction: row;
+  }
+
+  .focus-teaser .focus-teaser-media {
+    flex: none;
+    width: min(58.33vw, 1493.33px);
+  }
+
+  .focus-teaser .focus-teaser-img {
+    border-start-start-radius: 20px;
+    border-end-start-radius: 20px;
+  }
+
+  .focus-teaser.media-left .focus-teaser-img {
+    border-radius: 0 20px 20px 0;
+  }
+
+  .focus-teaser .focus-teaser-text {
+    width: min(41.66vw, 1066.66px);
+    padding: 16px var(--g1) 32px var(--g2);
+  }
+
+  .focus-teaser.media-left .focus-teaser-text {
+    padding: 16px var(--g2) 32px var(--g1);
+  }
+}
+
+/* section-group head (foundation request: canon .sg__head not lifted) — scoped override */
+main .section:has(.focus-teaser) > .default-content-wrapper {
+  padding-inline: var(--g2);
+}
+
+main .section:has(.focus-teaser) > .default-content-wrapper h2 {
+  color: var(--c-ink);
+  font-size: var(--fs-h1);
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+main .section:has(.focus-teaser) > .default-content-wrapper strong {
+  font-weight: 700;
+}
+
+main .section:has(.focus-teaser) > div + div {
+  margin-top: var(--s130);
+}
+
+@media (width >= 1280px) {
+  main .section:has(.focus-teaser) > .default-content-wrapper {
+    padding-inline: var(--g4);
+  }
+}

@@ -1,0 +1,92 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/de-formulare-probefahrtanfrage-html-360/vdiff-iter1/
+
+build red flags (advisory): 
+  • HEADING FACE ×2: "vw-head" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1379,
+  "textLen": 734,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Probefahrtanfrage",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "40px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Wählen Sie ein Modell*",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "14.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "sc-eyvILC",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "sc-fPsXlm",
+    "width": 326,
+    "left": 17
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1397,
+  "textLen": 804,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Probefahrtanfrage",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Wählen Sie ein Modell*",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "14.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "pf__sub",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "pf__fields",
+    "width": 326,
+    "left": 17
+   }
+  ]
+ }
+}

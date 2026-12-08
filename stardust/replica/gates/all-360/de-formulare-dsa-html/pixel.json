@@ -1,0 +1,218 @@
+{
+  "a": "stardust/replica/gates/all-360/de-formulare-dsa-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-formulare-dsa-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3483,
+    "mode": "overlap"
+  },
+  "heightDelta": 104,
+  "differingPixels": 79949,
+  "pct": 6.38,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-formulare-dsa-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.13,
+  "textBoxes": 103,
+  "textPixels": 285192,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3483,
+      "pct": 8.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.36,
+    "differingPixels": 69163,
+    "compared": {
+      "width": 360,
+      "height": 3587,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1263,
+        "shift": -104,
+        "cumulative": -104
+      }
+    ],
+    "maxOffset": 104,
+    "totalShift": 104,
+    "insertedRows": 0,
+    "deletedRows": 104,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4,
+        "unaligned": 4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.6,
+        "unaligned": 8.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 24.4,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.8,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.5,
+        "unaligned": null
+      },
+      {
+        "y0": 3500,
+        "y1": 3587,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-formulare-dsa-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 36,
+    "totalShift": 104,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 104px total — −104px at y=1263 (bound 36px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/dsa",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/formulare/dsa",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/dsa.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "a07fd52c34e98334",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "c34bd85f59e469e8",
+      "instruments": "d6218edebfcf3990",
+      "page content": "647887f6b0fba302",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block feature-app": "205889315d78422a",
+      "block hero": "588ba99ffeb7b3d6"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 59,
+          "controls": 36,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 196,
+          "controls": 167,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:39:04.207Z"
+  }
+}

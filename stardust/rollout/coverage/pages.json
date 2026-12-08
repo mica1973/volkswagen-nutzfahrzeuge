@@ -1,0 +1,4436 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-07T15:02:02.440Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-08T13:01:26.811Z",
+  "pages": [
+    {
+      "slug": "de-besitzer-und-service-digitale-extras-html",
+      "path": "/de/besitzer-und-service/digitale-extras",
+      "title": "Digitale Extras für Ihren Volkswagen",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:63e5260fbf357115c12dd766bb6fc4a5aa0f67b9d0ac2bb0d985b3b14adb8b4e",
+        "currentStatePath": "stardust/current/pages/de-besitzer-und-service-digitale-extras-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/digitale-extras",
+        "deployedAt": "2026-12-08T00:53:36.693Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.2,
+          "heightDelta": 9,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+      "path": "/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten",
+      "title": "Ersatzteile & Flüssigkeiten: Für höchste Qualität",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:38fc3b1185ac3eb309b1237a1197aecda48e39596c56f092ca7165973644459c",
+        "currentStatePath": "stardust/current/pages/de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten",
+        "deployedAt": "2026-12-08T00:53:36.773Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 40.15,
+          "heightDelta": -1095,
+          "clipped": 0,
+          "content": {
+            "missing": 7,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 21,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 40.15% > 10%",
+            "Δh -1095px > 5% of 8773",
+            "content MISSING 7 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+      "path": "/de/besitzer-und-service/myvolkswagen-business",
+      "title": "myVolkswagen Business: Ihr Geschäftskundenportal",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e2c74461f3bcfff6d7a5e9fa948b4841cc93ec0e5a89fc6040e8ff28b6a3bf06",
+        "currentStatePath": "stardust/current/pages/de-besitzer-und-service-myvolkswagen-business-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen-business.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen-business",
+        "deployedAt": "2026-12-08T00:53:36.852Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.44,
+          "heightDelta": 138,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 2"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-html",
+      "path": "/de/besitzer-und-service/myvolkswagen",
+      "title": "myVolkswagen Portal: Jetzt Ihre Vorteile entdecken",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9f1169b4451b867b33a6a496a5a2bab41abbda99211812190ef5113ded3d4704",
+        "currentStatePath": "stardust/current/pages/de-besitzer-und-service-myvolkswagen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen",
+        "deployedAt": "2026-12-08T00:53:36.933Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.95,
+          "heightDelta": -40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 10.58% (unaligned 13.95%) > 10%",
+            "units off 0 hidden 0 missing 7"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+      "path": "/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte",
+      "title": "Original Zubehör: Für Komfort und Stil im Alltag",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:82b9f417860bdb37c306159f380b454c4d11d2e3666e38b7ac53f48554ee9a82",
+        "currentStatePath": "stardust/current/pages/de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte",
+        "deployedAt": "2026-12-08T00:53:37.013Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 25.74,
+          "heightDelta": -263,
+          "clipped": 0,
+          "content": {
+            "missing": 8,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 22,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 10.06% (unaligned 25.74%) > 10%",
+            "content MISSING 8 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+      "path": "/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden",
+      "title": "Auf- & Umbauten für Gewerbekunden fix konfiguriert",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:013e33f12aa6b2a9202dfbe1c77422541b39ddb1dc2a2af5e21a049badd60e82",
+        "currentStatePath": "stardust/current/pages/de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden",
+        "deployedAt": "2026-12-08T00:53:37.088Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 36.55,
+          "heightDelta": 6021,
+          "clipped": 0,
+          "content": {
+            "missing": 10,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 112,
+            "hiddenButtons": 0,
+            "findings": 138,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 36.55% > 10%",
+            "Δh 6021px > 5% of 39880",
+            "content MISSING 10 / HIDDEN 0",
+            "units off 0 hidden 0 missing 6"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+      "path": "/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden",
+      "title": "Exklusive Vorteile für Gewerbekunden mit der ONE Business ID",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cfe4cb2d472b08fc6798f28b42c8bbc64c707f77a6fbcc72872dcf7c168db5e2",
+        "currentStatePath": "stardust/current/pages/de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden",
+        "deployedAt": "2026-12-08T00:53:37.162Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.16,
+          "heightDelta": 381,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 4"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+      "path": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "title": "Umbauten finden: Anpassungen für Ihr Nutzfahrzeug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0fedf91d480d67a141de50ad81465b77ea009378ce5c344aa47000e594cea7b0",
+        "currentStatePath": "stardust/current/pages/de-branchenloesungen-und-gewerbekunden-umbauten-finden-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+        "deployedAt": "2026-12-07T18:21:38.209Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.36,
+          "heightDelta": 959,
+          "clipped": 0,
+          "content": {
+            "missing": 11,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 24,
+            "hiddenButtons": 0,
+            "findings": 32,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 24.36% > 10%",
+            "Δh 959px > 5% of 7885",
+            "content MISSING 11 / HIDDEN 0",
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-california-welt-california-club-html",
+      "path": "/de/california-welt/california-club",
+      "title": "Der California Club: Angebote & Vorteile genießen",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3ea2d960a44565d40aeb84660c21f77b666befb3ef5e6e280d6e2caf7054587c",
+        "currentStatePath": "stardust/current/pages/de-california-welt-california-club-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/california-welt/california-club",
+        "deployedAt": "2026-12-08T00:53:37.242Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 30.66,
+          "heightDelta": -1368,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 30.66% > 10%",
+            "Δh -1368px > 5% of 8577",
+            "units off 0 hidden 0 missing 8"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-california-welt-california-erlebnisse-html",
+      "path": "/de/california-welt/california-erlebnisse",
+      "title": "California Reisen & Erlebnisse: Unsere Highlights",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f0b057f41747a42f330dfcb684034ec7c9b6c3aac5b9bf4f482f0e54d6de25c8",
+        "currentStatePath": "stardust/current/pages/de-california-welt-california-erlebnisse-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-erlebnisse.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/california-welt/california-erlebnisse",
+        "deployedAt": "2026-12-08T00:53:37.316Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.22,
+          "heightDelta": -17,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0",
+            "units off 0 hidden 0 missing 4"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-california-welt-california-magazin-html",
+      "path": "/de/california-welt/california-magazin",
+      "title": "Das California Magazin: Ratgeber rund ums Vanlife",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1772d733f2d616fea0a0d71d80ca5b058e4bacc4512842b106e609e1065bdbb1",
+        "currentStatePath": "stardust/current/pages/de-california-welt-california-magazin-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/california-welt/california-magazin",
+        "deployedAt": "2026-12-07T18:21:38.896Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 31.2,
+          "heightDelta": 189,
+          "clipped": 0,
+          "content": {
+            "missing": 5,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 26.25% (unaligned 31.2%) > 10%",
+            "content MISSING 5 / HIDDEN 0",
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-california-welt-california-zubehoer-html",
+      "path": "/de/california-welt/california-zubehoer",
+      "title": "California Zubehör: Ergänzungen für dein Abenteuer",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7588b34f75c50ce20aca2cb34769114fe5c9b6d5a1ae9b3376b0010541da2bd0",
+        "currentStatePath": "stardust/current/pages/de-california-welt-california-zubehoer-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-zubehoer.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/california-welt/california-zubehoer",
+        "deployedAt": "2026-12-08T00:53:37.392Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.08,
+          "heightDelta": 142,
+          "clipped": 0,
+          "content": {
+            "missing": 3,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 3 / HIDDEN 0 (+1 control state)",
+            "units off 0 hidden 0 missing 3"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-california-welt-html",
+      "path": "/de/california-welt",
+      "title": "Die California Welt: Vanlife-Abenteuer neu erleben",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0f6148c1a8c8ea2d5b3629cccb21d52391fb9e9ed68f73d8ee881b807a9da3c8",
+        "currentStatePath": "stardust/current/pages/de-california-welt-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.page/de/california-welt",
+        "deployedAt": "2026-12-07T18:42:45.154Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.63,
+          "heightDelta": -111,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 10,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [
+            "units off 9 hidden 0 missing 33 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-connect-pro-dienste-connect-pro-html",
+      "path": "/de/connect-pro-dienste/connect-pro",
+      "title": "Connect Pro",
+      "templateId": "de-connect-pro-dienste-connect-pro-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/connect-pro-dienste/connect-pro.html",
+        "metaJson": "stardust/migrated/de/connect-pro-dienste/connect-pro._meta.json",
+        "sourceHash": "sha256:7cfd9e7c7ac64c8697435d53c40802962cbcae3468428ed7a6f867028931b3dd",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html"
+      },
+      "blocks": [
+        "hero",
+        "video",
+        "teaser",
+        "newsletter",
+        "accordion",
+        "cards"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/connect-pro",
+        "deployedAt": "2026-12-07T18:40:40.500Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.58,
+          "heightDelta": 54,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 3"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+      "path": "/de/connect-pro-dienste/fleet-interface-data",
+      "title": "Fleet Interface Data",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b584086d9227e0c92b5b2932b81874e82ea656e029a9fb174fbaa2e12a677310",
+        "currentStatePath": "stardust/current/pages/de-connect-pro-dienste-fleet-interface-data-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/fleet-interface-data.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/fleet-interface-data",
+        "deployedAt": "2026-12-08T00:53:37.477Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.01,
+          "heightDelta": -53,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 2"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+      "path": "/de/connect-pro-dienste/myvolkswagen-business",
+      "title": "myVolkswagen Business",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:78f8e6574ae96af91c4967c8c7c0ad7c9c744e86796351cbafed09fe804f4f24",
+        "currentStatePath": "stardust/current/pages/de-connect-pro-dienste-myvolkswagen-business-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/myvolkswagen-business.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/myvolkswagen-business",
+        "deployedAt": "2026-12-08T00:53:37.560Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.24,
+          "heightDelta": 48,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 2 hidden 0 missing 13"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-connect-pro-dienste-proactive-service-html",
+      "path": "/de/connect-pro-dienste/proactive-service",
+      "title": "Proactive Service",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5de8220953efdea4e7f2224a0d2ff90ade82c11b1e82a9366617ed815e9368a7",
+        "currentStatePath": "stardust/current/pages/de-connect-pro-dienste-proactive-service-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/proactive-service.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/proactive-service",
+        "deployedAt": "2026-12-08T00:53:37.650Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.01,
+          "heightDelta": 50,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 22,
+            "hiddenButtons": 0,
+            "findings": 30,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0 (+1 control state)",
+            "units off 2 hidden 0 missing 11"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-ecommerce-vielen-dank-html",
+      "path": "/de/ecommerce/vielen-dank",
+      "title": "Vielen Dank!",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:49d3fdde068788da8ae4f7b91dc5b150f0d578839d65842f2ac46ae5ab8461e9",
+        "currentStatePath": "stardust/current/pages/de-ecommerce-vielen-dank-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/ecommerce/vielen-dank.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/ecommerce/vielen-dank",
+        "deployedAt": "2026-12-07T19:12:31.821Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.64,
+          "heightDelta": 142,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+      "path": "/de/elektrisch-und-autonom/autonomes-fahren",
+      "title": "Autonomes Fahren: Zukunft der Mobilität erleben",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e251844b9e4831c323cdb5c3bb246191beee238b3d7dffcd344bc9ce98fe9b29",
+        "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-autonomes-fahren-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomes-fahren.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/autonomes-fahren",
+        "deployedAt": "2026-12-08T00:53:37.725Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.84,
+          "heightDelta": 82,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 10,
+            "hiddenButtons": 0,
+            "findings": 18,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+      "path": "/de/elektrisch-und-autonom/autonomous-driving",
+      "title": "Autonomous Driving: Explore the Future of Mobility",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dcf39535edf91b65c4da7cddff233fc998abdb055a37480ed63a74e47cff8dba",
+        "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-autonomous-driving-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomous-driving.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/autonomous-driving",
+        "deployedAt": "2026-12-08T00:53:37.803Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.27,
+          "heightDelta": -5,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "path": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "title": "Elektromobilität: Unsere Elektro- & Hybridmodelle",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c87c4bd67617d3e84e2c53f25f2e27030ba8328062ab8f9e601d17032d6ea2bb",
+        "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-elektromobilitaet-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/elektromobilitaet",
+        "deployedAt": "2026-12-08T00:53:37.885Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 22.71,
+          "heightDelta": -1014,
+          "clipped": 0,
+          "content": {
+            "missing": 7,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 32,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 22.71% > 10%",
+            "Δh -1014px > 5% of 16921",
+            "content MISSING 7 / HIDDEN 0",
+            "units off 9 hidden 0 missing 3"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+      "path": "/de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286",
+      "title": "Elektrisch und Autonom | Volkswagen Nutzfahrzeuge",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7b58ca33e2c680e141d97dd122efb26e46a86d06b3b94ed6ea1aeb16214d4815",
+        "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet-VWNDE-6286.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286",
+        "deployedAt": "2026-12-08T00:53:37.958Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.74,
+          "heightDelta": -327,
+          "clipped": 0,
+          "content": {
+            "missing": 7,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 26,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 21.74% > 10%",
+            "content MISSING 7 / HIDDEN 0",
+            "units off 7 hidden 0 missing 3"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+      "path": "/de/elektrisch-und-autonom/id-buzz-storys",
+      "title": "ID. Buzz Storys: Geschichten, News & mehr Berichte",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bbbdb91e38e788d7d9f786d56f4f583c6301cecc7e471166b7bf613be7273d23",
+        "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-id-buzz-storys-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/id-buzz-storys.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/id-buzz-storys",
+        "deployedAt": "2026-12-07T18:21:38.618Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 40.53,
+          "heightDelta": -506,
+          "clipped": 0,
+          "content": {
+            "missing": 3,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 38.04% (unaligned 40.53%) > 10%",
+            "Δh -506px > 5% of 8284",
+            "content MISSING 3 / HIDDEN 0",
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+      "path": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen",
+      "title": "Reichweite & Ladelösungen: Alles fürs E-Fahrzeug",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f01e01434ece2d9c7ae8ee134784de921a39d46a7f8a48a0f18218543fa675f3",
+        "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/reichweite-und-ladeloesungen",
+        "deployedAt": "2026-12-08T00:53:38.034Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.21,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+      "path": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz",
+      "title": "Digitaler Marktplatz",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c0135762df556909b24d0a810714925bdde5387a01457d37e421960cdce8f62a",
+        "currentStatePath": "stardust/current/pages/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz",
+        "deployedAt": "2026-12-08T00:53:38.106Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 34.75,
+          "heightDelta": 193,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-formulare-angebotsanfrage-accordion-html",
+      "path": "/de/formulare/angebotsanfrage-accordion",
+      "title": "Angebotsanfrage: Fordern Sie jetzt Ihr Angebot an",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:212d357315ccf4aecacba75fbc612e2575e841566ec7dca6ffae536a563de177",
+        "currentStatePath": "stardust/current/pages/de-formulare-angebotsanfrage-accordion-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/Angebotsanfrage_Accordion.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/angebotsanfrage-accordion",
+        "deployedAt": "2026-12-08T00:37:20.538Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.54,
+          "heightDelta": -40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-formulare-angebotsanfrage-html",
+      "path": "/de/formulare/angebotsanfrage",
+      "title": "Angebotsanfrage: Fordern Sie jetzt Ihr Angebot an",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:81061377ce097167dc058a2f78f9001baafce5970cd470aa2b200ac84bc06172",
+        "currentStatePath": "stardust/current/pages/de-formulare-angebotsanfrage-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/angebotsanfrage.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/angebotsanfrage",
+        "deployedAt": "2026-12-08T00:37:20.316Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-formulare-dsa-html",
+      "path": "/de/formulare/dsa",
+      "title": "Melde-Formular, Art. 16 DSA | Volkswagen Deutschland",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0e598a06efffb31ec853d239eb097667c4288f280356abede95d2949a9c3a47c",
+        "currentStatePath": "stardust/current/pages/de-formulare-dsa-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/dsa.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/dsa",
+        "deployedAt": "2026-12-08T00:37:20.469Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.38,
+          "heightDelta": 104,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-formulare-haendler-kontakt-html",
+      "path": "/de/formulare/haendler-kontakt",
+      "title": "Händler-Kontakt: Schnell & direkt zu Ihrem Händler",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:98bc70aec43dcacae8818f10efe0b2de9c36809ea66b21dd36ea748371daae2e",
+        "currentStatePath": "stardust/current/pages/de-formulare-haendler-kontakt-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/haendler-kontakt.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/haendler-kontakt",
+        "deployedAt": "2026-12-08T00:37:20.388Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.04,
+          "heightDelta": 47,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-formulare-html",
+      "path": "/de/formulare",
+      "title": "Formulare: Alle wichtigen Anfragen auf einen Blick",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:daaaa6da2dfd110504f3b4ba022a097667109cbc9883d228e36e9b3926c5f2ac",
+        "currentStatePath": "stardust/current/pages/de-formulare-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare",
+        "deployedAt": "2026-12-07T18:21:37.692Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.68,
+          "heightDelta": 370,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "Δh 370px > 5% of 3096",
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-formulare-probefahrtanfrage-html",
+      "path": "/de/formulare/probefahrtanfrage",
+      "title": "Probefahrtanfrage: Testen Sie Ihr Wunschfahrzeug",
+      "templateId": "de-formulare-probefahrtanfrage-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/formulare/probefahrtanfrage.html",
+        "metaJson": "stardust/migrated/de/formulare/probefahrtanfrage._meta.json",
+        "sourceHash": "sha256:8e0d82a6da579f4de893ef4aa6d8011a31fa0ae2c3e619522f3bb5f3d6db4f78",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/probefahrtanfrage.html"
+      },
+      "blocks": [
+        "hero",
+        "form"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/probefahrtanfrage",
+        "deployedAt": "2026-12-07T19:15:04.597Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+      "path": "/de/haendler-werkstatt/abb-autohaus-goerlitz",
+      "title": "ABB Autohaus Görlitz",
+      "templateId": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+        "metaJson": "stardust/migrated/de/haendler-werkstatt/abb-autohaus-goerlitz._meta.json",
+        "sourceHash": "sha256:3267e1511987baefc0962a3dbcab5a83f1fd2bcf080984568c299756047ff0f4",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html"
+      },
+      "blocks": [
+        "dealer-profile",
+        "cards",
+        "carousel",
+        "teaser",
+        "dealer-contacts",
+        "dealer-search",
+        "dealer-reviews"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/abb-autohaus-goerlitz",
+        "deployedAt": "2026-12-07T17:11:47.451Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.52,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 8,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+      "path": "/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen",
+      "title": "AMB Automobile Borna Niederlassung Böhlen",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b97ae0290574c43cea9cb3d6dc3df94aa414eac2ff4662d1ad12a28b0935bb86",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen",
+        "deployedAt": "2026-12-07T17:46:35.378Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.23,
+          "heightDelta": 31,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 10,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+      "path": "/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau",
+      "title": "AMB Automobile Borna Niederlassung Pegau",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:660b3522ba008eb799e0901e4ea954aa51c804523e4002b931c8b2bc982e232c",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau",
+        "deployedAt": "2026-12-07T17:46:35.484Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.86,
+          "heightDelta": -60,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+      "path": "/de/haendler-werkstatt/andreas-witt-berlin",
+      "title": "Andreas Witt",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6e827510e63b80e56abae20fe1a07a0a570d74925b5606ef829658afc0307800",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-andreas-witt-berlin-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/andreas-witt-berlin.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/andreas-witt-berlin",
+        "deployedAt": "2026-12-07T17:46:35.673Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.89,
+          "heightDelta": -6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+      "path": "/de/haendler-werkstatt/asa-autohaus-halle",
+      "title": "ASA Autohaus",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d12e3c920ba951df7ad5672c1643a371e9f2515402eb1da5e610181c3627e21e",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-asa-autohaus-halle-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/asa-autohaus-halle.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/asa-autohaus-halle",
+        "deployedAt": "2026-12-07T17:46:35.880Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.03,
+          "heightDelta": 45,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+      "path": "/de/haendler-werkstatt/ascari-roettingen",
+      "title": "ascari",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0b746fbd4e07cbeaffcaccb52e796ebc84433400f0020e0df78014fda0a743f1",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-ascari-roettingen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/ascari-roettingen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/ascari-roettingen",
+        "deployedAt": "2026-12-07T17:46:36.003Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.06,
+          "heightDelta": 8,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 8,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "path": "/de/haendler-werkstatt/aswautomobile-weinsberg",
+      "title": "asw.AUTOMOBILE Weinsberg",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:75a9a6a1fbe9d5fe6b84e1673919cc4d23f1920f6363d08497083ddef768233c",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-aswautomobile-weinsberg-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/aswautomobile-weinsberg.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/aswautomobile-weinsberg",
+        "deployedAt": "2026-12-07T17:46:36.134Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 16.66,
+          "heightDelta": 98,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 12,
+            "hiddenButtons": 0,
+            "findings": 17,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "path": "/de/haendler-werkstatt/auto-breitschwert-rothenburg",
+      "title": "Auto-Breitschwert",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fe46eb0ded59de96d222a15f702b7c2e9a5bb1f7f560dcc96b8cdcecd46b6fda",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-breitschwert-rothenburg-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-breitschwert-rothenburg.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/auto-breitschwert-rothenburg",
+        "deployedAt": "2026-12-07T17:46:36.525Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.63,
+          "heightDelta": 58,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "path": "/de/haendler-werkstatt/auto-denk-neureichenau",
+      "title": "Auto-Denk",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7ef7e1194a6e70ea1a7cd1206ce97ab632e8e29e43d8c0d505988ff1be21d872",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-denk-neureichenau-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-denk-neureichenau.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/auto-denk-neureichenau",
+        "deployedAt": "2026-12-07T17:46:36.811Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.32,
+          "heightDelta": 198,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+      "path": "/de/haendler-werkstatt/auto-doerge-northeim",
+      "title": "Auto-Dörge",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0d464d9d3c229c051c89478ff1342026e27197c5aca5954cdd8e9f6bd6a9206c",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-doerge-northeim-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-doerge-northeim.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/auto-doerge-northeim",
+        "deployedAt": "2026-12-07T17:46:36.978Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.85,
+          "heightDelta": 21,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 11,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "path": "/de/haendler-werkstatt/auto-grammer-rottenburg",
+      "title": "Auto Grammer",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e38246eb7af1db44f6767bf77ce1a0b54a847719e388a09d53efca154b094628",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-grammer-rottenburg-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-grammer-rottenburg.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/auto-grammer-rottenburg",
+        "deployedAt": "2026-12-07T17:46:37.247Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.38,
+          "heightDelta": 17,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "path": "/de/haendler-werkstatt/auto-guenther-raschau-markersbach",
+      "title": "Auto-Günther",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:40da2f0f7050dac9a76361184804d372c4f77ced80c50fbbeb9160c93834b131",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-guenther-raschau-markersbach.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/auto-guenther-raschau-markersbach",
+        "deployedAt": "2026-12-07T17:46:37.531Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.06,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 10,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "path": "/de/haendler-werkstatt/auto-haeuser-pohlheim",
+      "title": "Auto-Häuser",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:508da935b1f082df511a6a781e5c45669987c1e60430ef007a5c518447ee177f",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-haeuser-pohlheim-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-haeuser-pohlheim.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/auto-haeuser-pohlheim",
+        "deployedAt": "2026-12-07T17:46:37.705Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.73,
+          "heightDelta": 33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 11,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "path": "/de/haendler-werkstatt/autocenter-burgenland-schoenburg",
+      "title": "Autocenter Burgenland",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:43ca0189aea38cd9b82996b53f23aea8156dc60768bd8ab39121534e20b6d466",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autocenter-burgenland-schoenburg-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autocenter-burgenland-schoenburg.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autocenter-burgenland-schoenburg",
+        "deployedAt": "2026-12-07T17:46:36.627Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.32,
+          "heightDelta": -11,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 10,
+            "hiddenButtons": 0,
+            "findings": 17,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "path": "/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe",
+      "title": "Autohaus Achenbach Bad Laasphe",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5050c992758ad38e39e04514326b9c40c2fe7c20220915964ef554b55461f276",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe",
+        "deployedAt": "2026-12-07T17:46:37.807Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.63,
+          "heightDelta": 47,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 11,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "path": "/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen",
+      "title": "Autohaus Albertsmeyer Nordhausen",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3adfdac1632dbb4042642b1666e3bfd73dfc60dba79a7379afd7d7667fbb5eff",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen",
+        "deployedAt": "2026-12-07T17:46:34.966Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.14,
+          "heightDelta": 204,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 21,
+            "hiddenButtons": 0,
+            "findings": 35,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "path": "/de/haendler-werkstatt/autohaus-amann-hersbruck",
+      "title": "Autohaus Amann",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:988e24c09bb4ef0626f897d81eac71f25a45e0152ec5274ec5937dd3412c3006",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-amann-hersbruck-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-amann-hersbruck.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-amann-hersbruck",
+        "deployedAt": "2026-12-07T17:46:37.907Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.54,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 11,
+            "hiddenButtons": 0,
+            "findings": 18,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "path": "/de/haendler-werkstatt/autohaus-amann-stuehlingen",
+      "title": "Autohaus Amann",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f3b919016593716d09c20a109b0f6e9fc1128805842527c6702b8ad729b48705",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-amann-stuehlingen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-amann-stuehlingen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-amann-stuehlingen",
+        "deployedAt": "2026-12-07T17:46:35.138Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.47,
+          "heightDelta": -18,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 11,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "path": "/de/haendler-werkstatt/autohaus-bojahr-heusweiler",
+      "title": "Autohaus Bojahr",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:249aace721778af6e37aa72363b251b6d1a8fb85bc107f489bafece44adf2f51",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-bojahr-heusweiler.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-bojahr-heusweiler",
+        "deployedAt": "2026-12-07T17:46:36.382Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.45,
+          "heightDelta": -12,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "path": "/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn",
+      "title": "Autohaus Finkbeiner",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4c64d67d57ca42ce09fe5f37c2ee3ab122821ab44eb0367aba18467877d44a3f",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn",
+        "deployedAt": "2026-12-07T17:46:37.126Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.28,
+          "heightDelta": 46,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "path": "/de/haendler-werkstatt/autohaus-philipp-bischofswerda",
+      "title": "Autohaus Philipp",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9780400d1e7fd1872a4d8de3d1cf2f8c4dfccc318319c841a9cb45a0740ae4ed",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-philipp-bischofswerda.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-philipp-bischofswerda",
+        "deployedAt": "2026-12-07T17:46:34.442Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.01,
+          "heightDelta": 35,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 11,
+            "hiddenButtons": 0,
+            "findings": 17,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "path": "/de/haendler-werkstatt/autohaus-schmid-schwaig",
+      "title": "Autohaus Schmid",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:82cf5c179b4d4e890629c1b6ed521c7099e0684446226335c4356afcef5901c3",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-schmid-schwaig-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-schmid-schwaig.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-schmid-schwaig",
+        "deployedAt": "2026-12-07T17:46:34.853Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.93,
+          "heightDelta": 67,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 12,
+            "hiddenButtons": 0,
+            "findings": 17,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "path": "/de/haendler-werkstatt/gebr-ahnefeld-parchim",
+      "title": "Gebr. Ahnefeld",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0e67ffbc6ba7c67be7ef9b49633b926c1ca8519b6da64eacf74e0419915456d3",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-gebr-ahnefeld-parchim-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/gebr-ahnefeld-parchim.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/gebr-ahnefeld-parchim",
+        "deployedAt": "2026-12-07T17:46:34.095Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.7,
+          "heightDelta": 14,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 10,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "path": "/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg",
+      "title": "Kurt Atzinger Nutzfahrzeuge",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:87b4f31a4a4100026e7c981ae0969811085d9a2e3e309d04b134f1c6a80db615",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg",
+        "deployedAt": "2026-12-07T17:46:36.255Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 20.75,
+          "heightDelta": 220,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "path": "/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf",
+      "title": "Premiumservice Andreas Pahl",
+      "templateId": "dealer",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8d38daa7a35eb938537c92a17fc6a58fbfc5bc65e9807ee4c7217b9e0b93d016",
+        "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf",
+        "deployedAt": "2026-12-07T17:46:35.783Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.16,
+          "heightDelta": 83,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendlersuche-details-html",
+      "path": "/de/haendlersuche/details",
+      "title": "Händlersuche – Detailansicht | Volkswagen Nutzfahrzeuge",
+      "templateId": "unique",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c27aee7b3cf0b190670b772c7a7d18cbf077ecb1f54b14d05fd279cf54fc17e7",
+        "currentStatePath": "stardust/current/pages/de-haendlersuche-details-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche/details.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendlersuche/details",
+        "deployedAt": "2026-12-07T22:56:02.826Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-haendlersuche-html",
+      "path": "/de/haendlersuche",
+      "title": "Die Händlersuche: Finden Sie Ihren Partner vor Ort",
+      "templateId": "de-haendlersuche-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/haendlersuche.html",
+        "metaJson": "stardust/migrated/de/haendlersuche._meta.json",
+        "sourceHash": "sha256:fae525dbbed35d1e5d3a6aa2852ba0589fa0796c5ddd6f5c766d10b08b0e7a71",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html"
+      },
+      "blocks": [
+        "dealer-search"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/haendlersuche",
+        "deployedAt": "2026-12-07T20:53:47.065Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.81,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-html",
+      "path": "/de",
+      "title": "Volkswagen Nutzfahrzeuge: Modelle, Services & Angebote",
+      "templateId": "de-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de.html",
+        "metaJson": "stardust/migrated/de._meta.json",
+        "sourceHash": "sha256:83a4fa52bc7d2f48e58390cab3ab0e84c56c00103f48547f2cbe05e6e1de304a",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de.html"
+      },
+      "blocks": [
+        "hero",
+        "teaser",
+        "columns",
+        "video",
+        "model-tiles",
+        "accordion",
+        "carousel",
+        "cards",
+        "newsletter",
+        "feature-app"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de",
+        "deployedAt": "2026-12-07T16:10:06.656Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 15.09,
+          "heightDelta": -5,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 7,
+            "hiddenButtons": 0,
+            "findings": 39,
+            "variable": [
+              "[data-testid=\"stage-slide-wrapper\"]=.hero"
+            ]
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0",
+            "units off 15 hidden 0 missing 29"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+      "path": "/de/kauf-und-finanzierung/online-fahrzeugbewertung",
+      "title": "Online-Fahrzeugbewertung",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b71683f972412eef2919851ce7da0dc6e8d51555715762073150b3f8ff31b4ca",
+        "currentStatePath": "stardust/current/pages/de-kauf-und-finanzierung-online-fahrzeugbewertung-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/online-fahrzeugbewertung.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/kauf-und-finanzierung/online-fahrzeugbewertung",
+        "deployedAt": "2026-12-08T00:53:38.180Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.44,
+          "heightDelta": -12,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 1,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [
+            "units off 4 hidden 0 missing 3"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "path": "/de/kauf-und-finanzierung/wartungsvertraege",
+      "title": "Wartungsverträge: Voller Service für Ihr Fahrzeug",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b20f63b78bb325e2264731ce6625437f06e2b7be73c21d42926f0368a438fda0",
+        "currentStatePath": "stardust/current/pages/de-kauf-und-finanzierung-wartungsvertraege-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/wartungsvertraege.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/kauf-und-finanzierung/wartungsvertraege",
+        "deployedAt": "2026-12-08T00:53:38.251Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 14.02,
+          "heightDelta": 911,
+          "clipped": 0,
+          "content": {
+            "missing": 7,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 23,
+            "hiddenButtons": 0,
+            "findings": 36,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 14.02% > 10%",
+            "Δh 911px > 5% of 15090",
+            "content MISSING 7 / HIDDEN 0",
+            "units off 2 hidden 0 missing 0"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-konfigurator-html",
+      "path": "/de/konfigurator",
+      "title": "Konfigurator: Hier gestalten Sie Ihr Nutzfahrzeug",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d197627ceb45b63b18035d710ca18ed03f04ff7ff4950ec1f849fccae37f5dc5",
+        "currentStatePath": "stardust/current/pages/de-konfigurator-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/konfigurator",
+        "deployedAt": "2026-12-07T18:21:37.538Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.01,
+          "heightDelta": 328,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 63,
+            "hiddenButtons": 0,
+            "findings": 67,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+      "path": "/de/kontakt/hilfe-und-dialogcenter",
+      "title": "Hilfe & Dialogcenter: Kontaktieren Sie uns jetzt!",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4fd7ab4d14a47c7c2370f47fdb7963f84d7a0e40a999b113fc0504c09f7ba35d",
+        "currentStatePath": "stardust/current/pages/de-kontakt-hilfe-und-dialogcenter-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/kontakt/hilfe-und-dialogcenter",
+        "deployedAt": "2026-12-08T00:53:38.327Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.62,
+          "heightDelta": 367,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-kontakt-newsletter-html",
+      "path": "/de/kontakt/newsletter",
+      "title": "Newsletter: Nichts verpassen, immer informiert",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2d006f12b3e8036b5d480258fccdbd8ad8806a09b2ec3912900697232f72c4fe",
+        "currentStatePath": "stardust/current/pages/de-kontakt-newsletter-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/kontakt/newsletter",
+        "deployedAt": "2026-12-08T00:37:20.240Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.21,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-marke-html",
+      "path": "/de/marke",
+      "title": "Volkswagen Nutzfahrzeuge: Raum für unendliche Möglichkeiten",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:60c7dcd49b13379bcc70613bacdcf80a9fd233f84a46c16b0101f9004ac12084",
+        "currentStatePath": "stardust/current/pages/de-marke-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.page/de/marke",
+        "deployedAt": "2026-12-07T18:42:45.247Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 33.07,
+          "heightDelta": -384,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 32,
+            "hiddenButtons": 0,
+            "findings": 54,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 17.03% (unaligned 33.07%) > 10%",
+            "units off 1 hidden 0 missing 2 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-meine-bestellungen-html",
+      "path": "/de/meine-bestellungen",
+      "title": "Meine Bestellungen",
+      "templateId": "unique",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7d9d9c86367b10349f430511b9f45a91b524a485b2a7205dca429d1fd53e1a1d",
+        "currentStatePath": "stardust/current/pages/de-meine-bestellungen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/meine-bestellungen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/meine-bestellungen",
+        "deployedAt": "2026-12-07T22:56:02.751Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.23,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-amarok-html",
+      "path": "/de/modelle/amarok",
+      "title": "Der Amarok Pick-up: Preise, Modelle & Konfigurator",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9fa4747d20571bcd704ae062e7b3f4dc1cdbae6ec561bef0edda5c32ec37f0f5",
+        "currentStatePath": "stardust/current/pages/de-modelle-amarok-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/amarok.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/amarok",
+        "deployedAt": "2026-12-07T22:17:31.510Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 21.5,
+          "heightDelta": 239,
+          "clipped": 0,
+          "content": {
+            "missing": 9,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 32,
+            "hiddenButtons": 0,
+            "findings": 63,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 11.61% (unaligned 21.5%) > 10%",
+            "content MISSING 9 / HIDDEN 0",
+            "units off 10 hidden 0 missing 17"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-caddy-california-html",
+      "path": "/de/modelle/caddy-california",
+      "title": "Der neue Caddy California: jetzt vorbestellen",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ffc06f7e0c3f6ac1024ecff287c42d246cab56d0082ecad08ad98fbd6e5b4685",
+        "currentStatePath": "stardust/current/pages/de-modelle-caddy-california-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy-california.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/caddy-california",
+        "deployedAt": "2026-12-07T22:17:32.005Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 29.17,
+          "heightDelta": 225,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 16,
+            "hiddenButtons": 0,
+            "findings": 33,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0",
+            "units off 1 hidden 0 missing 4 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-caddy-cargo-html",
+      "path": "/de/modelle/caddy-cargo",
+      "title": "Der neue Caddy Cargo | Volkswagen Nutzfahrzeuge",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a9dfcfd45ec553cceb8b2a428426cdfa8e651fac5a25f16698923b63b0986280",
+        "currentStatePath": "stardust/current/pages/de-modelle-caddy-cargo-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy-cargo.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/caddy-cargo",
+        "deployedAt": "2026-12-07T22:17:31.353Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 32.85,
+          "heightDelta": 225,
+          "clipped": 0,
+          "content": {
+            "missing": 2,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 14,
+            "hiddenButtons": 0,
+            "findings": 31,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 2 / HIDDEN 0",
+            "units off 1 hidden 0 missing 7 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-caddy-html",
+      "path": "/de/modelle/caddy",
+      "title": "Der neue Caddy | Volkswagen Nutzfahrzeuge",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f2ecc5e91b14bc5eda37c1cc2cb4b2bda043a4c034357cb61d0e1d999d2065ec",
+        "currentStatePath": "stardust/current/pages/de-modelle-caddy-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/caddy",
+        "deployedAt": "2026-12-07T22:17:31.283Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 30.52,
+          "heightDelta": 294,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 21,
+            "hiddenButtons": 0,
+            "findings": 36,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0",
+            "units off 1 hidden 0 missing 4 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-california-html",
+      "path": "/de/modelle/california",
+      "title": "Der neue California | Volkswagen Nutzfahrzeuge",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:709081a527dbeee4fc68c827739913b852687e56afd5f4285aba0c763a9dcd8c",
+        "currentStatePath": "stardust/current/pages/de-modelle-california-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/california.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/california",
+        "deployedAt": "2026-12-07T22:17:31.435Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 30.13,
+          "heightDelta": 323,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 21,
+            "hiddenButtons": 1,
+            "findings": 41,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0",
+            "units off 2 hidden 0 missing 1 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-caravelle-html",
+      "path": "/de/modelle/caravelle",
+      "title": "Der Caravelle: Alle Infos und Konfigurator",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:56a2f4021ab72ccc7557b93fcc09847136a2779b9f21e76bb2e63b24e22374dc",
+        "currentStatePath": "stardust/current/pages/de-modelle-caravelle-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caravelle.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/caravelle",
+        "deployedAt": "2026-12-07T22:17:31.841Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.78,
+          "heightDelta": 50,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 15,
+            "hiddenButtons": 0,
+            "findings": 35,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 17.78% > 10%",
+            "units off 0 hidden 0 missing 4 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-crafter-html",
+      "path": "/de/modelle/crafter",
+      "title": "Der Crafter: Die robuste Lösung für Ihr Business",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d0076243b3e59385486eba82e9185ebdf07b03ec0c6fdbf0fd41fbd1f01135e5",
+        "currentStatePath": "stardust/current/pages/de-modelle-crafter-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/crafter",
+        "deployedAt": "2026-12-07T22:17:31.204Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 17.26,
+          "heightDelta": 543,
+          "clipped": 1,
+          "content": {
+            "missing": 5,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 15,
+            "hiddenButtons": 1,
+            "findings": 48,
+            "variable": []
+          },
+          "reasons": [
+            "offsets: 16 step(s), 601px total — −1px at y=804, −5px at y=1223, −4px at y=1396, +1px at y=1819, −1px at y=1899, +1px at y=2036, … 10 more (bound 258px) — one step of 400px, over 200px (roster tolerance 1287px)",
+            "content MISSING 5 / HIDDEN 0",
+            "units off 5 hidden 0 missing 19"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-grand-california-html",
+      "path": "/de/modelle/grand-california",
+      "title": "Der neue Grand California: Komfort für Abenteurer",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9167af133f7012a7ecaa162081b543b62bb3083b6811498d1f10019ee9e97065",
+        "currentStatePath": "stardust/current/pages/de-modelle-grand-california-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/grand-california",
+        "deployedAt": "2026-12-07T22:17:31.755Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 26.41,
+          "heightDelta": 100,
+          "clipped": 0,
+          "content": {
+            "missing": 9,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 21,
+            "hiddenButtons": 0,
+            "findings": 57,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 26.41% > 10%",
+            "content MISSING 9 / HIDDEN 0",
+            "units off 2 hidden 0 missing 9 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-html",
+      "path": "/de/modelle",
+      "title": "VW Nutzfahrzeuge: Unsere Modelle auf einen Blick",
+      "templateId": "de-modelle-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/modelle.html",
+        "metaJson": "stardust/migrated/de/modelle._meta.json",
+        "sourceHash": "sha256:2194b8f0fbbe92f74d3b6d837602f214f534ca0458016e41fc034935b70f4725",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html"
+      },
+      "blocks": [
+        "model-tiles"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle",
+        "deployedAt": "2026-12-07T17:04:01.254Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.6,
+          "heightDelta": 16,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 61,
+            "hiddenButtons": 0,
+            "findings": 64,
+            "variable": []
+          },
+          "reasons": [
+            "units off 2 hidden 0 missing 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-id-buzz-cargo-html",
+      "path": "/de/modelle/id-buzz-cargo",
+      "title": "Der ID. Buzz Cargo: E-Transporter für Ihr Business",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1dd0f5971d10a4b86bf6979df5e69c069cf643b29e7ac3471552f9cef06f32fe",
+        "currentStatePath": "stardust/current/pages/de-modelle-id-buzz-cargo-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/id-buzz-cargo",
+        "deployedAt": "2026-12-07T22:17:31.670Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 32.83,
+          "heightDelta": 1224,
+          "clipped": 0,
+          "content": {
+            "missing": 10,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 29,
+            "hiddenButtons": 1,
+            "findings": 69,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 12.01% (unaligned 32.83%) > 10%",
+            "content MISSING 10 / HIDDEN 0",
+            "units off 3 hidden 0 missing 15"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-id-buzz-html",
+      "path": "/de/modelle/id-buzz",
+      "title": "Der ID. Buzz: Elektro-Van für die mobile Zukunft",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dd4d062ec487c49e6f56a4cfba63242d5d668d14bce5cde44a7e6371cf561dc8",
+        "currentStatePath": "stardust/current/pages/de-modelle-id-buzz-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/id-buzz",
+        "deployedAt": "2026-12-07T22:17:31.584Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 31.95,
+          "heightDelta": -625,
+          "clipped": 0,
+          "content": {
+            "missing": 4,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 36,
+            "hiddenButtons": 1,
+            "findings": 72,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 18.56% (unaligned 31.95%) > 10%",
+            "content MISSING 4 / HIDDEN 0",
+            "units off 11 hidden 0 missing 38"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-id-california-cruise-html",
+      "path": "/de/modelle/id-california-cruise",
+      "title": "Der ID. California Cruise: der erste vollelektrische California",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:35250b85d938e667c896a29809921a3a33ce491b77190a8a14e59774030b3409",
+        "currentStatePath": "stardust/current/pages/de-modelle-id-california-cruise-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/id-california-cruise",
+        "deployedAt": "2026-12-07T22:17:32.077Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 27.35,
+          "heightDelta": 184,
+          "clipped": 0,
+          "content": {
+            "missing": 3,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 15,
+            "hiddenButtons": 0,
+            "findings": 26,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 3 / HIDDEN 0",
+            "units off 2 hidden 0 missing 8 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-konfiguration-laden-html",
+      "path": "/de/modelle/konfiguration-laden",
+      "title": "Konfiguration laden: Gespeicherte Daten abrufen",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:29d3a5c7be84de6f7824b5a330ab40ab6ef29dcfafeff040c9c633ce3a411089",
+        "currentStatePath": "stardust/current/pages/de-modelle-konfiguration-laden-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/konfiguration-laden.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/konfiguration-laden",
+        "deployedAt": "2026-12-07T19:12:30.459Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.69,
+          "heightDelta": -53,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-multivan-html",
+      "path": "/de/modelle/multivan",
+      "title": "Der neue Multivan | Volkswagen Nutzfahrzeuge",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7306f8d15068c872e6d555c22c6900e3bc4bfffe27f1efef64c1d44dbacfbd20",
+        "currentStatePath": "stardust/current/pages/de-modelle-multivan-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/multivan",
+        "deployedAt": "2026-12-07T22:17:31.919Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 25.04,
+          "heightDelta": 278,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 21,
+            "hiddenButtons": 0,
+            "findings": 38,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0",
+            "units off 1 hidden 0 missing 5 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+      "path": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "title": "Schnell verfügbare Neu-, Jahres- & Gebrauchtwagen",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dddceaeda3ba90d1d0803db116e5c0b3cf2e3390a410e4badcc84079c10e87fc",
+        "currentStatePath": "stardust/current/pages/de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+        "deployedAt": "2026-12-07T18:21:37.859Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 45.1,
+          "heightDelta": 2878,
+          "clipped": 0,
+          "content": {
+            "missing": 7,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 13,
+            "hiddenButtons": 0,
+            "findings": 31,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 45.1% > 10%",
+            "Δh 2878px > 5% of 15664",
+            "content MISSING 7 / HIDDEN 0",
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-transporter-html",
+      "path": "/de/modelle/transporter",
+      "title": "Der Transporter – Modelle &amp; Infos",
+      "templateId": "de-modelle-transporter-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/modelle/transporter.html",
+        "metaJson": "stardust/migrated/de/modelle/transporter._meta.json",
+        "sourceHash": "sha256:903efd0554db89f4861be4555618f8fe10d567446e0d4355c7cbac67919a08f5",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html"
+      },
+      "blocks": [
+        "hero",
+        "teaser",
+        "usp",
+        "carousel",
+        "feature-app",
+        "cards",
+        "video",
+        "newsletter",
+        "columns",
+        "accordion"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/transporter",
+        "deployedAt": "2026-12-08T04:29:30.919Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 26.2,
+          "heightDelta": 78,
+          "clipped": 0,
+          "content": {
+            "missing": 6,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 22,
+            "hiddenButtons": 0,
+            "findings": 51,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 6 / HIDDEN 0",
+            "units off 6 hidden 0 missing 18"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        },
+        "pinned": {
+          "by": "first-page",
+          "table": "stardust/.work/cluster-program/coverage/transporter-360.json",
+          "at": "2026-12-08T04:29:31.024Z"
+        }
+      }
+    },
+    {
+      "slug": "de-modelle-transporter-modelle-html",
+      "path": "/de/modelle/transporter-modelle",
+      "title": "Der Transporter – alle Varianten im Überblick",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4c87305bed64713613dab9de40fa3fbcd406da84778431b4c818c812ae6ed167",
+        "currentStatePath": "stardust/current/pages/de-modelle-transporter-modelle-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter-modelle.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/transporter-modelle",
+        "deployedAt": "2026-12-07T18:21:38.025Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 33.34,
+          "heightDelta": 902,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 25.04% (unaligned 33.34%) > 10%",
+            "Δh 902px > 5% of 11813",
+            "content MISSING 1 / HIDDEN 0",
+            "units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-promo-multistop-pathfinder-html",
+      "path": "/de/promo/multistop-pathfinder",
+      "title": "Multistop Pathfinder | Volkswagen Nutzfahrzeuge",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9f4880bd150bf2f7be87ab5ac23c63ca687b884aa66d126335eeaf9fcc565b1c",
+        "currentStatePath": "stardust/current/pages/de-promo-multistop-pathfinder-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/promo/multistop-pathfinder.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/promo/multistop-pathfinder",
+        "deployedAt": "2026-12-08T00:53:38.403Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.18,
+          "heightDelta": -23,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 0 missing 3"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-cookie-html",
+      "path": "/de/rechtliches/cookie",
+      "title": "Die Cookie-Richtlinie: So gehen wir mit Cookies um",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:49b9cade6960601b0379a2c49ac1a8206377c9e55b60f023891a5e510bee7ee1",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-cookie-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/cookie",
+        "deployedAt": "2026-12-07T19:12:30.989Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.3,
+          "heightDelta": 261,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-datenschutz-html",
+      "path": "/de/rechtliches/datenschutz",
+      "title": "Datenschutz: Ihre Rechte & unser Schutzversprechen",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:45a64f79fae66ed358d26a90309841406c8a9a62446897d9407c771b8f65fc28",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-datenschutz-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/datenschutz",
+        "deployedAt": "2026-12-07T19:12:30.889Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.75,
+          "heightDelta": -476,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-datenschutzerklaerungen-html",
+      "path": "/de/rechtliches/datenschutzerklaerungen",
+      "title": "Datenschutzerklärungen: Infos zu den Richtlinien",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6489e28d4a4b5e92514bd61653ab7da7279ec243b3a571495fbda532cdd95aa1",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-datenschutzerklaerungen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutzerklaerungen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/datenschutzerklaerungen",
+        "deployedAt": "2026-12-07T19:12:31.313Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.27,
+          "heightDelta": 145,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-digital-service-act-html",
+      "path": "/de/rechtliches/digital-service-act",
+      "title": "Der Digital Service Act: Digitale Dienstleistungen",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:60feacabe0674aad83d53ed389c276dc934dc5f51c9e983a6d2330efb7e378d5",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-digital-service-act-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/digital-service-act",
+        "deployedAt": "2026-12-07T19:12:31.419Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.89,
+          "heightDelta": 137,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-eu-data-act-html",
+      "path": "/de/rechtliches/eu-data-act",
+      "title": "EU Data Act: Ihre Rechte im digitalen Zeitalter",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e98bf19b2d96b5aab614d63338f6a4bb1f3b4d264874a89b754d69797d611105",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-eu-data-act-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/eu-data-act",
+        "deployedAt": "2026-12-07T19:12:31.668Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.44,
+          "heightDelta": 15,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-impressum-html",
+      "path": "/de/rechtliches/impressum",
+      "title": "Impressum: Alle rechtlichen Infos auf einen Blick",
+      "templateId": "de-rechtliches-impressum-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/de/rechtliches/impressum.html",
+        "metaJson": "stardust/migrated/de/rechtliches/impressum._meta.json",
+        "sourceHash": "sha256:192605b04573aae707f6314d8c06e1a5e2a2914daf2e1253e022a84339b748b1",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html"
+      },
+      "blocks": [
+        "hero",
+        "columns"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/impressum",
+        "deployedAt": "2026-12-07T18:47:55.491Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-kontakt-cyber-security-html",
+      "path": "/de/rechtliches/kontakt-cyber-security",
+      "title": "Kontakt zur Cyber Security: Ihr Ansprechpartner",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f805bc12d9d56492bc686d65bf41714a6cb9614233e3dbf940ecfee75f94d537",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-kontakt-cyber-security-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/kontakt-cyber-security.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/kontakt-cyber-security",
+        "deployedAt": "2026-12-07T19:12:31.206Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.41,
+          "heightDelta": 38,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+      "path": "/de/rechtliches/lizenzhinweise-dritter",
+      "title": "Lizenzhinweise Dritter: Die Nutzungsbedingungen",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:169e77a99056a7085720ab311fa5e42ffeea612f1ac05a3c81861a334ca1ad0d",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-lizenzhinweise-dritter-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/lizenzhinweise-dritter",
+        "deployedAt": "2026-12-07T19:12:31.104Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.69,
+          "heightDelta": 66,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-nutzungsbedingungen-html",
+      "path": "/de/rechtliches/nutzungsbedingungen",
+      "title": "Unsere Nutzungsbedingungen: Rechtliche Grundlagen",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5ed3197cd7068b39703335819d2ccc298d82f7c3e5e3101aa89421b1904da118",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-nutzungsbedingungen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/nutzungsbedingungen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/nutzungsbedingungen",
+        "deployedAt": "2026-12-07T19:12:30.776Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.4,
+          "heightDelta": 44,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+      "path": "/de/rechtliches/produktsicherheitsinformationen",
+      "title": "Alles zu unseren Produktsicherheitsinformationen",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:20169a02c9a3f199de59fc58685f7adcad791ce2739e105f0663dfe76f95034a",
+        "currentStatePath": "stardust/current/pages/de-rechtliches-produktsicherheitsinformationen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/produktsicherheitsinformationen",
+        "deployedAt": "2026-12-07T19:12:31.538Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.61,
+          "heightDelta": 40,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-unternehmen-75-jahre-bulli-html",
+      "path": "/de/unternehmen/75-jahre-bulli",
+      "title": "75 Jahre Bulli-Jubiläum",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:57a2ec412930e98f7721565b55f468a156a09d900c3ea192502762ec279b2d83",
+        "currentStatePath": "stardust/current/pages/de-unternehmen-75-jahre-bulli-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/75-jahre-bulli",
+        "deployedAt": "2026-12-08T00:53:38.476Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 28.79,
+          "heightDelta": -138,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+      "path": "/de/unternehmen/erklaerung-zur-barrierefreiheit",
+      "title": "Erklärung zur Barrierefreiheit: Zugang für alle",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ea11f37edeaf14ca601d4fec6ddaac7aabeb02bea8d9d0dd701102e70cc0704d",
+        "currentStatePath": "stardust/current/pages/de-unternehmen-erklaerung-zur-barrierefreiheit-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/erklaerung-zur-barrierefreiheit.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/erklaerung-zur-barrierefreiheit",
+        "deployedAt": "2026-12-07T19:12:30.576Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.08,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-unternehmen-fahrzeugabholung-html",
+      "path": "/de/unternehmen/fahrzeugabholung",
+      "title": "Fahrzeugabholung: So holen Sie Ihr Nutzfahrzeug ab",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1c028e00c4a32919dc24f2b65ca30fa7afbb96bb1884cbda98e184ab9e4c6c8a",
+        "currentStatePath": "stardust/current/pages/de-unternehmen-fahrzeugabholung-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/fahrzeugabholung.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/fahrzeugabholung",
+        "deployedAt": "2026-12-08T00:53:38.547Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 33.95,
+          "heightDelta": 619,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 8,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 33.95% > 10%",
+            "content MISSING 1 / HIDDEN 0",
+            "units off 24 hidden 0 missing 14"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-unternehmen-html",
+      "path": "/de/unternehmen",
+      "title": "Unternehmen: Lesen Sie mehr über unsere Geschichte",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9923c23025ec760d1fc2ceca2c59b8797da5462b84d469139ecaa94d5f113497",
+        "currentStatePath": "stardust/current/pages/de-unternehmen-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.page/de/unternehmen",
+        "deployedAt": "2026-12-07T18:42:45.317Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 19.02,
+          "heightDelta": -80,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 19,
+            "variable": []
+          },
+          "reasons": [
+            "units off 6 hidden 0 missing 15 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-unternehmen-karriere-html",
+      "path": "/de/unternehmen/karriere",
+      "title": "Zukunft starten: Karriere bei VW Nutzfahrzeuge",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:41a75b850797a3e9624d49e0b43aef846075d18644c22de2d70fec6ce4879a32",
+        "currentStatePath": "stardust/current/pages/de-unternehmen-karriere-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/karriere",
+        "deployedAt": "2026-12-08T00:53:38.621Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.52,
+          "heightDelta": -55,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "de-unternehmen-nachhaltigkeit-html",
+      "path": "/de/unternehmen/nachhaltigkeit",
+      "title": "Nachhaltigkeit im Überblick: Unser Ansatz",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f58f1f209ebd7c59a61594c7c76d466700a59c8bb7b341231ac3cd3f856d0df9",
+        "currentStatePath": "stardust/current/pages/de-unternehmen-nachhaltigkeit-html.json",
+        "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/nachhaltigkeit.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/nachhaltigkeit",
+        "deployedAt": "2026-12-08T00:53:38.690Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 36.6,
+          "heightDelta": 234,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 2,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [
+            "units off 2 hidden 0 missing 8"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-08T11:54:52.541Z"
+        }
+      }
+    },
+    {
+      "slug": "search",
+      "path": "/search",
+      "title": "Suche",
+      "templateId": "search",
+      "source": {
+        "migratedHtml": "dynamics:search",
+        "metaJson": null,
+        "sourceHash": "sha256:43240b3767121a9aee969cf0e070b648bbec2b2faa42583d930319481c7b86eb"
+      },
+      "blocks": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--0c262195--aemcoder.aem.live/search",
+        "deployedAt": "2026-12-08T12:12:33.437Z",
+        "verifiedAt": "2026-12-08T13:01:26.811Z",
+        "error": null
+      }
+    }
+  ]
+}

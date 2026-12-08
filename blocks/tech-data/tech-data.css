@@ -1,0 +1,201 @@
+/* tech-data — program key figures + breadcrumb (source car technical data strip) */
+/* stylelint-disable no-descending-specificity */
+.tech-data {
+  padding-top: var(--s130);
+}
+
+.tech-data p {
+  margin: 0;
+}
+
+.tech-data .tech-data-grid {
+  --pi: 8.33vw;
+
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--pi) 1fr var(--pi);
+  row-gap: var(--s100);
+}
+
+.tech-data .tech-data-grid > * {
+  grid-column: 1 / 4;
+}
+
+.tech-data .tech-data-grid > .tech-data-price {
+  grid-column: 2 / 3;
+}
+
+.tech-data .tech-data-price {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tech-data .tech-data-price li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tech-data .tech-data-price .tech-data-label p {
+  color: var(--c-ink);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 120%;
+  letter-spacing: var(--ls);
+}
+
+.tech-data .tech-data-price .tech-data-value p {
+  color: var(--c-ink);
+  font-family: var(--font-head);
+  font-size: var(--fs-h3);
+  font-weight: 200;
+  line-height: 120%;
+  letter-spacing: var(--ls);
+}
+
+.tech-data .tech-data-price strong {
+  font-weight: 700;
+}
+
+.tech-data .tech-data-list {
+  display: flex;
+  gap: 8px;
+  margin: -2px 0 -6px;
+  padding: 2px var(--pi) 6px;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: inline;
+  scrollbar-width: none;
+}
+
+.tech-data .tech-data-list::-webkit-scrollbar {
+  display: none;
+}
+
+.tech-data .tech-data-list > li {
+  display: flex;
+  flex: 1 0 max-content;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 200px;
+  max-width: clamp(240px, 70vw, 320px);
+  margin: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--c-white);
+  box-shadow: rgb(49 25 2 / 6%) 0 2px 4px 0;
+  scroll-snap-align: center;
+}
+
+.tech-data .tech-data-list p {
+  color: var(--c-ink);
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.tech-data .tech-data-list .tech-data-label p {
+  font-family: var(--font-text);
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: var(--ls);
+}
+
+.tech-data .tech-data-list .tech-data-value p {
+  font-family: var(--font-head);
+  font-size: var(--fs-h4);
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: var(--ls);
+}
+
+.tech-data .tech-data-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding-inline: 8.33vw;
+}
+
+.tech-data .tech-data-btn :is(p, a.button) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.tech-data .tech-data-crumbs {
+  display: none;
+  padding: var(--s100) var(--g2) 0;
+}
+
+.tech-data .tech-data-crumbs :is(ul, ol) {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tech-data .tech-data-crumbs li {
+  display: flex;
+  align-items: baseline;
+  margin-right: 8px;
+  color: var(--c-ink);
+  font-family: var(--font-text);
+  font-size: 0.88rem;
+  line-height: 150%;
+  letter-spacing: var(--ls);
+  white-space: nowrap;
+}
+
+.tech-data .tech-data-crumbs li:last-child {
+  font-weight: 700;
+}
+
+.tech-data .tech-data-crumbs li + li::before {
+  content: "";
+  width: 0;
+  height: 0;
+  margin-right: 8px;
+  border-top: 0.25em solid transparent;
+  border-bottom: 0.25em solid transparent;
+  border-left: 0.4em solid var(--c-ink-2);
+}
+
+.tech-data .tech-data-crumbs a:any-link {
+  color: var(--c-ink-2);
+  font-weight: 400;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+@media (width >= 560px) {
+  .tech-data .tech-data-btn {
+    flex-direction: row;
+    width: inherit;
+  }
+
+  .tech-data .tech-data-btn :is(p, a.button) {
+    width: inherit;
+  }
+
+  .tech-data .tech-data-crumbs {
+    display: block;
+  }
+}
+
+@media (width >= 1280px) {
+  .tech-data .tech-data-crumbs :is(ul, ol) {
+    max-width: 50vw;
+  }
+}
+
+/* the stage section runs straight into the key figures (source .top: stage + data, no band gap) */
+main > .section:has(+ .section .tech-data) {
+  margin-bottom: 0;
+}

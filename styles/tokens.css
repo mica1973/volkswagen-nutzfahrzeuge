@@ -1,0 +1,93 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --font-head: vw-head, vw-head-fallback, arimo, "Liberation Sans", sans-serif;
+  --font-text: vw-text, vw-text-fallback, arimo, "Liberation Sans", sans-serif;
+  --c-ink: rgb(27 34 54);
+  --c-ink-2: rgb(41 48 67);
+  --c-ink-3: rgb(72 78 95);
+  --c-bg: rgb(246 245 242);
+  --c-white: rgb(255 255 255);
+  --c-line: rgb(208 209 213);
+  --c-line-2: rgb(231 232 234);
+  --c-muted: rgb(161 164 172);
+  --c-overlay: rgb(17 25 46 / 60%);
+  --c-hover: rgb(204 189 171);
+  --c-hover-line: rgb(153 127 103);
+  --c-focus: rgb(240 130 3);
+  --c-withdraw: rgb(115 62 1);
+  --g1: min(4.16vw, 106.66px);
+  --g2: min(8.33vw, 213.33px);
+  --g3: min(12.5vw, 320px);
+  --g4: min(16.66vw, 426.66px);
+  --g5: min(20.83vw, 533.33px);
+  --g6: min(25vw, 640px);
+  --g10: min(41.66vw, 1066.66px);
+  --s020: 4px;
+  --s040: 12px;
+  --s050: 12px;
+  --s100: 20px;
+  --s120: 24px;
+  --s130: 24px;
+  --s140: 28px;
+  --s150: 28px;
+  --s200: 32px;
+  --s250: 44px;
+  --s270: 56px;
+  --s300: 72px;
+  --s350: 100px;
+  --s450: 156px;
+  --fs-h1: clamp(2.5rem, 2.19rem + 0.88vw, 3.25rem);
+  --fs-h2: clamp(1.75rem, 1.49rem + 0.74vw, 2.38rem);
+  --fs-h3: clamp(1.38rem, 1.22rem + 0.44vw, 1.75rem);
+  --fs-h4: clamp(1.13rem, 1.13rem + 0vw, 1.13rem);
+  --fs-lead: clamp(1.13rem, 1.02rem + 0.29vw, 1.38rem);
+  --ls: calc(-0.02em + 0.02rem);
+  --ease-vw: cubic-bezier(0.14, 1.12, 0.67, 0.99);
+  --topbar-height: 64px;
+  --nav-height: 0px;
+}
+
+@media (width >= 560px) {
+  :root {
+    --s020: 4px;
+    --s040: 20px;
+    --s050: 20px;
+    --s100: 24px;
+    --s120: 20px;
+    --s130: 40px;
+    --s140: 32px;
+    --s150: 52px;
+    --s200: 56px;
+    --s250: 68px;
+    --s270: 80px;
+    --s300: 96px;
+    --s350: 132px;
+    --s450: 172px;
+  }
+}
+
+@media (width >= 1600px) {
+  :root {
+    --s020: 8px;
+    --s040: 32px;
+    --s050: 24px;
+    --s100: 28px;
+    --s120: 20px;
+    --s130: 52px;
+    --s140: 48px;
+    --s150: 64px;
+    --s200: 72px;
+    --s250: 84px;
+    --s270: 100px;
+    --s300: 120px;
+    --s350: 196px;
+    --s450: 184px;
+  }
+}
+
+@media (width >= 2560px) {
+  :root {
+    --s040: 48px;
+  }
+}

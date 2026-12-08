@@ -1,0 +1,76 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "content-slider",
+  "title": "Content slider",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "no-chips",
+      "class": "no-chips"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "copy",
+      "selector": ".content-slider .content-slider-copy",
+      "description": "intro copy"
+    },
+    {
+      "part": "chips",
+      "selector": ".content-slider .content-slider-chips",
+      "description": "filter chips (authored list), count"
+    },
+    {
+      "part": "slide",
+      "selector": ".content-slider .content-slider-slide",
+      "description": "square image card + linked h3 title",
+      "repeats": true
+    },
+    {
+      "part": "arrows",
+      "selector": ".content-slider .content-slider-arrows",
+      "description": "prev / next from 560px"
+    },
+    {
+      "part": "dots",
+      "selector": ".content-slider .content-slider-lentils",
+      "description": "lentil pager below 560px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "copy",
+      "type": "richtext",
+      "part": "copy",
+      "description": "intro paragraphs (first row)"
+    },
+    {
+      "name": "chips",
+      "type": "richtext",
+      "part": "chips",
+      "description": "list of filter chip labels"
+    },
+    {
+      "name": "slides",
+      "type": "list",
+      "part": "slide",
+      "description": "one row per slide",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "slide",
+          "description": "square picture"
+        },
+        {
+          "name": "title",
+          "type": "richtext",
+          "part": "slide",
+          "description": "h3 with the detail-layer link"
+        }
+      ]
+    }
+  ]
+}

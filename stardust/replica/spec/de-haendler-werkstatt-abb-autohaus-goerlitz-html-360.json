@@ -1,0 +1,524 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-07T14:00:26.865Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+  "width": 360,
+  "main": "main",
+  "locale": "de-DE"
+ },
+ "page": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html?---=%7B%22haendler-werkstatt_abb-autohaus-goerlitz_featureappsection_33%22%3A%22%2F%3FdealerId%3DN-20315%22%7D",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 9063,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "vw-text, sans-serif",
+    "n": 99
+   },
+   {
+    "stack": "vw-head, sans-serif",
+    "n": 17
+   }
+  ],
+  "loadedFaces": [
+   "vw-head 700 normal",
+   "vw-head 200 normal",
+   "vw-text 400 normal",
+   "vw-text 700 normal",
+   "embeddedserviceiconfont normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14.08/21.12 400 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 21.12,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 38,
+    "roles": {
+     "div": 8,
+     "span": 1,
+     "link": 29
+    },
+    "sample": "Service"
+   },
+   {
+    "key": "16/24 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 22,
+    "roles": {
+     "link": 4,
+     "div": 11,
+     "p": 4,
+     "button": 1,
+     "span": 2
+    },
+    "sample": "Nieskyer Straße 913, 02828 Görlitz"
+   },
+   {
+    "key": "14.08/16.9 400 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 16.9,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "button": 2,
+     "span": 10
+    },
+    "sample": "List"
+   },
+   {
+    "key": "16/19.2 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "span": 1,
+     "link": 5,
+     "button": 1,
+     "p": 1,
+     "div": 1
+    },
+    "sample": "4.7 |"
+   },
+   {
+    "key": "16/18.4 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "field": 2,
+     "link": 4
+    },
+    "sample": "Zentrale"
+   },
+   {
+    "key": "16/24 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 4,
+     "div": 1,
+     "h2": 1
+    },
+    "sample": "Reparatur und Service"
+   },
+   {
+    "key": "14.08/16.9 700 vw-head",
+    "fontSize": 14.08,
+    "lineHeight": 16.9,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "div": 2,
+     "h2": 3
+    },
+    "sample": "Original Zubehör®"
+   },
+   {
+    "key": "28/33.6 200 vw-head",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h3": 3,
+     "h2": 1
+    },
+    "sample": "Unsere Leistungen im Überblick"
+   },
+   {
+    "key": "22.08/26.5 700 vw-head",
+    "fontSize": 22.08,
+    "lineHeight": 26.5,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h4": 1,
+     "div": 1,
+     "p": 1,
+     "h3": 1
+    },
+    "sample": "Inspektionsservice"
+   },
+   {
+    "key": "22.08/26.5 200 vw-head",
+    "fontSize": 22.08,
+    "lineHeight": 26.5,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "24/7 Hilfe bei Pannen und Unfällen"
+   },
+   {
+    "key": "16/19.2 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 1,
+     "div": 1
+    },
+    "sample": "Service"
+   },
+   {
+    "key": "40/48 200 vw-head",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Unsere Service Leistungen"
+   },
+   {
+    "key": "28/33.6 700 vw-head",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "ABB Autohaus Görlitz"
+   },
+   {
+    "key": "16/16 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Nutzfahrzeuge"
+   },
+   {
+    "key": "16/18.4 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Disclaimer von Volkswagen AG"
+   },
+   {
+    "key": "14.08/21.12 700 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 21.12,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "VERTRAG WIDERRUFEN"
+   },
+   {
+    "key": "12/18 400 vw-text",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Verantwortlich für die Inhalte auf dieser Seite ist die ABB Autohaus Görlitz Gm…"
+   },
+   {
+    "key": "12/18 700 vw-text",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Impressum & Rechtliches"
+   },
+   {
+    "key": "12/13.8 400 vw-text",
+    "fontSize": 12,
+    "lineHeight": 13.8,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Unsere Abteilungen"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(27, 34, 54)",
+    "n": 65
+   },
+   {
+    "color": "rgb(41, 48, 67)",
+    "n": 44
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 5
+   },
+   {
+    "color": "rgb(72, 78, 95)",
+    "n": 3
+   },
+   {
+    "color": "rgb(115, 62, 1)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 15,
+   "right": 15,
+   "content": 330,
+   "leftCommon": {
+    "x": 30,
+    "n": 27
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":64,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.sc-jaXxmE.jpTIXo","firstText":"Nutzfahrzeuge"},
+  {"i":1,"region":"main","y":0,"h":1126,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.MainBase__StyledStageWrapper-sc-c711b1e9-1.kiEZXU","firstText":"Service"},
+  {"i":2,"region":"main","y":1126,"h":5629,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.sc-NsUQg.gmlMBV","firstText":"Unsere Leistungen im Überblick"},
+  {"i":3,"region":"footer","y":6867,"h":2196,"background":"rgb(246, 245, 242)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer__StyledFooter-sc-2e7c1bdb-4.bRlrfg","firstText":"Über Volkswagen"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":17,"w":30,"h":30,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de.html?myDealerId=20315","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":null,"text":"Nutzfahrzeuge","x":53,"y":24,"w":102,"h":16,"fontFamily":"vw-text","fontSize":16,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":197,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":237,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":277,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":317,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Service","x":30,"y":92,"w":300,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"ABB Autohaus Görlitz","x":30,"y":117,"w":300,"h":34,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":-0.24,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":30,"y":171,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":46,"y":171,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":62,"y":171,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":78,"y":171,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":94,"y":171,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"4.7 |","x":126,"y":167,"w":138,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"7 Bewertungen","x":159,"y":167,"w":105,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"#mydealer-reviews"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":271,"y":165,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"Ein Bild vom Standort des Händlers","x":0,"y":223,"w":360,"h":203,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[251,141],"src":"https://assets.volkswagen.com//is/image/cso/stage-service-only-1?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTMyMCZoZWk9MTgwJmJmYz1vZmYmMTMxMA=="},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":120,"y":461,"w":120,"h":120,"fit":"contain","shape":{"pos":"50% 50%","r":"12px"},"natural":[61,61],"src":"https://assets.volkswagen.com//is/image/cso/logo-service-only-1?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTMyMCZoZWk9MzIwJmJmYz1vZmYmNzYxMA=="},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Verantwortlich für die Inhalte auf dieser Seite ist die ABB Autohaus Görlitz Gm…","x":30,"y":605,"w":300,"h":36,"fontFamily":"vw-text","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0.08,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Impressum & Rechtliches","x":159,"y":623,"w":133,"h":18,"fontFamily":"vw-text","fontSize":12,"lineHeight":18,"fontWeight":"700","letterSpacing":0.08,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/haendler-werkstatt/abb-autohaus-goerlitz/impressum.html"},
+  {"section":1,"region":"main","kind":"control","tag":"select","role":"field","text":"Zentrale","x":47,"y":704,"w":266,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Unsere Abteilungen","x":47,"y":691,"w":101,"h":14,"fontFamily":"vw-text","fontSize":12,"lineHeight":13.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":289,"y":695,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":30,"y":763,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.google.com/maps/search/?api=1&query=Nieskyer%20Stra%C3%9Fe%20913%2C%2002828%20G%C3%B6rlitz"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Nieskyer Straße 913, 02828 Görlitz","x":30,"y":763,"w":266,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.google.com/maps/search/?api=1&query=Nieskyer%20Stra%C3%9Fe%20913%2C%2002828%20G%C3%B6rlitz"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":30,"y":931,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel: +49358138240"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"+49 3581 38240","x":30,"y":931,"w":141,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"tel: +49358138240"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Jetzt geöffnet","x":30,"y":811,"w":97,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"- 18:00 Uhr","x":135,"y":811,"w":79,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Montag - Freitag","x":30,"y":851,"w":116,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"07:00 - 18:00 Uhr","x":170,"y":851,"w":160,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Samstag","x":30,"y":879,"w":116,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"08:00 - 12:00 Uhr","x":170,"y":879,"w":160,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Ansprechpartner","x":30,"y":982,"w":300,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"#mydealer-ansprechpartner"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Termin vereinbaren","x":30,"y":1042,"w":300,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Unsere Leistungen im Überblick","x":30,"y":1182,"w":299,"h":67,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"200","letterSpacing":-0.24,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":30,"y":1273,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Service","x":66,"y":1273,"w":49,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Unsere Service Leistungen","x":30,"y":1353,"w":300,"h":96,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"200","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Eine Mechanikerin begutachtet ein Volkswagen Fahrzeug.","x":49,"y":1501,"w":270,"h":152,"fit":"fill","shape":{"pos":"50% 50%","r":"12px"},"natural":[165,93],"src":"https://assets.volkswagen.com//is/image/cso/Inspektion-HT?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTMyMCZoZWk9MTgwJmJmYz1vZmYmMTMxMA==","href":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#inspektion"},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Inspektionsservice","x":45,"y":1676,"w":250,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Profis am Werk: Lassen Sie alle Wartungsarbeiten von uns durchführen. Unsere Mi…","x":45,"y":1723,"w":250,"h":216,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":9},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr zum Inspektionsservice","x":45,"y":1959,"w":198,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html#inspektion"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Eine Frau sitzt entspannt auf einem Sofa und arbeitet an einem Laptop","x":0,"y":2129,"w":360,"h":203,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[216,121],"src":"https://assets.volkswagen.com/is/image/cso/tbo-key-visual-4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTMyMCZoZWk9MTgwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmZhMmQ=","href":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Reparatur und Service","x":15,"y":2347,"w":152,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Sie brauchen einen Service- oder Wartungstermin? Nutzen Sie das Onlineformular,…","x":15,"y":2444,"w":330,"h":96,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":4},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Servicetermin anfragenÖffnet einen externen Link","x":15,"y":2560,"w":330,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":181,"y":2567,"w":14,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Unsere weiteren Leistungen für Sie","x":30,"y":2672,"w":300,"h":67,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"200","letterSpacing":-0.24,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Original Zubehör®","x":50,"y":2761,"w":149,"h":33,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"100% Volkswagen Nutzfahrzeuge","x":50,"y":2799,"w":260,"h":53,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Mit unserem großen Sortiment an Original Zubehör statten Sie Ihr Volkswagen Nut…","x":50,"y":2872,"w":260,"h":116,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":4},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr erfahren","x":50,"y":2988,"w":97,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1,"href":"/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ihre Ansprechpartner","x":48,"y":3157,"w":264,"h":34,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"200","letterSpacing":-0.24,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":109,"y":3211,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:+49 3581    38240"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"+49 3581 38240","x":109,"y":3211,"w":141,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"tel:+49 3581    38240"},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Service","x":30,"y":3251,"w":56,"h":37,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Gebrauchtwagenverkauf","x":118,"y":3251,"w":174,"h":37,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":312,"y":3263,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":95,"y":3312,"w":170,"h":170,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Lukas Zenker","x":131,"y":3504,"w":99,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Serviceberater","x":131,"y":3536,"w":99,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":114,"y":3572,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:03581-382418"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"03581-382418","x":114,"y":3572,"w":131,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"tel:03581-382418"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":109,"y":3608,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"mailto:lukas.zenker@ambestenbuechner.de"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"E-Mail schreiben","x":109,"y":3608,"w":142,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"mailto:lukas.zenker@ambestenbuechner.de"},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"List","x":26,"y":3826,"w":154,"h":38,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Map","x":180,"y":3826,"w":154,"h":38,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"center","color":"rgb(72, 78, 95)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"ABB Autohaus Görlitz GmbH","x":38,"y":3896,"w":196,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":304,"y":3900,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%","r":"12px","by":[308,216]}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Service","x":46,"y":3924,"w":43,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Nieskyer Straße 913 02828 Görlitz","x":38,"y":3967,"w":141,"h":38,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Routenplanung","x":38,"y":4014,"w":105,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1,"href":"https://google.de/maps/dir//Nieskyer%20Stra%C3%9Fe%20913%20%0A02828%20G%C3%B6rlitz/@51.17305,14.96751,10z?hl=de"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"bookmark","x":294,"y":3967,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":38,"y":4059,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"tel:+49 3581    38240"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"+49 3581 38240","x":38,"y":4059,"w":141,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1,"href":"tel:+49 3581    38240"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":203,"y":4059,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"button","text":"Webseite","x":203,"y":4059,"w":92,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"VERKAUF ABB AUTOHAUS GÖRLITZ GMBH KUNDENBEWERTUNGEN","x":30,"y":4716,"w":300,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"4.7","x":148,"y":4784,"w":32,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":188,"y":4784,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"7 Bewertungen","x":105,"y":4821,"w":105,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"info","x":221,"y":4821,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Service","x":30,"y":4855,"w":49,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"4.7","x":288,"y":4855,"w":22,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":318,"y":4859,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"5 Sterne","x":30,"y":4894,"w":51,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"85.7%","x":293,"y":4894,"w":37,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"4 Sterne","x":30,"y":4939,"w":51,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"0.0%","x":300,"y":4939,"w":30,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"3 Sterne","x":30,"y":4984,"w":51,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"14.3%","x":293,"y":4984,"w":37,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"2 Sterne","x":30,"y":5029,"w":51,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"0.0%","x":300,"y":5029,"w":30,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"1 Stern","x":30,"y":5074,"w":43,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"0.0%","x":300,"y":5074,"w":30,"h":17,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Powered by","x":155,"y":5107,"w":71,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"image-car-advisor","x":238,"y":5111,"w":92,"h":14,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1024,151],"src":"https://assets.volkswagen.com/is/image/volkswagenag/caradvisor_logo_1024px?Zml0PWNyb3AlMkMxJndpZD0xMDI0JmhlaT0xNTEmZm10PXBuZy1hbHBoYSZiZmM9b2ZmJmY2YTg="},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":30,"y":5148,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":30,"y":5148,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Alle Kategorien","x":66,"y":5148,"w":264,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":30,"y":5188,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Service","x":66,"y":5188,"w":264,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"select","role":"field","text":"Alle Sterne","x":46,"y":5243,"w":268,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":290,"y":5241,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":30,"y":5324,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":46,"y":5324,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":62,"y":5324,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":78,"y":5324,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":94,"y":5324,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"2026-03-14","x":110,"y":5319,"w":74,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"SERVICE","x":270,"y":5319,"w":52,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Freundlich. Verbindlich. Zuverlässig.","x":30,"y":5358,"w":300,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":30,"y":5429,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":46,"y":5429,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":62,"y":5429,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":78,"y":5429,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":94,"y":5429,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"2025-12-09","x":110,"y":5424,"w":74,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"SERVICE","x":270,"y":5424,"w":52,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Sehr guter, netter und zuverlässiger Service.","x":30,"y":5463,"w":300,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"Volkswagen Pylon","x":30,"y":5654,"w":299,"h":168,"fit":"fill","shape":{"pos":"50% 50%","r":"12px"},"natural":[331,186],"src":"https://assets.volkswagen.com//is/image/cso/PKW-Pylon?Zml0PWNyb3AsMSZmbXQ9d2VicCZxbHQ9Nzkmd2lkPTUwMCZoZWk9MjgxJmJmYz1vZmYmZWE2Ng==","href":"https://www.volkswagen.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Volkswagen Highlights","x":30,"y":5842,"w":299,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Lust, auch die Leistungen, Modelle und Angebote an unserem Volkswagen Standort …","x":30,"y":5889,"w":299,"h":72,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Zu unserem Volkswagen Standort","x":30,"y":5981,"w":229,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"h2","text":"Das könnte Sie auch interessieren","x":30,"y":6061,"w":300,"h":67,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"200","letterSpacing":-0.24,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":2},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":15,"y":6152,"w":300,"h":400,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[360,480],"src":"https://assets.volkswagen.com/is/image/cso/as0451-vw-roadside-assistance?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc=","href":"/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Volkswagen Notdienst und Pannenhilfe","x":15,"y":6572,"w":272,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"24/7 Hilfe bei Pannen und Unfällen","x":15,"y":6596,"w":300,"h":53,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"200","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2,"href":"/de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"","x":333,"y":6152,"w":300,"h":399,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[275,367],"src":"https://assets.volkswagen.com/is/image/cso/as1117-vw-service-packages?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTM4MyZoZWk9NTEwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjE3NzE=","href":"/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Wartungsverträge für Volkswagen Nutzfahrzeuge","x":333,"y":6572,"w":300,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":2,"href":"/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=20315"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"h3","text":"Entspannt in die Werkstatt mit dem passenden Wartungsvertrag","x":333,"y":6620,"w":300,"h":80,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"200","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":3,"href":"/de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Über Volkswagen","x":45,"y":6924,"w":120,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"News","x":45,"y":6961,"w":34,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-newsroom.com/de"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Unternehmen","x":45,"y":6990,"w":84,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/unternehmen.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":45,"y":7019,"w":48,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-karriere.de/de.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Großkunden","x":45,"y":7048,"w":74,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Erklärung zur Barrierefreiheit","x":45,"y":7077,"w":176,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/unternehmen/erklaerung-zur-barrierefreiheit.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Konzern","x":45,"y":7147,"w":56,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Volkswagen Konzern","x":45,"y":7184,"w":125,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":45,"y":7213,"w":109,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de/investoren-15766"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Compliance im Konzern","x":45,"y":7242,"w":142,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de/integritaet-und-compliance-15705"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Kontakt Cyber Security","x":45,"y":7271,"w":138,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/kontakt-cyber-security.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Volkswagen PKW","x":45,"y":7300,"w":105,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen.de/de.sso.html"},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Social Media","x":45,"y":7369,"w":86,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Facebook","x":45,"y":7406,"w":58,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.facebook.com/VolkswagenNutzfahrzeuge"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Instagram","x":45,"y":7435,"w":62,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.instagram.com/volkswagen_nutzfahrzeuge"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"YouTube","x":45,"y":7464,"w":50,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"http://www.youtube.com/c/vwnutzfahrzeuge"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"TikTok","x":45,"y":7493,"w":38,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.tiktok.com/@volkswagen_nutzfahrzeuge"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"LinkedIn","x":45,"y":7523,"w":51,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.linkedin.com/company/volkswagen-commercial-vehicles-/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":45,"y":7576,"w":67,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/impressum.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nutzungsbedingungen","x":137,"y":7576,"w":137,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/nutzungsbedingungen.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutzerklärungen","x":45,"y":7612,"w":148,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/datenschutzerklaerungen.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie-Richtlinie","x":45,"y":7648,"w":104,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/cookie.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Lizenzhinweise Dritter","x":45,"y":7684,"w":135,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Angaben zum Digital Service Act (DSA)","x":45,"y":7720,"w":232,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/digital-service-act.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"EU Data Act","x":45,"y":7756,"w":72,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/eu-data-act.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Produktsicherheitsinformationen","x":45,"y":7792,"w":200,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Rückrufe","x":45,"y":7828,"w":54,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vorschriften","x":124,"y":7828,"w":74,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Kontakt","x":224,"y":7828,"w":47,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Händlersuche","x":45,"y":7864,"w":83,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/haendlersuche.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Newsletter","x":153,"y":7864,"w":67,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/kontakt/newsletter.html?myDealerId=20315"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"VERTRAG WIDERRUFEN","x":45,"y":7900,"w":148,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"700","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(115, 62, 1)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"© Volkswagen 2026","x":45,"y":7969,"w":150,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"left","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Disclaimer von Volkswagen AG","x":30,"y":8068,"w":300,"h":18,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einze…","x":66,"y":8098,"w":264,"h":845,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":38},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.dat.de/co2","x":133,"y":8922,"w":101,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.dat.de/co2"}
+ ]
+}

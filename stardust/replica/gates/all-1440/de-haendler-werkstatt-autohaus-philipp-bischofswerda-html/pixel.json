@@ -1,0 +1,286 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8038,
+    "mode": "overlap"
+  },
+  "heightDelta": -70,
+  "differingPixels": 1234750,
+  "pct": 10.67,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.88,
+  "textBoxes": 238,
+  "textPixels": 989366,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 19.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 27.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 10
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 20.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 26.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 25.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8038,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.29,
+    "differingPixels": 502138,
+    "compared": {
+      "width": 1440,
+      "height": 8121,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 962,
+        "shift": 22,
+        "cumulative": 22
+      },
+      {
+        "y": 1456,
+        "shift": 7,
+        "cumulative": 29
+      },
+      {
+        "y": 1916,
+        "shift": -3,
+        "cumulative": 26
+      },
+      {
+        "y": 3265,
+        "shift": 1,
+        "cumulative": 27
+      },
+      {
+        "y": 3523,
+        "shift": 9,
+        "cumulative": 36
+      },
+      {
+        "y": 3678,
+        "shift": 32,
+        "cumulative": 68
+      },
+      {
+        "y": 4082,
+        "shift": 6,
+        "cumulative": 74
+      },
+      {
+        "y": 4190,
+        "shift": 6,
+        "cumulative": 80
+      },
+      {
+        "y": 5081,
+        "shift": -4,
+        "cumulative": 76
+      },
+      {
+        "y": 7116,
+        "shift": -6,
+        "cumulative": 70
+      }
+    ],
+    "maxOffset": 80,
+    "totalShift": 96,
+    "insertedRows": 83,
+    "deletedRows": 13,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.7,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.3,
+        "unaligned": 6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.9,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.5,
+        "unaligned": 27.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 10
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 7.8,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3,
+        "unaligned": 4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.8,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.9,
+        "unaligned": 20.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.5,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 22.7,
+        "unaligned": 26.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 13.9,
+        "unaligned": 25.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.2,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.3,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8038,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 80,
+    "totalShift": 96,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 96px total — +22px at y=962, +7px at y=1456, −3px at y=1916, +1px at y=3265, +9px at y=3523, +32px at y=3678, … 4 more (bound 80px)"
+}

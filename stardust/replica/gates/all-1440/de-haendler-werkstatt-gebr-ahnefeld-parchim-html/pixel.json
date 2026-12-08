@@ -1,0 +1,264 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-gebr-ahnefeld-parchim-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-gebr-ahnefeld-parchim-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7275,
+    "mode": "overlap"
+  },
+  "heightDelta": -57,
+  "differingPixels": 1081071,
+  "pct": 10.32,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-gebr-ahnefeld-parchim-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.2,
+  "textBoxes": 234,
+  "textPixels": 887548,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 22.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 9.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 20.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 37.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 10.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7275,
+      "pct": 5.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.72,
+    "differingPixels": 499983,
+    "compared": {
+      "width": 1440,
+      "height": 7356,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 987,
+        "shift": 24,
+        "cumulative": 24
+      },
+      {
+        "y": 1200,
+        "shift": 2,
+        "cumulative": 26
+      },
+      {
+        "y": 2911,
+        "shift": 8,
+        "cumulative": 34
+      },
+      {
+        "y": 3123,
+        "shift": 33,
+        "cumulative": 67
+      },
+      {
+        "y": 3579,
+        "shift": 12,
+        "cumulative": 79
+      },
+      {
+        "y": 4470,
+        "shift": -4,
+        "cumulative": 75
+      },
+      {
+        "y": 4655,
+        "shift": 1,
+        "cumulative": 76
+      },
+      {
+        "y": 6339,
+        "shift": -19,
+        "cumulative": 57
+      },
+      {
+        "y": 6504,
+        "shift": -1,
+        "cumulative": 56
+      },
+      {
+        "y": 6947,
+        "shift": 1,
+        "cumulative": 57
+      }
+    ],
+    "maxOffset": 79,
+    "totalShift": 105,
+    "insertedRows": 81,
+    "deletedRows": 24,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.1,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.8,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.8,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.2,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.3,
+        "unaligned": 20.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 3.6,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 31.5,
+        "unaligned": 37.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 6.1,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.8,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7275,
+        "pct": 0.7,
+        "unaligned": 5.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-gebr-ahnefeld-parchim-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 73,
+    "totalShift": 105,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 105px total — +24px at y=987, +2px at y=1200, +8px at y=2911, +33px at y=3123, +12px at y=3579, −4px at y=4470, … 4 more (bound 73px)"
+}

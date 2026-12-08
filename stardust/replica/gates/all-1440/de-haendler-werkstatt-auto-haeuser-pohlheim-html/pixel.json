@@ -1,0 +1,296 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-haeuser-pohlheim-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-haeuser-pohlheim-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8041,
+    "mode": "overlap"
+  },
+  "heightDelta": -73,
+  "differingPixels": 1314428,
+  "pct": 11.35,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-haeuser-pohlheim-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.7,
+  "textBoxes": 248,
+  "textPixels": 1015059,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 19.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 29
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 10.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 14.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 19.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 26.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 25.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4.8
+    },
+    {
+      "y0": 8000,
+      "y1": 8041,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.03,
+    "differingPixels": 472471,
+    "compared": {
+      "width": 1440,
+      "height": 8139,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 987,
+        "shift": 24,
+        "cumulative": 24
+      },
+      {
+        "y": 1201,
+        "shift": 2,
+        "cumulative": 26
+      },
+      {
+        "y": 1435,
+        "shift": 5,
+        "cumulative": 31
+      },
+      {
+        "y": 1897,
+        "shift": -2,
+        "cumulative": 29
+      },
+      {
+        "y": 3503,
+        "shift": 9,
+        "cumulative": 38
+      },
+      {
+        "y": 4091,
+        "shift": 44,
+        "cumulative": 82
+      },
+      {
+        "y": 5085,
+        "shift": -4,
+        "cumulative": 78
+      },
+      {
+        "y": 5930,
+        "shift": -18,
+        "cumulative": 60
+      },
+      {
+        "y": 7126,
+        "shift": 12,
+        "cumulative": 72
+      },
+      {
+        "y": 7330,
+        "shift": 1,
+        "cumulative": 73
+      },
+      {
+        "y": 7778,
+        "shift": -1,
+        "cumulative": 72
+      },
+      {
+        "y": 7864,
+        "shift": 1,
+        "cumulative": 73
+      }
+    ],
+    "maxOffset": 82,
+    "totalShift": 123,
+    "insertedRows": 98,
+    "deletedRows": 25,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.4,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.6,
+        "unaligned": 19.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.6,
+        "unaligned": 29
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.9,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.2,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 10.1,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2.9,
+        "unaligned": 14.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 19.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 4.5,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 11.4,
+        "unaligned": 26.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 11.5,
+        "unaligned": 25.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.6,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.7,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 8000,
+        "y1": 8041,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-haeuser-pohlheim-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 80,
+    "totalShift": 123,
+    "pass": false
+  },
+  "reason": "offsets: 12 step(s), 123px total — +24px at y=987, +2px at y=1201, +5px at y=1435, −2px at y=1897, +9px at y=3503, +44px at y=4091, … 6 more (bound 80px)"
+}

@@ -1,0 +1,229 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7749,
+    "mode": "overlap"
+  },
+  "heightDelta": -103,
+  "differingPixels": 8118129,
+  "pct": 40.92,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 80.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 46.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 43.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 57.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 61.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 32.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 40.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 41.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 44
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 35.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 58.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 38.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 38.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 10.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2.1
+    },
+    {
+      "y0": 7500,
+      "y1": 7749,
+      "pct": 4.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 40.92,
+    "differingPixels": 8118129,
+    "compared": {
+      "width": 2560,
+      "height": 7749,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 80.8,
+        "unaligned": 80.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 46.5,
+        "unaligned": 46.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 43.7,
+        "unaligned": 43.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 57.8,
+        "unaligned": 57.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 61.7,
+        "unaligned": 61.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 32.5,
+        "unaligned": 32.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 40.9,
+        "unaligned": 40.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 41.7,
+        "unaligned": 41.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 44,
+        "unaligned": 44
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 35.1,
+        "unaligned": 35.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 58.1,
+        "unaligned": 58.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 38.5,
+        "unaligned": 38.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 38.1,
+        "unaligned": 38.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 10.8,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 7500,
+        "y1": 7749,
+        "pct": 4.4,
+        "unaligned": 4.4
+      }
+    ],
+    "diff": null,
+    "reason": "implausible map: 664 rows of back-and-forth shift (limit 600)",
+    "candidate": {
+      "pct": 31.98,
+      "steps": 6,
+      "totalShift": 767
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 40.92% > 10%"
+}

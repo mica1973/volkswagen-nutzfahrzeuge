@@ -1,0 +1,3609 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-08T00:39:01Z",
+    "stardustVersion": "0.10.0"
+  },
+  "site": {
+    "originUrl": "https://www.volkswagen-nutzfahrzeuge.de",
+    "deployUrl": null,
+    "extractedAt": "2026-12-07T10:55:44.025Z",
+    "pageCap": 0,
+    "totalDiscovered": 100,
+    "crawled": 100,
+    "entryUrl": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+    "pageSource": "stardust/.labs/site-plan.pages (--pages, 100 urls)",
+    "captureGaps": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-07T10:55:44.025Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "de-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+      "title": "Volkswagen Nutzfahrzeuge: Modelle, Service & mehr",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:53:43.847Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T13:18:56Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-html.json",
+      "prototypePath": "stardust/prototypes/de-html-proposed.html",
+      "migratedPath": "stardust/migrated/de.html"
+    },
+    {
+      "slug": "de-konfigurator-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html",
+      "title": "Konfigurator: Hier gestalten Sie Ihr Nutzfahrzeug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:53:42.598Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:23:31Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:21:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-konfigurator-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/konfigurator.html"
+    },
+    {
+      "slug": "de-modelle-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html",
+      "title": "VW Nutzfahrzeuge: Unsere Modelle auf einen Blick",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:53:44.762Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T13:46:39Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-html.json",
+      "prototypePath": "stardust/prototypes/de-modelle-html-proposed.html",
+      "migratedPath": "stardust/migrated/de/modelle.html"
+    },
+    {
+      "slug": "de-california-welt-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt.html",
+      "title": "Die California Welt: Vanlife-Abenteuer neu erleben",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:54:23.416Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:02:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:42:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-california-welt-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/california-welt.html"
+    },
+    {
+      "slug": "de-marke-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html",
+      "title": "Volkswagen Nutzfahrzeuge: Raum für unendliche Möglichkeiten",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:54:25.389Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:02:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:42:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-marke-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/marke.html"
+    },
+    {
+      "slug": "de-unternehmen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen.html",
+      "title": "Unternehmen: Lesen Sie mehr über unsere Geschichte",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:54:26.590Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:02:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:42:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-unternehmen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/unternehmen.html"
+    },
+    {
+      "slug": "de-formulare-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare.html",
+      "title": "Formulare: Alle wichtigen Anfragen auf einen Blick",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:55:03.861Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:23:31Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:21:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-formulare-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/formulare.html"
+    },
+    {
+      "slug": "de-haendlersuche-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html",
+      "title": "Die Händlersuche: Finden Sie Ihren Partner vor Ort",
+      "type": "unique",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:55:03.875Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:38:02Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendlersuche-html.json",
+      "prototypePath": "stardust/prototypes/de-haendlersuche-html-proposed.html",
+      "migratedPath": "stardust/migrated/de/haendlersuche.html"
+    },
+    {
+      "slug": "de-meine-bestellungen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/meine-bestellungen.html",
+      "title": "Meine Bestellungen",
+      "type": "unique",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:55:04.993Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T22:04:19Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-meine-bestellungen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/meine-bestellungen.html"
+    },
+    {
+      "slug": "de-modelle-konfiguration-laden-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/konfiguration-laden.html",
+      "title": "Konfiguration laden: Gespeicherte Daten abrufen",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:55:41.659Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-konfiguration-laden-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/modelle/konfiguration-laden.html"
+    },
+    {
+      "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+      "title": "Schnell verfügbare Neu-, Jahres- & Gebrauchtwagen",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:55:43.519Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:23:31Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:21:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html"
+    },
+    {
+      "slug": "de-modelle-crafter-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html",
+      "title": "Der Crafter: Die robuste Lösung für Ihr Business",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:55:50.825Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-crafter-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-caddy-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html",
+      "title": "Der neue Caddy | Volkswagen Nutzfahrzeuge",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:56:26.085Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-caddy-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-caddy-cargo-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy-cargo.html",
+      "title": "Der neue Caddy Cargo | Volkswagen Nutzfahrzeuge",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:56:24.035Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-caddy-cargo-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-california-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/california.html",
+      "title": "Der neue California | Volkswagen Nutzfahrzeuge",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:56:31.697Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-california-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-amarok-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/amarok.html",
+      "title": "Der Amarok Pick-up: Preise, Modelle & Konfigurator",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:57:05.538Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-amarok-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-transporter-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html",
+      "title": "Der Transporter – Modelle & Infos",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:57:16.340Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:20:21Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-transporter-html.json",
+      "prototypePath": "stardust/prototypes/de-modelle-transporter-html-proposed.html",
+      "migratedPath": "stardust/migrated/de/modelle/transporter.html"
+    },
+    {
+      "slug": "de-modelle-id-buzz-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz.html",
+      "title": "Der ID. Buzz: Elektro-Van für die mobile Zukunft",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:57:14.703Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-id-buzz-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-id-buzz-cargo-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html",
+      "title": "Der ID. Buzz Cargo: E-Transporter für Ihr Business",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:57:50.791Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-id-buzz-cargo-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-grand-california-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/grand-california.html",
+      "title": "Der neue Grand California: Komfort für Abenteurer",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:57:59.668Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-grand-california-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-caravelle-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caravelle.html",
+      "title": "Der Caravelle: Alle Infos und Konfigurator",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:57:58.092Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-caravelle-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-multivan-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html",
+      "title": "Der neue Multivan | Volkswagen Nutzfahrzeuge",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:58:42.029Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-multivan-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-transporter-modelle-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter-modelle.html",
+      "title": "Der Transporter – alle Varianten im Überblick",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:58:39.852Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:23:31Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:21:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-transporter-modelle-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/modelle/transporter-modelle.html"
+    },
+    {
+      "slug": "de-modelle-caddy-california-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy-california.html",
+      "title": "Der neue Caddy California: jetzt vorbestellen",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:58:51.462Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-caddy-california-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-modelle-id-california-cruise-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html",
+      "title": "Der ID. California Cruise: der erste vollelektrische California",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:59:23.375Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:33Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-modelle-id-california-cruise-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+      "title": "Umbauten finden: Anpassungen für Ihr Nutzfahrzeug",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:45:01.335Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:23:31Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:21:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-branchenloesungen-und-gewerbekunden-umbauten-finden-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html"
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+      "title": "Auf- & Umbauten für Gewerbekunden fix konfiguriert",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:59:39.405Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html",
+      "title": "Exklusive Vorteile für Gewerbekunden mit der ONE Business ID",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T09:59:58.218Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-connect-pro-dienste-connect-pro-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html",
+      "title": "Connect Pro",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:45:03.197Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T13:52:53Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-connect-pro-dienste-connect-pro-html.json",
+      "prototypePath": "stardust/prototypes/de-connect-pro-dienste-connect-pro-html-proposed.html",
+      "migratedPath": "stardust/migrated/de/connect-pro-dienste/connect-pro.html"
+    },
+    {
+      "slug": "de-connect-pro-dienste-proactive-service-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/proactive-service.html",
+      "title": "Proactive Service",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:00:18.359Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-connect-pro-dienste-proactive-service-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/fleet-interface-data.html",
+      "title": "Fleet Interface Data",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:45:42.562Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-connect-pro-dienste-fleet-interface-data-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/myvolkswagen-business.html",
+      "title": "myVolkswagen Business",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:00:42.846Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-connect-pro-dienste-myvolkswagen-business-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html",
+      "title": "Digitaler Marktplatz",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:00:56.861Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/online-fahrzeugbewertung.html",
+      "title": "Online-Fahrzeugbewertung",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:01:17.724Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-kauf-und-finanzierung-online-fahrzeugbewertung-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/wartungsvertraege.html",
+      "title": "Wartungsverträge: Voller Service für Ihr Fahrzeug",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:01:21.270Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-kauf-und-finanzierung-wartungsvertraege-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-besitzer-und-service-digitale-extras-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html",
+      "title": "Digitale Extras für Ihren Volkswagen",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:01:36.133Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-besitzer-und-service-digitale-extras-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html",
+      "title": "Ersatzteile & Flüssigkeiten: Für höchste Qualität",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:01:56.673Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html",
+      "title": "Original Zubehör: Für Komfort und Stil im Alltag",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:02:00.557Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen.html",
+      "title": "myVolkswagen Portal: Jetzt Ihre Vorteile entdecken",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:02:15.037Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-besitzer-und-service-myvolkswagen-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen-business.html",
+      "title": "myVolkswagen Business: Ihr Geschäftskundenportal",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:02:35.894Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-besitzer-und-service-myvolkswagen-business-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet.html",
+      "title": "Elektromobilität: Unsere Elektro- & Hybridmodelle",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:02:39.741Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-elektromobilitaet-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen.html",
+      "title": "Reichweite & Ladelösungen: Alles fürs E-Fahrzeug",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:46:25.102Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomes-fahren.html",
+      "title": "Autonomes Fahren: Zukunft der Mobilität erleben",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:03:16.974Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-autonomes-fahren-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomous-driving.html",
+      "title": "Autonomous Driving: Explore the Future of Mobility",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:45:44.791Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-autonomous-driving-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/id-buzz-storys.html",
+      "title": "ID. Buzz Storys: Geschichten, News & mehr Berichte",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:46:23.999Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:23:31Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:21:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-id-buzz-storys-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/elektrisch-und-autonom/id-buzz-storys.html"
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet-VWNDE-6286.html",
+      "title": "Elektrisch und Autonom | Volkswagen Nutzfahrzeuge",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:03:59.464Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-california-welt-california-club-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html",
+      "title": "Der California Club: Angebote & Vorteile genießen",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:03:57.918Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-california-welt-california-club-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-california-welt-california-magazin-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin.html",
+      "title": "Das California Magazin: Ratgeber rund ums Vanlife",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:04:11.026Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:23:31Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T18:21:43Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-california-welt-california-magazin-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/california-welt/california-magazin.html"
+    },
+    {
+      "slug": "de-california-welt-california-erlebnisse-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-erlebnisse.html",
+      "title": "California Reisen & Erlebnisse: Unsere Highlights",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:04:38.549Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-california-welt-california-erlebnisse-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-california-welt-california-zubehoer-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-zubehoer.html",
+      "title": "California Zubehör: Ergänzungen für dein Abenteuer",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:04:40.654Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-california-welt-california-zubehoer-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-unternehmen-karriere-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere.html",
+      "title": "Zukunft starten: Karriere bei VW Nutzfahrzeuge",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:04:49.489Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-unternehmen-karriere-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-unternehmen-nachhaltigkeit-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/nachhaltigkeit.html",
+      "title": "Nachhaltigkeit im Überblick: Unser Ansatz",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:05:18.527Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-unternehmen-nachhaltigkeit-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-unternehmen-75-jahre-bulli-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli.html",
+      "title": "75 Jahre Bulli-Jubiläum",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:47:04.989Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-unternehmen-75-jahre-bulli-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-unternehmen-fahrzeugabholung-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/fahrzeugabholung.html",
+      "title": "Fahrzeugabholung: So holen Sie Ihr Nutzfahrzeug ab",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:05:28.968Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-unternehmen-fahrzeugabholung-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "title": "Erklärung zur Barrierefreiheit: Zugang für alle",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:05:58.292Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-unternehmen-erklaerung-zur-barrierefreiheit-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/unternehmen/erklaerung-zur-barrierefreiheit.html"
+    },
+    {
+      "slug": "de-rechtliches-impressum-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html",
+      "title": "Impressum: Alle rechtlichen Infos auf einen Blick",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:05:57.409Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:02:57Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-impressum-html.json",
+      "prototypePath": "stardust/prototypes/de-rechtliches-impressum-html-proposed.html",
+      "migratedPath": "stardust/migrated/de/rechtliches/impressum.html"
+    },
+    {
+      "slug": "de-rechtliches-nutzungsbedingungen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/nutzungsbedingungen.html",
+      "title": "Unsere Nutzungsbedingungen: Rechtliche Grundlagen",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:06:07.739Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-nutzungsbedingungen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/nutzungsbedingungen.html"
+    },
+    {
+      "slug": "de-rechtliches-datenschutz-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz.html",
+      "title": "Datenschutz: Ihre Rechte & unser Schutzversprechen",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:06:39.988Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-datenschutz-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/datenschutz.html"
+    },
+    {
+      "slug": "de-rechtliches-cookie-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html",
+      "title": "Die Cookie-Richtlinie: So gehen wir mit Cookies um",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:06:37.760Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-cookie-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/cookie.html"
+    },
+    {
+      "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html",
+      "title": "Lizenzhinweise Dritter: Die Nutzungsbedingungen",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:06:46.047Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-lizenzhinweise-dritter-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/lizenzhinweise-dritter.html"
+    },
+    {
+      "slug": "de-rechtliches-kontakt-cyber-security-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/kontakt-cyber-security.html",
+      "title": "Kontakt zur Cyber Security: Ihr Ansprechpartner",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:07:16.929Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:06Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-kontakt-cyber-security-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/kontakt-cyber-security.html"
+    },
+    {
+      "slug": "de-rechtliches-datenschutzerklaerungen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutzerklaerungen.html",
+      "title": "Datenschutzerklärungen: Infos zu den Richtlinien",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:07:17.848Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:07Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-datenschutzerklaerungen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/datenschutzerklaerungen.html"
+    },
+    {
+      "slug": "de-rechtliches-digital-service-act-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html",
+      "title": "Der Digital Service Act: Digitale Dienstleistungen",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:07:25.180Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:07Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-digital-service-act-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/digital-service-act.html"
+    },
+    {
+      "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html",
+      "title": "Alles zu unseren Produktsicherheitsinformationen",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:07:54.658Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:07Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-produktsicherheitsinformationen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/produktsicherheitsinformationen.html"
+    },
+    {
+      "slug": "de-rechtliches-eu-data-act-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html",
+      "title": "EU Data Act: Ihre Rechte im digitalen Zeitalter",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:07:55.781Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:07Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-rechtliches-eu-data-act-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/rechtliches/eu-data-act.html"
+    },
+    {
+      "slug": "de-kontakt-newsletter-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html",
+      "title": "Newsletter: Nichts verpassen, immer informiert",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:08:03.313Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-kontakt-newsletter-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html",
+      "title": "Hilfe & Dialogcenter: Kontaktieren Sie uns jetzt!",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:08:33.477Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-kontakt-hilfe-und-dialogcenter-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-formulare-probefahrtanfrage-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/probefahrtanfrage.html",
+      "title": "Probefahrtanfrage: Testen Sie Ihr Wunschfahrzeug",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:08:35.035Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T13:58:43Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:09Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-formulare-probefahrtanfrage-html.json",
+      "prototypePath": "stardust/prototypes/de-formulare-probefahrtanfrage-html-proposed.html",
+      "migratedPath": "stardust/migrated/de/formulare/probefahrtanfrage.html"
+    },
+    {
+      "slug": "de-formulare-angebotsanfrage-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/angebotsanfrage.html",
+      "title": "Angebotsanfrage: Fordern Sie jetzt Ihr Angebot an",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:08:43.858Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-formulare-angebotsanfrage-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-formulare-haendler-kontakt-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/haendler-kontakt.html",
+      "title": "Händler-Kontakt: Schnell & direkt zu Ihrem Händler",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:09:13.228Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-formulare-haendler-kontakt-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-formulare-dsa-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/dsa.html",
+      "title": "Melde-Formular, Art. 16 DSA | Volkswagen Deutschland",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:09:14.899Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-formulare-dsa-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-formulare-angebotsanfrage-accordion-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/Angebotsanfrage_Accordion.html",
+      "title": "Angebotsanfrage: Fordern Sie jetzt Ihr Angebot an",
+      "type": "form",
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:09:24.258Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-formulare-angebotsanfrage-accordion-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-haendlersuche-details-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche/details.html",
+      "title": "Händlersuche – Detailansicht | Volkswagen Nutzfahrzeuge",
+      "type": "unique",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:48:27.238Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T22:04:19Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-08T00:15:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendlersuche-details-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendlersuche/details.html"
+    },
+    {
+      "slug": "de-promo-multistop-pathfinder-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/promo/multistop-pathfinder.html",
+      "title": "Multistop Pathfinder | Volkswagen Nutzfahrzeuge",
+      "type": "article",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:09:55.833Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-08T00:39:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-promo-multistop-pathfinder-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "de-ecommerce-vielen-dank-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/ecommerce/vielen-dank.html",
+      "title": "Vielen Dank!",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:10:04.090Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T19:05:26Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:24:07Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-ecommerce-vielen-dank-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/ecommerce/vielen-dank.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+      "title": "ABB Autohaus Görlitz",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:10:37.864Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T14:52:19Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T15:00:10Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-abb-autohaus-goerlitz-html.json",
+      "prototypePath": "stardust/prototypes/de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.html",
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/abb-autohaus-goerlitz.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/gebr-ahnefeld-parchim.html",
+      "title": "Gebr. Ahnefeld",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:10:38.963Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-gebr-ahnefeld-parchim-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/gebr-ahnefeld-parchim.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-philipp-bischofswerda.html",
+      "title": "Autohaus Philipp",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:10:45.824Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-philipp-bischofswerda.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-schmid-schwaig.html",
+      "title": "Autohaus Schmid",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:11:19.824Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-schmid-schwaig-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-schmid-schwaig.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html",
+      "title": "Autohaus Albertsmeyer Nordhausen",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:11:30.687Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-amann-stuehlingen.html",
+      "title": "Autohaus Amann",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:11:32.040Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-amann-stuehlingen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-amann-stuehlingen.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen.html",
+      "title": "AMB Automobile Borna Niederlassung Böhlen",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:12:00.317Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau.html",
+      "title": "AMB Automobile Borna Niederlassung Pegau",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:12:12.033Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/andreas-witt-berlin.html",
+      "title": "Andreas Witt",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:12:12.020Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-andreas-witt-berlin-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/andreas-witt-berlin.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf.html",
+      "title": "Premiumservice Andreas Pahl",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:12:45.277Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/asa-autohaus-halle.html",
+      "title": "ASA Autohaus",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:12:55.029Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:34Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-asa-autohaus-halle-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/asa-autohaus-halle.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/ascari-roettingen.html",
+      "title": "ascari",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:12:53.763Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-ascari-roettingen-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/ascari-roettingen.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/aswautomobile-weinsberg.html",
+      "title": "asw.AUTOMOBILE Weinsberg",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:13:26.494Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-aswautomobile-weinsberg-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/aswautomobile-weinsberg.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg.html",
+      "title": "Kurt Atzinger Nutzfahrzeuge",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:13:33.671Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-bojahr-heusweiler.html",
+      "title": "Autohaus Bojahr",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:13:34.766Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-bojahr-heusweiler.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-breitschwert-rothenburg.html",
+      "title": "Auto-Breitschwert",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:14:10.322Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-breitschwert-rothenburg-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/auto-breitschwert-rothenburg.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autocenter-burgenland-schoenburg.html",
+      "title": "Autocenter Burgenland",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:14:19.578Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autocenter-burgenland-schoenburg-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autocenter-burgenland-schoenburg.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-denk-neureichenau.html",
+      "title": "Auto-Denk",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:14:18.859Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-denk-neureichenau-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/auto-denk-neureichenau.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-doerge-northeim.html",
+      "title": "Auto-Dörge",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:14:52.953Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-doerge-northeim-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/auto-doerge-northeim.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn.html",
+      "title": "Autohaus Finkbeiner",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:47:48.312Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-grammer-rottenburg.html",
+      "title": "Auto Grammer",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:15:05.310Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-grammer-rottenburg-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/auto-grammer-rottenburg.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-guenther-raschau-markersbach.html",
+      "title": "Auto-Günther",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:47:06.677Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/auto-guenther-raschau-markersbach.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/auto-haeuser-pohlheim.html",
+      "title": "Auto-Häuser",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:47:47.427Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-auto-haeuser-pohlheim-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/auto-haeuser-pohlheim.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe.html",
+      "title": "Autohaus Achenbach Bad Laasphe",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:15:45.521Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe.html"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-amann-hersbruck.html",
+      "title": "Autohaus Amann",
+      "type": "dealer",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T10:16:17.429Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T17:32:40Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-07T19:27:35Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/de-haendler-werkstatt-autohaus-amann-hersbruck-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/de/haendler-werkstatt/autohaus-amann-hersbruck.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-08T01:16:05Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/de.html",
+        "outputPath": "de.html",
+        "slug": "de-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/konfigurator.html",
+        "outputPath": "de/konfigurator.html",
+        "slug": "de-konfigurator-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle.html",
+        "outputPath": "de/modelle.html",
+        "slug": "de-modelle-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/california-welt.html",
+        "outputPath": "de/california-welt.html",
+        "slug": "de-california-welt-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/marke.html",
+        "outputPath": "de/marke.html",
+        "slug": "de-marke-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/unternehmen.html",
+        "outputPath": "de/unternehmen.html",
+        "slug": "de-unternehmen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/formulare.html",
+        "outputPath": "de/formulare.html",
+        "slug": "de-formulare-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendlersuche.html",
+        "outputPath": "de/haendlersuche.html",
+        "slug": "de-haendlersuche-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/meine-bestellungen.html",
+        "outputPath": "de/meine-bestellungen.html",
+        "slug": "de-meine-bestellungen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/konfiguration-laden.html",
+        "outputPath": "de/modelle/konfiguration-laden.html",
+        "slug": "de-modelle-konfiguration-laden-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+        "outputPath": "de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+        "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/crafter.html",
+        "outputPath": "de/modelle/crafter.html",
+        "slug": "de-modelle-crafter-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/caddy.html",
+        "outputPath": "de/modelle/caddy.html",
+        "slug": "de-modelle-caddy-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/caddy-cargo.html",
+        "outputPath": "de/modelle/caddy-cargo.html",
+        "slug": "de-modelle-caddy-cargo-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/california.html",
+        "outputPath": "de/modelle/california.html",
+        "slug": "de-modelle-california-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/amarok.html",
+        "outputPath": "de/modelle/amarok.html",
+        "slug": "de-modelle-amarok-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/transporter.html",
+        "outputPath": "de/modelle/transporter.html",
+        "slug": "de-modelle-transporter-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/id-buzz.html",
+        "outputPath": "de/modelle/id-buzz.html",
+        "slug": "de-modelle-id-buzz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/id-buzz-cargo.html",
+        "outputPath": "de/modelle/id-buzz-cargo.html",
+        "slug": "de-modelle-id-buzz-cargo-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/grand-california.html",
+        "outputPath": "de/modelle/grand-california.html",
+        "slug": "de-modelle-grand-california-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/caravelle.html",
+        "outputPath": "de/modelle/caravelle.html",
+        "slug": "de-modelle-caravelle-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/multivan.html",
+        "outputPath": "de/modelle/multivan.html",
+        "slug": "de-modelle-multivan-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/transporter-modelle.html",
+        "outputPath": "de/modelle/transporter-modelle.html",
+        "slug": "de-modelle-transporter-modelle-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/caddy-california.html",
+        "outputPath": "de/modelle/caddy-california.html",
+        "slug": "de-modelle-caddy-california-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/modelle/id-california-cruise.html",
+        "outputPath": "de/modelle/id-california-cruise.html",
+        "slug": "de-modelle-id-california-cruise-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+        "outputPath": "de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+        "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+        "outputPath": "de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+        "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html",
+        "outputPath": "de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html",
+        "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/connect-pro-dienste/connect-pro.html",
+        "outputPath": "de/connect-pro-dienste/connect-pro.html",
+        "slug": "de-connect-pro-dienste-connect-pro-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/connect-pro-dienste/proactive-service.html",
+        "outputPath": "de/connect-pro-dienste/proactive-service.html",
+        "slug": "de-connect-pro-dienste-proactive-service-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/connect-pro-dienste/fleet-interface-data.html",
+        "outputPath": "de/connect-pro-dienste/fleet-interface-data.html",
+        "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/connect-pro-dienste/myvolkswagen-business.html",
+        "outputPath": "de/connect-pro-dienste/myvolkswagen-business.html",
+        "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html",
+        "outputPath": "de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html",
+        "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/kauf-und-finanzierung/online-fahrzeugbewertung.html",
+        "outputPath": "de/kauf-und-finanzierung/online-fahrzeugbewertung.html",
+        "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/kauf-und-finanzierung/wartungsvertraege.html",
+        "outputPath": "de/kauf-und-finanzierung/wartungsvertraege.html",
+        "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/besitzer-und-service/digitale-extras.html",
+        "outputPath": "de/besitzer-und-service/digitale-extras.html",
+        "slug": "de-besitzer-und-service-digitale-extras-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html",
+        "outputPath": "de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html",
+        "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html",
+        "outputPath": "de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html",
+        "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/besitzer-und-service/myvolkswagen.html",
+        "outputPath": "de/besitzer-und-service/myvolkswagen.html",
+        "slug": "de-besitzer-und-service-myvolkswagen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/besitzer-und-service/myvolkswagen-business.html",
+        "outputPath": "de/besitzer-und-service/myvolkswagen-business.html",
+        "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/elektrisch-und-autonom/elektromobilitaet.html",
+        "outputPath": "de/elektrisch-und-autonom/elektromobilitaet.html",
+        "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen.html",
+        "outputPath": "de/elektrisch-und-autonom/reichweite-und-ladeloesungen.html",
+        "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/elektrisch-und-autonom/autonomes-fahren.html",
+        "outputPath": "de/elektrisch-und-autonom/autonomes-fahren.html",
+        "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/elektrisch-und-autonom/autonomous-driving.html",
+        "outputPath": "de/elektrisch-und-autonom/autonomous-driving.html",
+        "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/elektrisch-und-autonom/id-buzz-storys.html",
+        "outputPath": "de/elektrisch-und-autonom/id-buzz-storys.html",
+        "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/elektrisch-und-autonom/elektromobilitaet-VWNDE-6286.html",
+        "outputPath": "de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286.html",
+        "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/california-welt/california-club.html",
+        "outputPath": "de/california-welt/california-club.html",
+        "slug": "de-california-welt-california-club-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/california-welt/california-magazin.html",
+        "outputPath": "de/california-welt/california-magazin.html",
+        "slug": "de-california-welt-california-magazin-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/california-welt/california-erlebnisse.html",
+        "outputPath": "de/california-welt/california-erlebnisse.html",
+        "slug": "de-california-welt-california-erlebnisse-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/california-welt/california-zubehoer.html",
+        "outputPath": "de/california-welt/california-zubehoer.html",
+        "slug": "de-california-welt-california-zubehoer-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/unternehmen/karriere.html",
+        "outputPath": "de/unternehmen/karriere.html",
+        "slug": "de-unternehmen-karriere-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/unternehmen/nachhaltigkeit.html",
+        "outputPath": "de/unternehmen/nachhaltigkeit.html",
+        "slug": "de-unternehmen-nachhaltigkeit-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/unternehmen/75-jahre-bulli.html",
+        "outputPath": "de/unternehmen/75-jahre-bulli.html",
+        "slug": "de-unternehmen-75-jahre-bulli-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/unternehmen/fahrzeugabholung.html",
+        "outputPath": "de/unternehmen/fahrzeugabholung.html",
+        "slug": "de-unternehmen-fahrzeugabholung-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+        "outputPath": "de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+        "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/impressum.html",
+        "outputPath": "de/rechtliches/impressum.html",
+        "slug": "de-rechtliches-impressum-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/nutzungsbedingungen.html",
+        "outputPath": "de/rechtliches/nutzungsbedingungen.html",
+        "slug": "de-rechtliches-nutzungsbedingungen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/datenschutz.html",
+        "outputPath": "de/rechtliches/datenschutz.html",
+        "slug": "de-rechtliches-datenschutz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/cookie.html",
+        "outputPath": "de/rechtliches/cookie.html",
+        "slug": "de-rechtliches-cookie-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/lizenzhinweise-dritter.html",
+        "outputPath": "de/rechtliches/lizenzhinweise-dritter.html",
+        "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/kontakt-cyber-security.html",
+        "outputPath": "de/rechtliches/kontakt-cyber-security.html",
+        "slug": "de-rechtliches-kontakt-cyber-security-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/datenschutzerklaerungen.html",
+        "outputPath": "de/rechtliches/datenschutzerklaerungen.html",
+        "slug": "de-rechtliches-datenschutzerklaerungen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/digital-service-act.html",
+        "outputPath": "de/rechtliches/digital-service-act.html",
+        "slug": "de-rechtliches-digital-service-act-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/produktsicherheitsinformationen.html",
+        "outputPath": "de/rechtliches/produktsicherheitsinformationen.html",
+        "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/rechtliches/eu-data-act.html",
+        "outputPath": "de/rechtliches/eu-data-act.html",
+        "slug": "de-rechtliches-eu-data-act-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/kontakt/newsletter.html",
+        "outputPath": "de/kontakt/newsletter.html",
+        "slug": "de-kontakt-newsletter-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/kontakt/hilfe-und-dialogcenter.html",
+        "outputPath": "de/kontakt/hilfe-und-dialogcenter.html",
+        "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/formulare/probefahrtanfrage.html",
+        "outputPath": "de/formulare/probefahrtanfrage.html",
+        "slug": "de-formulare-probefahrtanfrage-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/formulare/angebotsanfrage.html",
+        "outputPath": "de/formulare/angebotsanfrage.html",
+        "slug": "de-formulare-angebotsanfrage-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/formulare/haendler-kontakt.html",
+        "outputPath": "de/formulare/haendler-kontakt.html",
+        "slug": "de-formulare-haendler-kontakt-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/formulare/dsa.html",
+        "outputPath": "de/formulare/dsa.html",
+        "slug": "de-formulare-dsa-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/formulare/Angebotsanfrage_Accordion.html",
+        "outputPath": "de/formulare/angebotsanfrage-accordion.html",
+        "slug": "de-formulare-angebotsanfrage-accordion-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendlersuche/details.html",
+        "outputPath": "de/haendlersuche/details.html",
+        "slug": "de-haendlersuche-details-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/promo/multistop-pathfinder.html",
+        "outputPath": "de/promo/multistop-pathfinder.html",
+        "slug": "de-promo-multistop-pathfinder-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/ecommerce/vielen-dank.html",
+        "outputPath": "de/ecommerce/vielen-dank.html",
+        "slug": "de-ecommerce-vielen-dank-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+        "outputPath": "de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+        "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/gebr-ahnefeld-parchim.html",
+        "outputPath": "de/haendler-werkstatt/gebr-ahnefeld-parchim.html",
+        "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-philipp-bischofswerda.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-philipp-bischofswerda.html",
+        "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-schmid-schwaig.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-schmid-schwaig.html",
+        "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html",
+        "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-amann-stuehlingen.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-amann-stuehlingen.html",
+        "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen.html",
+        "outputPath": "de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen.html",
+        "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau.html",
+        "outputPath": "de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau.html",
+        "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/andreas-witt-berlin.html",
+        "outputPath": "de/haendler-werkstatt/andreas-witt-berlin.html",
+        "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf.html",
+        "outputPath": "de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf.html",
+        "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/asa-autohaus-halle.html",
+        "outputPath": "de/haendler-werkstatt/asa-autohaus-halle.html",
+        "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/ascari-roettingen.html",
+        "outputPath": "de/haendler-werkstatt/ascari-roettingen.html",
+        "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/aswautomobile-weinsberg.html",
+        "outputPath": "de/haendler-werkstatt/aswautomobile-weinsberg.html",
+        "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg.html",
+        "outputPath": "de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg.html",
+        "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-bojahr-heusweiler.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-bojahr-heusweiler.html",
+        "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/auto-breitschwert-rothenburg.html",
+        "outputPath": "de/haendler-werkstatt/auto-breitschwert-rothenburg.html",
+        "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autocenter-burgenland-schoenburg.html",
+        "outputPath": "de/haendler-werkstatt/autocenter-burgenland-schoenburg.html",
+        "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/auto-denk-neureichenau.html",
+        "outputPath": "de/haendler-werkstatt/auto-denk-neureichenau.html",
+        "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/auto-doerge-northeim.html",
+        "outputPath": "de/haendler-werkstatt/auto-doerge-northeim.html",
+        "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn.html",
+        "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/auto-grammer-rottenburg.html",
+        "outputPath": "de/haendler-werkstatt/auto-grammer-rottenburg.html",
+        "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/auto-guenther-raschau-markersbach.html",
+        "outputPath": "de/haendler-werkstatt/auto-guenther-raschau-markersbach.html",
+        "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/auto-haeuser-pohlheim.html",
+        "outputPath": "de/haendler-werkstatt/auto-haeuser-pohlheim.html",
+        "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-achenbach-bad-laasphe.html",
+        "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/de/haendler-werkstatt/autohaus-amann-hersbruck.html",
+        "outputPath": "de/haendler-werkstatt/autohaus-amann-hersbruck.html",
+        "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 44,
+    "bundledAssets": [
+      "canon.css",
+      "de-connect-pro-dienste-connect-pro-html-proposed.css",
+      "de-formulare-probefahrtanfrage-html-proposed.css",
+      "de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.css",
+      "de-haendlersuche-html-proposed.css",
+      "de-html-proposed.css",
+      "de-modelle-html-proposed.css",
+      "de-modelle-transporter-html-proposed.css",
+      "de-rechtliches-impressum-html-proposed.css",
+      "favicon.png",
+      "fonts/vwhead-bold.woff2",
+      "fonts/vwhead-light.woff2",
+      "fonts/vwhead-regular.woff2",
+      "fonts/vwtext-bold.woff2",
+      "fonts/vwtext-regular.woff2",
+      "icons/Add/small.svg",
+      "icons/Bookmark/default.svg",
+      "icons/Calc/default.svg",
+      "icons/Chat/default.svg",
+      "icons/Checkbox/default.svg",
+      "icons/ChevronDown/default.svg",
+      "icons/ChevronLeft/default.svg",
+      "icons/ChevronRight/default.svg",
+      "icons/ChevronRight/small.svg",
+      "icons/ConfiguratorCommercial/default.svg",
+      "icons/Contact/default.svg",
+      "icons/CustomerCenter/default.svg",
+      "icons/Electric/default.svg",
+      "icons/Filter/small.svg",
+      "icons/Info/default.svg",
+      "icons/Interior/default.svg",
+      "icons/Internet/default.svg",
+      "icons/Locate/default.svg",
+      "icons/Login/default.svg",
+      "icons/MagnifierMinus/default.svg",
+      "icons/MagnifierPlus/default.svg",
+      "icons/Mail/default.svg",
+      "icons/NewCarCommercial/default.svg",
+      "icons/Phone/default.svg",
+      "icons/Pin/default.svg",
+      "icons/Profile/default.svg",
+      "icons/StarFilled/default.svg",
+      "icons/StarFilled/small.svg",
+      "icons/Timer/default.svg"
+    ],
+    "pages": [
+      {
+        "slug": "de-html",
+        "file": "stardust/migrated/de.html",
+        "assetsBundled": 20
+      },
+      {
+        "slug": "de-modelle-html",
+        "file": "stardust/migrated/de/modelle.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-connect-pro-dienste-connect-pro-html",
+        "file": "stardust/migrated/de/connect-pro-dienste/connect-pro.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-formulare-probefahrtanfrage-html",
+        "file": "stardust/migrated/de/formulare/probefahrtanfrage.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-impressum-html",
+        "file": "stardust/migrated/de/rechtliches/impressum.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-transporter-html",
+        "file": "stardust/migrated/de/modelle/transporter.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "de-haendlersuche-html",
+        "file": "stardust/migrated/de/haendlersuche.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "de-california-welt-html",
+        "file": "stardust/migrated/de/california-welt.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-marke-html",
+        "file": "stardust/migrated/de/marke.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-unternehmen-html",
+        "file": "stardust/migrated/de/unternehmen.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-konfigurator-html",
+        "file": "stardust/migrated/de/konfigurator.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-formulare-html",
+        "file": "stardust/migrated/de/formulare.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+        "file": "stardust/migrated/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-transporter-modelle-html",
+        "file": "stardust/migrated/de/modelle/transporter-modelle.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+        "file": "stardust/migrated/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+        "file": "stardust/migrated/de/elektrisch-und-autonom/id-buzz-storys.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-california-welt-california-magazin-html",
+        "file": "stardust/migrated/de/california-welt/california-magazin.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/auto-denk-neureichenau.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/gebr-ahnefeld-parchim.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-philipp-bischofswerda.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-schmid-schwaig.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-amann-stuehlingen.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/andreas-witt-berlin.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/asa-autohaus-halle.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/ascari-roettingen.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/aswautomobile-weinsberg.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-bojahr-heusweiler.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/auto-breitschwert-rothenburg.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autocenter-burgenland-schoenburg.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/auto-doerge-northeim.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/auto-grammer-rottenburg.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/auto-guenther-raschau-markersbach.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/auto-haeuser-pohlheim.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+        "file": "stardust/migrated/de/haendler-werkstatt/autohaus-amann-hersbruck.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "de-modelle-konfiguration-laden-html",
+        "file": "stardust/migrated/de/modelle/konfiguration-laden.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+        "file": "stardust/migrated/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-nutzungsbedingungen-html",
+        "file": "stardust/migrated/de/rechtliches/nutzungsbedingungen.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-datenschutz-html",
+        "file": "stardust/migrated/de/rechtliches/datenschutz.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-cookie-html",
+        "file": "stardust/migrated/de/rechtliches/cookie.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+        "file": "stardust/migrated/de/rechtliches/lizenzhinweise-dritter.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-kontakt-cyber-security-html",
+        "file": "stardust/migrated/de/rechtliches/kontakt-cyber-security.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-datenschutzerklaerungen-html",
+        "file": "stardust/migrated/de/rechtliches/datenschutzerklaerungen.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-digital-service-act-html",
+        "file": "stardust/migrated/de/rechtliches/digital-service-act.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+        "file": "stardust/migrated/de/rechtliches/produktsicherheitsinformationen.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-rechtliches-eu-data-act-html",
+        "file": "stardust/migrated/de/rechtliches/eu-data-act.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-ecommerce-vielen-dank-html",
+        "file": "stardust/migrated/de/ecommerce/vielen-dank.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-meine-bestellungen-html",
+        "file": "stardust/migrated/de/meine-bestellungen.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-haendlersuche-details-html",
+        "file": "stardust/migrated/de/haendlersuche/details.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-crafter-html",
+        "file": "stardust/migrated/de/modelle/crafter.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-modelle-caddy-html",
+        "file": "stardust/migrated/de/modelle/caddy.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-caddy-cargo-html",
+        "file": "stardust/migrated/de/modelle/caddy-cargo.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-california-html",
+        "file": "stardust/migrated/de/modelle/california.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-amarok-html",
+        "file": "stardust/migrated/de/modelle/amarok.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-id-buzz-html",
+        "file": "stardust/migrated/de/modelle/id-buzz.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-id-buzz-cargo-html",
+        "file": "stardust/migrated/de/modelle/id-buzz-cargo.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-modelle-grand-california-html",
+        "file": "stardust/migrated/de/modelle/grand-california.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-caravelle-html",
+        "file": "stardust/migrated/de/modelle/caravelle.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-multivan-html",
+        "file": "stardust/migrated/de/modelle/multivan.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-caddy-california-html",
+        "file": "stardust/migrated/de/modelle/caddy-california.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-modelle-id-california-cruise-html",
+        "file": "stardust/migrated/de/modelle/id-california-cruise.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-kontakt-newsletter-html",
+        "file": "stardust/migrated/de/kontakt/newsletter.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-formulare-angebotsanfrage-html",
+        "file": "stardust/migrated/de/formulare/angebotsanfrage.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-formulare-haendler-kontakt-html",
+        "file": "stardust/migrated/de/formulare/haendler-kontakt.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-formulare-dsa-html",
+        "file": "stardust/migrated/de/formulare/dsa.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-formulare-angebotsanfrage-accordion-html",
+        "file": "stardust/migrated/de/formulare/angebotsanfrage-accordion.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-besitzer-und-service-digitale-extras-html",
+        "file": "stardust/migrated/de/besitzer-und-service/digitale-extras.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+        "file": "stardust/migrated/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+        "file": "stardust/migrated/de/besitzer-und-service/myvolkswagen-business.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-besitzer-und-service-myvolkswagen-html",
+        "file": "stardust/migrated/de/besitzer-und-service/myvolkswagen.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+        "file": "stardust/migrated/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+        "file": "stardust/migrated/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+        "file": "stardust/migrated/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-california-welt-california-club-html",
+        "file": "stardust/migrated/de/california-welt/california-club.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-california-welt-california-erlebnisse-html",
+        "file": "stardust/migrated/de/california-welt/california-erlebnisse.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-california-welt-california-zubehoer-html",
+        "file": "stardust/migrated/de/california-welt/california-zubehoer.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+        "file": "stardust/migrated/de/connect-pro-dienste/fleet-interface-data.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+        "file": "stardust/migrated/de/connect-pro-dienste/myvolkswagen-business.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-connect-pro-dienste-proactive-service-html",
+        "file": "stardust/migrated/de/connect-pro-dienste/proactive-service.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+        "file": "stardust/migrated/de/elektrisch-und-autonom/autonomes-fahren.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+        "file": "stardust/migrated/de/elektrisch-und-autonom/autonomous-driving.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+        "file": "stardust/migrated/de/elektrisch-und-autonom/elektromobilitaet.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+        "file": "stardust/migrated/de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+        "file": "stardust/migrated/de/elektrisch-und-autonom/reichweite-und-ladeloesungen.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+        "file": "stardust/migrated/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+        "file": "stardust/migrated/de/kauf-und-finanzierung/online-fahrzeugbewertung.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+        "file": "stardust/migrated/de/kauf-und-finanzierung/wartungsvertraege.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+        "file": "stardust/migrated/de/kontakt/hilfe-und-dialogcenter.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-promo-multistop-pathfinder-html",
+        "file": "stardust/migrated/de/promo/multistop-pathfinder.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-unternehmen-75-jahre-bulli-html",
+        "file": "stardust/migrated/de/unternehmen/75-jahre-bulli.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-unternehmen-fahrzeugabholung-html",
+        "file": "stardust/migrated/de/unternehmen/fahrzeugabholung.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-unternehmen-karriere-html",
+        "file": "stardust/migrated/de/unternehmen/karriere.html",
+        "assetsBundled": 3
+      },
+      {
+        "slug": "de-unternehmen-nachhaltigkeit-html",
+        "file": "stardust/migrated/de/unternehmen/nachhaltigkeit.html",
+        "assetsBundled": 3
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-08T01:16:05Z",
+      "rendered": [
+        "de-kontakt-newsletter-html"
+      ],
+      "unchanged": [
+        "de-formulare-angebotsanfrage-html",
+        "de-formulare-haendler-kontakt-html",
+        "de-formulare-dsa-html",
+        "de-formulare-angebotsanfrage-accordion-html"
+      ],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

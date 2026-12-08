@@ -1,0 +1,109 @@
+/* steps — numbered step-by-step list (source: step-by-step section) */
+.steps .steps-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps .steps-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  column-gap: var(--s100);
+  padding: var(--s200) var(--g1);
+  color: var(--c-ink);
+}
+
+.steps .steps-num {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.steps .steps-num p {
+  margin: 0;
+  padding: 0 0 8px;
+  background: var(--c-bg);
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.steps .steps-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--g1) + 32px);
+  width: 1px;
+  background: var(--c-ink);
+}
+
+.steps .steps-body :is(h2, h3, h4) {
+  margin: 0;
+  font-size: var(--fs-h3);
+  font-weight: 200;
+  line-height: 120%;
+}
+
+.steps .steps-body p {
+  margin: var(--s100) 0 0;
+  font-size: 1rem;
+  line-height: 150%;
+}
+
+@media (width >= 960px) {
+  .steps .steps-item {
+    grid-template-columns: 180px 1fr;
+    column-gap: 60px;
+    padding: 56px var(--g2) 56px 120px;
+  }
+
+  .steps .steps-item::before {
+    left: 210px;
+  }
+}
+
+/* section head (default content h2 before the list) */
+main .section:has(.steps) > .default-content-wrapper {
+  padding-inline: var(--g1);
+}
+
+main .section:has(.steps) > .default-content-wrapper h2 {
+  margin: 0;
+  color: var(--c-ink);
+  font-size: var(--fs-h2);
+  font-weight: 200;
+  line-height: 120%;
+}
+
+@media (width >= 960px) {
+  main .section:has(.steps) > .default-content-wrapper {
+    padding-inline: 300px var(--g2);
+  }
+}
+
+/* variant `timeline` (cluster-article step-by-step sections): the source sets each step's copy
+   58px below its number top and spaces steps 156px (mobile) / 189px (desktop) + copy height */
+.steps.timeline .steps-item {
+  column-gap: 11px;
+  padding-block: 49px;
+  padding-right: 30px;
+}
+
+.steps.timeline .steps-body {
+  padding-top: 58px;
+}
+
+.steps.timeline .steps-body > :first-child {
+  margin-top: 0;
+}
+
+@media (width >= 960px) {
+  .steps.timeline .steps-item {
+    column-gap: 60px;
+    padding-block: 66px 65px;
+    padding-right: var(--g2);
+  }
+}

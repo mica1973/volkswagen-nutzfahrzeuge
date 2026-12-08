@@ -1,0 +1,3040 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T20:43:19.779Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-haendler-werkstatt-asa-autohaus-halle-html",
+      "de-haendler-werkstatt-ascari-roettingen-html",
+      "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "de-haendler-werkstatt-auto-doerge-northeim-html",
+      "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "de-haendler-werkstatt-abb-autohaus-goerlitz-html"
+    ]
+  },
+  "totals": {
+    "pages": 22,
+    "pass": 17,
+    "pixelOnlyPass": 20,
+    "overridePass": 0,
+    "fail": 5,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 3,
+    "failUnits": 0,
+    "unitsNotDeclared": 22,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 15,
+    "failOffsets": 2,
+    "offsetsWithinTolerance": 18,
+    "referenceUnstable": 0,
+    "passWithOverrides": 17
+  },
+  "rows": [
+    {
+      "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+      "path": "/de/haendler-werkstatt/abb-autohaus-goerlitz",
+      "template": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.52,
+      "textPct": 14.83,
+      "heightDelta": 1,
+      "originH": 9063,
+      "edsH": 9062,
+      "alignedPct": 2.92,
+      "alignedUsed": true,
+      "totalShift": 63,
+      "steps": [
+        {
+          "y": 829,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 937,
+          "shift": 1,
+          "cumulative": 7
+        },
+        {
+          "y": 982,
+          "shift": 5,
+          "cumulative": 12
+        },
+        {
+          "y": 2051,
+          "shift": 13,
+          "cumulative": 25
+        },
+        {
+          "y": 3599,
+          "shift": -27,
+          "cumulative": -2
+        },
+        {
+          "y": 4823,
+          "shift": 1,
+          "cumulative": -1
+        },
+        {
+          "y": 4999,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 8231,
+          "shift": 1,
+          "cumulative": -1
+        },
+        {
+          "y": 8314,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 8400,
+          "shift": 1,
+          "cumulative": -1
+        },
+        {
+          "y": 8462,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 8569,
+          "shift": 1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 91,
+      "offsetTolerance": 453,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 8,
+        "hiddenButtons": 0,
+        "findings": 13,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:15.5%",
+        "2000-2500:20.7%",
+        "6000-6500:22.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+      "path": "/de/haendler-werkstatt/asa-autohaus-halle",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.02,
+      "textPct": 17.13,
+      "heightDelta": 45,
+      "originH": 9626,
+      "edsH": 9581,
+      "alignedPct": 3.95,
+      "alignedUsed": true,
+      "totalShift": 149,
+      "steps": [
+        {
+          "y": 187,
+          "shift": -40,
+          "cumulative": -40
+        },
+        {
+          "y": 1032,
+          "shift": 12,
+          "cumulative": -28
+        },
+        {
+          "y": 1566,
+          "shift": -7,
+          "cumulative": -35
+        },
+        {
+          "y": 2005,
+          "shift": -1,
+          "cumulative": -36
+        },
+        {
+          "y": 2377,
+          "shift": 14,
+          "cumulative": -22
+        },
+        {
+          "y": 2675,
+          "shift": -2,
+          "cumulative": -24
+        },
+        {
+          "y": 3403,
+          "shift": -43,
+          "cumulative": -67
+        },
+        {
+          "y": 5904,
+          "shift": 5,
+          "cumulative": -62
+        },
+        {
+          "y": 6287,
+          "shift": 1,
+          "cumulative": -61
+        },
+        {
+          "y": 7462,
+          "shift": 16,
+          "cumulative": -45
+        },
+        {
+          "y": 8709,
+          "shift": 1,
+          "cumulative": -44
+        },
+        {
+          "y": 8771,
+          "shift": -1,
+          "cumulative": -45
+        }
+      ],
+      "offsetBound": 96,
+      "offsetTolerance": 481,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 149px total, largest step 43px (strict bound 96px, tolerance 481px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 14,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-asa-autohaus-halle-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:27.9%",
+        "1500-2000:21.8%",
+        "2500-3000:16.5%",
+        "5000-5500:27.9%",
+        "6000-6500:27%",
+        "6500-7000:68.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+      "path": "/de/haendler-werkstatt/ascari-roettingen",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.06,
+      "textPct": 19.16,
+      "heightDelta": 8,
+      "originH": 7839,
+      "edsH": 7831,
+      "alignedPct": 4.66,
+      "alignedUsed": true,
+      "totalShift": 158,
+      "steps": [
+        {
+          "y": 1004,
+          "shift": 56,
+          "cumulative": 56
+        },
+        {
+          "y": 1059,
+          "shift": 5,
+          "cumulative": 61
+        },
+        {
+          "y": 2128,
+          "shift": 13,
+          "cumulative": 74
+        },
+        {
+          "y": 2429,
+          "shift": -1,
+          "cumulative": 73
+        },
+        {
+          "y": 3677,
+          "shift": -25,
+          "cumulative": 48
+        },
+        {
+          "y": 4732,
+          "shift": -56,
+          "cumulative": -8
+        },
+        {
+          "y": 5673,
+          "shift": -1,
+          "cumulative": -9
+        },
+        {
+          "y": 5805,
+          "shift": 1,
+          "cumulative": -8
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 391,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 158px total, largest step 56px (strict bound 78px, tolerance 391px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 8,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-ascari-roettingen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:26.1%",
+        "2000-2500:38.6%",
+        "5000-5500:29.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "path": "/de/haendler-werkstatt/aswautomobile-weinsberg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.96,
+      "textPct": 26.16,
+      "heightDelta": 260,
+      "originH": 10388,
+      "edsH": 10128,
+      "alignedPct": 7.07,
+      "alignedUsed": true,
+      "totalShift": 408,
+      "steps": [
+        {
+          "y": 256,
+          "shift": 15,
+          "cumulative": 15
+        },
+        {
+          "y": 816,
+          "shift": -199,
+          "cumulative": -184
+        },
+        {
+          "y": 1295,
+          "shift": -19,
+          "cumulative": -203
+        },
+        {
+          "y": 1595,
+          "shift": 12,
+          "cumulative": -191
+        },
+        {
+          "y": 2155,
+          "shift": -23,
+          "cumulative": -214
+        },
+        {
+          "y": 2426,
+          "shift": -12,
+          "cumulative": -226
+        },
+        {
+          "y": 2815,
+          "shift": -1,
+          "cumulative": -227
+        },
+        {
+          "y": 3139,
+          "shift": 13,
+          "cumulative": -214
+        },
+        {
+          "y": 4164,
+          "shift": -44,
+          "cumulative": -258
+        },
+        {
+          "y": 4408,
+          "shift": -11,
+          "cumulative": -269
+        },
+        {
+          "y": 4746,
+          "shift": 6,
+          "cumulative": -263
+        },
+        {
+          "y": 4796,
+          "shift": 6,
+          "cumulative": -257
+        }
+      ],
+      "offsetBound": 104,
+      "offsetTolerance": 519,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 408px total, largest step 199px (strict bound 104px, tolerance 519px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 12,
+        "hiddenButtons": 0,
+        "findings": 18,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:23.8%",
+        "1500-2000:40.6%",
+        "2000-2500:32.3%",
+        "2500-3000:20.6%",
+        "3000-3500:74.5%",
+        "4000-4500:15.9%",
+        "4500-5000:16.9%",
+        "6000-6500:16.5%",
+        "6500-7000:41.8%",
+        "7000-7500:64.2%",
+        "7500-8000:36.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "path": "/de/haendler-werkstatt/auto-breitschwert-rothenburg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.63,
+      "textPct": 15.97,
+      "heightDelta": 58,
+      "originH": 9183,
+      "edsH": 9125,
+      "alignedPct": 3.62,
+      "alignedUsed": true,
+      "totalShift": 98,
+      "steps": [
+        {
+          "y": 993,
+          "shift": -9,
+          "cumulative": -9
+        },
+        {
+          "y": 2105,
+          "shift": 13,
+          "cumulative": 4
+        },
+        {
+          "y": 3131,
+          "shift": -44,
+          "cumulative": -40
+        },
+        {
+          "y": 5736,
+          "shift": -19,
+          "cumulative": -59
+        },
+        {
+          "y": 7149,
+          "shift": 1,
+          "cumulative": -58
+        },
+        {
+          "y": 7370,
+          "shift": -1,
+          "cumulative": -59
+        },
+        {
+          "y": 7594,
+          "shift": 1,
+          "cumulative": -58
+        },
+        {
+          "y": 8286,
+          "shift": -1,
+          "cumulative": -59
+        },
+        {
+          "y": 8351,
+          "shift": 1,
+          "cumulative": -58
+        },
+        {
+          "y": 8455,
+          "shift": -1,
+          "cumulative": -59
+        },
+        {
+          "y": 8520,
+          "shift": 1,
+          "cumulative": -58
+        },
+        {
+          "y": 8624,
+          "shift": -1,
+          "cumulative": -59
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 459,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 98px total, largest step 44px (strict bound 92px, tolerance 459px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 14,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "5500-6000:23.2%",
+        "6000-6500:43.9%",
+        "6500-7000:29.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "path": "/de/haendler-werkstatt/auto-denk-neureichenau",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.32,
+      "textPct": 20.84,
+      "heightDelta": 198,
+      "originH": 9274,
+      "edsH": 9076,
+      "alignedPct": 5.33,
+      "alignedUsed": true,
+      "totalShift": 284,
+      "steps": [
+        {
+          "y": 931,
+          "shift": -55,
+          "cumulative": -55
+        },
+        {
+          "y": 1730,
+          "shift": -117,
+          "cumulative": -172
+        },
+        {
+          "y": 2082,
+          "shift": -32,
+          "cumulative": -204
+        },
+        {
+          "y": 2834,
+          "shift": 13,
+          "cumulative": -191
+        },
+        {
+          "y": 3947,
+          "shift": -36,
+          "cumulative": -227
+        },
+        {
+          "y": 5088,
+          "shift": -1,
+          "cumulative": -228
+        },
+        {
+          "y": 5148,
+          "shift": 1,
+          "cumulative": -227
+        },
+        {
+          "y": 5747,
+          "shift": 29,
+          "cumulative": -198
+        }
+      ],
+      "offsetBound": 93,
+      "offsetTolerance": 463,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 284px total, largest step 117px (strict bound 93px, tolerance 463px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 14,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:29.6%",
+        "1500-2000:19.4%",
+        "2000-2500:32%",
+        "2500-3000:51.8%",
+        "3000-3500:26.1%",
+        "5000-5500:21.2%",
+        "5500-6000:37%",
+        "6000-6500:53.7%",
+        "6500-7000:44.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+      "path": "/de/haendler-werkstatt/auto-doerge-northeim",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.85,
+      "textPct": 15.43,
+      "heightDelta": 21,
+      "originH": 10255,
+      "edsH": 10234,
+      "alignedPct": 3.86,
+      "alignedUsed": true,
+      "totalShift": 125,
+      "steps": [
+        {
+          "y": 1387,
+          "shift": -25,
+          "cumulative": -25
+        },
+        {
+          "y": 1911,
+          "shift": 1,
+          "cumulative": -24
+        },
+        {
+          "y": 2230,
+          "shift": 12,
+          "cumulative": -12
+        },
+        {
+          "y": 2540,
+          "shift": 1,
+          "cumulative": -11
+        },
+        {
+          "y": 2634,
+          "shift": -1,
+          "cumulative": -12
+        },
+        {
+          "y": 3006,
+          "shift": 12,
+          "cumulative": 0
+        },
+        {
+          "y": 4032,
+          "shift": -43,
+          "cumulative": -43
+        },
+        {
+          "y": 6533,
+          "shift": 5,
+          "cumulative": -38
+        },
+        {
+          "y": 8091,
+          "shift": 17,
+          "cumulative": -21
+        },
+        {
+          "y": 8773,
+          "shift": 1,
+          "cumulative": -20
+        },
+        {
+          "y": 9262,
+          "shift": -1,
+          "cumulative": -21
+        },
+        {
+          "y": 9338,
+          "shift": 1,
+          "cumulative": -20
+        }
+      ],
+      "offsetBound": 103,
+      "offsetTolerance": 512,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 125px total, largest step 43px (strict bound 103px, tolerance 512px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 11,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-auto-doerge-northeim-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:25.8%",
+        "6500-7000:19.8%",
+        "7000-7500:45.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "path": "/de/haendler-werkstatt/auto-grammer-rottenburg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.38,
+      "textPct": 16.86,
+      "heightDelta": 17,
+      "originH": 9799,
+      "edsH": 9782,
+      "alignedPct": 3.95,
+      "alignedUsed": true,
+      "totalShift": 109,
+      "steps": [
+        {
+          "y": 964,
+          "shift": 12,
+          "cumulative": 12
+        },
+        {
+          "y": 1824,
+          "shift": -23,
+          "cumulative": -11
+        },
+        {
+          "y": 2094,
+          "shift": -12,
+          "cumulative": -23
+        },
+        {
+          "y": 2483,
+          "shift": -1,
+          "cumulative": -24
+        },
+        {
+          "y": 2807,
+          "shift": 13,
+          "cumulative": -11
+        },
+        {
+          "y": 4368,
+          "shift": -19,
+          "cumulative": -30
+        },
+        {
+          "y": 4543,
+          "shift": 8,
+          "cumulative": -22
+        },
+        {
+          "y": 5613,
+          "shift": -1,
+          "cumulative": -23
+        },
+        {
+          "y": 5673,
+          "shift": 1,
+          "cumulative": -22
+        },
+        {
+          "y": 6248,
+          "shift": 5,
+          "cumulative": -17
+        },
+        {
+          "y": 6631,
+          "shift": 1,
+          "cumulative": -16
+        },
+        {
+          "y": 8044,
+          "shift": -1,
+          "cumulative": -17
+        }
+      ],
+      "offsetBound": 98,
+      "offsetTolerance": 489,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 109px total, largest step 23px (strict bound 98px, tolerance 489px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 14,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:24.1%",
+        "2000-2500:20%",
+        "5500-6000:27.8%",
+        "6500-7000:15.1%",
+        "7000-7500:33.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "path": "/de/haendler-werkstatt/auto-guenther-raschau-markersbach",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.92,
+      "textPct": 24.91,
+      "heightDelta": 353,
+      "originH": 8299,
+      "edsH": 7946,
+      "alignedPct": 7.96,
+      "alignedUsed": true,
+      "totalShift": 463,
+      "steps": [
+        {
+          "y": 675,
+          "shift": -355,
+          "cumulative": -355
+        },
+        {
+          "y": 1810,
+          "shift": -1,
+          "cumulative": -356
+        },
+        {
+          "y": 2134,
+          "shift": 14,
+          "cumulative": -342
+        },
+        {
+          "y": 2432,
+          "shift": -2,
+          "cumulative": -344
+        },
+        {
+          "y": 3160,
+          "shift": -43,
+          "cumulative": -387
+        },
+        {
+          "y": 4225,
+          "shift": 16,
+          "cumulative": -371
+        },
+        {
+          "y": 4890,
+          "shift": 18,
+          "cumulative": -353
+        },
+        {
+          "y": 5131,
+          "shift": 1,
+          "cumulative": -352
+        },
+        {
+          "y": 6292,
+          "shift": -1,
+          "cumulative": -353
+        },
+        {
+          "y": 6516,
+          "shift": 1,
+          "cumulative": -352
+        },
+        {
+          "y": 6737,
+          "shift": -1,
+          "cumulative": -353
+        },
+        {
+          "y": 7403,
+          "shift": 1,
+          "cumulative": -352
+        }
+      ],
+      "offsetBound": 83,
+      "offsetTolerance": 414,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 21 step(s), 463px total — −355px at y=675, −1px at y=1810, +14px at y=2134, −2px at y=2432, −43px at y=3160, +16px at y=4225, … 15 more (bound 83px) — over the roster tolerance 414px"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 10,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:19.2%",
+        "1500-2000:40.6%",
+        "2000-2500:52.2%",
+        "4500-5000:34.2%",
+        "5000-5500:70.2%",
+        "5500-6000:41%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "path": "/de/haendler-werkstatt/auto-haeuser-pohlheim",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.33,
+      "textPct": 28.03,
+      "heightDelta": 379,
+      "originH": 10056,
+      "edsH": 9677,
+      "alignedPct": 7.88,
+      "alignedUsed": true,
+      "totalShift": 459,
+      "steps": [
+        {
+          "y": 630,
+          "shift": -334,
+          "cumulative": -334
+        },
+        {
+          "y": 2072,
+          "shift": -35,
+          "cumulative": -369
+        },
+        {
+          "y": 2328,
+          "shift": -1,
+          "cumulative": -370
+        },
+        {
+          "y": 2807,
+          "shift": 12,
+          "cumulative": -358
+        },
+        {
+          "y": 4351,
+          "shift": -42,
+          "cumulative": -400
+        },
+        {
+          "y": 6465,
+          "shift": 5,
+          "cumulative": -395
+        },
+        {
+          "y": 6715,
+          "shift": -1,
+          "cumulative": -396
+        },
+        {
+          "y": 7891,
+          "shift": 18,
+          "cumulative": -378
+        },
+        {
+          "y": 8049,
+          "shift": -1,
+          "cumulative": -379
+        },
+        {
+          "y": 9202,
+          "shift": 1,
+          "cumulative": -378
+        },
+        {
+          "y": 9240,
+          "shift": -1,
+          "cumulative": -379
+        },
+        {
+          "y": 9371,
+          "shift": 1,
+          "cumulative": -378
+        }
+      ],
+      "offsetBound": 101,
+      "offsetTolerance": 502,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 19 step(s), 459px total — −334px at y=630, −35px at y=2072, −1px at y=2328, +12px at y=2807, −42px at y=4351, +5px at y=6465, … 13 more (bound 101px) — one step of 334px, over 200px (roster tolerance 502px)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 11,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:32.9%",
+        "1500-2000:40.6%",
+        "2000-2500:23.1%",
+        "2500-3000:58.6%",
+        "3000-3500:22.2%",
+        "5500-6000:18%",
+        "6000-6500:24.8%",
+        "6500-7000:70.9%",
+        "7000-7500:51%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "path": "/de/haendler-werkstatt/autocenter-burgenland-schoenburg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.32,
+      "textPct": 14.72,
+      "heightDelta": -11,
+      "originH": 9182,
+      "edsH": 9193,
+      "alignedPct": 3.8,
+      "alignedUsed": true,
+      "totalShift": 127,
+      "steps": [
+        {
+          "y": 1012,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 2115,
+          "shift": 13,
+          "cumulative": 22
+        },
+        {
+          "y": 3141,
+          "shift": -44,
+          "cumulative": -22
+        },
+        {
+          "y": 3705,
+          "shift": -8,
+          "cumulative": -30
+        },
+        {
+          "y": 5605,
+          "shift": 40,
+          "cumulative": 10
+        },
+        {
+          "y": 7148,
+          "shift": 1,
+          "cumulative": 11
+        },
+        {
+          "y": 7369,
+          "shift": -1,
+          "cumulative": 10
+        },
+        {
+          "y": 7593,
+          "shift": 1,
+          "cumulative": 11
+        },
+        {
+          "y": 8285,
+          "shift": -1,
+          "cumulative": 10
+        },
+        {
+          "y": 8350,
+          "shift": 1,
+          "cumulative": 11
+        },
+        {
+          "y": 8454,
+          "shift": -1,
+          "cumulative": 10
+        },
+        {
+          "y": 8519,
+          "shift": 1,
+          "cumulative": 11
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 459,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 127px total, largest step 44px (strict bound 92px, tolerance 459px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 10,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:19.4%",
+        "5000-5500:25%",
+        "6000-6500:18%",
+        "6500-7000:20.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "path": "/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.63,
+      "textPct": 17.01,
+      "heightDelta": 47,
+      "originH": 9196,
+      "edsH": 9149,
+      "alignedPct": 3.92,
+      "alignedUsed": true,
+      "totalShift": 121,
+      "steps": [
+        {
+          "y": 223,
+          "shift": -34,
+          "cumulative": -34
+        },
+        {
+          "y": 1049,
+          "shift": 12,
+          "cumulative": -22
+        },
+        {
+          "y": 2118,
+          "shift": 13,
+          "cumulative": -9
+        },
+        {
+          "y": 3144,
+          "shift": -44,
+          "cumulative": -53
+        },
+        {
+          "y": 5696,
+          "shift": 5,
+          "cumulative": -48
+        },
+        {
+          "y": 7162,
+          "shift": 1,
+          "cumulative": -47
+        },
+        {
+          "y": 7383,
+          "shift": -1,
+          "cumulative": -48
+        },
+        {
+          "y": 7607,
+          "shift": 1,
+          "cumulative": -47
+        },
+        {
+          "y": 8299,
+          "shift": -1,
+          "cumulative": -48
+        },
+        {
+          "y": 8364,
+          "shift": 1,
+          "cumulative": -47
+        },
+        {
+          "y": 8468,
+          "shift": -1,
+          "cumulative": -48
+        },
+        {
+          "y": 8533,
+          "shift": 1,
+          "cumulative": -47
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 459,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 121px total, largest step 44px (strict bound 92px, tolerance 459px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 11,
+        "hiddenButtons": 0,
+        "findings": 16,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:24.1%",
+        "1500-2000:19.5%",
+        "5000-5500:18%",
+        "5500-6000:21.9%",
+        "6000-6500:36.7%",
+        "6500-7000:30.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "path": "/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.13,
+      "textPct": 19.9,
+      "heightDelta": 204,
+      "originH": 13510,
+      "edsH": 13306,
+      "alignedPct": 9.21,
+      "alignedUsed": true,
+      "totalShift": 374,
+      "steps": [
+        {
+          "y": 223,
+          "shift": -34,
+          "cumulative": -34
+        },
+        {
+          "y": 1431,
+          "shift": 16,
+          "cumulative": -18
+        },
+        {
+          "y": 1857,
+          "shift": 15,
+          "cumulative": -3
+        },
+        {
+          "y": 2324,
+          "shift": 2,
+          "cumulative": -1
+        },
+        {
+          "y": 2620,
+          "shift": -25,
+          "cumulative": -26
+        },
+        {
+          "y": 3612,
+          "shift": -105,
+          "cumulative": -131
+        },
+        {
+          "y": 4844,
+          "shift": 25,
+          "cumulative": -106
+        },
+        {
+          "y": 5354,
+          "shift": -51,
+          "cumulative": -157
+        },
+        {
+          "y": 5498,
+          "shift": -12,
+          "cumulative": -169
+        },
+        {
+          "y": 6210,
+          "shift": 12,
+          "cumulative": -157
+        },
+        {
+          "y": 7236,
+          "shift": -44,
+          "cumulative": -201
+        },
+        {
+          "y": 9867,
+          "shift": -18,
+          "cumulative": -219
+        }
+      ],
+      "offsetBound": 135,
+      "offsetTolerance": 675,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 374px total, largest step 105px (strict bound 135px, tolerance 675px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 25,
+        "hiddenButtons": 0,
+        "findings": 34,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:25.9%",
+        "2500-3000:22.8%",
+        "3000-3500:19.5%",
+        "3500-4000:44.5%",
+        "4000-4500:34.1%",
+        "4500-5000:73.5%",
+        "5000-5500:22.3%",
+        "5500-6000:31.6%",
+        "6000-6500:62.4%",
+        "7500-8000:16.1%",
+        "9000-9500:23.4%",
+        "9500-10000:32.9%",
+        "10000-10500:53.4%",
+        "10500-11000:52.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "path": "/de/haendler-werkstatt/autohaus-amann-hersbruck",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.31,
+      "textPct": 20.75,
+      "heightDelta": 150,
+      "originH": 10029,
+      "edsH": 9879,
+      "alignedPct": 7.28,
+      "alignedUsed": true,
+      "totalShift": 378,
+      "steps": [
+        {
+          "y": 223,
+          "shift": 48,
+          "cumulative": 48
+        },
+        {
+          "y": 817,
+          "shift": -180,
+          "cumulative": -132
+        },
+        {
+          "y": 1824,
+          "shift": -23,
+          "cumulative": -155
+        },
+        {
+          "y": 2094,
+          "shift": -12,
+          "cumulative": -167
+        },
+        {
+          "y": 2483,
+          "shift": -1,
+          "cumulative": -168
+        },
+        {
+          "y": 2807,
+          "shift": 13,
+          "cumulative": -155
+        },
+        {
+          "y": 3832,
+          "shift": -44,
+          "cumulative": -199
+        },
+        {
+          "y": 5525,
+          "shift": 1,
+          "cumulative": -198
+        },
+        {
+          "y": 5591,
+          "shift": -1,
+          "cumulative": -199
+        },
+        {
+          "y": 5803,
+          "shift": 1,
+          "cumulative": -198
+        },
+        {
+          "y": 7687,
+          "shift": 21,
+          "cumulative": -177
+        },
+        {
+          "y": 7865,
+          "shift": 27,
+          "cumulative": -150
+        }
+      ],
+      "offsetBound": 100,
+      "offsetTolerance": 501,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 378px total, largest step 180px (strict bound 100px, tolerance 501px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 11,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:28.1%",
+        "1500-2000:45.2%",
+        "2000-2500:32.4%",
+        "2500-3000:47.4%",
+        "3000-3500:21.8%",
+        "5500-6000:28%",
+        "6000-6500:24.7%",
+        "6500-7000:47.3%",
+        "7000-7500:63.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "path": "/de/haendler-werkstatt/autohaus-amann-stuehlingen",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.46,
+      "textPct": 17.03,
+      "heightDelta": -18,
+      "originH": 10029,
+      "edsH": 10047,
+      "alignedPct": 4.6,
+      "alignedUsed": true,
+      "totalShift": 186,
+      "steps": [
+        {
+          "y": 997,
+          "shift": 12,
+          "cumulative": 12
+        },
+        {
+          "y": 1824,
+          "shift": -23,
+          "cumulative": -11
+        },
+        {
+          "y": 2094,
+          "shift": -12,
+          "cumulative": -23
+        },
+        {
+          "y": 2483,
+          "shift": -1,
+          "cumulative": -24
+        },
+        {
+          "y": 2807,
+          "shift": 13,
+          "cumulative": -11
+        },
+        {
+          "y": 3832,
+          "shift": -44,
+          "cumulative": -55
+        },
+        {
+          "y": 5525,
+          "shift": 1,
+          "cumulative": -54
+        },
+        {
+          "y": 5591,
+          "shift": -1,
+          "cumulative": -55
+        },
+        {
+          "y": 5803,
+          "shift": 1,
+          "cumulative": -54
+        },
+        {
+          "y": 6357,
+          "shift": 29,
+          "cumulative": -25
+        },
+        {
+          "y": 7710,
+          "shift": 43,
+          "cumulative": 18
+        },
+        {
+          "y": 8498,
+          "shift": 1,
+          "cumulative": 19
+        }
+      ],
+      "offsetBound": 100,
+      "offsetTolerance": 501,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 186px total, largest step 44px (strict bound 100px, tolerance 501px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 11,
+        "hiddenButtons": 0,
+        "findings": 16,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:24.1%",
+        "2000-2500:20%",
+        "5500-6000:21.3%",
+        "6500-7000:20%",
+        "7000-7500:41.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "path": "/de/haendler-werkstatt/autohaus-bojahr-heusweiler",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.44,
+      "textPct": 14.94,
+      "heightDelta": -12,
+      "originH": 8253,
+      "edsH": 8265,
+      "alignedPct": 3.68,
+      "alignedUsed": true,
+      "totalShift": 100,
+      "steps": [
+        {
+          "y": 984,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 2087,
+          "shift": 13,
+          "cumulative": 22
+        },
+        {
+          "y": 3113,
+          "shift": -44,
+          "cumulative": -22
+        },
+        {
+          "y": 4179,
+          "shift": 16,
+          "cumulative": -6
+        },
+        {
+          "y": 4843,
+          "shift": 18,
+          "cumulative": 12
+        }
+      ],
+      "offsetBound": 83,
+      "offsetTolerance": 412,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 100px total, largest step 44px (strict bound 83px, tolerance 412px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 13,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:19.6%",
+        "5500-6000:29.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "path": "/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.42,
+      "textPct": 22.51,
+      "heightDelta": 249,
+      "originH": 9166,
+      "edsH": 8917,
+      "alignedPct": 5.51,
+      "alignedUsed": true,
+      "totalShift": 281,
+      "steps": [
+        {
+          "y": 792,
+          "shift": -190,
+          "cumulative": -190
+        },
+        {
+          "y": 1250,
+          "shift": -1,
+          "cumulative": -191
+        },
+        {
+          "y": 1619,
+          "shift": 1,
+          "cumulative": -190
+        },
+        {
+          "y": 1713,
+          "shift": -1,
+          "cumulative": -191
+        },
+        {
+          "y": 2085,
+          "shift": 13,
+          "cumulative": -178
+        },
+        {
+          "y": 2384,
+          "shift": -2,
+          "cumulative": -180
+        },
+        {
+          "y": 3837,
+          "shift": -10,
+          "cumulative": -190
+        },
+        {
+          "y": 4742,
+          "shift": 1,
+          "cumulative": -189
+        },
+        {
+          "y": 4808,
+          "shift": -1,
+          "cumulative": -190
+        },
+        {
+          "y": 5639,
+          "shift": -59,
+          "cumulative": -249
+        },
+        {
+          "y": 7683,
+          "shift": -1,
+          "cumulative": -250
+        },
+        {
+          "y": 8113,
+          "shift": 1,
+          "cumulative": -249
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 458,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 281px total, largest step 190px (strict bound 92px, tolerance 458px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 13,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:19%",
+        "1500-2000:20.6%",
+        "2000-2500:66.2%",
+        "4500-5000:19%",
+        "5500-6000:41.6%",
+        "6000-6500:68.6%",
+        "6500-7000:28.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "path": "/de/haendler-werkstatt/autohaus-philipp-bischofswerda",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.01,
+      "textPct": 16.75,
+      "heightDelta": 35,
+      "originH": 10122,
+      "edsH": 10087,
+      "alignedPct": 4.26,
+      "alignedUsed": true,
+      "totalShift": 129,
+      "steps": [
+        {
+          "y": 1030,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 2137,
+          "shift": -35,
+          "cumulative": -26
+        },
+        {
+          "y": 2550,
+          "shift": -1,
+          "cumulative": -27
+        },
+        {
+          "y": 2874,
+          "shift": 14,
+          "cumulative": -13
+        },
+        {
+          "y": 3897,
+          "shift": -45,
+          "cumulative": -58
+        },
+        {
+          "y": 4036,
+          "shift": 1,
+          "cumulative": -57
+        },
+        {
+          "y": 6400,
+          "shift": 5,
+          "cumulative": -52
+        },
+        {
+          "y": 6783,
+          "shift": 1,
+          "cumulative": -51
+        },
+        {
+          "y": 7958,
+          "shift": 16,
+          "cumulative": -35
+        },
+        {
+          "y": 8591,
+          "shift": 1,
+          "cumulative": -34
+        },
+        {
+          "y": 9067,
+          "shift": -1,
+          "cumulative": -35
+        }
+      ],
+      "offsetBound": 101,
+      "offsetTolerance": 506,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 129px total, largest step 45px (strict bound 101px, tolerance 506px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 11,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:23.3%",
+        "2000-2500:20.6%",
+        "5500-6000:23.8%",
+        "6500-7000:24.7%",
+        "7000-7500:65.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "path": "/de/haendler-werkstatt/autohaus-schmid-schwaig",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.92,
+      "textPct": 17.98,
+      "heightDelta": 67,
+      "originH": 9878,
+      "edsH": 9811,
+      "alignedPct": 4.93,
+      "alignedUsed": true,
+      "totalShift": 135,
+      "steps": [
+        {
+          "y": 1015,
+          "shift": 12,
+          "cumulative": 12
+        },
+        {
+          "y": 1842,
+          "shift": -23,
+          "cumulative": -11
+        },
+        {
+          "y": 2112,
+          "shift": -12,
+          "cumulative": -23
+        },
+        {
+          "y": 2501,
+          "shift": -1,
+          "cumulative": -24
+        },
+        {
+          "y": 2825,
+          "shift": 13,
+          "cumulative": -11
+        },
+        {
+          "y": 3850,
+          "shift": -44,
+          "cumulative": -55
+        },
+        {
+          "y": 4094,
+          "shift": -11,
+          "cumulative": -66
+        },
+        {
+          "y": 4446,
+          "shift": -6,
+          "cumulative": -72
+        },
+        {
+          "y": 5585,
+          "shift": -1,
+          "cumulative": -73
+        },
+        {
+          "y": 5797,
+          "shift": 1,
+          "cumulative": -72
+        },
+        {
+          "y": 8347,
+          "shift": 6,
+          "cumulative": -66
+        },
+        {
+          "y": 8823,
+          "shift": -1,
+          "cumulative": -67
+        }
+      ],
+      "offsetBound": 99,
+      "offsetTolerance": 493,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 135px total, largest step 44px (strict bound 99px, tolerance 493px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 12,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:24.7%",
+        "2000-2500:19.7%",
+        "5500-6000:28.9%",
+        "6500-7000:30.7%",
+        "7000-7500:60.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "path": "/de/haendler-werkstatt/gebr-ahnefeld-parchim",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.7,
+      "textPct": 15.35,
+      "heightDelta": 14,
+      "originH": 9173,
+      "edsH": 9159,
+      "alignedPct": 3.14,
+      "alignedUsed": true,
+      "totalShift": 86,
+      "steps": [
+        {
+          "y": 1025,
+          "shift": 12,
+          "cumulative": 12
+        },
+        {
+          "y": 1320,
+          "shift": -1,
+          "cumulative": 11
+        },
+        {
+          "y": 1629,
+          "shift": 1,
+          "cumulative": 12
+        },
+        {
+          "y": 2094,
+          "shift": 12,
+          "cumulative": 24
+        },
+        {
+          "y": 2396,
+          "shift": -1,
+          "cumulative": 23
+        },
+        {
+          "y": 3122,
+          "shift": -42,
+          "cumulative": -19
+        },
+        {
+          "y": 3256,
+          "shift": -1,
+          "cumulative": -20
+        },
+        {
+          "y": 4914,
+          "shift": 1,
+          "cumulative": -19
+        },
+        {
+          "y": 5090,
+          "shift": -1,
+          "cumulative": -20
+        },
+        {
+          "y": 5622,
+          "shift": 6,
+          "cumulative": -14
+        },
+        {
+          "y": 8340,
+          "shift": 1,
+          "cumulative": -13
+        },
+        {
+          "y": 8381,
+          "shift": -1,
+          "cumulative": -14
+        }
+      ],
+      "offsetBound": 92,
+      "offsetTolerance": 458,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 10,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:20.7%",
+        "5000-5500:25.9%",
+        "6000-6500:22.5%",
+        "6500-7000:18.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "path": "/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.78,
+      "textPct": 28.42,
+      "heightDelta": 364,
+      "originH": 9431,
+      "edsH": 9067,
+      "alignedPct": 7.36,
+      "alignedUsed": true,
+      "totalShift": 436,
+      "steps": [
+        {
+          "y": 256,
+          "shift": 15,
+          "cumulative": 15
+        },
+        {
+          "y": 816,
+          "shift": -181,
+          "cumulative": -166
+        },
+        {
+          "y": 1436,
+          "shift": -7,
+          "cumulative": -173
+        },
+        {
+          "y": 1768,
+          "shift": -2,
+          "cumulative": -175
+        },
+        {
+          "y": 1889,
+          "shift": -115,
+          "cumulative": -290
+        },
+        {
+          "y": 2239,
+          "shift": -32,
+          "cumulative": -322
+        },
+        {
+          "y": 2668,
+          "shift": -1,
+          "cumulative": -323
+        },
+        {
+          "y": 2992,
+          "shift": 14,
+          "cumulative": -309
+        },
+        {
+          "y": 3290,
+          "shift": -2,
+          "cumulative": -311
+        },
+        {
+          "y": 4105,
+          "shift": -35,
+          "cumulative": -346
+        },
+        {
+          "y": 5172,
+          "shift": 1,
+          "cumulative": -345
+        },
+        {
+          "y": 5348,
+          "shift": -1,
+          "cumulative": -346
+        }
+      ],
+      "offsetBound": 94,
+      "offsetTolerance": 471,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 436px total, largest step 181px (strict bound 94px, tolerance 471px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:23.3%",
+        "1000-1500:27.8%",
+        "1500-2000:46.7%",
+        "2000-2500:25.2%",
+        "2500-3000:47.6%",
+        "3000-3500:40.6%",
+        "5000-5500:23.6%",
+        "5500-6000:22.8%",
+        "6000-6500:62.4%",
+        "6500-7000:60.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "path": "/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.15,
+      "textPct": 17.41,
+      "heightDelta": 83,
+      "originH": 8581,
+      "edsH": 8498,
+      "alignedPct": 4.25,
+      "alignedUsed": true,
+      "totalShift": 181,
+      "steps": [
+        {
+          "y": 223,
+          "shift": -34,
+          "cumulative": -34
+        },
+        {
+          "y": 1017,
+          "shift": -55,
+          "cumulative": -89
+        },
+        {
+          "y": 2141,
+          "shift": 13,
+          "cumulative": -76
+        },
+        {
+          "y": 2442,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 3254,
+          "shift": -35,
+          "cumulative": -112
+        },
+        {
+          "y": 5054,
+          "shift": 29,
+          "cumulative": -83
+        },
+        {
+          "y": 5413,
+          "shift": 1,
+          "cumulative": -82
+        },
+        {
+          "y": 6574,
+          "shift": -1,
+          "cumulative": -83
+        },
+        {
+          "y": 6769,
+          "shift": 1,
+          "cumulative": -82
+        },
+        {
+          "y": 7019,
+          "shift": -1,
+          "cumulative": -83
+        },
+        {
+          "y": 7685,
+          "shift": 1,
+          "cumulative": -82
+        },
+        {
+          "y": 7789,
+          "shift": -1,
+          "cumulative": -83
+        }
+      ],
+      "offsetBound": 86,
+      "offsetTolerance": 429,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 181px total, largest step 55px (strict bound 86px, tolerance 429px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:24.1%",
+        "1500-2000:27.7%",
+        "2000-2500:39.8%",
+        "4000-4500:20.7%",
+        "5000-5500:27.7%",
+        "5500-6000:68.2%"
+      ],
+      "error": null
+    }
+  ]
+}

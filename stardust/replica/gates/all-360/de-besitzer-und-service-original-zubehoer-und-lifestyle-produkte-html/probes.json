@@ -1,0 +1,99 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:28:17.034Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 3,
+   "hiddenHeadings": 0,
+   "extraHeadings": 4,
+   "missingLinks": 5,
+   "hiddenLinks": 0,
+   "movedLinks": 1,
+   "extraLinks": 6,
+   "missingButtons": 7,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 22,
+   "structural": 7,
+   "missing": 8,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 7,
+   "textNodes": 146,
+   "controls": 94,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "original teile® und betriebsflüssigkeiten",
+    "cutMin": 173,
+    "cutMax": 235
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "original teile® und betriebsflüssigkeiten",
+    "cutMin": 235,
+    "cutMax": 235
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#lang-lebe-ihr-fahrzeug > a > strong",
+    "text": "lang lebe",
+    "cutMin": 52,
+    "cutMax": 52
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 25,
+   "textNodes": 335,
+   "controls": 240,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

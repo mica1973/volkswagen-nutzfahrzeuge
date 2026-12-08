@@ -1,0 +1,128 @@
+[live-session] waiting to pace live navigations to www.volkswagen-nutzfahrzeuge.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 645 ms
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 162 text nodes — 9 headings, 0 eyebrows, 48 CTAs, 105 body; 15 img
+  build: 155 text nodes — 9 headings, 0 eyebrows, 44 CTAs, 102 body; 37 img
+  editable texts (outermost h*/p/ul/ol): source 31 / build 24
+  attributes (placeholder/aria-label/title): source 69 / build 75; icons: source 62 / build 64
+root "header"
+  source: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  build: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 5 / build 5
+root "footer"
+  source: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  build: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+
+Findings: 107 (36 structural 🔴)
+Tiers: looks-same 🔴 36 · nothing-lost 🟡 6 · accepted 🟢 0 (owner 0, auto 0) · advisory 65
+  🔴 MISSING CTA [main]: source cta "Servicetermin anfragen" → https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Volkswagen Notdienst und Pannenhilfe" → /de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "24/7 Hilfe bei Pannen und Unfällen" → /de/besitzer-und-service/reparatur-und-service/notdienst-und-pannenhilfe.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Wartungsverträge für Volkswagen Nutzfahrzeuge" → /de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Entspannt in die Werkstatt mit dem passenden War" → /de/kauf-und-finanzierung/wartungsvertraege.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Reparatur und Service" → /de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Und was dürfen wir für Sie tun?" → /de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "mehr informationen zu den bewertungen". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die adresse der aktuellen abteilung: nie". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die telefonnummer der aktuellen abteilun". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 MISSING ICON [main]: source inline svg Öffnet einen externen Link (14×11) at "servicetermin anfragen" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die telefonnummer des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (0×0) vs build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "die email adresse des kontakts". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "button#1". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 MISSING ICON [main]: source inline svg #main (24×24) at "button#2" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 ICON DIFF [main]: source inline svg 0 0 12 12 / 1 shape(s) (12×12) vs build inline svg 0 0 32 44 / 4 shape(s) (40×55) at "abb autohaus görlitz gmbh". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 MISSING ICON [main]: source inline svg #main (24×24) at "button#3" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "anrufen an: +49 3581 38240". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "webseite besuchen: https://www.volkswage". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 MISSING ICON [main]: source inline svg #main (24×24) at "button#4" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [main]: source inline svg #main (24×24) at "button#5" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [main]: build cta "Servicetermin anfragen Öffnet einen externen Lin" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Nutzungsbedingungen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Fehler bei Google Maps melden" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [main]: source body "Unsere Abteilungen"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Aktuelle Highlights und Angebote"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Aktuelle Highlights und Angebote Gebrauchtwagen"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Gebrauchtwagen"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING SR-ONLY TEXT [main]: source body "Back to dealer list" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING BODY [main]: source body "Das könnte Sie auch"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "interessieren"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [main]: build body "List" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Map" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Kurzbefehle" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Kartendaten ©2026 GeoBasis-DE/BKG (©2009), Googl" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [main]: build has 24 outermost editable element(s) vs 31 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [main]: source <label> title="Unsere Abteilungen" has no build <label> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <div> aria-label="ABB Autohaus Görlitz GmbH, selected" has no build <div> with that aria-label (build <div> aria-labels: "Karte", "ABB Autohaus Görlitz GmbH", "Händlerliste"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <button> title="https://www.volkswagen-nutzfahrzeuge.de/de/haend" has no build <button> with that title (build <button> titles: "Kurzbefehle"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <div> aria-label="Karussell-Galerie Label" has no build <div> with that aria-label (build <div> aria-labels: "Karte", "ABB Autohaus Görlitz GmbH", "Händlerliste"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Label für Galerie-Folien 1" has no build <button> with that aria-label (build <button> aria-labels: "Mehr Informationen zu den Bewertungen", "Weiter", "Scroll forward"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Label für Galerie-Folien 2" has no build <button> with that aria-label (build <button> aria-labels: "Mehr Informationen zu den Bewertungen", "Weiter", "Scroll forward"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Label für Galerie-Folien 3" has no build <button> with that aria-label (build <button> aria-labels: "Mehr Informationen zu den Bewertungen", "Weiter", "Scroll forward"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Scroll forward" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="List" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Map" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <div> aria-label="Karte" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <div> aria-label="ABB Autohaus Görlitz GmbH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <div> title="ABB Autohaus Görlitz GmbH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <a> aria-label="Dieses Gebiet in Google Maps öffnen (in neuem Fe" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <a> title="Dieses Gebiet in Google Maps öffnen (in neuem Fe" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Kurzbefehle" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <button> title="Kurzbefehle" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <a> aria-label="Nutzungsbedingungen (wird in neuem Tab geöffnet)" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <a> aria-label="Fehler bei Google Maps melden (wird in neuem Tab" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <svg> aria-label="bookmark" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON DIFF [main]: source inline svg #main (12×12) vs build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "4.7 | 7 bewertungen". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [main]: source inline svg #main (12×12) vs build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "4.7 | 7 bewertungen". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [main]: source inline svg #main (12×12) vs build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "4.7 | 7 bewertungen". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [main]: source inline svg #main (12×12) vs build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "4.7 | 7 bewertungen". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [main]: source inline svg #main (12×12) vs build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "4.7 | 7 bewertungen". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [main]: source inline svg #main (24×24) at "service" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "4.7". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [main]: source inline svg #main (12×12) vs build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "4.7". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2026-03-14" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2026-03-14" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2026-03-14" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2026-03-14" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2026-03-14" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2025-12-09" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2025-12-09" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2025-12-09" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2025-12-09" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source inline svg #main (12×12) at "2025-12-09" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 2 shape(s) (14×11) at "servicetermin anfragen öffnet einen exte" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (0×0) at "scroll forward" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 8 8 / 1 shape(s) (8×8) at "abb autohaus görlitz gmbh" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 2 shape(s) (24×24) at "einzoomen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 2 shape(s) (24×24) at "auszoomen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "abb autohaus görlitz gmbh service niesky" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg bookmark (24×24) at "bookmark" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 1 shape(s) (24×24) at "list tools" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2026-03-14 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2026-03-14 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2026-03-14 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2026-03-14 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2026-03-14 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2025-12-09 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2025-12-09 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2025-12-09 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2025-12-09 service" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (12×12) at "2025-12-09 service" has no source source. Build-only icon — confirm it is intended.

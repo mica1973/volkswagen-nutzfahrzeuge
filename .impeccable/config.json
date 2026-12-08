@@ -1,0 +1,31 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "roboto",
+        "createdAt": "2026-12-07T14:11:21.232Z",
+        "reason": "agent: live Google Maps attribution bar renders in Roboto (source-spec 1440, map feature app); replica reproduces third-party map chrome, not brand type"
+      },
+      {
+        "rule": "overused-font",
+        "value": "roboto",
+        "createdAt": "2026-12-07T14:21:00.418Z"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "vw-head-fallback",
+        "createdAt": "2026-12-07T15:13:54.380Z",
+        "reason": "C0 foundation: metric-matched local fallback face required by deploy Step 4 (fonts.css loads after first paint)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "vw-text-fallback",
+        "createdAt": "2026-12-07T15:13:54.386Z",
+        "reason": "C0 foundation: metric-matched local fallback face required by deploy Step 4 (fonts.css loads after first paint)"
+      }
+    ]
+  }
+}

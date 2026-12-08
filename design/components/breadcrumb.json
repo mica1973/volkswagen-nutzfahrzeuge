@@ -1,0 +1,49 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "breadcrumb",
+  "title": "Breadcrumb",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "from-560",
+      "class": "from-560",
+      "description": "shown from 560 (static template); default hides it below 960"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "nav",
+      "selector": ".breadcrumb nav",
+      "description": "Breadcrumb-Navigation landmark; hidden below 960"
+    },
+    {
+      "part": "item",
+      "selector": ".breadcrumb li",
+      "description": "one level; triangle separator before each but the first",
+      "repeats": true
+    },
+    {
+      "part": "current",
+      "selector": ".breadcrumb li[aria-current]",
+      "description": "current page, bold, no link"
+    }
+  ],
+  "properties": [
+    {
+      "name": "trail",
+      "type": "list",
+      "part": "item",
+      "description": "one list in one cell",
+      "of": [
+        {
+          "name": "level",
+          "type": "link",
+          "part": "item",
+          "description": "ancestor link; the last item is plain text = current page"
+        }
+      ]
+    }
+  ]
+}

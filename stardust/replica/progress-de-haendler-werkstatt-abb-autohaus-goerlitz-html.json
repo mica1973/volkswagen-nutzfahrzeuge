@@ -1,0 +1,104 @@
+{
+  "de-haendler-werkstatt-abb-autohaus-goerlitz-html": {
+    "pageType": "dealer",
+    "archetype": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+    "covers": ["dealer (mydealer dealer/workshop home pages)"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+    "prototype": "stardust/prototypes/de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.css"],
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE --consent 'button:has-text(\"Alle Akzeptieren\")' (dealer pages open the 'Cookie Einstellungen' settings layer, which the built-in consent candidates miss); gate.sh default timer hold; references frozen 1440 2026-12-07T14:36:23Z, 360 2026-12-07T14:36:32Z (re-frozen on the consent flag, verified to show the ABB Görlitz dealer view, not the empty geo-default dealer); noise floor 0.00% both widths",
+    "sourceSpecCompare": {
+      "1440": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra",
+      "360": "exit 0 — 0 section(s) with a height delta, total offset 1px, 0 off, 0 missing, 0 extra"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 4,
+        "decision": "pass (rounds.mjs: iter1 fail [capture state: live captured under the cookie-settings modal, 55% — fixed with --consent], iter2 pass, iter3 pass/confirm, iter4 pass/confirm after motion — 2 of 3 counted rounds; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.57,
+          "pixelUnaligned": 1.9,
+          "offsets": "7 steps, 8px total (bound 8px)",
+          "heightDelta": 0,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a (no unit family declared for this archetype in stardust/replica/units.json — unit-geometry NOT RUN)",
+          "chromeParity": "quiet; crop-compare header 100.00%, footer 98.77%",
+          "overflow": "none (scrollWidth 1440)",
+          "visualFlags": "18 advisory, all justified",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE ×16 'vw-head' → 'Liberation Sans' (advisory)", "why": "probe reads the declared fallback name; every declared face loaded on both captures — R-01 fonts policy, as de-html / de-modelle-html", "permanent": true },
+          { "probe": "visual", "flag": "CONTENT GAP: source 20 headings vs build 16; main 6351 vs 6271px", "why": "the 4 extra source headings are empty, hidden mydealer section groups ('Aktuelle Highlights und Angebote', '… Gebrauchtwagen', 'Gebrauchtwagen') with no visible content; main height: the live main box runs 80px under the footer — page/footer geometry match exactly (Δh 0, footer y equal)", "permanent": true },
+          { "probe": "visual", "flag": "STRETCHED IMAGE svg data-URI 300×126 → 66×26", "why": "the Google Maps logo, rendered 66×26 on live as well", "permanent": true },
+          { "probe": "content", "flag": "🟡 MISSING BODY (advisory) ×4: 'Unsere Abteilungen' (second, hidden duplicate label span), 'Aktuelle Highlights und Angebote', '… Gebrauchtwagen', 'Gebrauchtwagen'", "why": "hidden-only source copy (empty CMS section groups / duplicated a11y label); nothing visible dropped", "permanent": true },
+          { "probe": "content", "flag": "🟡 EXTRA ARIA-LABEL / EXTRA ICON / ICON MOVED (advisory)", "why": "map controls and the mobile-carousel dot buttons exist in the single responsive DOM; live renders breakpoint-specific DOM (desktop map widget vs mobile list/map switch)", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "Google map feature app settled: static tile crop, pin + label, zoom controls, attribution row", "where": "dealer map", "restoreAtDelivery": "live Google Maps widget (dynamic-features.md: feature-app bands ship their settled DOM as content)" },
+          { "what": "dealer card (selected state), 'Jetzt geöffnet - 18:00 Uhr' opening state, 4.7 / 7 Bewertungen review data, 2 reviews", "where": "stage card, dealer list, reviews", "restoreAtDelivery": "mydealer services (opening hours state, reviews feed)" },
+          { "what": "header dealer state 'ABB Autohaus Görlitz' (myDealerId=20315)", "where": "topbar", "restoreAtDelivery": "dealer name from the myDealer service" },
+          { "what": "contact-person tabs: first tab (Service) selected, other panels hidden; department select 'Zentrale'", "where": "Ansprechpartner, stage card", "restoreAtDelivery": "tab / select switching (no prototype JS shipped — interaction not observed as motion)" }
+        ]
+      },
+      "360": {
+        "iterations": 5,
+        "decision": "pass (rounds.mjs: iter1 fail [cookie-settings modal on the live capture], iter2 fail [pixel 0.81% aligned but 10 offset steps / 10px > 8px bound], iter3 pass, iter4 pass/confirm, iter5 pass/confirm after motion — 3 of 3 counted rounds, last passed; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.69,
+          "pixelUnaligned": 1.4,
+          "offsets": "3 steps, 3px total (bound 8px)",
+          "heightDelta": -1,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a (no unit family declared — unit-geometry NOT RUN)",
+          "chromeParity": "quiet; crop-compare header 100.00%, footer 99.26%",
+          "overflow": "none (scrollWidth 360)",
+          "visualFlags": "17 advisory, all justified",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE ×16 (advisory)", "why": "as at 1440", "permanent": true },
+          { "probe": "visual", "flag": "CONTENT GAP 20 vs 16 headings", "why": "as at 1440 (hidden empty section groups)", "permanent": true },
+          { "probe": "content", "flag": "🟡 MISSING BODY ×4 / MISSING ICON at 'service' (advisory)", "why": "hidden-only source copy as at 1440; the 'service' icon pairs against a live state that varies between sessions (map list loading vs settled) — the overview checkmark ships as the live inline glyph", "permanent": true },
+          { "probe": "pixel", "flag": "Δh −1 (build 9062 vs 9063), offsets −1 at y 6627 / footer rows 7531–8010", "why": "sub-pixel: the live page sits on fractional y positions (stage image 202.5px, rects at .219/.469); footer placed at y 6866.5 to land the canon footer rows on the live rounding", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "as at 1440; mobile dealer map shows the List view (List/Map switch, List selected)", "where": "dealer map", "restoreAtDelivery": "live widget" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 3 rows failed (stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-2560/cap-iter.json); fixed the cross-link teaser from a 840px cap to the live fluid 24-col geometry (25vw media / 4.1667vw gap / 58.333vw)",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-haendler-werkstatt-abb-autohaus-goerlitz-html-live.json): header 3-state scroll morph (64px top until the stage is gone; down: bar slid −64px keeping the 53px anchor row 'Übersicht / Service, Teile und Zubehör / Kontakt und Über uns'; up: 117px; transform 0.3s), pill CTA hover bg/border rgb(204,189,171) + ink 0.1s ease-in-out, slider 'Weiter' hover same, offer teaser hover link colour rgb(115,62,1) + image scale 1.01563 over 2.2s cubic-bezier(0.14,1.12,0.67,0.99); map/feature-app loader animations",
+      "implemented": "header state machine (threshold = #uebersicht bottom) + anchor row with scroll-spy and mobile current-section button; pill / slider-next / offer-image hovers — motion-compare: 11 parity, 0 out of tolerance (stardust/replica/motion/de-haendler-werkstatt-abb-autohaus-goerlitz-html-compare.json); confirmation rounds after implementation: 1440 0.57 %, 360 0.69 % aligned",
+      "dead": [
+        "entrance animations eLxdOb / bKULgu / hbjThv: dealer-list 'Ergebnisse werden geladen...' spinner of the map feature app (loading state, settled DOM shipped)",
+        "entrance 'reveal' / 'fadein': Google-map marker label and dot appearing on map init (static settled map shipped)",
+        "opacity 0.2s ×44: Google map tile fade-in; opacity 0.3–0.4s on header sub-rows (anchor row shown by class swap, no visible fade at rest)",
+        "tab hover: dead on live (no measured diff)",
+        "remaining 'MISSING class' lines: hashed styled-components state classes (header, lazyload, map) — effects covered by the parity rows"
+      ]
+    },
+    "captureState": [
+      { "what": "settled mydealer feature apps (map, dealer list, reviews, opening state) + dealer personalisation", "where": "see breakpoints", "restoreAtDelivery": "see breakpoints" }
+    ],
+    "residuals": [
+      { "region": "canon header", "cause": "dealer template's scrolled anchor row typography/gaps differ from the canon (home) row — compensated page-side; back-port requested in canon-requests.md", "flaggedFor": "user" },
+      { "region": "capture flags", "cause": "dealer pages need --consent 'button:has-text(\"Alle Akzeptieren\")' on every capture (cookie settings layer); requested as a project default in canon-requests.md", "flaggedFor": "delivery" },
+      { "region": "responsive duplicates", "cause": "the editorial teaser band ships two instances (desktop grid + mobile carousel, one shown per breakpoint) exactly as the live does; the mobile carousels' dot buttons carry the live 'carousel slide  N' labels but are not wired (no slider JS)", "flaggedFor": "delivery" },
+      { "region": "units", "cause": "no repeated-unit family declared for this archetype (units.json shared, not edited) — unit-geometry not run", "flaggedFor": "coordinator" }
+    ],
+    "notes": [
+      "Prototype source of truth: stardust/replica/build/de-haendler-werkstatt-abb-autohaus-goerlitz-html/build.cjs (src.html + icons.json + media.json + tiles.json) → regenerates the prototype HTML; CSS edited directly.",
+      "Site icon files (Info, Phone, Mail, Pin, StarFilled default/small, Internet, MagnifierPlus/Minus, ChevronLeft, Bookmark) ship as the live does — <use href=\"assets/icons/<Name>/<variant>.svg#main\">; new files harvested to stardust/current/assets/icons/.",
+      "Shared chrome: header markup from the form archetype (top state) + dealer anchor row; footer from the form archetype; canon.css not edited."
+    ]
+  }
+}

@@ -1,0 +1,780 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-07T12:03:16.536Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+  "width": 1440,
+  "main": "main",
+  "locale": "de-DE"
+ },
+ "page": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html?myDealerId=20315&---=%7B%22featureappsection%22%3A%22%2F%22%7D",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 12440,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "vw-text, sans-serif",
+    "n": 186
+   },
+   {
+    "stack": "vw-head, sans-serif",
+    "n": 45
+   }
+  ],
+  "loadedFaces": [
+   "vw-head 400 normal",
+   "vw-head 700 normal",
+   "vw-head 200 normal",
+   "vw-text 400 normal",
+   "vw-text 700 normal",
+   "embeddedserviceiconfont normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14.08/21.12 400 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 21.12,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 71,
+    "roles": {
+     "button": 5,
+     "span": 12,
+     "div": 14,
+     "link": 40
+    },
+    "sample": "ABB Autohaus Görlitz"
+   },
+   {
+    "key": "16/24 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 30,
+    "roles": {
+     "div": 6,
+     "p": 15,
+     "span": 4,
+     "link": 5
+    },
+    "sample": "E‑Auto‑Förderung"
+   },
+   {
+    "key": "16/19.2 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 23,
+    "roles": {
+     "link": 13,
+     "button": 10
+    },
+    "sample": "Neuen Caddy Cargo konfigurieren"
+   },
+   {
+    "key": "16/24 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 15,
+    "roles": {
+     "link": 8,
+     "button": 7
+    },
+    "sample": "Mehr zu unserer Marke"
+   },
+   {
+    "key": "12/12 400 vw-text",
+    "fontSize": 12,
+    "lineHeight": 12,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "button": 12,
+     "h3": 1
+    },
+    "sample": "1"
+   },
+   {
+    "key": "18.08/21.7 700 vw-head",
+    "fontSize": 18.08,
+    "lineHeight": 21.7,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "h3": 4,
+     "link": 5,
+     "div": 3
+    },
+    "sample": "Der Transporter Kasten"
+   },
+   {
+    "key": "18.72/24 700 vw-text",
+    "fontSize": 18.72,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "h3": 10
+    },
+    "sample": "Raum für unendliche Möglichkeiten"
+   },
+   {
+    "key": "25.86/31.03 700 vw-head",
+    "fontSize": 25.86,
+    "lineHeight": 31.03,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "h3": 9
+    },
+    "sample": "Der neue Caddy Cargo"
+   },
+   {
+    "key": "16/18.4 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "link": 1,
+     "field": 6,
+     "p": 2
+    },
+    "sample": "Alle Modelle anzeigen"
+   },
+   {
+    "key": "47.71/57.25 700 vw-head",
+    "fontSize": 47.71,
+    "lineHeight": 57.25,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h2": 6
+    },
+    "sample": "Die Marke Volkswagen Nutzfahrzeuge"
+   },
+   {
+    "key": "14.08/16.9 400 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 16.9,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "button": 6
+    },
+    "sample": "Ab 38.165,00 € exkl. MwSt.14"
+   },
+   {
+    "key": "47.71/57.25 200 vw-head",
+    "fontSize": 47.71,
+    "lineHeight": 57.25,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h1": 1,
+     "h2": 4
+    },
+    "sample": "Der neue Caddy Cargo: jetzt bestellen"
+   },
+   {
+    "key": "16/18.4 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "button": 1,
+     "link": 3,
+     "h2": 1
+    },
+    "sample": "Menü"
+   },
+   {
+    "key": "34.5/41.4 200 vw-head",
+    "fontSize": 34.5,
+    "lineHeight": 41.4,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h3": 3,
+     "h2": 1
+    },
+    "sample": "Bis zu 6.000 €⁠1 vom Staat für Kauf oder Leasing sichern"
+   },
+   {
+    "key": "25.86/31.03 200 vw-head",
+    "fontSize": 25.86,
+    "lineHeight": 31.03,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "div": 1,
+     "h3": 3
+    },
+    "sample": "Beim Volkswagen Partner Ihrer Wahl"
+   },
+   {
+    "key": "14.08/16.9 700 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 16.9,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "button": 4
+    },
+    "sample": "Ab 45.416,35 € inkl. MwSt.13"
+   },
+   {
+    "key": "14.08/16.9 700 vw-head",
+    "fontSize": 14.08,
+    "lineHeight": 16.9,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Über Volkswagen"
+   },
+   {
+    "key": "34.5/41.4 700 vw-head",
+    "fontSize": 34.5,
+    "lineHeight": 41.4,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Lassen Sie jetzt Ihren unverbindlichen Fahrzeugwert berechnen"
+   },
+   {
+    "key": "20.5/30.74 400 vw-text",
+    "fontSize": 20.5,
+    "lineHeight": 30.74,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Ihr Schlüssel zu den digitalen Diensten rund um Ihr Fahrzeug: Als Privatkunde n…"
+   },
+   {
+    "key": "20/30 400 vw-text",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Mehr Komfort bei der Arbeit, mehr Eindruck beim Kunden"
+   },
+   {
+    "key": "16/16 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Nutzfahrzeuge"
+   },
+   {
+    "key": "14.08/21.12 700 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 21.12,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "VERTRAG WIDERRUFEN"
+   },
+   {
+    "key": "12/12 400 vw-head",
+    "fontSize": 12,
+    "lineHeight": 12,
+    "fontWeight": "400",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "1"
+   },
+   {
+    "key": "12/13.8 400 vw-text",
+    "fontSize": 12,
+    "lineHeight": 13.8,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Radius"
+   },
+   {
+    "key": "12/14.4 400 vw-text",
+    "fontSize": 12,
+    "lineHeight": 14.4,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "0 / 17"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(27, 34, 54)",
+    "n": 99
+   },
+   {
+    "color": "rgb(41, 48, 67)",
+    "n": 49
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 48
+   },
+   {
+    "color": "rgb(72, 78, 95)",
+    "n": 18
+   },
+   {
+    "color": "rgb(208, 209, 213)",
+    "n": 6
+   },
+   {
+    "color": "rgb(126, 131, 143)",
+    "n": 5
+   },
+   {
+    "color": "rgb(0, 14, 38)",
+    "n": 4
+   },
+   {
+    "color": "rgb(194, 202, 207)",
+    "n": 3
+   },
+   {
+    "color": "rgb(0, 30, 80)",
+    "n": 1
+   },
+   {
+    "color": "rgb(115, 62, 1)",
+    "n": 1
+   },
+   {
+    "color": "rgb(150, 163, 168)",
+    "n": 1
+   },
+   {
+    "color": "rgb(161, 164, 172)",
+    "n": 1
+   },
+   {
+    "color": "rgb(96, 101, 116)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 60,
+   "right": 64,
+   "content": 1316,
+   "leftCommon": {
+    "x": 120,
+    "n": 18
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":64,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.sc-jaXxmE.jpTIXo","firstText":"Nutzfahrzeuge"},
+  {"i":1,"region":"main","y":0,"h":1,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.NextBestActionGroup__StyledNextBestActionPanelWrapper-sc-21dd883e-1.jtTrJK","firstText":""},
+  {"i":2,"region":"main","y":0,"h":810,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.MainBase__StyledStageWrapper-sc-c711b1e9-1.kiEZXU","firstText":"Der neue Caddy Cargo: jetzt bestellen"},
+  {"i":3,"region":"main","y":810,"h":9679,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.sc-NsUQg.gmlMBV","firstText":"Aktuelle Aktionen und Sonderangebote"},
+  {"i":4,"region":"footer","y":10569,"h":1871,"background":"rgb(246, 245, 242)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer__StyledFooter-sc-2e7c1bdb-4.bRlrfg","firstText":"Über Volkswagen"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":60,"y":17,"w":30,"h":30,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de.html?myDealerId=20315","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":null,"text":"Nutzfahrzeuge","x":98,"y":24,"w":102,"h":16,"fontFamily":"vw-text","fontSize":16,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Menü","x":240,"y":19,"w":38,"h":26,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Modelle","x":299,"y":19,"w":55,"h":26,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/modelle.html?myDealerId=20315","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Konfigurieren","x":373,"y":19,"w":95,"h":26,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/konfigurator.html?myDealerId=20315","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Schnell verfügbare Fahrzeuge","x":488,"y":19,"w":204,"h":26,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html?myDealerId=20315","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"ABB Autohaus Görlitz","x":1119,"y":16,"w":165,"h":32,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1256,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1304,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1352,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1114,"y":732,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"Weißer Caddy Cargo steht auf einem Parkplatz vor einem Firmengebäude","x":0,"y":0,"w":1440,"h":810,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,810],"src":"https://assets.volkswagen.com/is/image/volkswagenag/caddy_cargo_CDC0400004PIC_16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ=="},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Der neue Caddy Cargo: jetzt bestellen","x":60,"y":603,"w":777,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"200","letterSpacing":-0.63,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Mehr Komfort bei der Arbeit, mehr Eindruck beim Kunden","x":60,"y":668,"w":487,"h":30,"fontFamily":"vw-text","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":-0.08,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Neuen Caddy Cargo konfigurieren","x":60,"y":722,"w":296,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy-cargo.app"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Neuen Caddy Cargo entdecken","x":372,"y":722,"w":273,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1,"href":"/de/modelle/caddy-cargo.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Aktuelle Aktionen und Sonderangebote","x":240,"y":890,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"200","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"E‑Auto‑Förderung","x":120,"y":1019,"w":420,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":"h3","text":"Bis zu 6.000 €⁠1 vom Staat für Kauf oder Leasing sichern","x":120,"y":1046,"w":418,"h":83,"fontFamily":"vw-head","fontSize":34.5,"lineHeight":41.4,"fontWeight":"200","letterSpacing":-0.37,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"h3","text":"1","x":334,"y":1052,"w":24,"h":24,"fontFamily":"vw-head","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"VW ID. Buzz in den Bergen, am Himmel sind Paraglider zu sehen.","x":600,"y":1019,"w":780,"h":439,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[839,472],"src":"https://assets.volkswagen.com/is/image/volkswagenag/ib000689pic-stage?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc="},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"2","x":616,"y":1421,"w":8,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"2.","x":616,"y":1379,"w":28,"h":63,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(208, 209, 213)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"ID. Buzz Pro - Energieverbrauch kombiniert: 20,9 - 19,0 kWh/100 km; CO₂-Emissio…","x":652,"y":1379,"w":680,"h":63,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(208, 209, 213)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1340,"y":1379,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Clever sparen, e‑Mobilität erleben: Die Bundesregierung unterstützt Privatkunde…","x":120,"y":1150,"w":420,"h":196,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":8},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"1","x":356,"y":1270,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr zur staatlichen Förderung","x":120,"y":1386,"w":278,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1,"href":"/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Angebot anfragen","x":120,"y":1450,"w":188,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1,"href":"#"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Die Marke Volkswagen Nutzfahrzeuge","x":240,"y":1606,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"700","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Raum für unendliche Möglichkeiten","x":120,"y":1704,"w":360,"h":24,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Raum für nahezu alles, was Sie bewegen wollen – Raum, um Pläne umzusetzen, Idee…","x":120,"y":1752,"w":360,"h":264,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":11},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr zu unserer Marke","x":120,"y":2040,"w":156,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/marke.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"image","tag":"video","role":null,"text":"Wechselnde Szenen von unterschiedlichen VW Nutzfahrzeugen im Einsatz bei Arbeit…","x":540,"y":1704,"w":780,"h":439,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,360],"src":"https://assets.volkswagen.com/is/content/volkswagenag/VW_Space_30s_Loop_8s-0x360-730k"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":559,"y":2099,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Beliebte Modelle","x":541,"y":2222,"w":358,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"700","letterSpacing":-0.63,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Alle Modelle anzeigen","x":645,"y":2292,"w":149,"h":18,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/konfigurator.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1386,"y":2547,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Mit Auf- und Umbaulösung","x":148,"y":2386,"w":164,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"Der Transporter Kasten","x":152,"y":2412,"w":328,"h":164,"fit":"contain","shape":{"pos":"50% 50%","r":"12px","by":[392,375]},"natural":[288,144],"src":"https://media.vw.mediaservice.avp.tech/media/fast/v3_02TzWscdRjHJ5-Z2WiDjanZLCY2GzQ72bdkdyY7O9nDCmmtrdCWHDS-VFxnZ367GbNvnZ3dWINQT-qhigitrRYiFbEx7cGTiEpBvfgHCL20xYteWiuNoied9eTDBx6eh-eFLzzPzm1J7fkSJw7…"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der Transporter Kasten","x":140,"y":2584,"w":352,"h":22,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 45.416,35 € inkl. MwSt.13","x":140,"y":2614,"w":193,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"13","x":306,"y":2611,"w":25,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 38.165,00 € exkl. MwSt.14","x":140,"y":2638,"w":194,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"14","x":307,"y":2635,"w":25,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Konfigurieren","x":140,"y":2687,"w":169,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/de/konfigurator.html/__app/neuer-transporter.app?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr erfahren","x":317,"y":2687,"w":175,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"/de/modelle/transporter.html"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Mit Auf- und Umbaulösung","x":548,"y":2386,"w":164,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"Der Caravelle","x":552,"y":2412,"w":328,"h":164,"fit":"contain","shape":{"pos":"50% 50%","r":"12px","by":[392,375]},"natural":[288,144],"src":"https://media.vw.mediaservice.avp.tech/media/fast/v3_03Tz28bRRTA8fV3dx1oRNOUOIaExgHixbXjenfj9cZIRqr7gyIFFH4oFQFhrb3jH61_db12KBFS4UI5QIQqtbS9JICQmqbAgRNCqOKC1D8AiUuphDhwqFrUgsqNNSdGH2k0o_fezEhvdm5Lat-…"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der Caravelle","x":540,"y":2584,"w":352,"h":22,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 53.829,65 € inkl. MwSt.13","x":540,"y":2614,"w":193,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"13","x":706,"y":2611,"w":25,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 45.235,00 € exkl. MwSt.14","x":540,"y":2638,"w":194,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"14","x":707,"y":2635,"w":25,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Konfigurieren","x":540,"y":2687,"w":169,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/de/konfigurator.html/__app/caravelle.app?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr erfahren","x":717,"y":2687,"w":175,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"/de/modelle/caravelle.html"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Mit Auf- und Umbaulösung","x":948,"y":2386,"w":164,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1268,"y":2384,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%","r":"12px","by":[392,375]}},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"Der ID. Buzz Cargo","x":952,"y":2412,"w":328,"h":164,"fit":"contain","shape":{"pos":"50% 50%","r":"12px","by":[392,375]},"natural":[288,144],"src":"https://media.vw.mediaservice.avp.tech/media/fast/v3_x2T3WscZRTG3_m9M7O2kcbGJotJrRGTZfPlbia7kwTdi6QVWrEapEkLUtfZmXcnk-5XJ7MbG8FPxAvrB4LE0qIREapGxaK9kKj9A0SwIPhBpeiFSmtBLETwos56eOBw4DnneS6es_GnMJqh4JH…"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der ID. Buzz Cargo","x":940,"y":2584,"w":352,"h":22,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 48.367,55 € inkl. MwSt.13","x":940,"y":2614,"w":193,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"13","x":1106,"y":2611,"w":25,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 40.645,00 € exkl. MwSt.14","x":940,"y":2638,"w":194,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"14","x":1107,"y":2635,"w":25,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Konfigurieren","x":940,"y":2687,"w":169,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/de/konfigurator.html/__app/id-buzz-cargo.app?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr erfahren","x":1117,"y":2687,"w":175,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"/de/modelle/id-buzz-cargo.html"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Neu","x":1348,"y":2386,"w":24,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"button","text":"Der neue Caddy Cargo / Caddy Flexible","x":1352,"y":2412,"w":328,"h":164,"fit":"contain","shape":{"pos":"50% 50%","r":"12px","by":[392,375]},"natural":[288,144],"src":"https://media.vw.mediaservice.avp.tech/media/fast/v3_x2TXWhbdRjG_-d3zv-ktWNls1l0m5JqkyVt2iSnSZMiAfvhqB8bHUodiGYnyT8fNl-enKTWeaF4oTeTKqJWisKYsGoVBmMXorI7ESYo3uiGMhjIZIqOFZx44-nggfd94Xl4H16ed-tPIbuO4Jn…"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der neue Caddy Cargo / Caddy Flexible","x":1340,"y":2584,"w":352,"h":22,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 31.511,20 € inkl. MwSt.13","x":1340,"y":2614,"w":193,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"button","text":"Ab 26.480,00 € exkl. MwSt.14","x":1340,"y":2638,"w":194,"h":24,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Konfigurieren","x":1340,"y":2687,"w":169,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/de/konfigurator.html/__app/caddy-cargo.app?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Modellneuheiten","x":240,"y":2831,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"700","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Weißer ID. Buzz Cargo Long Wheel Base auf einem Markplatz.","x":120,"y":2928,"w":540,"h":304,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[720,405],"src":"https://assets.volkswagen.com/is/image/volkswagenag/m002_ip006_16x9?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Mehr Platz für Ihr Business: der ID. Buzz Cargo mit langem Radstand","x":780,"y":2928,"w":540,"h":48,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Der ID. Buzz Cargo mit langem Radstand ist bereit für große Aufgaben: 250 Milli…","x":780,"y":3000,"w":540,"h":72,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":3},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"ID. Buzz Cargo entdecken","x":780,"y":3092,"w":175,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/modelle/id-buzz-cargo.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":127,"y":3272,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/caddy_cargo_CDC0400015PIC_16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der neue Caddy Cargo","x":127,"y":3525,"w":382,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":306,"y":3626,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Stark im Job, klar im Auftritt","x":127,"y":3564,"w":382,"h":24,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Wer täglich anpackt, braucht ein Fahrzeug, auf das Verlass ist. Der neue Caddy …","x":127,"y":3612,"w":382,"h":240,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":10},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Blauer Caddy California parkt vor einem See.","x":529,"y":3272,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/caddy_california_CDD0100140PIC_16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der neue Caddy California","x":529,"y":3525,"w":382,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":708,"y":3626,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Entspannt im Alltag, bereit für Auszeiten","x":529,"y":3564,"w":382,"h":24,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Für mehr Gelassenheit an vollen Tagen – und mehr Vorfreude auf alles danach: de…","x":529,"y":3612,"w":382,"h":216,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":9},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Der neue Multivan im Halbprofil.","x":931,"y":3272,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/multivan_MU0100468PIC_16x9-1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der neue Multivan","x":931,"y":3525,"w":382,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1110,"y":3626,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Multitalent wie immer, markant wie nie – der neue Multivan: Mit geschärfter Fro…","x":931,"y":3636,"w":382,"h":168,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":7},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"VW California mit ausgefahrenem Aufstelldach steht auf einem Parkplatz am Stran…","x":127,"y":3708,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/california_New%20California%20Ocean%202026%20CA0400006PIC_RGB_16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAs…"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der neue California","x":127,"y":3961,"w":382,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":306,"y":4062,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Für Abenteuer gemacht, auf Alltag eingestellt","x":127,"y":4000,"w":382,"h":24,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Noch mehr Freiheit – auch im Alltag: der neue California. Mit geschärftem Desig…","x":127,"y":4048,"w":382,"h":216,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":9},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Der VW e-Transporter lädt an einer Ladestation.","x":529,"y":3708,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/transporter_TR0400001PIC_16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"3","x":545,"y":3900,"w":8,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"3.","x":545,"y":3879,"w":28,"h":42,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(208, 209, 213)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Die Fahrzeugabbildung zeigt Sonderausstattungen.","x":581,"y":3879,"w":282,"h":42,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(208, 209, 213)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":871,"y":3879,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der Transporter","x":529,"y":3961,"w":382,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":708,"y":4062,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Mehr Transporter Power als jemals zuvor","x":529,"y":4000,"w":382,"h":24,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Willkommen in der Zukunft des Nutzfahrzeugs: Der Transporter setzt Maßstäbe und…","x":529,"y":4048,"w":382,"h":292,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":12},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Der VW e-Transporter lädt an einer Ladestation.","x":931,"y":3708,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/caddy_CDD0400018PIC_16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Der neue Caddy","x":931,"y":3961,"w":382,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1110,"y":4062,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Sympathisch wie immer, noch besser unterwegs","x":931,"y":4000,"w":382,"h":48,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Seit fünf Generationen ist der Caddy für Familien und alle da, die viel vorhabe…","x":931,"y":4072,"w":382,"h":216,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":9},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Schnell verfügbare Fahrzeuge beim Händler","x":240,"y":4180,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"200","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Schnell verfügbare Fahrzeuge suchen","x":120,"y":4373,"w":1200,"h":41,"fontFamily":"vw-head","fontSize":34.5,"lineHeight":41.4,"fontWeight":"200","letterSpacing":-0.37,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":132,"y":4465,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Neuwagen","x":120,"y":4455,"w":109,"h":32,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":261,"y":4465,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Gebrauchtwagen","x":249,"y":4455,"w":147,"h":32,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":16.9,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"Modelle","x":137,"y":4524,"w":55,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":463,"y":4524,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"select","role":"field","text":"Preis bis","x":545,"y":4526,"w":350,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":871,"y":4525,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":950,"y":4525,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"","x":985,"y":4520,"w":190,"h":32,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Postleitzahl, Ort","x":985,"y":4523,"w":110,"h":26,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"Radius","x":1225,"y":4518,"w":46,"h":14,"fontFamily":"vw-text","fontSize":12,"lineHeight":13.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"select","role":"field","text":"+50 km","x":1225,"y":4534,"w":78,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(96, 101, 116)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1279,"y":4525,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":120,"y":4585,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"Zertifizierte Gebrauchtwagen","x":156,"y":4587,"w":200,"h":20,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":360,"y":4585,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":528,"y":4585,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"MwSt. ausweisbar für Gewerbekunden","x":564,"y":4587,"w":262,"h":20,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":830,"y":4585,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":936,"y":4585,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"Online kaufbar","x":972,"y":4587,"w":100,"h":20,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1076,"y":4585,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":120,"y":4641,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Online kaufbar","x":156,"y":4641,"w":100,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Keine Treffer","x":120,"y":4745,"w":155,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(161, 164, 172)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Detailsuche öffnen","x":295,"y":4745,"w":196,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":120,"y":4933,"w":288,"h":288,"fit":"contain","shape":{"pos":"50% 50%","r":"8px"},"natural":[1440,810],"src":"https://assets.volkswagen.com/is/image/volkswagenag/mu002881pic-vw-komfort-familie-comfort-1x1?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=","href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Für alle, die Komfort für die ganze Familie benötigen","x":120,"y":5237,"w":288,"h":43,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"Wenn Ihr Leben Fahrt aufnimmt: Erleben Sie Modelle für Alltag bis Auszeit – kom…","x":120,"y":5280,"w":288,"h":120,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":5,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"0 Treffer anzeigen","x":120,"y":5416,"w":193,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(126, 131, 143)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":424,"y":4933,"w":288,"h":288,"fit":"contain","shape":{"pos":"50% 50%","r":"8px"},"natural":[1440,810],"src":"https://assets.volkswagen.com/is/image/volkswagenag/ca001746pic-vw-outdoor-enthusiast-1x1?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=","href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXH%2CBQTA%2CBQGC%2CBQGD%2CBQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&t_smod-app=BQXADI%2CBQXEDI&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Für alle Outdoor-Enthusiasten","x":424,"y":5237,"w":288,"h":22,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXH%2CBQTA%2CBQGC%2CBQGD%2CBQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&t_smod-app=BQXADI%2CBQXEDI&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"Abenteuer, Auszeiten, Aktivitäten: Mit diesen Modellen setzen Sie Ihre Träume s…","x":424,"y":5259,"w":288,"h":120,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":5,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXH%2CBQTA%2CBQGC%2CBQGD%2CBQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&t_smod-app=BQXADI%2CBQXEDI&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"0 Treffer anzeigen","x":424,"y":5416,"w":193,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(126, 131, 143)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":728,"y":4933,"w":288,"h":288,"fit":"contain","shape":{"pos":"50% 50%","r":"8px"},"natural":[1440,810],"src":"https://assets.volkswagen.com/is/image/volkswagenag/nf001299pic-vw-california-camping-1x1?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=","href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQTA%2CBQEZ%2CBQGC%2CBQGD&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Für alle Campingbegeisterte mit Anspruch","x":728,"y":5237,"w":288,"h":43,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQTA%2CBQEZ%2CBQGC%2CBQGD&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"Freiheit auf vier Rädern und überall zuhause – mit unseren Reisemobilen: Erlebe…","x":728,"y":5280,"w":288,"h":120,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":5,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQTA%2CBQEZ%2CBQGC%2CBQGD&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"0 Treffer anzeigen","x":728,"y":5416,"w":193,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(126, 131, 143)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1032,"y":4933,"w":288,"h":288,"fit":"contain","shape":{"pos":"50% 50%","r":"8px"},"natural":[1440,810],"src":"https://assets.volkswagen.com/is/image/volkswagenag/as1332-vw-amarok-schwieriges-gelaende-difficult-terrain-1x1?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=","href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXH&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Für alle, die in schwierigerem Gelände unterwegs sind","x":1032,"y":5237,"w":288,"h":43,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXH&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"Fahrzeuge, die Sie stabil auf Kurs halten – auch abseits der Straße: robust geb…","x":1032,"y":5280,"w":288,"h":120,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":5,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQXH&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"0 Treffer anzeigen","x":1032,"y":5416,"w":193,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(126, 131, 143)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1336,"y":4933,"w":288,"h":288,"fit":"contain","shape":{"pos":"50% 50%","r":"8px"},"natural":[1440,810],"src":"https://assets.volkswagen.com/is/image/volkswagenag/nf001281pic-vw-e-fleet-flotte-1x1?Zm10PXBuZy1hbHBoYSZ3aWQ9MTkyMCZiZmM9b2ZmJjdhNzA=","href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQII%2CBQIJ%2CBQTQ%2CBQJN%2CBQTR%2CBQJO&t_petr-app=E&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"Für alle, die ihre Flotte erfolgreich elektrisieren wollen","x":1336,"y":5237,"w":288,"h":43,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQII%2CBQIJ%2CBQTQ%2CBQJN%2CBQTR%2CBQJO&t_petr-app=E&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"Sie bringen Ihr Geschäft auf Zukunftskurs: leise, leistungsstark, lokal CO₂-fre…","x":1336,"y":5280,"w":288,"h":120,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":5,"href":"/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?myDealerId=20315&dealerId-app=20315&t_manuf-app=BQ&t_model-app=BQII%2CBQIJ%2CBQTQ%2CBQJN%2CBQTR%2CBQJO&t_petr-app=E&pageIndex-app=1"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"0 Treffer anzeigen","x":1336,"y":5416,"w":193,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(126, 131, 143)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1404,"y":5137,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Service und Garantie","x":240,"y":5544,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"700","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Mitarbeiter steht in einer Servicecenter-Werkstatt vor VW Fahrzeugen.","x":120,"y":5641,"w":840,"h":473,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[720,405],"src":"https://assets.volkswagen.com/is/image/volkswagenag/AS1491PIC_16x9?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"5 Jahre Herstellergarantie⁠5","x":1020,"y":5641,"w":300,"h":28,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"h3","text":"5","x":1230,"y":5641,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Fahren Sie jetzt 5 Jahre unbeschwert ab Werk: Volkswagen Nutzfahrzeuge verlänge…","x":1020,"y":5694,"w":300,"h":369,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":15},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"5","x":1243,"y":5742,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"5","x":1191,"y":5938,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Zur Herstellergarantie","x":1020,"y":6086,"w":153,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html?myDealerId=20315#herstellergarantie"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Ein Mechaniker und mehrere VW Nutzfahrzeuge vor einer VW Servicewerkstatt.","x":127,"y":6154,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/AS1438PIC-service-plus-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Das Plus an Leistung für Gewerbekunden","x":127,"y":6407,"w":382,"h":62,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":306,"y":6539,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Fast-Lane statt Warteschlange: Mit ServicePlus sind Sie automatisch ganz vorn d…","x":127,"y":6477,"w":382,"h":192,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":8},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Ein Mechaniker überprüft den Ölstand von einem Volkswagen Fahrzeug.","x":529,"y":6154,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/as0896-vw-economy-service-oil-1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Lang lebe Ihr Fahrzeug","x":529,"y":6407,"w":382,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":708,"y":6508,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Verlassen Sie sich bei jeder Reparatur und Wartung auf unsere Volkswagen Origin…","x":529,"y":6446,"w":382,"h":168,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":7},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Ein Mechaniker in einem Reifenlager.","x":931,"y":6154,"w":382,"h":229,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,216],"src":"https://assets.volkswagen.com/is/image/volkswagenag/vw-wheel-services-s-teaser?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM="},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Runde Sache: Unser Reifen Service","x":931,"y":6407,"w":382,"h":62,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"700","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1110,"y":6539,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Lassen Sie sich vom Komplettrad- oder Reifenkauf bis hin zur Montage bestens be…","x":931,"y":6477,"w":382,"h":72,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Digitale Dienste","x":240,"y":6657,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"700","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ihre persönliche ID: eine Anmeldung, viele Vorteile","x":240,"y":6754,"w":960,"h":41,"fontFamily":"vw-head","fontSize":34.5,"lineHeight":41.4,"fontWeight":"200","letterSpacing":-0.37,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Ihr Schlüssel zu den digitalen Diensten rund um Ihr Fahrzeug: Als Privatkunde n…","x":300,"y":6816,"w":840,"h":185,"fontFamily":"vw-text","fontSize":20.5,"lineHeight":30.74,"fontWeight":"400","letterSpacing":-0.09,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":6},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"VW Connect","x":900,"y":7040,"w":420,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Eine Person sitzt in einem VW und bedingt den Bordcomputer.","x":0,"y":7040,"w":840,"h":630,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[864,648],"src":"https://assets.volkswagen.com/is/image/volkswagenag/cdd0911-vw-connect-stage-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=","scroll":"sticky 64"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Bequemer denn je: die digitale Mobilität","x":900,"y":7068,"w":420,"h":83,"fontFamily":"vw-head","fontSize":34.5,"lineHeight":41.4,"fontWeight":"200","letterSpacing":-0.37,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Damit Sie leichter durch den Tag kommen: Ihr neues Volkswagen Nutzfahrzeug ist …","x":900,"y":7171,"w":420,"h":277,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":11},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"6","x":1181,"y":7195,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"7","x":984,"y":7247,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"7","x":1214,"y":7276,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr zu VW Connect","x":900,"y":7472,"w":206,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/de/besitzer-und-service/software-konnektivitaet-und-apps/vw-connect.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"myVolkswagen","x":900,"y":7590,"w":420,"h":27,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1296,"y":7590,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"myVolkswagen Business","x":900,"y":7667,"w":420,"h":27,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1296,"y":7667,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Connect Pro","x":900,"y":7745,"w":420,"h":27,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1296,"y":7745,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Fleet Interface Data","x":900,"y":7822,"w":420,"h":27,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1296,"y":7822,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Multistop Pathfinder","x":900,"y":7900,"w":420,"h":27,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1296,"y":7900,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"California App","x":900,"y":7977,"w":420,"h":27,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1296,"y":7977,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Volkswagen Nutzfahrzeuge Newsletter","x":240,"y":8190,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"200","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Sie möchten regelmäßig Neuigkeiten rund um Volkswagen erhalten? Dann holen Sie …","x":240,"y":8272,"w":960,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Volkswagen ID registrieren und Newsletter erhalten​","x":511,"y":8360,"w":418,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1,"href":"https://vwid.vwgroup.io/account"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Zubehör & Lifestyle Produkte","x":240,"y":8564,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"700","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Ein VW California parkt am Strand und ein Pärchen mit Surfbrettern geht vorbei.","x":120,"y":8661,"w":540,"h":324,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[720,432],"src":"https://assets.volkswagen.com/is/image/volkswagenag/ca001679pic_california_shop_teaser_5x3?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Volkswagen Zubehör","x":120,"y":9009,"w":540,"h":24,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":"link","text":"Zubehör kaufen","x":120,"y":9055,"w":108,"h":20,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-genuine-accessories.com/de/de/"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":232,"y":9060,"w":14,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.volkswagen-genuine-accessories.com/de/de/"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"Ein Mann trägt das Offizielle T-Shirt California atmospheric coastline.","x":780,"y":8661,"w":540,"h":324,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[720,432],"src":"https://assets.volkswagen.com/is/image/volkswagenag/vwlcal1736415908654image-vwl-california-5x3-e?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"California Lifestyle Shop","x":780,"y":9009,"w":540,"h":24,"fontFamily":"vw-text","fontSize":18.72,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":"link","text":"California Lifestyle Produkte kaufen","x":780,"y":9055,"w":248,"h":20,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-lifestyle.com"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":1032,"y":9060,"w":14,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://www.volkswagen-lifestyle.com"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Lassen Sie jetzt Ihren unverbindlichen Fahrzeugwert berechnen","x":64,"y":9157,"w":1312,"h":41,"fontFamily":"vw-head","fontSize":34.5,"lineHeight":41.4,"fontWeight":"700","letterSpacing":-0.37,"textTransform":"none","textAlign":"center","color":"rgb(0, 14, 38)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Beim Volkswagen Partner Ihrer Wahl","x":64,"y":9210,"w":1312,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"200","letterSpacing":-0.2,"textTransform":"none","textAlign":"center","color":"rgb(0, 14, 38)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Haben Sie bereits eine Volkswagen ID?","x":96,"y":9469,"w":317,"h":22,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(0, 30, 80)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":96,"y":9507,"w":21,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Persönliche Daten werden automatisch vorausgefüllt","x":125,"y":9507,"w":315,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 14, 38)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":96,"y":9563,"w":21,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Speicherung Ihrer Konfiguration geräteübergreifend","x":125,"y":9563,"w":315,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 14, 38)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":331,"y":9645,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Mit Volkswagen ID anmelden","x":96,"y":9635,"w":291,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Ich habe meine Fahrzeug-Identifikationsnummer (FIN) zur Hand.","x":540,"y":9389,"w":418,"h":43,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Ihre Fahrzeug-Identifikationsnummer (FIN) enthält Modell-, Motor- und Ausstattu…","x":540,"y":9445,"w":418,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"input","role":"field","text":"","x":556,"y":9525,"w":350,"h":34,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Fahrzeug-Identifikationsnummer (FIN)*","x":556,"y":9529,"w":270,"h":26,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"0 / 17","x":891,"y":9567,"w":31,"h":18,"fontFamily":"vw-text","fontSize":12,"lineHeight":14.4,"fontWeight":"400","letterSpacing":0.08,"textTransform":"none","textAlign":"start","color":"rgb(194, 202, 207)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":934,"y":9539,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Fortfahren","x":680,"y":9633,"w":137,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(194, 202, 207)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Dauer ca. 5 min","x":702,"y":9757,"w":94,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Ich habe meine Fahrzeug-Identifikationsnummer (FIN) nicht.","x":1018,"y":9389,"w":302,"h":43,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Geben Sie die erforderlichen Informationen für Ihr Fahrzeug manuell ein.","x":1018,"y":9445,"w":302,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"select","role":"field","text":"Marke*","x":1034,"y":9532,"w":270,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1280,"y":9530,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"select","role":"field","text":"","x":1034,"y":9606,"w":270,"h":19,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(150, 163, 168)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":1280,"y":9604,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Fortfahren","x":1100,"y":9689,"w":137,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(194, 202, 207)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Dauer ca. 7 min","x":1122,"y":9813,"w":94,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Das könnte Sie auch interessieren","x":240,"y":9994,"w":960,"h":57,"fontFamily":"vw-head","fontSize":47.71,"lineHeight":57.25,"fontWeight":"200","letterSpacing":-0.63,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Ein Fahrzeugtacho mit leuchtender Motorkontrolleuchte im Anschnitt.","x":120,"y":10091,"w":387,"h":290,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[720,540],"src":"https://assets.volkswagen.com/is/image/volkswagenag/am0859-vw-warning-light-motor?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=","href":"/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Kontrollleuchten","x":120,"y":10401,"w":116,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h3","text":"Auf die Sicherheit kommt es an","x":120,"y":10425,"w":387,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"200","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1,"href":"/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Zwei Bauarbeiter in Arbeitskleidung entladen einen VW Transporter Pritschenwage…","x":527,"y":10091,"w":387,"h":290,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[720,540],"src":"https://assets.volkswagen.com/is/image/volkswagenag/tr003265pic-vw-transporter-gewerbe-commercial-solutions-stage-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAs…","href":"/de/branchenloesungen-und-gewerbekunden.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Branchenlösungen und Umbauten","x":527,"y":10401,"w":235,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/branchenloesungen-und-gewerbekunden.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h3","text":"Starke Lösungen und Services für Ihre Branche","x":527,"y":10425,"w":387,"h":62,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"200","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2,"href":"/de/branchenloesungen-und-gewerbekunden.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Der VW ID. Buzz parkt an einem Bach mit Bergen im Hintergrund.","x":933,"y":10091,"w":387,"h":290,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[720,540],"src":"https://assets.volkswagen.com/is/image/volkswagenag/ib000369pic-vw-id-buzz-sideview-e-mobility-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg…","href":"/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":"link","text":"2,9","x":949,"y":10344,"w":19,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":"link","text":"2.","x":949,"y":10252,"w":28,"h":148,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(208, 209, 213)","lines":1,"href":"/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":"link","text":"ID. Buzz Pro - Energieverbrauch kombiniert: 20,9 - 19,0 kWh/100 km; CO₂-Emissio…","x":985,"y":10252,"w":287,"h":148,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(208, 209, 213)","lines":7,"href":"/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1280,"y":10252,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Unser Ansatz","x":933,"y":10401,"w":90,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h3","text":"Ganzheitlich nachhaltig","x":933,"y":10425,"w":387,"h":31,"fontFamily":"vw-head","fontSize":25.86,"lineHeight":31.03,"fontWeight":"200","letterSpacing":-0.2,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1,"href":"/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Über Volkswagen","x":180,"y":10666,"w":120,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"News","x":180,"y":10703,"w":34,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-newsroom.com/de"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Unternehmen","x":180,"y":10732,"w":84,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/unternehmen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":180,"y":10761,"w":48,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-karriere.de/de.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Großkunden","x":180,"y":10791,"w":74,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Erklärung zur Barrierefreiheit","x":180,"y":10820,"w":176,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/unternehmen/erklaerung-zur-barrierefreiheit.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Konzern","x":553,"y":10666,"w":56,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Volkswagen Konzern","x":553,"y":10703,"w":125,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":553,"y":10732,"w":109,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de/investoren-15766"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Compliance im Konzern","x":553,"y":10761,"w":142,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de/integritaet-und-compliance-15705"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Kontakt Cyber Security","x":553,"y":10791,"w":138,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/kontakt-cyber-security.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Volkswagen PKW","x":553,"y":10820,"w":105,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen.de/de.sso.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Social Media","x":927,"y":10666,"w":86,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Facebook","x":927,"y":10703,"w":58,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.facebook.com/VolkswagenNutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Instagram","x":927,"y":10732,"w":62,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.instagram.com/volkswagen_nutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"YouTube","x":927,"y":10761,"w":50,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"http://www.youtube.com/c/vwnutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"TikTok","x":927,"y":10791,"w":38,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.tiktok.com/@volkswagen_nutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"LinkedIn","x":927,"y":10820,"w":51,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.linkedin.com/company/volkswagen-commercial-vehicles-/"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":180,"y":10889,"w":67,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/impressum.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nutzungsbedingungen","x":272,"y":10889,"w":137,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/nutzungsbedingungen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutzerklärungen","x":434,"y":10889,"w":148,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/datenschutzerklaerungen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie-Richtlinie","x":608,"y":10889,"w":104,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/cookie.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Lizenzhinweise Dritter","x":736,"y":10889,"w":135,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Angaben zum Digital Service Act (DSA)","x":896,"y":10889,"w":232,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/digital-service-act.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"EU Data Act","x":180,"y":10925,"w":72,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/eu-data-act.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Produktsicherheitsinformationen","x":277,"y":10925,"w":200,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Rückrufe","x":502,"y":10925,"w":54,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vorschriften","x":582,"y":10925,"w":74,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Kontakt","x":681,"y":10925,"w":47,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Händlersuche","x":754,"y":10925,"w":83,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/haendlersuche.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Newsletter","x":862,"y":10925,"w":67,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/kontakt/newsletter.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"VERTRAG WIDERRUFEN","x":954,"y":10925,"w":148,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"700","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(115, 62, 1)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"© Volkswagen 2026","x":180,"y":11010,"w":300,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"left","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Disclaimer von Volkswagen AG","x":120,"y":11137,"w":1200,"h":18,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"1.","x":120,"y":11168,"w":28,"h":63,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Nur für Privatkunden. Die E-Auto-Förderung gilt beim Kauf oder Leasing eines er…","x":156,"y":11168,"w":1164,"h":63,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":3},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Bundesumweltministeriums","x":815,"y":11210,"w":170,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.bundesumweltministerium.de/foerderung/ueberblick-foerderung/fragen-und-antworten-zur-e-auto-foerderung"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"4.","x":120,"y":11243,"w":28,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Nicht erhältlich für den Transporter Pritschenwagen.","x":156,"y":11243,"w":1164,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"5.","x":120,"y":11276,"w":28,"h":85,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die 5 Jahre Herstellergarantie gilt für fabrikneue Fahrzeuge der Marke Volkswag…","x":156,"y":11276,"w":1164,"h":85,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":4},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Garantiebedingungen","x":1178,"y":11318,"w":131,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"6.","x":120,"y":11373,"w":28,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Bei aktiver Verlängerung gegen Mehrpreis.","x":156,"y":11373,"w":1164,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"7.","x":120,"y":11406,"w":28,"h":338,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Beim Erwerb eines Neufahrzeugs besteht die Möglichkeit, die mobilen Online-Dien…","x":156,"y":11406,"w":1164,"h":338,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":16},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.myvolkswagen.net","x":1033,"y":11469,"w":149,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"http://www.myvolkswagen.net"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"connect.volkswagen.com","x":960,"y":11701,"w":152,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"http://connect.volkswagen.com"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"10.","x":120,"y":11756,"w":28,"h":42,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die hier gezeigten und beschriebenen Fahrzeuge und Ausstattungen können in einz…","x":156,"y":11756,"w":1164,"h":42,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":2},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"11.","x":120,"y":11810,"w":28,"h":211,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die angegebenen Verbrauchs- und Emissionswerte wurden nach den gesetzlich vorge…","x":156,"y":11810,"w":1164,"h":211,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":10},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"http://www.volkswagen.de/wltp","x":1054,"y":11937,"w":196,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"http://www.volkswagen.de/wltp"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.dat.de/co2","x":344,"y":12000,"w":101,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.dat.de/co2"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"12.","x":120,"y":12033,"w":28,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Ein Angebot der Volkswagen Group Info Services AG ( & ).","x":156,"y":12033,"w":1164,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":477,"y":12033,"w":67,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://fleet-interface.de/imprint"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Rechtliches","x":561,"y":12033,"w":70,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://fleet-interface.de/legal-notice"},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einze…","x":156,"y":12066,"w":1164,"h":254,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":10},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.dat.de/co2","x":419,"y":12299,"w":101,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.dat.de/co2"}
+ ]
+}

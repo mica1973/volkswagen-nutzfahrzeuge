@@ -1,0 +1,124 @@
+{
+  "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "de-modelle-html",
+  "modules": [
+    "feature-app",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "cf7e9f6e0f10",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Umbauten finden: Anpassungen für Ihr Nutzfahrzeug",
+    "description": "Finden Sie die passende Umbaulösung von unseren Aufbauherstellern. Jetzt Partner suchen Ihr Nutzfahrzeug neu gestalten!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Umbauten finden: Anpassungen für Ihr Nutzfahrzeug",
+    "description": "Finden Sie die passende Umbaulösung von unseren Aufbauherstellern. Jetzt Partner suchen Ihr Nutzfahrzeug neu gestalten!",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html"
+  },
+  "migratedAt": "2026-12-07T17:23:32Z",
+  "designSha": "b4b54c4404ce",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "5108f4d377ea",
+  "sourceProposedSha": "66df4e382ffd",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-modelle-html",
+  "archetypeSha": "dc2b69a8bebc",
+  "variants": [
+    "feature-app conversions"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: pixel 19.98% > 10%; Δh 825px > 5% of 4502; content MISSING 18 / HIDDEN 0; units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — 19.98%, height delta 825px, clipped 0, content MISSING 18 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 24.36% > 10%; Δh 959px > 5% of 7885; content MISSING 11 / HIDDEN 0; units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — 24.36%, height delta 959px, clipped 0, content MISSING 11 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 0 P2 (delivery-lint --path /de/branchenloesungen-und-gewerbekunden/umbauten-finden)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+  "outputPathDefault": null,
+  "sidecar": "de/branchenloesungen-und-gewerbekunden/umbauten-finden._meta.json",
+  "driverVersion": "1"
+}

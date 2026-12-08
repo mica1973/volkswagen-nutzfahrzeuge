@@ -1,0 +1,30 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-380eb0",
+  "title": "promo-layer",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "footnote",
+      "type": "richtext"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "de-formulare-dsa-html",
+  "type": "form",
+  "renderBranch": "A'",
+  "template": "de-formulare-probefahrtanfrage-html",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "feature-app"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "cf7e9f6e0f10",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Melde-Formular, Art. 16 DSA | Volkswagen Deutschland",
+    "description": "",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Melde-Formular, Art. 16 DSA | Volkswagen Deutschland",
+    "description": "",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/dsa.html"
+  },
+  "migratedAt": "2026-12-08T00:35:19Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "396b02c6542a",
+  "sourceProposedSha": "bca6f3dad242",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-formulare-probefahrtanfrage-html",
+  "archetypeSha": null,
+  "variants": [
+    "feature-app.form hero.headline"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "delivery-lint",
+    "content-fidelity",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "2.90%, height delta 63px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 5.36% (unaligned 6.38%), offsets 104px, height delta 104px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "content-count": "content-diff: 252 (0 structural 🔴) (form-cdiff-dsa.log)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/formulare/dsa)",
+    "content-fidelity": "gen-form-sib.mjs from the hydrated capture: headings, copy, field labels, options, placeholders, button labels and links verbatim (ZWSP kept); dropped only hCaptcha/recaptcha response fields (dynamic-features rows 8/16) and empty paragraphs; content-diff looks-same 0 / nothing-lost 0 (form-cdiff-*.log)",
+    "variance-probe": "■ https://www.volkswagen-nutzfahrzeuge.de/de/formulare/dsa.html: 3 delta(s) — variants [feature-app.form hero.headline] (form-variance2.log)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/formulare/dsa.html",
+  "outputPathDefault": null,
+  "sidecar": "de/formulare/dsa._meta.json",
+  "driverVersion": "1"
+}

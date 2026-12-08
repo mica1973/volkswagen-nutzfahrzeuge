@@ -1,0 +1,12 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html
+  modules  2 sections: capped 390 ×1 · full-bleed ×1
+  contentMaxWidth 390px (module) · shellMaxWidth fluid · root div.sc-kIRgvC.kVXnFW > div.sc-ggpjZQ.QA-DAE > div.sc-fQgSAe.fgbhiG > main.sc-gTRfyF.jqlEsS
+build  http://localhost:8791/de-haendlersuche-html-proposed.html
+  modules  2 sections: capped 390 ×1 · full-bleed ×1
+  contentMaxWidth 390px (module) · shellMaxWidth fluid · root body.vwn > main.page-main.hs
+rows
+  ✓ content cap: live 390px = build 390px (±20, shared module cap)
+  ✓ module 1/2: full-bleed on both
+  ✓ module 2/2: 390px = 390px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/de-haendlersuche-html-2560/cap-iter.json)

@@ -1,0 +1,164 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T08:57:49.560Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 1,
+   "hiddenHeadings": 0,
+   "extraHeadings": 11,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 17,
+   "missingButtons": 11,
+   "hiddenButtons": 0,
+   "controlState": 1,
+   "countDeltas": 11,
+   "findings": 49,
+   "structural": 1,
+   "missing": 1,
+   "hidden": 0
+  },
+  "variable": [
+   "[data-testid=\"stage-slide-wrapper\"]=.hero"
+  ],
+  "reason": "stage auto-rotation (5 s): the visible slide is time/session state on both sides — captureState restoreAtDelivery auto-rotate; counts only",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 1,
+   "horizontal": 9,
+   "offPage": 18,
+   "textNodes": 308,
+   "controls": 137,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > a.carousel-link > div.carousel-body > p",
+    "text": "sie bringen ihr geschäft auf zukunftskurs: leise, leistungss",
+    "cutMin": 52,
+    "cutMax": 183
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.model-tile",
+    "path": "div.model-tile > div.model-tile-body > div.model-tile-info > h3#der-neue-caddy-cargo--caddy-flexible",
+    "text": "der neue caddy cargo / caddy flexible",
+    "cutMin": 217,
+    "cutMax": 217
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.model-tile",
+    "path": "div.model-tile-info > div.model-tile-prices > p > strong",
+    "text": "ab 31.511,20 € inkl. mwst. ⁠",
+    "cutMin": 67,
+    "cutMax": 67
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.model-tile",
+    "path": "div.model-tile-body > div.model-tile-info > div.model-tile-prices > p",
+    "text": "ab 26.480,00 € exkl. mwst. ⁠",
+    "cutMin": 68,
+    "cutMax": 68
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.model-tile",
+    "path": "div.model-tile-body > div.model-tile-ctas > p.button-wrapper > a.button.primary",
+    "text": "konfigurieren",
+    "cutMin": 70,
+    "cutMax": 70
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.model-tile",
+    "path": "div.model-tile-body > div.model-tile-ctas > p.button-wrapper > a.button.primary",
+    "text": "konfigurieren",
+    "cutMin": 32,
+    "cutMax": 32
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "ul.carousel-list > li.carousel-item.is-off > div.carousel-card > a.carousel-link",
+    "text": "für alle, die ihre flotte erfolgreich elektrisieren wollensi",
+    "cutMin": 184,
+    "cutMax": 184
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > a.carousel-link > div.carousel-body > h3#für-alle-die-ihre-flotte-erfolgreich-elektrisieren-wollen",
+    "text": "für alle, die ihre flotte erfolgreich elektrisieren wollen",
+    "cutMin": 175,
+    "cutMax": 175
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "9. die fahrzeugabbildungen zeigen sonderausstattungen.",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "origin": {
+   "textClipped": 10,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 22,
+   "scrollHidden": 3,
+   "horizontal": 12,
+   "offPage": 60,
+   "textNodes": 632,
+   "controls": 307,
+   "total": 10
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 15,
+   "within": 126,
+   "off": 15,
+   "hidden": 0,
+   "missing": 30,
+   "errors": 0,
+   "requiredOff": 45
+  },
+  "required": true,
+  "errors": []
+ }
+}

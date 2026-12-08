@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T07-45-15-496Z",
+          "at": "2026-12-08T07:50:09.927Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T08-16-27-368Z",
+          "at": "2026-12-08T08:18:30.874Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-24-32-267Z",
+          "at": "2026-12-08T08:26:31.911Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.681Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "3 of 3 rounds (r1 21.62% Δh -900; fix rounds: columns dash lists, text-teaser eyebrow pill on cluster-article-2 → 21.74%, Δh -327 = 2.2%, height passes; clip 0). The aligner rejects the map (aligned not lower than unaligned), so the % carries every small offset; content MISSING 7 = TextWithNonBreakingSafewords splits of the model-card titles on the origin ('der' | 'Der ID. Buzz Cargo', 'Der Caddy Cargo eHybrid' — served with the same words), footnote-badge image links (badge digits in the accessible text; DA <sup>n</sup>) and 'Jetzt konfigurieren' at origin y 841 (the viewport bottom: the floating next-best-action bar caught at rest; the served page carries the link); units off 7 = the text-teaser cards sit 17 px lower (eyebrow pill room) and footnote pills",
+          "at": "2026-12-08T08:27:05.801Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

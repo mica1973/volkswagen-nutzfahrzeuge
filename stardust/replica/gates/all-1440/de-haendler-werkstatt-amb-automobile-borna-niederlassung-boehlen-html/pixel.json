@@ -1,0 +1,259 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7457,
+    "mode": "overlap"
+  },
+  "heightDelta": -39,
+  "differingPixels": 1200902,
+  "pct": 11.18,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 19.23,
+  "textBoxes": 238,
+  "textPixels": 944527,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 22.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 20.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 37.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 11.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7457,
+      "pct": 4.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.24,
+    "differingPixels": 568992,
+    "compared": {
+      "width": 1440,
+      "height": 7536,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 987,
+        "shift": 24,
+        "cumulative": 24
+      },
+      {
+        "y": 1200,
+        "shift": 2,
+        "cumulative": 26
+      },
+      {
+        "y": 2911,
+        "shift": 8,
+        "cumulative": 34
+      },
+      {
+        "y": 3078,
+        "shift": 33,
+        "cumulative": 67
+      },
+      {
+        "y": 3580,
+        "shift": 11,
+        "cumulative": 78
+      },
+      {
+        "y": 4471,
+        "shift": -3,
+        "cumulative": 75
+      },
+      {
+        "y": 6243,
+        "shift": -36,
+        "cumulative": 39
+      },
+      {
+        "y": 6686,
+        "shift": -1,
+        "cumulative": 38
+      },
+      {
+        "y": 7129,
+        "shift": 1,
+        "cumulative": 39
+      }
+    ],
+    "maxOffset": 78,
+    "totalShift": 119,
+    "insertedRows": 79,
+    "deletedRows": 40,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.8,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.1,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.1,
+        "unaligned": 22.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.8,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 7,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6.1,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.3,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.1,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 30.9,
+        "unaligned": 37.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 10.2,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.5,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7457,
+        "pct": 0.7,
+        "unaligned": 4.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 75,
+    "totalShift": 119,
+    "pass": false
+  },
+  "reason": "offsets: 9 step(s), 119px total — +24px at y=987, +2px at y=1200, +8px at y=2911, +33px at y=3078, +11px at y=3580, −3px at y=4471, … 3 more (bound 75px)"
+}

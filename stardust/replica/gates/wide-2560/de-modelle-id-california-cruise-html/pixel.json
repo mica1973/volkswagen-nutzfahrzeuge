@@ -1,0 +1,366 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-modelle-id-california-cruise-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-modelle-id-california-cruise-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 10838,
+    "mode": "overlap"
+  },
+  "heightDelta": 44,
+  "differingPixels": 9052372,
+  "pct": 32.63,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-modelle-id-california-cruise-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 24.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 48.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 58.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 22.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 27.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 52.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 46
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 44.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 57.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 47.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 19.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 31.1
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 69.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 46.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 57.2
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 38.1
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 1.4
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 5.8
+    },
+    {
+      "y0": 10500,
+      "y1": 10838,
+      "pct": 4.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 10.23,
+    "differingPixels": 2876451,
+    "compared": {
+      "width": 2560,
+      "height": 10985,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 919,
+        "shift": -96,
+        "cumulative": -96
+      },
+      {
+        "y": 1507,
+        "shift": -19,
+        "cumulative": -115
+      },
+      {
+        "y": 1567,
+        "shift": -8,
+        "cumulative": -123
+      },
+      {
+        "y": 1616,
+        "shift": -8,
+        "cumulative": -131
+      },
+      {
+        "y": 3461,
+        "shift": -2,
+        "cumulative": -133
+      },
+      {
+        "y": 4925,
+        "shift": -5,
+        "cumulative": -138
+      },
+      {
+        "y": 8032,
+        "shift": -6,
+        "cumulative": -144
+      },
+      {
+        "y": 9539,
+        "shift": 99,
+        "cumulative": -45
+      },
+      {
+        "y": 9726,
+        "shift": 1,
+        "cumulative": -44
+      },
+      {
+        "y": 10216,
+        "shift": -1,
+        "cumulative": -45
+      },
+      {
+        "y": 10340,
+        "shift": 1,
+        "cumulative": -44
+      },
+      {
+        "y": 10435,
+        "shift": -1,
+        "cumulative": -45
+      },
+      {
+        "y": 10545,
+        "shift": 1,
+        "cumulative": -44
+      },
+      {
+        "y": 10661,
+        "shift": -1,
+        "cumulative": -45
+      },
+      {
+        "y": 10726,
+        "shift": 1,
+        "cumulative": -44
+      }
+    ],
+    "maxOffset": 144,
+    "totalShift": 250,
+    "insertedRows": 103,
+    "deletedRows": 147,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 17.3,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 12.7,
+        "unaligned": 24.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 36.7,
+        "unaligned": 48.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 50.7,
+        "unaligned": 58.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 33.4,
+        "unaligned": 22.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 27.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.6,
+        "unaligned": 52.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.9,
+        "unaligned": 46
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.5,
+        "unaligned": 44.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 9,
+        "unaligned": 57.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 15.2,
+        "unaligned": 47.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.5,
+        "unaligned": 19.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.7,
+        "unaligned": 31.1
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 8.5,
+        "unaligned": 69.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 2.9,
+        "unaligned": 46.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 1.6,
+        "unaligned": 57.2
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 3.6,
+        "unaligned": 38.1
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 16.7,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 1,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 10500,
+        "y1": 10882,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-modelle-id-california-cruise-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 109,
+    "totalShift": 250,
+    "pass": false
+  },
+  "reason": "pixel aligned 10.23% (unaligned 32.63%) > 10%"
+}

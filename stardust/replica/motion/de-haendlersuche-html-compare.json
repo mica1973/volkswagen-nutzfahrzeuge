@@ -1,0 +1,75 @@
+{
+  "live": "stardust/replica/motion/de-haendlersuche-html-live.json",
+  "build": "stardust/replica/motion/de-haendlersuche-html-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 8,
+    "parity": 0,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 7,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "hover",
+      "name": "nav[aria-label=Breadcrumb-Navigation] a → .bc a",
+      "state": "advisory",
+      "note": "no hover diff on live; build changes self.color — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented",
+      "line": "motion hover nav[aria-label=Breadcrumb-Navigation] a → .bc a: extra on build — advisory (no hover diff on live; build changes self.color — live mechanics may be invisible to the hover probe (pseudo-element underlines, text-decoration, border-color) — confirm on the element before treating it as invented)"
+    },
+    {
+      "cls": "hover",
+      "name": "[data-testid=route-planer] → .hs-card__addr .hs-link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [data-testid=route-planer] → .hs-card__addr .hs-link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[data-testid=more-info-cta] → .hs-card__cta button.hs-link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [data-testid=more-info-cta] → .hs-card__cta button.hs-link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[data-testid=open-filter-layer-button] → .hs-filter",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [data-testid=open-filter-layer-button] → .hs-filter: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[data-testid=zoom-in-button] → .hs-zoom__btn",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [data-testid=zoom-in-button] → .hs-zoom__btn: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[data-testid=toggle-list-visible-desktop] → .hs-hide",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [data-testid=toggle-list-visible-desktop] → .hs-hide: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": "[data-testid=autosuggestion-item] button → .hs-suggest button",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover [data-testid=autosuggestion-item] button → .hs-suggest button: dead on live — not required (no measured hover diff)"
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+/* teaser — power teaser (source: Aktionen) + `heading` variant (source: heading section) */
+.teaser {
+  display: grid;
+  grid-template-columns:
+    [background-start] var(--g1)
+    [media-start heading-start buttons-start copy-start] repeat(22, 1fr)
+    [media-end heading-end buttons-end copy-end] var(--g1) [background-end];
+  grid-template-rows:
+    [media-start] 56px [background-start] auto [media-end] var(--s100)
+    [heading-start] auto [heading-end copy-start] auto [copy-end buttons-start] auto
+    [buttons-end background-end] auto;
+  margin: 0;
+}
+
+.teaser .teaser-bg {
+  grid-area: background;
+  background-color: var(--c-ink);
+}
+
+.teaser .teaser-heading {
+  grid-area: heading;
+}
+
+.teaser .teaser-kicker {
+  margin: 0 0 var(--s020);
+  color: var(--c-white);
+}
+
+.teaser .teaser-heading :is(h2, h3, h4) {
+  color: var(--c-white);
+  font-family: var(--font-head);
+  font-size: var(--fs-h2);
+  font-weight: 200;
+  line-height: 120%;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.teaser .teaser-heading strong {
+  font-weight: 700;
+}
+
+.teaser .teaser-media {
+  grid-area: media;
+  align-self: start;
+}
+
+.teaser .teaser-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.teaser .teaser-media p {
+  margin: 0;
+}
+
+.teaser .teaser-media .discl {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.teaser .media-refs p {
+  margin: 0;
+  color: var(--c-white);
+  font-size: 0.88rem;
+}
+
+.teaser .discl li {
+  display: block;
+}
+
+.teaser .discl li p {
+  color: var(--c-line);
+  font-size: 0.88rem;
+}
+
+.teaser .teaser-copy {
+  grid-area: copy;
+  padding-block: 20px;
+  color: var(--c-white);
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.teaser .teaser-copy strong {
+  font-weight: 700;
+}
+
+.teaser .teaser-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  grid-area: buttons;
+  align-self: end;
+  gap: var(--s050);
+  padding-block-end: 32px;
+}
+
+/* heading variant: h3 + lead copy on the page background */
+.teaser.heading {
+  grid-template-columns: repeat(24, 1fr);
+  grid-template-rows: auto;
+  row-gap: 20px;
+  max-width: 2560px;
+  margin: auto;
+}
+
+.teaser.heading .teaser-heading,
+.teaser.heading .teaser-copy {
+  grid-area: auto;
+  grid-column: 1 / -1;
+  padding: 0 var(--g2);
+}
+
+.teaser.heading .teaser-heading :is(h2, h3, h4) {
+  color: var(--c-ink);
+}
+
+.teaser.heading .teaser-copy {
+  color: var(--c-ink);
+}
+
+.teaser.heading .teaser-copy p {
+  font-size: var(--fs-lead);
+}
+
+/* in-copy heading (source richtext h3 after the lead): copy-size bold line */
+.teaser.heading .teaser-copy :is(h2, h3, h4) {
+  margin: 40px 0 0;
+  color: var(--c-ink);
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* in-copy list (source richtext list, static template): dash marker, text 74px in,
+   16px type on the lead's line, 8px between items, s100 before / s150 after */
+.teaser.heading .teaser-copy ul {
+  margin: var(--s100) 0 0;
+  padding-left: 74px;
+  list-style: none;
+}
+
+.teaser.heading .teaser-copy ul + * {
+  margin-top: var(--s150);
+}
+
+.teaser.heading .teaser-copy ul > li {
+  position: relative;
+  font-size: 1rem;
+  line-height: calc(var(--fs-lead) * 1.5);
+}
+
+.teaser.heading .teaser-copy ul > li + li {
+  margin-top: 8px;
+}
+
+.teaser.heading .teaser-copy ul > li::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--fs-lead) * 0.75 - 1px);
+  left: -34px;
+  width: 18px;
+  height: 2px;
+  background: currentcolor;
+}
+
+@media (width >= 560px) {
+  .teaser .teaser-media img {
+    aspect-ratio: auto;
+  }
+}
+
+@media (width >= 1280px) {
+  .teaser {
+    grid-template-columns:
+      1fr [background-start] 1fr [heading-start copy-start buttons-start] repeat(7, 1fr)
+      [heading-end copy-end buttons-end] 1fr [media-start] repeat(12, 1fr) [background-end] 1fr
+      [media-end] 1fr;
+    grid-template-rows:
+      [background-start] 32px [heading-start media-start] auto [heading-end] 20px [copy-start] auto
+      [copy-end] 20px [buttons-start] auto [buttons-end] auto [media-end] 32px [background-end];
+  }
+
+  .teaser .teaser-bg {
+    border-radius: 20px;
+  }
+
+  .teaser .teaser-copy {
+    padding-block: 0;
+  }
+
+  .teaser .teaser-buttons {
+    padding-block-end: 0;
+  }
+
+  .teaser.heading .teaser-heading {
+    padding-inline: var(--g4);
+  }
+
+  .teaser.heading .teaser-copy {
+    padding-inline: var(--g5);
+  }
+}
+
+/* section-group head (foundation request: canon .sg__head not lifted) — scoped override */
+main .section:has(.teaser) > .default-content-wrapper {
+  padding-inline: var(--g2);
+}
+
+main .section:has(.teaser) > .default-content-wrapper h2 {
+  color: var(--c-ink);
+  font-size: var(--fs-h1);
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+main .section:has(.teaser) > .default-content-wrapper strong {
+  font-weight: 700;
+}
+
+main .section:has(.teaser) > div + div {
+  margin-top: var(--s130);
+}
+
+@media (width >= 1280px) {
+  main .section:has(.teaser) > .default-content-wrapper {
+    padding-inline: var(--g4);
+  }
+}
+
+/* footnote reference (authored <sup>): the source DisclaimerReference pill */
+.teaser sup {
+  --vbw: 1.25em;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+  margin: 0 2px;
+  padding: 0.125em 0.5em;
+  font-family: var(--font-text);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: normal;
+  white-space: nowrap;
+  vertical-align: baseline;
+  isolation: isolate;
+}
+
+.teaser sup::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-block: calc((24px - var(--vbw)) / 2);
+  inset-inline: max(0px, calc((24px - var(--vbw)) / 2 - (100% - 24px) * 100));
+  border-radius: 100px;
+  background: var(--c-line);
+  box-shadow: var(--c-muted) 0 0 0 1px inset;
+}
+
+.teaser:not(.heading) sup::before {
+  background: var(--c-ink-2);
+  box-shadow: rgb(255 255 255 / 40%) 0 0 0 1px inset;
+}
+
+.teaser .teaser-media .media-refs sup {
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+}
+
+.teaser .teaser-media .media-refs sup::before {
+  display: none;
+}
+
+/* ---------- light variants `split` and `compact` (source: dealer appointment teaser, cross link) ---------- */
+.teaser:is(.split, .compact) {
+  display: flex;
+  flex-direction: column;
+  color: var(--c-ink);
+}
+
+.teaser:is(.split, .compact) .teaser-media {
+  order: -1;
+  line-height: 0;
+}
+
+.teaser:is(.split, .compact) .teaser-media img {
+  aspect-ratio: 16 / 9;
+}
+
+.teaser:is(.split, .compact) .teaser-heading :is(h2, h3, h4) {
+  color: var(--c-ink);
+  font-size: var(--fs-h3);
+  font-weight: 700;
+}
+
+.teaser:is(.split, .compact) .teaser-kicker {
+  margin: 0;
+  color: var(--c-ink-2);
+}
+
+.teaser:is(.split, .compact) .teaser-kicker a {
+  color: var(--c-ink-2);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.teaser:is(.split, .compact) .teaser-copy {
+  padding: 0;
+  color: var(--c-ink);
+}
+
+.teaser:is(.split, .compact) .teaser-copy p {
+  margin-top: 20px;
+}
+
+/* split: full-bleed media, copy below; media right from 960 */
+.teaser.split {
+  padding-top: 56px;
+}
+
+.teaser.split .teaser-media img {
+  border-radius: 0;
+}
+
+.teaser.split .teaser-heading,
+.teaser.split .teaser-copy {
+  padding-inline: var(--g1);
+}
+
+.teaser.split .teaser-heading {
+  padding-top: 15px;
+}
+
+.teaser.split .teaser-copy a {
+  color: var(--c-ink-2);
+  font-weight: 700;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.teaser.split .teaser-copy a[href^="http"]::after {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 11px;
+  margin-left: 4px;
+  background: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath d=%22M23.489.483c-.621-.611-.728-.645-10.934-.085l.184 3.39c2.268-.123 4.02-.338 5.427-.39L7.635 13.866l2.398 2.408L20.562 5.777c-.061 1.34-.265 3.162-.404 5.404l3.394.21c.623-10.06.591-10.237-.063-10.908%22/%3E%3Cpath d=%22M19.6 15.014h3.398V24H0V1h9v3.395H3.399v16.21H19.6Z%22/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* compact: rounded media with the copy beside it from 960 */
+.teaser.compact {
+  margin-top: 146px;
+  padding: 0 var(--g2);
+}
+
+.teaser.compact .teaser-media img {
+  height: 168.39px;
+  aspect-ratio: auto;
+  border-radius: 12px;
+  object-fit: fill;
+}
+
+.teaser.compact .teaser-heading {
+  margin-top: 20px;
+}
+
+.teaser.compact .teaser-copy a {
+  color: var(--c-ink-2);
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+@media (width >= 960px) {
+  .teaser.split {
+    position: relative;
+    display: block;
+    min-height: 472px;
+    margin-top: 92px;
+    padding: 0;
+  }
+
+  .teaser.split .teaser-media {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 58.333vw;
+  }
+
+  .teaser.split .teaser-heading,
+  .teaser.split .teaser-copy {
+    width: calc(29.1667vw + var(--g2));
+    padding: 0 0 0 var(--g2);
+  }
+
+  .teaser.split .teaser-heading {
+    padding-top: 16px;
+  }
+
+  .teaser.compact {
+    display: grid;
+    grid-template-columns: 25vw 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 4.1667vw;
+    width: 58.3333vw;
+    margin: 170px auto 0;
+    padding: 0;
+  }
+
+  .teaser.compact .teaser-media {
+    grid-area: 1 / 1 / 3 / 2;
+    align-self: center;
+  }
+
+  .teaser.compact .teaser-media img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .teaser.compact .teaser-heading {
+    grid-area: 1 / 2 / 2 / 3;
+    align-self: end;
+    margin-top: 0;
+  }
+
+  .teaser.compact .teaser-copy {
+    grid-area: 2 / 2 / 3 / 3;
+    align-self: start;
+  }
+}
+
+.teaser:is(.split, .compact) .discl li:has(.discl-num) {
+  display: grid;
+}
+
+.teaser .discl-num {
+  color: var(--c-line);
+  font-size: 0.88rem;
+}
+
+.teaser:is(.split, .compact) .teaser-media-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- variant `heading stage`: text-only page stage (source: basic stage without media) ---------- */
+.teaser.heading.stage .teaser-heading,
+.teaser.heading.stage .teaser-copy {
+  text-align: center;
+}
+
+.teaser.heading.stage .teaser-heading h1 {
+  margin: 0;
+  color: var(--c-ink);
+  font-family: var(--font-head);
+  font-size: var(--fs-h1);
+  font-weight: 200;
+  line-height: 120%;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.teaser.heading.stage .teaser-copy p {
+  font-size: 1rem;
+}
+
+/* link list after a text stage (source: heading section of link paragraphs, no heading: the
+   paragraphs land in the kicker slot) */
+main .section:has(.teaser.heading.stage) + .section .teaser.heading .teaser-kicker {
+  margin: 0;
+  padding-top: 34px;
+  color: var(--c-ink);
+}
+
+main .section:has(.teaser.heading.stage) + .section .teaser.heading .teaser-kicker p {
+  margin: 0 0 31px;
+  font-size: 1rem;
+  line-height: 24px;
+}
+
+main .section:has(.teaser.heading.stage) + .section .teaser.heading .teaser-kicker a:any-link {
+  color: var(--c-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.teaser.heading.stage {
+  padding-top: var(--s270);
+}
+
+@media (width >= 960px) {
+  main .section:has(.teaser.heading.stage) + .section .teaser.heading {
+    padding-bottom: 160px;
+  }
+}
+
+@media (width >= 1280px) {
+  main .section:has(.teaser.heading.stage) + .section .teaser.heading .teaser-heading {
+    padding-inline: var(--g5);
+  }
+}
+
+/* stylelint-disable no-descending-specificity -- variant sections are independent */
+
+/* ---------- variant `light` (source: article power teaser): power-teaser grid on the page
+   background, ink copy, bullets row (icon + text) between copy and buttons ---------- */
+.teaser.light {
+  grid-template-rows:
+    [media-start] 56px [background-start] auto [media-end] var(--s100)
+    [heading-start] auto [heading-end copy-start] auto [copy-end bullets-start] auto
+    [bullets-end buttons-start] auto [buttons-end background-end] auto;
+  color: var(--c-ink);
+}
+
+.teaser.light .teaser-heading :is(h2, h3, h4),
+.teaser.light .teaser-kicker,
+.teaser.light .teaser-copy {
+  color: var(--c-ink);
+}
+
+.teaser.light sup::before {
+  background: var(--c-line);
+  box-shadow: var(--c-muted) 0 0 0 1px inset;
+}
+
+.teaser.light .teaser-bullets {
+  grid-area: bullets-start / copy-start / bullets-end / copy-end;
+  padding-block: 0 20px;
+}
+
+/* the source keeps an empty eyebrow line (s020) above the heading */
+.teaser.light .teaser-heading::before {
+  content: "";
+  display: block;
+  margin-bottom: var(--s020);
+}
+
+.teaser.light .teaser-bullets ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.teaser.light .teaser-bullets li {
+  display: flex;
+  align-items: flex-start;
+  margin: 0 0 8px;
+  color: var(--c-ink);
+  font-size: 1rem;
+  line-height: 150%;
+}
+
+.teaser.light .teaser-bullets li:last-child {
+  margin: 0;
+}
+
+.teaser.light .teaser-bullets .icon {
+  display: block;
+  flex: none;
+  width: 24px;
+  height: 27px;
+  margin-inline-end: var(--s050);
+  color: var(--c-ink);
+}
+
+.teaser.light .teaser-bullets .icon :is(svg, img) {
+  width: 24px;
+  height: 24px;
+}
+
+@media (width >= 1280px) {
+  .teaser.light {
+    grid-template-columns:
+      1fr [background-start] 1fr [heading-start copy-start bullets-start buttons-start]
+      repeat(7, 1fr) [heading-end copy-end bullets-end buttons-end] 1fr [media-start]
+      repeat(12, 1fr) [background-end] 1fr [media-end] 1fr;
+    grid-template-rows:
+      [background-start] 32px [heading-start media-start] auto [heading-end] 20px [copy-start]
+      auto [copy-end] 20px [bullets-start] auto [bullets-end] 20px [buttons-start] auto
+      [buttons-end] auto [media-end] 32px [background-end];
+  }
+
+  .teaser.light .teaser-bullets {
+    padding-block: 0;
+  }
+}
+
+/* footnote reference pill (light-variant section head; foundation request: site-wide DisclaimerReference pill) */
+main .section:has(.teaser.light) > .default-content-wrapper sup {
+  --vbw: 1.25em;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+  margin: 0 2px;
+  padding: 0.125em 0.5em;
+  font-family: var(--font-text);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: normal;
+  white-space: nowrap;
+  vertical-align: baseline;
+  isolation: isolate;
+}
+
+main .section:has(.teaser.light) > .default-content-wrapper sup::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-block: calc((24px - var(--vbw)) / 2);
+  inset-inline: max(0px, calc((24px - var(--vbw)) / 2 - (100% - 24px) * 100));
+  border-radius: 100px;
+  background: var(--c-line);
+  box-shadow: var(--c-muted) 0 0 0 1px inset;
+}
+
+/* variant `rich` (program power teaser): rich-text paragraph rhythm, text-link button row */
+.teaser.rich .teaser-copy p {
+  margin: 0;
+}
+
+.teaser.rich .teaser-copy p + * {
+  margin-top: var(--s100);
+}
+
+.teaser.rich .teaser-copy a:any-link,
+.teaser.rich .teaser-buttons a:any-link {
+  color: var(--c-white);
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.teaser.rich .teaser-buttons {
+  margin-top: 20px;
+}
+
+.teaser.rich .teaser-buttons p {
+  margin: 0;
+}
+
+/* the source copy keeps an empty paragraph after a closing text link (min-height 24px); the
+   delivery pipeline drops empty paragraphs, so the gap is restored on the next paragraph */
+.teaser.rich .teaser-copy p:has(> a:only-child) + p {
+  margin-top: calc(var(--s100) * 2 + 24px);
+}

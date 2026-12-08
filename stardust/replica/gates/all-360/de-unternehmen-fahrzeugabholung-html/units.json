@@ -1,0 +1,2025 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T10:17:32.610Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/fahrzeugabholung.html",
+  "at": "2026-12-08T07:43:01.978Z",
+  "docH": 12391
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/fahrzeugabholung",
+  "at": "2026-12-08T10:17:32.547Z",
+  "docH": 11772
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 965
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 293,
+        "h": 809,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 13,
+       "dh": -156,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:exklusiv-paket:",
+       "role": "text",
+       "text": "exklusiv-paket:",
+       "edsText": "exklusiv-paket:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 23,
+        "w": 155,
+        "h": 27
+       },
+       "eds": {
+        "x": 24,
+        "y": 23,
+        "w": 155,
+        "h": 27,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "heading:exklusiv-paket: ein besonderes erlebnis",
+       "role": "heading",
+       "text": "exklusiv-paket: ein besonderes erlebnis",
+       "edsText": "exklusiv-paket: ein besonderes erlebnis",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 232,
+        "h": 53
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 245,
+        "h": 53,
+        "sel": "h3#exklusiv-paketein-besonderes-erlebnis",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 13,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       }
+      },
+      {
+       "key": "text:mit dem exklusiv-paket wird ihre fahrzeu",
+       "role": "text",
+       "text": "mit dem exklusiv-paket wird ihre fahrzeugabholung zu einem u",
+       "edsText": "mit dem exklusiv-paket wird ihre fahrzeugabholung zu einem u",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 97,
+        "w": 232,
+        "h": 312
+       },
+       "eds": {
+        "x": 24,
+        "y": 97,
+        "w": 245,
+        "h": 288,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 13,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:individuelle fahrzeugeinweisung",
+       "role": "text",
+       "text": "individuelle fahrzeugeinweisung",
+       "edsText": "individuelle fahrzeugeinweisung",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 431,
+        "w": 141,
+        "h": 44
+       },
+       "eds": {
+        "x": 98,
+        "y": 411,
+        "w": 171,
+        "h": 44,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -20,
+       "dw": 30,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "text:teilbetankung/teilaufladung",
+       "role": "text",
+       "text": "teilbetankung/teilaufladung",
+       "edsText": "teilbetankung/teilaufladung",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 487,
+        "w": 152,
+        "h": 44
+       },
+       "eds": {
+        "x": 98,
+        "y": 465,
+        "w": 171,
+        "h": 22,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -22,
+       "dw": 19,
+       "dh": -22,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "text:bewirtung vor ort",
+       "role": "text",
+       "text": "bewirtung vor ort",
+       "edsText": "bewirtung vor ort",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 543,
+        "w": 123,
+        "h": 20
+       },
+       "eds": {
+        "x": 98,
+        "y": 497,
+        "w": 171,
+        "h": 22,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -46,
+       "dw": 48,
+       "dh": 2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "text:taxi-/shuttle-gutschein⁠ : abholung per ",
+       "role": "text",
+       "text": "taxi-/shuttle-gutschein⁠ : abholung per shuttle vom flughafe",
+       "edsText": "taxi-/shuttle-gutschein⁠ : abholung per shuttle vom flughafe",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 575,
+        "w": 158,
+        "h": 168
+       },
+       "eds": {
+        "x": 98,
+        "y": 529,
+        "w": 171,
+        "h": 110,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -46,
+       "dw": 13,
+       "dh": -58,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 166,
+        "y": 597,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 241,
+        "y": 527,
+        "w": 6,
+        "h": 15,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 75,
+       "dy": -70,
+       "dw": -18,
+       "dh": -9,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/0/400"
+       }
+      },
+      {
+       "key": "text:persönliches übergabefoto",
+       "role": "text",
+       "text": "persönliches übergabefoto",
+       "edsText": "persönliches übergabefoto",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 755,
+        "w": 95,
+        "h": 44
+       },
+       "eds": {
+        "x": 98,
+        "y": 649,
+        "w": 171,
+        "h": 22,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -106,
+       "dw": 76,
+       "dh": -22,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "text:gutschein für unseren shop",
+       "role": "text",
+       "text": "gutschein für unseren shop",
+       "edsText": "gutschein für unseren shop",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 811,
+        "w": 150,
+        "h": 44
+       },
+       "eds": {
+        "x": 98,
+        "y": 681,
+        "w": 171,
+        "h": 22,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -130,
+       "dw": 21,
+       "dh": -22,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "link:speisekarte herunterladen (pdf)",
+       "role": "link",
+       "text": "speisekarte herunterladen (pdf)",
+       "edsText": "speisekarte herunterladen (pdf)",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 885,
+        "w": 232,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 735,
+        "w": 221,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -150,
+       "dw": -11,
+       "dh": -28,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.jcXeHy",
+       "text": "ein besonderes erlebnis",
+       "boxed": false,
+       "x": 24,
+       "y": 23,
+       "w": 224,
+       "h": 54,
+       "absY": 2212,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "200",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:ein besonderes erlebnis"
+      },
+      {
+       "role": "text",
+       "tag": "sup",
+       "sel": "sup.Richtext__StyledSup-sc-876e0f66-0.bXKBwy",
+       "text": "⁠",
+       "boxed": false,
+       "x": 166,
+       "y": 601,
+       "w": 24,
+       "h": 15,
+       "absY": 2790,
+       "hidden": false,
+       "fs": 12,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:⁠"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 24,
+       "y": 891,
+       "w": 12,
+       "h": 12,
+       "absY": 3080,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 2189,
+       "w": 280,
+       "h": 965
+      },
+      "eds": {
+       "x": 34,
+       "y": 2219,
+       "w": 293,
+       "h": 809
+      },
+      "dx": -6,
+      "dy": 30,
+      "dw": 13,
+      "dh": -156
+     },
+     "summary": {
+      "elements": 15,
+      "within": 1,
+      "off": 11,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card.is-current"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 860
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 776,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -84,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:schnelle & effiziente abholung",
+       "role": "text",
+       "text": "schnelle & effiziente abholung",
+       "edsText": "business-paket:",
+       "byPosition": true,
+       "origin": {
+        "x": 24,
+        "y": 23,
+        "w": 190,
+        "h": 80
+       },
+       "eds": {
+        "x": 24,
+        "y": 23,
+        "w": 160,
+        "h": 27,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -30,
+       "dh": -53,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "heading:business -paket: schnelle & effiziente a",
+       "role": "heading",
+       "text": "business -paket: schnelle & effiziente abholung",
+       "edsText": "business-paket: schnelle & effiziente abholung",
+       "byPosition": true,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 232,
+        "h": 80
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 232,
+        "h": 80,
+        "sel": "h3#business-paketschnelle--effiziente-abholung",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       }
+      },
+      {
+       "key": "text:wenn die zeit knapp ist, sie aber trotzd",
+       "role": "text",
+       "text": "wenn die zeit knapp ist, sie aber trotzdem ihr auto im kunde",
+       "edsText": "wenn die zeit knapp ist, sie aber trotzdem ihr auto im kunde",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 124,
+        "w": 232,
+        "h": 336
+       },
+       "eds": {
+        "x": 24,
+        "y": 124,
+        "w": 232,
+        "h": 336,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:in diesem paket ist keine fahrzeugeinwei",
+       "role": "text",
+       "text": "in diesem paket ist keine fahrzeugeinweisung enthalten.",
+       "edsText": "in diesem paket ist keine fahrzeugeinweisung enthalten.",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 342,
+        "w": 218,
+        "h": 68
+       },
+       "eds": {
+        "x": 24,
+        "y": 342,
+        "w": 218,
+        "h": 68,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:vollbetankung",
+       "role": "text",
+       "text": "vollbetankung",
+       "edsText": "vollbetankung",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 482,
+        "w": 99,
+        "h": 20
+       },
+       "eds": {
+        "x": 98,
+        "y": 486,
+        "w": 158,
+        "h": 22,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 59,
+       "dh": 2,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "text:ein getränkegutschein",
+       "role": "text",
+       "text": "ein getränkegutschein",
+       "edsText": "ein getränkegutschein",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 514,
+        "w": 154,
+        "h": 20
+       },
+       "eds": {
+        "x": 98,
+        "y": 518,
+        "w": 158,
+        "h": 22,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 4,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "text:taxi-/shuttle-gutschein⁠ : abholung per ",
+       "role": "text",
+       "text": "taxi-/shuttle-gutschein⁠ : abholung per shuttle vom flughafe",
+       "edsText": "taxi-/shuttle-gutschein⁠ : abholung per shuttle vom flughafe",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 546,
+        "w": 158,
+        "h": 168
+       },
+       "eds": {
+        "x": 98,
+        "y": 550,
+        "w": 158,
+        "h": 110,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 0,
+       "dh": -58,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 166,
+        "y": 568,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 241,
+        "y": 548,
+        "w": 6,
+        "h": 15,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 75,
+       "dy": -20,
+       "dw": -18,
+       "dh": -9,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/0/400"
+       }
+      },
+      {
+       "key": "text:im vorfeld abgestimmte übergabezeit",
+       "role": "text",
+       "text": "im vorfeld abgestimmte übergabezeit",
+       "edsText": "im vorfeld abgestimmte übergabezeit⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 98,
+        "y": 726,
+        "w": 115,
+        "h": 72
+       },
+       "eds": {
+        "x": 98,
+        "y": 670,
+        "w": 158,
+        "h": 44,
+        "sel": "li",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -56,
+       "dw": 43,
+       "dh": -28,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "14/22/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "b",
+       "sel": "b",
+       "text": "-paket:",
+       "boxed": false,
+       "x": 24,
+       "y": 23,
+       "w": 160,
+       "h": 27,
+       "absY": 3197,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:-paket:"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "business",
+       "boxed": false,
+       "x": 24,
+       "y": 23,
+       "w": 88,
+       "h": 27,
+       "absY": 3197,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:business"
+      },
+      {
+       "role": "text",
+       "tag": "sup",
+       "sel": "sup.Richtext__StyledSup-sc-876e0f66-0.bXKBwy",
+       "text": "⁠",
+       "boxed": false,
+       "x": 166,
+       "y": 572,
+       "w": 24,
+       "h": 15,
+       "absY": 3746,
+       "hidden": false,
+       "fs": 12,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:⁠"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.sc-kYxDKI.gzKdkM",
+       "text": "1",
+       "boxed": false,
+       "x": 189,
+       "y": 772,
+       "w": 24,
+       "h": 24,
+       "absY": 3946,
+       "hidden": false,
+       "fs": 12,
+       "lh": 12,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:1 #2"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 3174,
+       "w": 280,
+       "h": 860
+      },
+      "eds": {
+       "x": 40,
+       "y": 3048,
+       "w": 280,
+       "h": 776
+      },
+      "dx": 0,
+      "dy": -126,
+      "dw": 0,
+      "dh": -84
+     },
+     "summary": {
+      "elements": 14,
+      "within": 4,
+      "off": 6,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 368
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 388,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 20,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:checkliste:",
+       "role": "text",
+       "text": "checkliste:",
+       "edsText": "checkliste:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 23,
+        "w": 109,
+        "h": 27
+       },
+       "eds": {
+        "x": 24,
+        "y": 23,
+        "w": 109,
+        "h": 27,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "heading:checkliste: diese dokumente sollten sie ",
+       "role": "heading",
+       "text": "checkliste: diese dokumente sollten sie dabei haben",
+       "edsText": "checkliste: diese dokumente sollten sie dabei haben",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 232,
+        "h": 80
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 232,
+        "h": 80,
+        "sel": "h3#checkliste-diese-dokumente-sollten-sie-dabei-haben",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       }
+      },
+      {
+       "key": "text:sie nehmen in kürze ihr neues nutzfahrze",
+       "role": "text",
+       "text": "sie nehmen in kürze ihr neues nutzfahrzeug in empfang? dann ",
+       "edsText": "sie nehmen in kürze ihr neues volkswagen nutzfahrzeug in emp",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 124,
+        "w": 232,
+        "h": 168
+       },
+       "eds": {
+        "x": 24,
+        "y": 124,
+        "w": 232,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:checkliste herunterladen (pdf)",
+       "role": "link",
+       "text": "checkliste herunterladen (pdf)",
+       "edsText": "checkliste herunterladen (pdf)",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 312,
+        "w": 229,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 314,
+        "w": 212,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": -17,
+       "dh": -4,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.jcXeHy",
+       "text": "diese dokumente sollten sie dabei haben",
+       "boxed": false,
+       "x": 24,
+       "y": 23,
+       "w": 210,
+       "h": 80,
+       "absY": 7087,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "200",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:diese dokumente sollten sie dabei haben"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 24,
+       "y": 150,
+       "w": 82,
+       "h": 20,
+       "absY": 7213,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 24,
+       "y": 318,
+       "w": 12,
+       "h": 12,
+       "absY": 7381,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7064,
+       "w": 280,
+       "h": 368
+      },
+      "eds": {
+       "x": 40,
+       "y": 6303,
+       "w": 280,
+       "h": 388
+      },
+      "dx": 0,
+      "dy": -761,
+      "dw": 0,
+      "dh": 20
+     },
+     "summary": {
+      "elements": 8,
+      "within": 3,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card.is-current"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 416
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 280,
+        "h": 436,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 20,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:anfahrt:",
+       "role": "text",
+       "text": "anfahrt:",
+       "edsText": "anfahrt:",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 23,
+        "w": 89,
+        "h": 27
+       },
+       "eds": {
+        "x": 24,
+        "y": 23,
+        "w": 84,
+        "h": 27,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -5,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/700",
+        "eds": "22/26/700"
+       }
+      },
+      {
+       "key": "heading:anfahrt: so finden sie zum kunden center",
+       "role": "heading",
+       "text": "anfahrt: so finden sie zum kunden center hannover",
+       "edsText": "anfahrt: so finden sie zum kunden center hannover",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 232,
+        "h": 80
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 232,
+        "h": 80,
+        "sel": "h3#anfahrt-so-finden-sie-zum-kunden-center-hannover",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/26/200",
+        "eds": "22/26/200"
+       }
+      },
+      {
+       "key": "text:um ihnen die anreise zur fahrzeugabholun",
+       "role": "text",
+       "text": "um ihnen die anreise zur fahrzeugabholung so angenehm wie mö",
+       "edsText": "um ihnen die anreise zur fahrzeugabholung so angenehm wie mö",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 124,
+        "w": 232,
+        "h": 216
+       },
+       "eds": {
+        "x": 24,
+        "y": 124,
+        "w": 232,
+        "h": 216,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:anfahrt planen",
+       "role": "link",
+       "text": "anfahrt planen",
+       "edsText": "anfahrt planen",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 360,
+        "w": 120,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 362,
+        "w": 102,
+        "h": 20,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": -18,
+       "dh": -4,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.jcXeHy",
+       "text": "so finden sie zum kunden center hannover",
+       "boxed": false,
+       "x": 24,
+       "y": 23,
+       "w": 211,
+       "h": 80,
+       "absY": 7474,
+       "hidden": false,
+       "fs": 22,
+       "lh": 26,
+       "fw": "200",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:so finden sie zum kunden center hannover"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 24,
+       "y": 294,
+       "w": 82,
+       "h": 20,
+       "absY": 7745,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "nutzfahrzeuge",
+       "boxed": false,
+       "x": 110,
+       "y": 294,
+       "w": 100,
+       "h": 20,
+       "absY": 7745,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:nutzfahrzeuge"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 24,
+       "y": 366,
+       "w": 12,
+       "h": 12,
+       "absY": 7817,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7451,
+       "w": 280,
+       "h": 416
+      },
+      "eds": {
+       "x": 40,
+       "y": 6710,
+       "w": 280,
+       "h": 436
+      },
+      "dx": 0,
+      "dy": -741,
+      "dw": 0,
+      "dh": 20
+     },
+     "summary": {
+      "elements": 9,
+      "within": 2,
+      "off": 3,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:darf ich mit roten kennzeichen oder kurz",
+       "role": "button",
+       "text": "darf ich mit roten kennzeichen oder kurzzeit-kennzeichen mei",
+       "edsText": "darf ich mit roten kennzeichen oder kurzzeit-kennzeichen mei",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 119
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 97,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -22,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:darf ich mit roten kennzeichen oder kurz",
+       "role": "heading",
+       "text": "darf ich mit roten kennzeichen oder kurzzeit-kennzeichen mei",
+       "edsText": "darf ich mit roten kennzeichen oder kurzzeit-kennzeichen mei",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 87
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 65,
+        "sel": "h3#darf-ich-mit-roten-kennzeichen-oder-kurzzeit-kennzeichen-mein-fahrzeug-abholen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -22,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 8010,
+       "w": 300,
+       "h": 120
+      },
+      "eds": {
+       "x": 30,
+       "y": 7313,
+       "w": 300,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": -697,
+      "dw": 0,
+      "dh": -22
+     },
+     "summary": {
+      "elements": 3,
+      "within": 1,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:kann ich die abholunterlagen und kennzei",
+       "role": "button",
+       "text": "kann ich die abholunterlagen und kennzeichen oder kindersitz",
+       "edsText": "kann ich die abholunterlagen und kennzeichen oder kindersitz",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 119
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 119,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:kann ich die abholunterlagen und kennzei",
+       "role": "heading",
+       "text": "kann ich die abholunterlagen und kennzeichen oder kindersitz",
+       "edsText": "kann ich die abholunterlagen und kennzeichen oder kindersitz",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 87
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 87,
+        "sel": "h3#kann-ich-die-abholunterlagen-und-kennzeichen-oder-kindersitze-im-vorfeld-ins-kunden-center-schicken",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 8130,
+       "w": 300,
+       "h": 120
+      },
+      "eds": {
+       "x": 30,
+       "y": 7411,
+       "w": 300,
+       "h": 120
+      },
+      "dx": 0,
+      "dy": -719,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:welche bezahlmöglichkeit habe ich im kun",
+       "role": "button",
+       "text": "welche bezahlmöglichkeit habe ich im kunden center?",
+       "edsText": "welche bezahlmöglichkeit habe ich im kunden center?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 75,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:welche bezahlmöglichkeit habe ich im kun",
+       "role": "heading",
+       "text": "welche bezahlmöglichkeit habe ich im kunden center?",
+       "edsText": "welche bezahlmöglichkeit habe ich im kunden center?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 43
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 43,
+        "sel": "h3#welche-bezahlmöglichkeit-habe-ich-im-kunden-center",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 8250,
+       "w": 300,
+       "h": 76
+      },
+      "eds": {
+       "x": 30,
+       "y": 7531,
+       "w": 300,
+       "h": 76
+      },
+      "dx": 0,
+      "dy": -719,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wann muss ich am kunden center eintreffe",
+       "role": "button",
+       "text": "wann muss ich am kunden center eintreffen?",
+       "edsText": "wann muss ich am kunden center eintreffen?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 75,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:wann muss ich am kunden center eintreffe",
+       "role": "heading",
+       "text": "wann muss ich am kunden center eintreffen?",
+       "edsText": "wann muss ich am kunden center eintreffen?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 43
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 43,
+        "sel": "h3#wann-muss-ich-am-kunden-center-eintreffen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 8326,
+       "w": 300,
+       "h": 76
+      },
+      "eds": {
+       "x": 30,
+       "y": 7607,
+       "w": 300,
+       "h": 76
+      },
+      "dx": 0,
+      "dy": -719,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 20,
+  "off": 24,
+  "hidden": 0,
+  "missing": 14,
+  "errors": 0,
+  "requiredOff": 38
+ }
+}

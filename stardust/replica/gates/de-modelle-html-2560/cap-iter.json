@@ -1,0 +1,133 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-07T13:42:07.423Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html",
+      "http://localhost:8791/de-modelle-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html",
+    "http://localhost:8791/de-modelle-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div.sc-gQzfVk.kfvPIY > div.sc-ggpjZQ.dNifKf > div.sc-dUevpl.hlZuFz > main.sc-fYXIxC.enZeUu",
+      "isBody": false,
+      "leaves": 135,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 295,
+        "via": "fixed",
+        "selector": "div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA > div.sc-jCrQrq.rFxjj > div.sc-DVSzx.hFYUUH",
+        "tier": 24,
+        "share": 0.01,
+        "section": 1,
+        "w1": 295,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "main.sc-fYXIxC.enZeUu > div.gxuGQa.pagemain > div.iCrijF > nav.sc-BKyeB.lktkVq",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "main.sc-fYXIxC.enZeUu > div.gxuGQa.pagemain > div.iCrijF > div.sc-NsUQg.gmlMBV",
+        "px": 295,
+        "capSelector": "div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA > div.sc-jCrQrq.rFxjj > div.sc-DVSzx.hFYUUH"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 295,
+    "contentFrom": "module",
+    "maxCap": 295,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 283
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.vwn > main.page-main.mo",
+      "isBody": false,
+      "leaves": 135,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 295,
+        "via": "fixed",
+        "selector": "div.mo__grid > div.mtile > div.mtile__top > div.mtile__tags",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 295,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.vwn > main.page-main.mo > nav.bc",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.vwn > main.page-main.mo > div.mo__content",
+        "px": 295,
+        "capSelector": "div.mo__grid > div.mtile > div.mtile__top > div.mtile__tags"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 295,
+    "contentFrom": "module",
+    "maxCap": 295,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 224
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 295px = build 295px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "295px = 295px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/de-modelle-html-2560/cap-iter.json"
+}

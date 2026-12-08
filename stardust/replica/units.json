@@ -1,0 +1,139 @@
+{
+  "cartile": {
+    "origin": "[data-testid=\"cartile\"]",
+    "build": ".cartile",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-html"
+    ],
+    "templates": [
+      "landing"
+    ],
+    "eds": ".model-tiles .model-tile"
+  },
+  "expand-collapse-item": {
+    "origin": "li[class*=\"expand-collapse-module__StyledItemWrapper\"]",
+    "build": ".xc > li",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "de-html"
+    ],
+    "templates": [
+      "landing"
+    ],
+    "eds": ".accordion.teasers .accordion-item"
+  },
+  "lifestyle-category-card": {
+    "origin": "#lifestylecategoryfilter-gallery li",
+    "build": ".lcf__item",
+    "n": 4,
+    "required": false,
+    "pages": [
+      "de-html"
+    ],
+    "templates": [
+      "landing"
+    ],
+    "eds": ".carousel .carousel-item"
+  },
+  "model-tile": {
+    "origin": "main div[role=\"button\"][aria-label]",
+    "build": ".mtile",
+    "n": 6,
+    "required": true,
+    "pages": [
+      "de-modelle-html"
+    ],
+    "templates": [
+      "listing"
+    ],
+    "eds": ".model-tiles.grid .model-tile"
+  },
+  "text-only-teaser": {
+    "origin": "[data-testid=\"teaser-item-container\"] > *",
+    "build": ".tot__item",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "de-connect-pro-dienste-connect-pro-html",
+      "de-connect-pro-dienste-fleet-interface-data-html",
+      "de-connect-pro-dienste-myvolkswagen-business-html",
+      "de-connect-pro-dienste-proactive-service-html",
+      "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "de-unternehmen-fahrzeugabholung-html",
+      "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html"
+    ],
+    "templates": [],
+    "eds": ".cards.text-teasers .cards-card",
+    "note": "cluster-article: declared per page (the article siblings whose origin carries the module), not per template — a template-wide family errored on siblings without the module (0/0 DOM matches = selector error, not a delta)"
+  },
+  "accordion-item": {
+    "origin": "div[class*=\"accordionSection\"] ul > li",
+    "build": ".acc__item",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "de-connect-pro-dienste-connect-pro-html",
+      "de-besitzer-und-service-myvolkswagen-business-html",
+      "de-besitzer-und-service-myvolkswagen-html",
+      "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+      "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+      "de-california-welt-california-club-html",
+      "de-california-welt-california-erlebnisse-html",
+      "de-california-welt-california-zubehoer-html",
+      "de-connect-pro-dienste-fleet-interface-data-html",
+      "de-connect-pro-dienste-myvolkswagen-business-html",
+      "de-connect-pro-dienste-proactive-service-html",
+      "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+      "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+      "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "de-promo-multistop-pathfinder-html",
+      "de-unternehmen-fahrzeugabholung-html",
+      "de-unternehmen-nachhaltigkeit-html"
+    ],
+    "templates": [],
+    "eds": ".accordion.faq.flat .accordion-item",
+    "note": "cluster-article: declared per page (the article siblings whose origin carries the module), not per template — a template-wide family errored on siblings without the module (0/0 DOM matches = selector error, not a delta)"
+  },
+  "program-content-slide": {
+    "origin": "div[role=\"group\"][id*=\"__slide-\"]",
+    "build": ".cs__slide",
+    "n": 20,
+    "required": true,
+    "pages": [
+      "de-modelle-transporter-html"
+    ],
+    "templates": [
+      "program"
+    ],
+    "eds": ".content-slider .content-slider-slide"
+  },
+  "program-expand-collapse-item": {
+    "origin": "li[class*=\"expand-collapse-module__StyledItemWrapper\"]",
+    "build": ".xc > li",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "de-modelle-transporter-html"
+    ],
+    "templates": [
+      "program"
+    ],
+    "eds": ".accordion.teasers .accordion-item"
+  },
+  "program-tech-data-card": {
+    "origin": "[data-testid=\"technical-data\"] > li",
+    "build": ".ctd__list > li",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "de-modelle-transporter-html"
+    ],
+    "templates": [
+      "program"
+    ],
+    "eds": ".tech-data .tech-data-list > li"
+  }
+}

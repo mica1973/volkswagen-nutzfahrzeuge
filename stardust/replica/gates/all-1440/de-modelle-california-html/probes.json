@@ -1,0 +1,154 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:03:19.382Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 2,
+   "missingLinks": 1,
+   "hiddenLinks": 0,
+   "movedLinks": 6,
+   "extraLinks": 2,
+   "missingButtons": 25,
+   "hiddenButtons": 5,
+   "controlState": 0,
+   "countDeltas": 2,
+   "findings": 44,
+   "structural": 1,
+   "missing": 1,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 26,
+   "offPage": 73,
+   "textNodes": 313,
+   "controls": 167,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 12,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 7,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > ul > li",
+    "text": "aufstelldach manuell, mit 3 fenstern und einer frontöffnung,",
+    "cutMin": 92,
+    "cutMax": 237
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > p",
+    "text": "dieses modell ist mit 4 sitzen und 4 schlafplätzen ausgestat",
+    "cutMin": 90,
+    "cutMax": 239
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zu 3-raum-konzept und schiebetüren",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#details-zu-3-raum-konzept-und-schiebetüren > strong",
+    "text": "3-raum-konzept und schiebetüren",
+    "cutMin": 265,
+    "cutMax": 265
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": 7,
+    "cutMax": 7
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > div.ft-cta",
+    "text": "serienausstattung anzeigen",
+    "cutMin": 252,
+    "cutMax": 252
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 1,
+   "horizontal": 27,
+   "offPage": 213,
+   "textNodes": 625,
+   "controls": 363,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 8,
+   "within": 35,
+   "off": 4,
+   "hidden": 0,
+   "missing": 6,
+   "errors": 1,
+   "requiredOff": 10
+  },
+  "required": true,
+  "errors": [
+   "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches)"
+  ]
+ }
+}

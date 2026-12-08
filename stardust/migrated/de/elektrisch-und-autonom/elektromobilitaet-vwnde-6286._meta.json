@@ -1,0 +1,260 @@
+{
+  "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "content-slider",
+    "single-column",
+    "newsletter",
+    "accordion",
+    "cards",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Elektrisch und Autonom | Volkswagen Nutzfahrzeuge",
+    "description": "",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Elektrisch und Autonom | Volkswagen Nutzfahrzeuge",
+    "description": "",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286.html"
+  },
+  "migratedAt": "2026-12-08T00:50:18Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e49d72be0ff5",
+  "sourceProposedSha": "719037c27fff",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286.html: strings 101, missing 0 | h 43→40 li 21→8 a 76→42; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: content MISSING 12 / HIDDEN 0; units off 8 hidden 0 missing 3 — aligned 6.03% (unaligned 23.62%), offsets 435px, height delta -239px, clipped 0, content MISSING 12 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 21.74% > 10%; content MISSING 7 / HIDDEN 0; units off 7 hidden 0 missing 3 — 21.74%, height delta -327px, clipped 0, content MISSING 7 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "media-reconcile": "n/a: no delivered content file yet (content/de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286.html) — media-reconcile runs in the delivery chain (row C)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 4 P2 (delivery-lint --path /de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "angebote feature app (vehicle offers, empty mount in the capture)",
+      "target": "-",
+      "reason": "feature app rendered nothing in the capture; dynamic-features"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_petr-app=E&t_petr-app=H&t_manuf-app=BQ&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage?campaignID=701QF00000vHHYZYA4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-transporter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-transporter-kombi.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-neue-caddy.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-caddy-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan7.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286/vwn-emob-mythenfilm-de-100mb-final-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/kosten-und-foerderung/kostensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/gewerbekunden.html#elektro-foerderung-praemien",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladeloesungen-privatkunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladeloesungen-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet/klimafreundlicher-strom.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/reichweitensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/nachhaltigkeit/umwelt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/kosten-und-foerderung/kostensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/reichweitensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladezeitensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/kosten-und-foerderung/kostensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladeloesungen-privatkunden/zu-hause-laden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladeloesungen-privatkunden/unterwegs-laden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/serviceplus.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/raeder-und-reifen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/kosten-und-foerderung/services-pflege-wartung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/kosten-und-foerderung/services-pflege-wartung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286.html",
+  "outputPathDefault": null,
+  "sidecar": "de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286._meta.json",
+  "driverVersion": "1"
+}

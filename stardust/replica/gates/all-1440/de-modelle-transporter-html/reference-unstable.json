@@ -1,0 +1,146 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T09:09:59.061Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 21872,
+  "settle": true,
+  "chunks": 25,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 18,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 28,
+    "intervals": 4,
+    "chains": 24,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 21888,
+    "pct": 8.41,
+    "heightDelta": 16
+  },
+  "captures": 2,
+  "heights": [
+    21872,
+    21919
+  ],
+  "noiseFloor": 13.94,
+  "heightSpread": 47,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 3172,
+      "h": 216,
+      "pct": 10.2
+    },
+    {
+      "y": 8652,
+      "h": 836,
+      "pct": 65.7
+    },
+    {
+      "y": 9632,
+      "h": 756,
+      "pct": 74.6
+    },
+    {
+      "y": 10412,
+      "h": 336,
+      "pct": 89
+    },
+    {
+      "y": 10772,
+      "h": 436,
+      "pct": 40.8
+    },
+    {
+      "y": 11292,
+      "h": 156,
+      "pct": 83.5
+    },
+    {
+      "y": 11492,
+      "h": 656,
+      "pct": 65.2
+    },
+    {
+      "y": 12172,
+      "h": 956,
+      "pct": 100
+    },
+    {
+      "y": 13152,
+      "h": 1156,
+      "pct": 100
+    },
+    {
+      "y": 14352,
+      "h": 796,
+      "pct": 59.1
+    },
+    {
+      "y": 15172,
+      "h": 1596,
+      "pct": 88.7
+    },
+    {
+      "y": 16832,
+      "h": 1016,
+      "pct": 92.6
+    },
+    {
+      "y": 17872,
+      "h": 1216,
+      "pct": 100
+    },
+    {
+      "y": 19112,
+      "h": 916,
+      "pct": 100
+    },
+    {
+      "y": 20092,
+      "h": 1716,
+      "pct": 14.6
+    }
+  ],
+  "variableShare": 58.34,
+  "maskArg": "3172:216,8652:836,9632:756,10412:336,10772:436,11292:156,11492:656,12172:956,13152:1156,14352:796,15172:1596,16832:1016,17872:1216,19112:916,20092:1716",
+  "stable": false,
+  "reason": "heights 21872 vs 21919",
+  "frozenAt": "2026-12-08T09:11:17.934Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

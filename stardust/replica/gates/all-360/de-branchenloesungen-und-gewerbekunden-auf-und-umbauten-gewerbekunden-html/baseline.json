@@ -1,0 +1,84 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T06:32:06.530Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+  "width": 360,
+  "vh": 900,
+  "height": 39851,
+  "settle": true,
+  "chunks": 45,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 27,
+    "intervals": 4,
+    "chains": 23,
+    "delays": [
+      2000,
+      2500,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 39823,
+    "pct": 4.2,
+    "heightDelta": -28
+  },
+  "captures": 2,
+  "heights": [
+    39851,
+    39919
+  ],
+  "noiseFloor": 5.3,
+  "heightSpread": 68,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 29372,
+      "h": 2196,
+      "pct": 74.6
+    },
+    {
+      "y": 31632,
+      "h": 4796,
+      "pct": 100
+    },
+    {
+      "y": 36452,
+      "h": 3356,
+      "pct": 14.1
+    }
+  ],
+  "variableShare": 25.97,
+  "maskArg": "29372:2196,31632:4796,36452:3356",
+  "stable": false,
+  "reason": "heights 39851 vs 39919",
+  "frozenAt": "2026-12-08T06:33:35.934Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

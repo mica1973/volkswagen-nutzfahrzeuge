@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T06-36-35-792Z",
+          "at": "2026-12-08T07:45:15.403Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T08-06-12-618Z",
+          "at": "2026-12-08T08:16:27.274Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.679Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "after 2 counted rounds (r1 11.29%, fix round on cluster-article-2: aligned 10.58%, Δh -40, clip 0, content MISSING 0): the stage band 0–500 carries 35% — the source's open disclaimer layer typesets its numbered list with the number in its own column (notes-layer renders the shared footnote overlay, the program variant); outside 0–500 the aligned bands measure 8.86% (pixel.json aligned.bands). The power-teaser eyebrow safe-word split was fixed in the fix round (teaser geometry now matches: dark band 56 px under the image on both sides). Units missing 7: accordion questions split by TextWithNonBreakingSafewords .nb spans (Volkswagen / Business), the 1440 override class",
+          "at": "2026-12-08T08:21:25.158Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

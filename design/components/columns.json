@@ -1,0 +1,81 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "columns",
+  "title": "Columns",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "cards",
+      "class": "cards"
+    },
+    {
+      "name": "wide-first",
+      "class": "wide-first"
+    },
+    {
+      "name": "wide-last",
+      "class": "wide-last"
+    },
+    {
+      "name": "links",
+      "class": "links",
+      "description": "link band on the dark gradient: heading | one link per paragraph, arrow per row"
+    },
+    {
+      "name": "copy",
+      "class": "copy",
+      "description": "two text columns (static template): stacked < 560, two equal columns with a g2 gutter"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "row",
+      "selector": ".columns .columns-row",
+      "description": "24-column grid row"
+    },
+    {
+      "part": "col",
+      "selector": ".columns .columns-col",
+      "description": "column (a | b)",
+      "repeats": true
+    },
+    {
+      "part": "media",
+      "selector": ".columns .columns-media",
+      "description": "rounded image"
+    },
+    {
+      "part": "text",
+      "selector": ".columns .columns-text",
+      "description": "rich text (rt)"
+    },
+    {
+      "part": "link",
+      "selector": ".columns .columns-link",
+      "description": "text link (+ external glyph)"
+    },
+    {
+      "part": "arrow",
+      "selector": ".columns.links .columns-arrow",
+      "description": "arrow glyph per link row (links look)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "rows",
+      "type": "list",
+      "part": "row",
+      "description": "rows of 2 cells; looks: default 12|12, wide-first 16|8, wide-last 8|16, cards",
+      "of": [
+        {
+          "name": "cell",
+          "type": "richtext",
+          "part": "col",
+          "description": "picture and/or text and link paragraphs"
+        }
+      ]
+    }
+  ]
+}

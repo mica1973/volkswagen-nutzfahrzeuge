@@ -1,0 +1,85 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:33:07.940Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 9,
+   "missingButtons": 10,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 15,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 22,
+   "textNodes": 153,
+   "controls": 93,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.mood-gallery-media.media",
+    "path": "ul.mood-gallery-list > li.mood-gallery-item > div.mood-gallery-media.media > button.mood-gallery-zoom",
+    "text": "kinder im dachzelt des vw california.",
+    "cutMin": 273,
+    "cutMax": 273
+   }
+  ],
+  "origin": {
+   "textClipped": 8,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 13,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 37,
+   "textNodes": 405,
+   "controls": 233,
+   "total": 8
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 6,
+   "within": 25,
+   "off": 9,
+   "hidden": 0,
+   "missing": 33,
+   "errors": 2,
+   "requiredOff": 42
+  },
+  "required": true,
+  "errors": [
+   "[data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches)",
+   "#lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches)"
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:02:12.047Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 1,
+   "hiddenHeadings": 0,
+   "extraHeadings": 2,
+   "missingLinks": 1,
+   "hiddenLinks": 0,
+   "movedLinks": 5,
+   "extraLinks": 2,
+   "missingButtons": 13,
+   "hiddenButtons": 1,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 30,
+   "structural": 2,
+   "missing": 2,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 1,
+   "horizontal": 8,
+   "offPage": 37,
+   "textNodes": 255,
+   "controls": 168,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zu transport & anhängervorrichtung",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#details-zu-transport--anhängervorrichtung > strong",
+    "text": "transport & anhängervorrichtung",
+    "cutMin": 225,
+    "cutMax": 252
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": 7,
+    "cutMax": 7
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "11. die fahrzeugabbildungen zeigen sonderausstattungen.",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 2,
+   "horizontal": 7,
+   "offPage": 38,
+   "textNodes": 526,
+   "controls": 312,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 16,
+   "within": 93,
+   "off": 2,
+   "hidden": 0,
+   "missing": 14,
+   "errors": 1,
+   "requiredOff": 16
+  },
+  "required": true,
+  "errors": [
+   "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches)"
+  ]
+ }
+}

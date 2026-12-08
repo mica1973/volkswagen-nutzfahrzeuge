@@ -1,0 +1,124 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "teaser",
+  "title": "Teaser",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "heading",
+      "class": "heading"
+    },
+    {
+      "name": "split"
+    },
+    {
+      "name": "compact"
+    },
+    {
+      "name": "heading-stage",
+      "class": "stage",
+      "description": "combined with heading: teaser heading stage"
+    },
+    {
+      "name": "light",
+      "class": "light",
+      "description": "article power teaser on the page background (ink copy), optional icon bullets"
+    },
+    {
+      "name": "rich",
+      "class": "rich",
+      "description": "program power teaser: rich-text paragraph rhythm, closing text link in the button row"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "background",
+      "selector": ".teaser .teaser-bg",
+      "description": "dark rounded card behind copy"
+    },
+    {
+      "part": "heading",
+      "selector": ".teaser .teaser-heading",
+      "description": "kicker + heading"
+    },
+    {
+      "part": "media",
+      "selector": ".teaser .teaser-media",
+      "description": "image + footnote refs + disclaimer overlay"
+    },
+    {
+      "part": "copy",
+      "selector": ".teaser .teaser-copy",
+      "description": "body copy"
+    },
+    {
+      "part": "buttons",
+      "selector": ".teaser .teaser-buttons",
+      "description": "CTA buttons"
+    },
+    {
+      "part": "stage-title",
+      "selector": ".teaser.heading.stage .teaser-heading h1",
+      "description": "heading stage: centred h1 text-only page stage"
+    },
+    {
+      "part": "bullets",
+      "selector": ".teaser.light .teaser-bullets",
+      "description": "icon + text rows (authored list with :icon: tokens)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "kicker",
+      "type": "text",
+      "part": "heading",
+      "description": "paragraph before the heading"
+    },
+    {
+      "name": "heading",
+      "type": "richtext",
+      "part": "heading",
+      "description": "h2/h3"
+    },
+    {
+      "name": "copy",
+      "type": "richtext",
+      "part": "copy",
+      "description": "paragraphs"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "buttons",
+      "description": "bold link paragraphs",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "part": "buttons",
+          "description": "link"
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "media",
+      "description": "second cell: picture, optional <sup> refs paragraph, disclaimer paragraphs"
+    },
+    {
+      "name": "heading-variant",
+      "type": "richtext",
+      "part": "heading",
+      "description": "`heading` look: one cell [heading, lead copy], no media"
+    },
+    {
+      "name": "stage",
+      "type": "richtext",
+      "part": "stage-title",
+      "description": "`heading stage` look: one cell [h1, lead paragraphs]; text-only page stage (basic stage without media)"
+    }
+  ]
+}

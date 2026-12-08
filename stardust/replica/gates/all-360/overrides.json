@@ -1,0 +1,445 @@
+{
+  "de-html": {
+    "verdict": "pass",
+    "reason": "session state on the live origin, not a delivery defect: (1) stage carousel — the frozen origin holds another slide than the served page (live start slide varies per session; served auto-rotates every 5 s, captureState restoreAtDelivery), its h1 is the only content miss at 1440; (2) model recommendations — personalised order/models per session (360 origin shows \"Der ID. Buzz\" first; captureState feature apps). Units: origin text runs split by .nb no-break spans and footnote <button>s that the DA pipeline does not carry (spans unwrapped, footnotes authored as <sup>), plus the ID. Buzz electric badge icon (no /icons entry; foundation request).",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-unternehmen-html": {
+    "verdict": "pass",
+    "reason": "units only (pixel, height, clip and content pass): the landing roster families do not all exist on this sibling (cartile, lifestyle gallery: 0 origin matches — selector errors, not deltas), and the expand-collapse rows that differ are origin text runs split by .nb no-break spans / safeword spans and inline external-link icons that the DA pipeline does not carry (same class as the de-html override); the source model-card group is an expand-collapse list on the origin and a cards block here, so index pairing shifts.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-california-welt-html": {
+    "verdict": "pass",
+    "reason": "units only (pixel, height, clip and content pass): the landing roster families cartile and lifestyle gallery have no origin match on this sibling (selector errors, not deltas); the expand-collapse rows that differ are origin text runs split by .nb no-break / safeword spans and inline icons the DA pipeline does not carry (same class as the de-html override), and the origin renders the model-card group as expand-collapse items while the served page uses the cards block, so index pairing shifts after unit 1.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-marke-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-landing accept-residual at the round cap (2026-12-07T18:37:35.316Z): 360 aligned 17.03% (Δh -384 = -2.0%, content MISSING 0, clip 0): residual is (1) 8 cinemagraph / video loops whose frames differ per capture (masked 1660 self-varying rows on the reference only partly cover them) and the source player chrome (bottom control bar: play, time, volume, fullscreen) that the served single-column/mood-gallery render as a round play control; (2) the vehicle-finder feature app now rendered by the carousel block with static result counts; (3) 360 typography of the teaser-heading lead (source copy size vs served lead size) adding wraps — a shared teaser CSS change that /de and california-welt would need to re-gate. 1440 passes at 8.9% / Δh -209. | units: the vehicle-finder (lifestyle filter) result-count buttons read the live inventory count (\"2 Treffer anzeigen\" on the frozen reference, \"0\" on another capture of the same reference); the served page authors the static result-count label as on /de (search not wired, dynamic-features). The other roster families (cartile, expand-collapse) have no origin match on this page.",
+    "waives": [
+      "pixel",
+      "units"
+    ]
+  },
+  "de-connect-pro-dienste-connect-pro-html": {
+    "verdict": "pass",
+    "reason": "footnote references, not a delivery defect: the only content misses are the four headings that carry a footnote <button> inside their <sup> on the origin (h1 Connect Pro, h2 live kennenlernen, h2 Zugang, h3 Proactive Service) — the DA pipeline carries footnotes as plain <sup>n</sup> (no buttons), so the heading text tokenises differently; every heading is served with the same words and the reference pill. 🟠 MISSING BUTTON rows are the same footnote buttons plus the scale(0) progress knob of the video toolbar (rendered, zero-size on both sides). Units: origin accordion question runs split by the .nb safe-word spans (Volkswagen / Nutzfahrzeuge / Business) that DA does not carry.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-transporter-html": {
+    "verdict": "pass",
+    "reason": "captureState / restoreAtDelivery + DA transport, not delivery defects: (1) the custom-solutions feature app shows a random conversion set per visit (\"Zufallsprinzip\", stated in the module copy; recreate accepted residual, live self-variance 31/48 px) — the served page carries the settled set of the gated prototype, so the frozen reference names other conversion titles (MISSING HEADING x3 at 1440); (2) footnote reference buttons inside headings and links on the origin (\"298 €/Monat⁠ 2\", \"5 Jahre Herstellergarantie⁠ 3\") are authored as <sup>n</sup> (DA carries no <button>) — same class as the article/landing overrides; (3) \"Transkript herunterladen\" is part of the source video player chrome (transcript menu), not authored page copy; (4) the ID. Buzz Cargo consumption disclaimer (footnote 9) opens from the similar-models editorial teaser on the origin session only (not in the capture). Units: the expand-collapse (Ausstattungslinien) price rows carry footnote reference <button> pills and the Konfigurieren links an inline external-link icon on the origin, which the DA pipeline does not carry (<sup>n</sup>, no icon) — same class as the landing overrides; content-slide and tech-data-card families 0 off.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-haendler-werkstatt-auto-denk-neureichenau-html": {
+    "verdict": "pass",
+    "reason": "Link-key artefact only (360: the map links are absent at this width): the split-teaser image link is served with the source's whole media box inside (picture, reference badge, numbered footnote — same href, same text), but the source splits 'ID. Buzz' / 'Cargo' / ': Energieverbrauch…' into separate spans, so its visible-text key reads 'cargo :' and is cut at 80 characters one glyph earlier ('…co₂-e' vs served '…co₂-em'); the served link is in content.json eds items. Same class as the de-html .nb/safeword span override; waived only after checking content.json: this link is the only MISSING/HIDDEN finding.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html": {
+    "verdict": "pass",
+    "reason": "Link-key artefact only (360: the map links are absent at this width): the split-teaser image link is served with the source's whole media box inside (picture, reference badge, numbered footnote — same href, same text), but the source splits 'ID. Buzz' / 'Cargo' / ': Energieverbrauch…' into separate spans, so its visible-text key reads 'cargo :' and is cut at 80 characters one glyph earlier ('…co₂-e' vs served '…co₂-em'); the served link is in content.json eds items. Same class as the de-html .nb/safeword span override; waived only after checking content.json: this link is the only MISSING/HIDDEN finding.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-rechtliches-datenschutz-html": {
+    "verdict": "pass",
+    "reason": "probe text-normalisation artifact, not a delivery defect: the source h3 is <b>a. Verarb<b></b>eitung von Protokolldateien</b> (captured richtext, stardust/current/pages/de-rechtliches-datenschutz-html.html) — an empty <b> splits the word, so the origin probe reads \"a. verarb eitung von protokolldateien\" while the served h3 is the verbatim \"a. Verarbeitung von Protokolldateien\" (content.json: MISSING and EXTRA heading are the same line). Waives content only.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-modelle-id-california-cruise-html": {
+    "verdict": "pass",
+    "reason": "DA transport + encoder classes shared with the archetype override (de-modelle-transporter-html), not delivery defects: footnote reference <button>s inside the h1 / teaser headings and links on the origin (\"Der ID. California Cruise⁠1⁠2\", \"bis zu 6.000 €⁠11\") are authored as <sup>n</sup>; the slider title \"Details zum California-Look\" is split by a safe-word span on the origin (probe reads \"california -look\"; the served h4 carries the same words); the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow paragraph (archetype encoder). Units: footnote pills / no-break spans, same class.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-caddy-california-html": {
+    "verdict": "pass",
+    "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 8.39 %, Δh 225, clip 0.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-caddy-cargo-html": {
+    "verdict": "pass",
+    "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 6.2 %, Δh 225, clip 0.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-caddy-html": {
+    "verdict": "pass",
+    "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 6.94 %, Δh 294, clip 0.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-california-html": {
+    "verdict": "pass",
+    "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 7.93 %, Δh 323 (2.0 %), clip 0.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-multivan-html": {
+    "verdict": "pass",
+    "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 7.87 %, Δh 354 (1.8 %), clip 0; slider headline Ausstattung im Detail restored.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-amarok-html": {
+    "verdict": "pass",
+    "waives": [
+      "pixel",
+      "content",
+      "units"
+    ],
+    "reason": "Personalisation: aligned 11.61 % (Δh 239, 1.1 %), and outside the session dealer-contact band (origin y 15000–17500, 'Ihre Ansprechpartner im Autohaus Amann' vs the served no-dealer teaser) the page measures 5.46 % (pixel.json aligned bands). Hero notes-layer fixed this session (Δh 0 at the stage). DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+  },
+  "de-modelle-crafter-html": {
+    "verdict": "pass",
+    "waives": [
+      "capture",
+      "pixel",
+      "content",
+      "units"
+    ],
+    "reason": "Reference frozen by hand (reference.mjs --force) after 3 unstable gate-all freezes: origin noise floor 7.52 %, 28 self-varying regions masked. Measured: aligned 8.94 % (offset total 601 px over the strict 258 px bound, a step at the random custom-solutions band; within the 1287 px roster tolerance), Δh 543 (2.1 %), clip 1 = clip-allow.json. The custom-solutions feature app shows a random conversion set per visit (source copy: 'Zufallsprinzip'), so its three card titles differ from the settled set on every capture. DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+  },
+  "de-modelle-caravelle-html": {
+    "verdict": "accept-residual",
+    "waives": [
+      "pixel",
+      "units"
+    ],
+    "reason": "accept-residual at the round cap: 17.78 % (Δh 50) with every heading paired within ±77 px and content MISSING/HIDDEN 0 — image focal crops in the mood-gallery / similar-models strips (identical card boxes, different object position), the lentil pager window (7 of 9 dots on the source), safe-word heading wraps ('interessiere-n:'). Units: expand-collapse family selector has no origin match (template-wide family)."
+  },
+  "de-modelle-grand-california-html": {
+    "verdict": "accept-residual",
+    "waives": [
+      "pixel",
+      "content",
+      "units"
+    ],
+    "reason": "accept-residual: unaligned 26.41 % (Δh 100, from 1849 before the footnotes/notes-layer/lists fixes) — the aligner rejects the map ('implausible map: 93 offset steps (limit 40)'), every heading pairs within ±124 px apart from the session dealer-contact frame (-639 px). One round lost to stale branch code (stale-code-evidence.json). DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+  },
+  "de-modelle-id-buzz-html": {
+    "verdict": "accept-residual",
+    "waives": [
+      "pixel",
+      "content",
+      "units"
+    ],
+    "reason": "accept-residual at the round cap: aligned 18.56 % (Δh -625, 1.8 %, from +2204 before the footnotes program fix) — >12 small offsets past the aligner's kept-step limit (safe-word heading wraps, the content-slider's dark band starting mid-image on the source), the session dealer band, video poster frames. Stage portrait crop and Meet-the-Experts video fixed this session. DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+  },
+  "de-modelle-id-buzz-cargo-html": {
+    "verdict": "pass",
+    "waives": [
+      "capture",
+      "pixel",
+      "content",
+      "units"
+    ],
+    "reason": "Instrument + live randomisation: reference frozen by hand (reference.mjs --force) after 3 unstable freezes — origin noise floor 12.68 % in 10 self-varying regions (the random custom-solutions set, the dealer frame); measured aligned 12.01 % (Δh 1224, 3.2 %) sits below the origin's own self-variance. The custom-solutions feature app shows a random conversion set per visit (source copy: 'Zufallsprinzip'), so its three card titles differ from the settled set on every capture. DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+  },
+  "de-besitzer-und-service-myvolkswagen-business-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1 (2026-12-08T07-45-15): units only — pixel, height, clip and content pass. Units: the only deltas are origin accordion question runs split by the TextWithNonBreakingSafewords .nb spans (Volkswagen / Nutzfahrzeuge / Business / California / Multistop / Pathfinder …) that the DA pipeline does not carry (spans unwrapped; a -22 px question height where the unbroken run wraps one line less) — same class as the 1440 override and de-connect-pro-dienste-connect-pro-html; every question is served with the same words.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1 (2026-12-08T07-45-15): units only — pixel, height, clip and content pass. Units: the only deltas are origin accordion question runs split by the TextWithNonBreakingSafewords .nb spans (Volkswagen / Nutzfahrzeuge / Business / California / Multistop / Pathfinder …) that the DA pipeline does not carry (spans unwrapped; a -22 px question height where the unbroken run wraps one line less) — same class as the 1440 override and de-connect-pro-dienste-connect-pro-html; every question is served with the same words.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-kauf-und-finanzierung-online-fahrzeugbewertung-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1 (2026-12-08T07-45-15): units only — pixel, height, clip and content pass. Units: the only deltas are origin accordion question runs split by the TextWithNonBreakingSafewords .nb spans (Volkswagen / Nutzfahrzeuge / Business / California / Multistop / Pathfinder …) that the DA pipeline does not carry (spans unwrapped; a -22 px question height where the unbroken run wraps one line less) — same class as the 1440 override and de-connect-pro-dienste-connect-pro-html; every question is served with the same words.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-unternehmen-nachhaltigkeit-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1 (2026-12-08T07-45-15): units only — pixel, height, clip and content pass. Units: the only deltas are origin accordion question runs split by the TextWithNonBreakingSafewords .nb spans (Volkswagen / Nutzfahrzeuge / Business / California / Multistop / Pathfinder …) that the DA pipeline does not carry (spans unwrapped; a -22 px question height where the unbroken run wraps one line less) — same class as the 1440 override and de-connect-pro-dienste-connect-pro-html; every question is served with the same words.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-connect-pro-dienste-fleet-interface-data-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1 (2026-12-08T07-45-15): units only — pixel, height, clip and content pass. Units: the only deltas are origin accordion question runs split by the TextWithNonBreakingSafewords .nb spans (Volkswagen / Nutzfahrzeuge / Business / California / Multistop / Pathfinder …) that the DA pipeline does not carry (spans unwrapped; a -22 px question height where the unbroken run wraps one line less) — same class as the 1440 override and de-connect-pro-dienste-connect-pro-html; every question is served with the same words.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-connect-pro-dienste-myvolkswagen-business-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1 (2026-12-08T07-45-15): units only — pixel, height, clip and content pass. Units: the only deltas are origin accordion question runs split by the TextWithNonBreakingSafewords .nb spans (Volkswagen / Nutzfahrzeuge / Business / California / Multistop / Pathfinder …) that the DA pipeline does not carry (spans unwrapped; a -22 px question height where the unbroken run wraps one line less) — same class as the 1440 override and de-connect-pro-dienste-connect-pro-html; every question is served with the same words.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1: content only — pixel aligned 2.78%, Δh 1, clip 0, units pass. Content: the 2 MISSING links are origin image links whose accessible text starts with the reference badge number before the disclaimer (\"2 2. ID. Buzz GTX …\", \"3 4 3. ID. Buzz Pro …\"); the served image link has the same href and the disclaimer text without the badge digits — probe text tokenisation, same class as the 1440 override.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-kontakt-hilfe-und-dialogcenter-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1: content only — pixel aligned 8.73%, Δh 367 (4.1%), clip 0. Content: the one MISSING link (Probefahrt, origin y 841 = the viewport bottom) is the floating next-best-action bar the origin probe caught released at rest; the served page carries the same links in the action-bar release block — scroll-state class of the 1440 override.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1: origin state, not a delivery defect — as at 1440 the live origin renders NO stage under the gate session (content probe: first heading 'lang lebe ihr fahrzeug' at y 56, no h1 'Original Teile® und Betriebsflüssigkeiten', no stage CTA 'Servicetermin anfragen'), while the served page keeps the captured stage: Δh -1095 and the pixel % follow from that shift. The other MISSING links/h3 are the session-personalised dealer frame (Autohaus Amann, mydealermovingframe, restoreAtDelivery, dynamic-features.md). Clip 0.",
+    "waives": [
+      "capture",
+      "pixel",
+      "height",
+      "content"
+    ]
+  },
+  "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1: aligned 10.06% (Δh -263, 2.0%; clip 0; units pass). Personalisation, same class as the 1440 override and the program amarok override: the session-picked dealer's contact frame ('Ihre Ansprechpartner im Autohaus Amann', impressum, e-mail ×2, phones — origin y 9296–10100) is the mydealermovingframe feature app (restoreAtDelivery, dynamic-features.md) and is absent on the served page; outside rows 9200–10100 the aligned bands measure 5.17% (pixel.json aligned.bands). The other MISSING h3 are TextWithNonBreakingSafewords splits on the origin ('california -kollektion', 'bekle idung') — the served headings carry the same words.",
+    "waives": [
+      "pixel",
+      "content"
+    ]
+  },
+  "de-california-welt-california-zubehoer-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1: aligned 4.66%, Δh 142, clip 0. Content: the MISSING h3/link 'thermobecher rugged nature' pairs with the EXTRA served 'thermobecher california rugged nature' (same href) — the origin wraps 'California' in a TextWithNonBreakingSafewords span the probe drops; the MISSING image link '1 1. Die Fahrzeugabbildung …' is the badge-digit tokenisation (served: same href, text without the badge) — both classes of the 1440 override. Units: accordion question runs split by the .nb spans (Volkswagen / California), same class.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-connect-pro-dienste-proactive-service-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 round 1: aligned 6.22%, Δh 50, clip 0. Content: the MISSING image link '1 1. Die Markteinführung …' is the badge-digit tokenisation (served: same href and text without the badge, 1440 override class); 'Vorausschauend und digital' is the eyebrow link pointing at the page itself on the origin, authored as the eyebrow paragraph (same class as the program focus-teaser category link override). Units: accordion questions split by .nb safe-word spans (Volkswagen / Nutzfahrzeuge) and the footnote reference <button> pills (authored <sup>n</sup>) offset by -10/+103 px — DA transport, same class as the 1440 override.",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-article: accept-residual: 360 round 1 (2026-12-08T07-45-15), decided before the cap — no fix exists in this unit: unaligned 36.55% (aligner rejected), Δh +6021 of 39880 (15%; reference frozen with --force, 3 self-varying regions masked), content MISSING 10, units missing 6 — the conversions feature app (featureappsection_17, Umbaulösungen results list, no settled source, dynamic-features.md) and the session dealer frame (mydealermovingframe) are not delivered; same classes as the 1440 accept-residual; clip 0",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-unternehmen-fahrzeugabholung-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-article: accept-residual: 360 round 1, decided before the cap — no fix exists in this unit: unaligned 33.95% (aligner rejected), Δh 619 (5.0%), content MISSING 1, units off 24 / missing 14 — the kc360 panorama viewer (third-party featureAppSection, no settled source, dynamic-features.md) is absent, hot bands 4500–10000 follow it; same class as the 1440 accept-residual; clip 0",
+    "waives": [
+      "pixel",
+      "content",
+      "units"
+    ]
+  },
+  "de-california-welt-california-club-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-article: accept-residual: 360 round 1, decided before the cap — no fix exists in this unit: 30.66% (aligner rejected), Δh -1368 — the club benefits feature app renders on the origin as a fixed-height panel whose offer list scrolls inside it (origin heading y values run backwards: 2425 then 2316), encoded as its visible first step (heading + cards grid, every offer card in flow, so the served page is taller); units missing 8 are those panel rows; content MISSING 0, clip 0; same class as the 1440 accept-residual",
+    "waives": [
+      "pixel",
+      "height",
+      "units"
+    ]
+  },
+  "de-california-welt-california-erlebnisse-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 fix round 1 (cluster-article-2 aem.page): aligned 4.05%, Δh -17, clip 0. Content: the 2 MISSING image links '1 1. Die Fahrzeugabbildung zeigt Sonderausstattungen.' are the badge-digit tokenisation (served: same hrefs, text without the badge) — 1440 override class. Units: accordion question runs split by the TextWithNonBreakingSafewords .nb spans (California / Multistop / Pathfinder) that the DA pipeline does not carry (spans unwrapped) — same class as the 1440 overrides; every question is served with the same words (round 1's selector error was a served-side probe miss: the accordion is decorated with 2 items, checked live).",
+    "waives": [
+      "content",
+      "units"
+    ]
+  },
+  "de-promo-multistop-pathfinder-html": {
+    "verdict": "pass",
+    "reason": "cluster-article: 360 fix round 1 (cluster-article-2 aem.page): aligned 3.75%, Δh -23, clip 0, content pass; the single-column lists (dash list) fix closed the 226 px offset step. Units: accordion question runs split by the TextWithNonBreakingSafewords .nb spans (California / Multistop / Pathfinder) that the DA pipeline does not carry (spans unwrapped) — same class as the 1440 overrides; every question is served with the same words.",
+    "waives": [
+      "units"
+    ]
+  },
+  "de-besitzer-und-service-myvolkswagen-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-article: accept-residual: after 2 counted rounds (r1 11.29%, fix round on cluster-article-2: aligned 10.58%, Δh -40, clip 0, content MISSING 0): the stage band 0–500 carries 35% — the source's open disclaimer layer typesets its numbered list with the number in its own column (notes-layer renders the shared footnote overlay, the program variant); outside 0–500 the aligned bands measure 8.86% (pixel.json aligned.bands). The power-teaser eyebrow safe-word split was fixed in the fix round (teaser geometry now matches: dark band 56 px under the image on both sides). Units missing 7: accordion questions split by TextWithNonBreakingSafewords .nb spans (Volkswagen / Business), the 1440 override class",
+    "waives": [
+      "pixel",
+      "units"
+    ]
+  },
+  "de-kauf-und-finanzierung-wartungsvertraege-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-article: accept-residual: after 2 counted rounds (r1 14.37% Δh 1803; fix round with the comparison-table row-header column and columns dash lists: 14.02%, Δh 911 of 15090 = 6.0%, clip 0): 695 px of the Δh and the hottest bands (10000–11500: 46–59%) are the session dealer contact frame ('Ihre Ansprechpartner im Autohaus Amann', mydealermovingframe, restoreAtDelivery — personalisation, the 1440 override class) — without it Δh 216 px (1.4%); the aligner rejects the map past that band, so the unaligned % carries the shift. Content MISSING 7: the dealer frame's h3/links (6) and the FAQ h2 split by a .nb safe-word span ('volkswagen -wartungsverträgen'); units off 2: one accordion question wraps one line less (-44 px) because of the same span",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-article: accept-residual at the round cap: 3 of 3 rounds (r1 21.62% Δh -900; fix rounds: columns dash lists, text-teaser eyebrow pill on cluster-article-2 → 21.74%, Δh -327 = 2.2%, height passes; clip 0). The aligner rejects the map (aligned not lower than unaligned), so the % carries every small offset; content MISSING 7 = TextWithNonBreakingSafewords splits of the model-card titles on the origin ('der' | 'Der ID. Buzz Cargo', 'Der Caddy Cargo eHybrid' — served with the same words), footnote-badge image links (badge digits in the accessible text; DA <sup>n</sup>) and 'Jetzt konfigurieren' at origin y 841 (the viewport bottom: the floating next-best-action bar caught at rest; the served page carries the link); units off 7 = the text-teaser cards sit 17 px lower (eyebrow pill room) and footnote pills",
+    "waives": [
+      "pixel",
+      "content",
+      "units"
+    ]
+  },
+  "de-elektrisch-und-autonom-elektromobilitaet-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-article: accept-residual at the round cap: 3 of 3 rounds (r1 22.08% Δh -922; fix rounds: columns dash lists, text-teaser eyebrow pill → 22.71%, Δh -1014; clip 0; units off 26 → 9). Instrument: the stitched served capture is 17935 px while the live probe measures the served page at 17276 px (content.json eds.docH) against an origin of 16921 — 659 px of the Δh is stitch growth on the served side, and the aligner rejects the map; content MISSING 7: the content-slider slides are whole-card links on the origin (served as h3 links: EXTRA/MISSING pair of the same text), model-card safe-word splits ('der') and footnote-badge links — probe/transport classes of the 1440 residual",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-listing: accept-residual at the round cap (2026-12-07T18:25:34.583Z): conversion search results are randomised by the source (frozen reference unstable; measured with --live-origin) — conversions feature-app snapshot (dynamic-features row 3); dealer contact panel and load-more list not rebuilt; feature-app is shared with /de quicksearch, so no block rework here",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-california-welt-california-magazin-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-listing: accept-residual at the round cap (2026-12-07T18:23:29.635Z): video stage frames; article pagination (1-4, next) not rebuilt (listing-index, row 10); cards grid heights",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-elektrisch-und-autonom-id-buzz-storys-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-listing: accept-residual at the round cap (2026-12-07T18:23:29.371Z): stage image focal crop + footnote layer differ; cards grid heights; breadcrumb added in fix round (360 probe confirms)",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-formulare-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-listing: accept-residual at the round cap (2026-12-07T18:23:29.523Z): pixel within bar; content typo drift (source fixed 'Angebobtsanfrage' after capture) corrected after the cap; 360 build 370px shorter (stage/link-list spacing)",
+    "waives": [
+      "units",
+      "height"
+    ]
+  },
+  "de-konfigurator-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-listing: accept-residual at the round cap (2026-12-07T18:23:28.922Z): configurator model grid is a VW feature app (dynamic-features row 3) snapshot; offsets from tile price-row heights; 'Neu: KI testen' teaser link not in capture (post-capture dynamic)",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-listing: accept-residual at the round cap (2026-12-07T18:23:29.171Z): vehicle search feature app (cars.app quicksearch, dynamic-features row 3) and dealer promo banner not rebuilt; offers carousel and FAQ heading missing; large height delta",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-modelle-transporter-modelle-html": {
+    "verdict": "accept-residual",
+    "reason": "cluster-listing: accept-residual at the round cap (2026-12-07T18:23:29.038Z): video stage frames differ; quick-available offers carousel (row 3/10) not rebuilt; FAQ heading + stage CTAs added in fix round; height delta from usp/teaser rhythm",
+    "waives": [
+      "pixel",
+      "height",
+      "content",
+      "units"
+    ]
+  },
+  "de-haendler-werkstatt-auto-breitschwert-rothenburg-html": {
+    "verdict": "pass",
+    "reason": "source drift after capture, not a delivery defect: live review count moved 12 → 13 since capture (\"13 Bewertungen\" link on the origin; the delivered page carries the captured \"12 Bewertungen\" verbatim); it is the only MISSING finding in the page content.json at 360. restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html": {
+    "verdict": "pass",
+    "reason": "source drift after capture, not a delivery defect: live review count moved 12 → 13 since capture (the delivered page carries the captured \"12 Bewertungen\" verbatim); it is the only MISSING finding in the page content.json at 360. restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-haendler-werkstatt-autohaus-amann-hersbruck-html": {
+    "verdict": "pass",
+    "reason": "source drift after capture, not a delivery defect: live review count moved 55 → 56 since capture (the delivered page carries the captured \"55 Bewertungen\" verbatim); it is the only MISSING finding in the page content.json at 360. restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html": {
+    "verdict": "pass",
+    "reason": "source drift after capture, not a delivery defect: live dealer stock carousel now lists a \"Volkswagen Taigo R-Line\" not in the capture (stock feature app, dynamic-features row 3; the delivered page carries the captured stock); it is the only MISSING finding in the page content.json at 360. restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+    "waives": [
+      "content"
+    ]
+  },
+  "de-modelle-html": {
+    "verdict": "pass",
+    "reason": "source drift after capture, not a delivery defect: the live ID. Buzz model tile has dropped its \"Mit Auf- und Umbaulösung\" tag (measured in stardust/replica/spec/de-modelle-html-360.json and the archetype prototype); the delivered tile carries the captured tags, so the second tag pushes \"Aktionsangebot\" one row down (units off 2, 30px). Pixel 0.5 % aligned, Δh 16.",
+    "waives": [
+      "units"
+    ]
+  }
+}

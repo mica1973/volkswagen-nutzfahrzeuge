@@ -1,0 +1,247 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-connect-pro-dienste-myvolkswagen-business-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-connect-pro-dienste-myvolkswagen-business-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6082,
+    "mode": "overlap"
+  },
+  "heightDelta": -16,
+  "differingPixels": 391381,
+  "pct": 4.47,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-connect-pro-dienste-myvolkswagen-business-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 10.15,
+  "textBoxes": 216,
+  "textPixels": 1089714,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 19.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 8
+    },
+    {
+      "y0": 6000,
+      "y1": 6082,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.69,
+    "differingPixels": 60765,
+    "compared": {
+      "width": 1440,
+      "height": 6104,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3237,
+        "shift": 18,
+        "cumulative": 18
+      },
+      {
+        "y": 3481,
+        "shift": -1,
+        "cumulative": 17
+      },
+      {
+        "y": 3994,
+        "shift": 1,
+        "cumulative": 18
+      },
+      {
+        "y": 4746,
+        "shift": -1,
+        "cumulative": 17
+      },
+      {
+        "y": 5208,
+        "shift": -1,
+        "cumulative": 16
+      },
+      {
+        "y": 5488,
+        "shift": 1,
+        "cumulative": 17
+      },
+      {
+        "y": 5529,
+        "shift": -1,
+        "cumulative": 16
+      },
+      {
+        "y": 5627,
+        "shift": 1,
+        "cumulative": 17
+      },
+      {
+        "y": 5734,
+        "shift": -1,
+        "cumulative": 16
+      },
+      {
+        "y": 5820,
+        "shift": 1,
+        "cumulative": 17
+      },
+      {
+        "y": 5903,
+        "shift": -1,
+        "cumulative": 16
+      }
+    ],
+    "maxOffset": 18,
+    "totalShift": 28,
+    "insertedRows": 22,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.1,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1,
+        "unaligned": 10.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.5,
+        "unaligned": 19.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.4,
+        "unaligned": 8
+      },
+      {
+        "y0": 6000,
+        "y1": 6082,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-connect-pro-dienste-myvolkswagen-business-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 61,
+    "totalShift": 28,
+    "pass": true
+  },
+  "reason": null
+}

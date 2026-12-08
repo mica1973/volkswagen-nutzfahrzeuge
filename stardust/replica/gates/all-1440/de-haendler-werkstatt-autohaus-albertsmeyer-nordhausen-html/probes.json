@@ -1,0 +1,179 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T08:52:35.323Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 2,
+   "hiddenHeadings": 0,
+   "extraHeadings": 6,
+   "missingLinks": 3,
+   "hiddenLinks": 0,
+   "movedLinks": 3,
+   "extraLinks": 10,
+   "missingButtons": 43,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 3,
+   "findings": 51,
+   "structural": 5,
+   "missing": 5,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 25,
+   "horizontal": 12,
+   "offPage": 117,
+   "textNodes": 397,
+   "controls": 139,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 6,
+    "clipper": "ul.dealer-search-list",
+    "path": "li.dealer-search-card > div.dealer-search-tags > ul > li",
+    "text": "serviceplus",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 6,
+    "clipper": "ul.dealer-search-list",
+    "path": "li.dealer-search-card > div.dealer-search-addr > p.dealer-search-link.is-route > a",
+    "text": "routenplanung",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 6,
+    "clipper": "ul.dealer-search-list",
+    "path": "li.dealer-search-card > div.dealer-search-addr > p.dealer-search-link.is-route > a",
+    "text": "routenplanung",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 5,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > div.carousel-body > div.stock-kind > p",
+    "text": "gebrauchtwagen",
+    "cutMin": 17,
+    "cutMax": 268
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.dealer-search-list",
+    "path": "ul.dealer-search-list > li.dealer-search-card > div.dealer-search-addr > p",
+    "text": "kasseler straße 45-47",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-body > div.stock-title > h3#volkswagen-t-cross-r-line > a",
+    "text": "volkswagen t-cross r-line",
+    "cutMin": 123,
+    "cutMax": 166
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-body > div.stock-title > h3#volkswagen-t-cross-r-line > a",
+    "text": "volkswagen t-cross r-line",
+    "cutMin": 123,
+    "cutMax": 166
+   },
+   {
+    "kind": "CONTROL SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.dealer-search-list",
+    "path": "ul.dealer-search-list > li.dealer-search-card > div.dealer-search-addr > button.dealer-search-bookmark",
+    "text": "bookmark",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-body > div.stock-loc > p > strong",
+    "text": "autohaus albertsmeyer nordhausen gmbh & co. kg",
+    "cutMin": 262,
+    "cutMax": 262
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-img",
+    "path": "div.carousel-card > div.carousel-link > div.carousel-img > a.carousel-img-link",
+    "text": "",
+    "cutMin": 292,
+    "cutMax": 292
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > div.carousel-link > div.carousel-body > h4#glasreparatur-service-steinschlag-was-nun",
+    "text": "glasreparatur service: steinschlag, was nun?",
+    "cutMin": 157,
+    "cutMax": 157
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.dealer-search-list",
+    "path": "div.dealer-search-card-head > div.dealer-search-name > p > strong",
+    "text": "autohaus albertsmeyer gmbh & co. kg",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 13,
+   "horizontal": 57,
+   "offPage": 311,
+   "textNodes": 571,
+   "controls": 515,
+   "total": 1
+  },
+  "source": "content-presence"
+ }
+}

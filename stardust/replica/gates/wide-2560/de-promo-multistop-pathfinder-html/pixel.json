@@ -1,0 +1,256 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-promo-multistop-pathfinder-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-promo-multistop-pathfinder-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8461,
+    "mode": "overlap"
+  },
+  "heightDelta": -119,
+  "differingPixels": 2145689,
+  "pct": 9.91,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-promo-multistop-pathfinder-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 19
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 23
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 16.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 19
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 20.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 15.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 21.2
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 8.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1.1
+    },
+    {
+      "y0": 8000,
+      "y1": 8461,
+      "pct": 3.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3,
+    "differingPixels": 661791,
+    "compared": {
+      "width": 2560,
+      "height": 8614,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 944,
+        "shift": 46,
+        "cumulative": 46
+      },
+      {
+        "y": 1226,
+        "shift": 21,
+        "cumulative": 67
+      },
+      {
+        "y": 3324,
+        "shift": -34,
+        "cumulative": 33
+      },
+      {
+        "y": 7246,
+        "shift": 86,
+        "cumulative": 119
+      }
+    ],
+    "maxOffset": 119,
+    "totalShift": 187,
+    "insertedRows": 153,
+    "deletedRows": 34,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.4,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.4,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 19
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.2,
+        "unaligned": 23
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.2,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 8.2,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 16.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 19
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.5,
+        "unaligned": 15.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.4,
+        "unaligned": 21.2
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.5,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 15.8,
+        "unaligned": 2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 8000,
+        "y1": 8461,
+        "pct": 0.2,
+        "unaligned": 3.3
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-promo-multistop-pathfinder-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 85,
+    "totalShift": 187,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 187px total — +46px at y=944, +21px at y=1226, −34px at y=3324, +86px at y=7246 (bound 85px)"
+}

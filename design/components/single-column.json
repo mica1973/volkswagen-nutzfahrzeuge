@@ -1,0 +1,142 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "single-column",
+  "title": "Single column",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "large",
+      "class": "large"
+    },
+    {
+      "name": "wide",
+      "class": "wide"
+    },
+    {
+      "name": "full",
+      "class": "full"
+    },
+    {
+      "name": "copy",
+      "class": "copy",
+      "description": "copy-only section (static template): content pads g2 / 25vw / 29.16vw from 1600"
+    },
+    {
+      "name": "medium",
+      "class": "medium",
+      "description": "source layout MEDIUM: media 80vw (<560) / 66vw, rounded"
+    },
+    {
+      "name": "toolbar",
+      "class": "toolbar",
+      "description": "player with the source control bar wired to the native video"
+    },
+    {
+      "name": "numbered",
+      "class": "numbered",
+      "description": "ordered lists count 01, 02, … (decimal-leading-zero)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "slot",
+      "selector": ".single-column .single-column-slot",
+      "description": "one per authored row, in reading order (is-text / is-quote / is-media)",
+      "repeats": true
+    },
+    {
+      "part": "headline",
+      "selector": ".single-column .single-column-headline",
+      "description": "h2 / h3, light weight with bold run"
+    },
+    {
+      "part": "text",
+      "selector": ".single-column .single-column-text",
+      "description": "paragraphs, lists; link paragraphs as underlined text links"
+    },
+    {
+      "part": "quote",
+      "selector": ".single-column .single-column-quote",
+      "description": "large pull quote with quote mark and rule"
+    },
+    {
+      "part": "media",
+      "selector": ".single-column .single-column-media",
+      "description": "picture or video, rounded; width by look (default 50vw, large 80vw, wide 66vw, full bleed)"
+    },
+    {
+      "part": "play",
+      "selector": ".single-column .single-column-play",
+      "description": "round play control of the video player (italic link)"
+    },
+    {
+      "part": "transcript",
+      "selector": ".single-column .single-column-transcript",
+      "description": "transcript download icon control, player bar bottom right"
+    },
+    {
+      "part": "disclaimer",
+      "selector": ".single-column .single-column-discl",
+      "description": "footnote lines over the media"
+    },
+    {
+      "part": "toolbar",
+      "selector": ".single-column.toolbar .single-column-bar",
+      "description": "play, progress, remaining time, sound, fullscreen"
+    }
+  ],
+  "properties": [
+    {
+      "name": "slots",
+      "type": "list",
+      "part": "slot",
+      "description": "rows in reading order",
+      "of": [
+        {
+          "name": "headline",
+          "type": "richtext",
+          "part": "headline",
+          "description": "h2 / h3"
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "part": "text",
+          "description": "paragraphs, lists, link paragraphs"
+        },
+        {
+          "name": "quote",
+          "type": "richtext",
+          "part": "quote",
+          "description": "one blockquote"
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "part": "media",
+          "description": "picture"
+        },
+        {
+          "name": "video",
+          "type": "link",
+          "part": "media",
+          "description": ".mp4 link; plain = looping cinemagraph, italic = player; link text = accessible description"
+        },
+        {
+          "name": "transcript",
+          "type": "link",
+          "part": "transcript",
+          "description": ".txt / .pdf link paragraph in the media row"
+        },
+        {
+          "name": "disclaimer",
+          "type": "richtext",
+          "part": "disclaimer",
+          "description": "\"<sup>n</sup>\" refs and \"n. text\" lines"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:10:18.904Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 2,
+   "missingLinks": 6,
+   "hiddenLinks": 0,
+   "movedLinks": 6,
+   "extraLinks": 16,
+   "missingButtons": 54,
+   "hiddenButtons": 2,
+   "controlState": 0,
+   "countDeltas": 3,
+   "findings": 77,
+   "structural": 4,
+   "missing": 6,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 3,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 26,
+   "offPage": 273,
+   "textNodes": 668,
+   "controls": 267,
+   "total": 3
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLIPPED",
+    "advisory": false,
+    "n": 3,
+    "clipper": "div.accordion-media.media",
+    "path": "div.discl-body > ol > li > p",
+    "text": "16. id. buzz pro mit langem radstand - energieverbrauch komb",
+    "cutMin": 5,
+    "cutMax": 5
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 8,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > ul > li",
+    "text": "zwei schiebetüren",
+    "cutMin": 36,
+    "cutMax": 234
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zur anklappbaren anhängevorrichtung",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#details-zur-anklappbaren-anhängevorrichtung > strong",
+    "text": "anklappbaren anhängevorrichtung",
+    "cutMin": 24,
+    "cutMax": 266
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > p",
+    "text": "der id. buzz pro 4motion bringt ihnen einen extraschub mit a",
+    "cutMin": 90,
+    "cutMax": 210
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > p.ft-eff",
+    "text": "verbrauch kombiniert 22,5 - 20,8 kwh/100 km",
+    "cutMin": 84,
+    "cutMax": 181
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": 7,
+    "cutMax": 7
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > h3#pro-4motion-kurzer-radstand",
+    "text": "pro 4motion kurzer radstand",
+    "cutMin": 151,
+    "cutMax": 151
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > div.ft-cta",
+    "text": "serienausstattung anzeigen",
+    "cutMin": 252,
+    "cutMax": 252
+   }
+  ],
+  "origin": {
+   "textClipped": 11,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 32,
+   "scrollHidden": 0,
+   "horizontal": 25,
+   "offPage": 389,
+   "textNodes": 1213,
+   "controls": 509,
+   "total": 11
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 26,
+   "within": 187,
+   "off": 30,
+   "hidden": 0,
+   "missing": 66,
+   "errors": 0,
+   "requiredOff": 96
+  },
+  "required": true,
+  "errors": []
+ }
+}

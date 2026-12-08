@@ -1,0 +1,257 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-unternehmen-fahrzeugabholung-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-unternehmen-fahrzeugabholung-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8179,
+    "mode": "overlap"
+  },
+  "heightDelta": 602,
+  "differingPixels": 4236604,
+  "pct": 35.97,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-unternehmen-fahrzeugabholung-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 32.47,
+  "textBoxes": 233,
+  "textPixels": 1240719,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 57.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 44.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 68.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 66.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 58.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 64.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 74.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 82.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 48.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 11.6
+    },
+    {
+      "y0": 8000,
+      "y1": 8179,
+      "pct": 3.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 34.31,
+    "differingPixels": 4338662,
+    "compared": {
+      "width": 1440,
+      "height": 8781,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 5302,
+        "shift": -89,
+        "cumulative": -89
+      },
+      {
+        "y": 5504,
+        "shift": -282,
+        "cumulative": -371
+      },
+      {
+        "y": 8550,
+        "shift": -231,
+        "cumulative": -602
+      }
+    ],
+    "maxOffset": 602,
+    "totalShift": 602,
+    "insertedRows": 0,
+    "deletedRows": 602,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.8,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 57.1,
+        "unaligned": 57.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 44.5,
+        "unaligned": 44.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 68.5,
+        "unaligned": 68.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 66.6,
+        "unaligned": 66.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 58.9,
+        "unaligned": 58.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 19.6,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 57.7,
+        "unaligned": 64.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 55.4,
+        "unaligned": 74.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 38.8,
+        "unaligned": 82.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 66.3,
+        "unaligned": 48.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 11,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 4,
+        "unaligned": null
+      },
+      {
+        "y0": 8500,
+        "y1": 8781,
+        "pct": 83.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-unternehmen-fahrzeugabholung-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 88,
+    "totalShift": 602,
+    "pass": false
+  },
+  "reason": "pixel aligned 34.31% (unaligned 35.97%) > 10%"
+}

@@ -1,0 +1,57 @@
+version: 1
+# D2-dynamic (stardust:dynamics, search-index-backed): the header search and the /search
+# results widget read /query-index.json. Chrome, fragments, the DA block library and the
+# search page itself are excluded. A second index feeds the sitemap (helix-sitemap.yaml):
+# every published page incl. /search (it has a coverage row), chrome still excluded.
+indices:
+  default:
+    include:
+      - '/**'
+    exclude:
+      - '/nav'
+      - '/footer'
+      - '/**/nav*'
+      - '/**/footer*'
+      - '/fragments/**'
+      - '/library/**'
+      - '/drafts/**'
+      - '/search'
+    target: /query-index.json
+    properties:
+      title:
+        select: head > meta[property="og:title"]
+        value: attribute(el, 'content')
+      description:
+        select: head > meta[name="description"]
+        value: attribute(el, 'content')
+      image:
+        select: head > meta[property="og:image"]
+        value: match(attribute(el, 'content'), 'https:\/\/[^/]+(\/.*)')
+      headings:
+        select: main h1, main h2, main h3
+        values: textContent(el)
+      lastModified:
+        select: none
+        value: parseTimestamp(headers['last-modified'], 'ddd, DD MMM YYYY hh:mm:ss GMT')
+      robots:
+        select: head > meta[name="robots"]
+        value: attribute(el, 'content')
+  sitemap:
+    include:
+      - '/**'
+    exclude:
+      - '/nav'
+      - '/footer'
+      - '/**/nav*'
+      - '/**/footer*'
+      - '/fragments/**'
+      - '/library/**'
+      - '/drafts/**'
+    target: /sitemap-index.json
+    properties:
+      lastModified:
+        select: none
+        value: parseTimestamp(headers['last-modified'], 'ddd, DD MMM YYYY hh:mm:ss GMT')
+      robots:
+        select: head > meta[name="robots"]
+        value: attribute(el, 'content')

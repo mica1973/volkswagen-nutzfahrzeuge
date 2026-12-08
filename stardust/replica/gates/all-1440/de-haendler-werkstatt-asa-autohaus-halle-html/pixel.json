@@ -1,0 +1,249 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-asa-autohaus-halle-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-asa-autohaus-halle-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7454,
+    "mode": "overlap"
+  },
+  "heightDelta": -73,
+  "differingPixels": 1169268,
+  "pct": 10.89,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-asa-autohaus-halle-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.95,
+  "textBoxes": 241,
+  "textPixels": 947710,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 25.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 11.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 18.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 34.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 15
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7454,
+      "pct": 4.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.75,
+    "differingPixels": 515254,
+    "compared": {
+      "width": 1440,
+      "height": 7537,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 987,
+        "shift": 24,
+        "cumulative": 24
+      },
+      {
+        "y": 1466,
+        "shift": 5,
+        "cumulative": 29
+      },
+      {
+        "y": 2939,
+        "shift": 9,
+        "cumulative": 38
+      },
+      {
+        "y": 3151,
+        "shift": 33,
+        "cumulative": 71
+      },
+      {
+        "y": 3606,
+        "shift": 12,
+        "cumulative": 83
+      },
+      {
+        "y": 4497,
+        "shift": -4,
+        "cumulative": 79
+      },
+      {
+        "y": 6532,
+        "shift": -6,
+        "cumulative": 73
+      }
+    ],
+    "maxOffset": 83,
+    "totalShift": 93,
+    "insertedRows": 83,
+    "deletedRows": 10,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.1,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4,
+        "unaligned": 25.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.1,
+        "unaligned": 9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.6,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.7,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 3.3,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 28.2,
+        "unaligned": 34.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 6.5,
+        "unaligned": 15
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.5,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7454,
+        "pct": 0.6,
+        "unaligned": 4.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-asa-autohaus-halle-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 75,
+    "totalShift": 93,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 93px total — +24px at y=987, +5px at y=1466, +9px at y=2939, +33px at y=3151, +12px at y=3606, −4px at y=4497, … 1 more (bound 75px)"
+}

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect Pro</title>
+<meta name="description" content="Mit Connect Pro verwalten Sie Ihre Flotte digital und behalten Fahrzeugstatus, Standorte und Wartungsinformationen zentral im Blick. ">
+<meta property="og:description" content="Mit Connect Pro verwalten Sie Ihre Flotte digital und behalten Fahrzeugstatus, Standorte und Wartungsinformationen zentral im Blick. ">
+<meta property="og:title" content="Connect Pro">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="canon.css">
+<link rel="stylesheet" href="de-connect-pro-dienste-connect-pro-html-proposed.css">
+</head>
+<body class="vwn">
+<div class="topbar-sticky" id="topbar">
+ <header class="topbar" role="banner">
+  <div class="topbar__shim"></div>
+  <nav class="topbar__nav" aria-label="Topbar Menü">
+   <div class="topbar__left">
+    <div class="topbar__brand">
+     <span class="topbar__logo"><a href="/de.html" aria-label="Volkswagen Nutzfahrzeuge"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><title>Volkswagen Nutzfahrzeuge</title><path d="M12 22.586c-5.786 0-10.543-4.8-10.543-10.586 0-1.2.214-2.357.6-3.471l6.172 12c.085.171.171.3.385.3.215 0 .3-.129.386-.3l2.871-6.386q.064-.129.129-.129c.086 0 .086.086.129.129l2.914 6.386c.086.171.171.3.386.3.214 0 .3-.129.385-.3l6.172-12c.385 1.071.6 2.228.6 3.471-.043 5.786-4.8 10.586-10.586 10.586m0-13.329c-.086 0-.086-.086-.129-.128l-3.3-7.115a10.12 10.12 0 0 1 6.858 0l-3.3 7.115c-.043.042-.043.128-.129.128m-3.471 7.714c-.086 0-.086-.085-.129-.128L3 6.47c.943-1.542 2.314-2.828 3.9-3.728l3.814 8.228c.086.172.172.215.3.215h1.972c.128 0 .214-.043.3-.215l3.771-8.228c1.586.9 2.957 2.186 3.9 3.728L15.6 16.843q-.065.128-.129.128c-.085 0-.085-.085-.128-.128L13.286 12.3c-.086-.171-.172-.214-.3-.214h-1.972c-.128 0-.214.043-.3.214l-2.057 4.543c-.043.043-.043.128-.128.128M12 24c6.643 0 12-5.357 12-12S18.643 0 12 0 0 5.357 0 12s5.357 12 12 12"/></svg></a></span>
+     <span class="topbar__wordmark">Nutzfahrzeuge</span>
+    </div>
+    <ul class="topbar__menu">
+     <li><button type="button"><span>Menü</span></button></li>
+     <li><a href="/de/modelle.html">Modelle</a></li>
+     <li><a href="/de/konfigurator.html">Konfigurieren</a></li>
+     <li><a href="/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html">Schnell verfügbare Fahrzeuge</a></li>
+    </ul>
+   </div>
+   <ul class="topbar__actions">
+    <li class="topbar__dealer"><button class="topbar__btn" type="button" aria-label="Ausschließlich Service"><span class="topbar__dealer-name">ABB Autohaus Görlitz</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.998.953c-2.344 0-4.606.714-6.3 2.135-1.715 1.437-2.792 3.554-2.792 6.209 0 1.415.537 2.908 1.265 4.292.737 1.4 1.715 2.777 2.704 3.984a30.5 30.5 0 0 0 2.84 3.032c.415.381.796.701 1.114.933.158.114.318.22.47.303.104.055.375.199.699.199.32 0 .588-.14.692-.195.153-.081.313-.186.471-.3.318-.228.7-.545 1.115-.922a30 30 0 0 0 2.843-3.01c.99-1.202 1.969-2.577 2.706-3.983.729-1.392 1.264-2.896 1.264-4.333 0-2.668-1.076-4.787-2.792-6.221C16.6 1.658 14.339.953 11.997.953M4.906 9.297c0-2.068.819-3.622 2.076-4.676 1.277-1.071 3.06-1.668 5.016-1.668 1.957 0 3.74.591 5.016 1.657 1.255 1.05 2.075 2.603 2.075 4.687 0 .973-.374 2.142-1.036 3.405-.654 1.247-1.546 2.507-2.478 3.639a28 28 0 0 1-2.644 2.802c-.379.344-.696.605-.93.773a11 11 0 0 1-.932-.783c-.761-.7-1.715-1.69-2.647-2.828-.934-1.14-1.826-2.403-2.48-3.647-.664-1.26-1.036-2.416-1.036-3.361m6.816 10.796q0-.002.022-.01zm.534-.009.022.01q0 .001-.022-.01m3.057-13.852-3.8 4.896L9.345 8.61 7.829 9.914l2.705 3.143.006.006.005.006c.077.09.469.54 1.108.482l.01-.001.01-.001c.467-.052.759-.366.802-.412l.005-.005.044-.044 4.369-5.63zm-3.269 5.514.002.002z"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Suche"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22.771 21.601l-5.591-5.979a9.06 9.06 0 001.837-5.624 8.723 8.723 0 00-9-9 8.699 8.699 0 00-9 9 8.69 8.69 0 009 9 9.18 9.18 0 005.764-1.944l5.53 5.913zm-12.754-4.603a6.697 6.697 0 01-7-7 6.697 6.697 0 017-7 6.697 6.697 0 017 7 6.697 6.697 0 01-7 7z"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Anmelden"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.72 3.004C6.61 3.134 3 6.836 3 12c0 5.257 3.743 9 9 9s9-3.743 9-9c0-5.164-3.61-8.866-8.72-8.996L12 3zm.582-2C18.508 1.147 23 5.738 23 12c0 6.362-4.638 11-11 11S1 18.362 1 12C1 5.739 5.492 1.148 11.698 1.003L12 1l.302.003z"/><path d="M11.825 7.005C10.439 7.082 9.5 8.078 9.5 9.5c0 1.481 1.019 2.5 2.5 2.5s2.5-1.019 2.5-2.5c0-1.422-.939-2.418-2.325-2.495L12 7zm.395-2c2.474.105 4.28 1.983 4.28 4.495 0 2.586-1.914 4.5-4.5 4.5s-4.5-1.914-4.5-4.5c0-2.512 1.807-4.39 4.28-4.495L12 5zM8.936 14.113l.784 1.84-1.332.562-.495.217-.279.128c-1.209.567-1.676.985-1.786 1.54l-.077.397-.077.41-1.967-.361.16-.836c.266-1.342 1.168-2.149 2.898-2.96l.368-.169.926-.398zM14.47 14.113l-.784 1.84 1.51.64.46.204.136.063c1.209.567 1.676.985 1.786 1.54l.154.807 1.967-.361a60 60 0 0 0-.159-.836c-.266-1.342-1.168-2.149-2.898-2.96l-.368-.169-.425-.186z"/></svg></button></li>
+    <li class="topbar__burger"><button class="topbar__btn" type="button" aria-label="Menü"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M0 4h24v2H0zM0 11h14v2H0zM0 18h20v2H0z"/></svg></button></li>
+   </ul>
+  </nav>
+  <div class="topbar__anchors"><nav aria-label="Seiteninterne Navigation"><ul id="InPageNavBarList"><li><a href="#connect-pro" aria-current="false"><span>Connect Pro</span></a></li><li><a href="#vorteile" aria-current="false"><span>Vorteile</span></a></li><li><a href="#produktvorstellung" aria-current="false"><span>Produktvorstellung</span></a></li><li><a href="#zugang" aria-current="false"><span>Zugang</span></a></li><li><a href="#faq" aria-current="false"><span>FAQs</span></a></li><li><a href="#kontakt" aria-current="false"><span>Kontakt</span></a></li></ul></nav><button class="topbar__anchors-mob" type="button" aria-expanded="false"><span class="topbar__anchors-cur">Connect Pro</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button></div>
+ </header>
+</div>
+
+<main class="page-main">
+ <div class="fab-anchor"><div class="fab-sr" id="fab"><div class="nbab" id="nbab">
+  <a class="nbab__main" href="https://www.connect-pro.io"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="assets/icons/Login/default.svg#main"/></svg>Bei Connect Pro anmelden</a>
+  <a class="nbab__sub" href="https://onebusinessid.com/register"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="assets/icons/Profile/default.svg#main"/></svg>ONE Business ID erstellen</a>
+  <button class="nbab__more" type="button" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" role="img"><path d="M3 17a1 1 0 1 1 0 2 1 1 0 0 1 0-2m18.5.335v1.33H6v-1.33zM3 11a1 1 0 1 1 0 2 1 1 0 0 1 0-2m18.5.335v1.33H6v-1.33zM3 5a1 1 0 1 1 0 2 1 1 0 0 1 0-2m18.5.335v1.33H6v-1.33z"/></svg><span>Mehr</span></button>
+ </div></div></div>
+
+ <!-- BASIC STAGE: full-bleed image (65/70/75vh) + title bar with two buttons -->
+ <section class="bstage" id="connect-pro">
+  <div class="bstage__media"><picture>
+   <source media="(max-aspect-ratio: 9/16)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Motiv_05_ConnectPro_v6_1440x2560px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9ODg5JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjgxODE=">
+   <img src="https://assets.volkswagen.com/is/image/volkswagenag/Motiv_05_ConnectPro_v6_2560x1440px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==" alt="Mitarbeiterin bedient Connect Pro an Monitoren in der Boxengasse, während im Hintergrund ein Team einen ID. Buzz betreut."></picture></div>
+  <div class="bstage__bar">
+   <div class="bstage__title"><h1 class="t-h1 rt"><span><b>Connect Pro<sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 1">1</button></sup></b></span></h1></div>
+   <div class="bstage__btns">
+    <a class="btn btn--ghost" href="https://onebusinessid.com/register" title=" ONE Business ID registrieren"><span>ONE Business ID registrieren</span></a>
+    <a class="btn btn--primary" href="https://connect-pro.io/de-DE?country=DE&amp;publisher=VWN&amp;campaign=VWN_ConnectPro2026" title="Bei Connect Pro anmelden "><span>Bei Connect Pro anmelden</span></a>
+   </div>
+  </div>
+ </section>
+
+ <nav class="bc" aria-label="Breadcrumb-Navigation"><ol>
+  <li><a class="tlink" href="/de.html"><span><span>Startseite</span></span></a></li>
+  <li><a class="tlink" href="/de/connect-pro-dienste.html"><span><span>Connect Pro Dienste</span></span></a></li>
+  <li><span class="bc__cur">Connect Pro</span></li>
+ </ol></nav>
+
+ <div class="page-sections__in">
+
+ <!-- INTRO: single-column section (h2 + copy) -->
+ <section class="band scs">
+  <div class="scs__h"><h2 class="t-h2 rt"><span><b>Die digitale Flottenlösung von <span class="nb">Volkswagen</span> <span class="nb">Nutzfahrzeuge</span></b></span></h2></div>
+  <div class="scs__body">
+   <div class="scs__text t-body rt"><p>Mit Connect Pro steuern Sie Ihre Flotte digital an einem zentralen Ort. Aktuelle Fahrzeugdaten wie Status, Standorte, Kilometerstände, Verbrauch und Reichweite unterstützen Sie bei der täglichen Koordination. Darüber hinaus können Sie Fahrzeugfunktionen digital steuern, Wartungsbedarfe frühzeitig erkennen und Service-Termine direkt bei Ihrem präferierten Service Partner planen. Ausgewählte VW Connect Dienste und Software-Updates over-the-air aktivieren Sie per Klick für Ihre Flotte. Auch das Laden elektrischer Fahrzeuge lässt sich zentral koordinieren. So haben Sie wichtige Informationen schnell zur Hand, können Abläufe besser planen und Ihre Fahrzeuge möglichst einsatzbereit halten.</p></div>
+  </div>
+ </section>
+
+ <!-- VIDEO: single-column section (copy + MEDIUM video) -->
+ <section class="band scs">
+  <div class="scs__body">
+   <div class="scs__text t-body rt"><p>Entdecken Sie, wie Connect Pro Sie bei der digitalen Steuerung Ihrer Flotte unterstützt.</p></div>
+   <figure class="scs__media scs__media--m vp">
+    <div class="vp__box"><video src="https://assets.volkswagen.com/is/content/volkswagenag/260813_VWN_Uptime_Pro-Flow_ONLINE_30s_DE_16x9_V09_WEBMIX-0x360-730k" aria-label="Ein Boxenteam an der Rennstrecke betreut einen weißen VW Transporter, eine Frau mit Headset gibt Anweisungen. Im Büro arbeitet eine Kollegin am Computer mit Connect Pro." preload="metadata" playsinline muted></video></div>
+    <div class="vp__shade"></div>
+    <div class="vp__bar">
+     <button class="vp__btn" type="button" aria-label="Video starten"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7.613 4.159C7.797 4.053 7.999 4 8.2 4c.206 0 .412.055.6.165l11.606 6.816c.38.223.597.594.597 1.019s-.218.796-.598 1.019L8.803 19.836a1.184 1.184 0 0 1-1.189.006 1.2 1.2 0 0 1-.608-1.054V5.212c0-.443.227-.837.608-1.053m11.907 7.84L8.334 5.43v13.14z"/></svg></button>
+     <div class="vp__track"><button type="button" aria-label="Zeitfortschritt"></button></div>
+     <div class="vp__time"><div class="t-small">0:30</div><span class="vh">Verbleibende Zeit, 0 30</span></div>
+     <div class="vp__sound"><button class="vp__btn" type="button" aria-label="Lautstärke regeln Ton einschalten"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.994 3.212a1 1 0 0 0-.49.124l-6.33 3.426a2.060 2.060 0 0 1-.979.248H2.033a1.014 1.014 0 0 0-1.02 1.008v7.964a1.014 1.014 0 0 0 1.020 1.008h4.163a2.060 2.060 0 0 1 .979.248l6.33 3.426a1.026 1.026 0 0 0 1.383-.4 1 1 0 0 0 .126-.484V4.22a1.014 1.014 0 0 0-1.02-1.008M2.344 8.34H5.71v7.32H2.343zM13.683 12v7.249l-5.876-3.181a3.4 3.4 0 0 0-.768-.3V8.232a3.4 3.4 0 0 0 .768-.3l5.875-3.18zM23.012 9.952l-.942-.939-2.046 2.047-2.046-2.047-.942.939L19.084 12l-2.048 2.048.942.939 2.046-2.047 2.046 2.047.942-.939L20.964 12z"/></svg></button><div class="vp__vol"><button type="button" aria-label="Tonfortschritt"></button></div></div>
+     <button class="vp__btn" type="button" aria-label="Video im Vollbild anzeigen"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.2 8.5h-1.4V2.2h-6.3V.9h6.9c.5 0 .8.3.8.8zM8.5 23.2H1.6c-.5 0-.8-.3-.8-.8v-6.9h1.4v6.3h6.3zM2.2 8.5H.9V1.6c0-.5.3-.8.8-.8h6.8v1.3H2.2zM22.4 23.2h-6.9v-1.3h6.3v-6.4h1.3v6.9c.1.5-.2.8-.7.8"/></svg></button>
+    </div>
+   </figure>
+  </div>
+ </section>
+
+ <!-- VORTEILE: section group (h2 + copy + text-only teasers) -->
+ <section class="band sg" id="vorteile">
+  <div class="sg__head"><h2 class="t-h1 rt"><span><b>Vorteile</b></span></h2></div>
+  <div class="sg__mods">
+   <div class="scs">
+    <div class="scs__body">
+     <div class="scs__text t-body rt"><p>Connect Pro<sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 1">1</button></sup> unterstützt Flotten jeder Art und Größe bei der zentralen Steuerung des Flottenbetriebs. Aktuelle Fahrzeugdaten schaffen Transparenz, erleichtern Abläufe und helfen dabei, Einsparpotenziale zu erkennen – überall per Browser, Tablet oder Smartphone.</p></div>
+    </div>
+   </div>
+   <div class="tot">
+    <div class="tot__head"><h3 class="t-h2 rt"><span><b>&nbsp;</b></span></h3></div>
+    <div class="tot__items">
+     <div class="tot__item"><div class="tot__card"><div class="tot__in">
+      <h3 class="t-h3 rt"><span><b>Flotte zentral im Blick</b></span></h3>
+      <div class="t-body rt"><p>Behalten Sie wichtige Fahrzeugdaten zentral im Blick – darunter Status, Kilometerstände, Verbrauch und Reichweite sowie bei Elektrofahrzeugen der Ladestand. Egal, ob im Büro oder unterwegs: So behalten Sie den Überblick über Ihre Flotte.</p></div>
+      <div class="tot__links"></div>
+     </div><div class="tot__foot"></div></div></div>
+     <div class="tot__item"><div class="tot__card"><div class="tot__in">
+      <h3 class="t-h3 rt"><span><b>Fahrzeugstatus prüfen&nbsp;</b></span></h3>
+      <div class="t-body rt"><p>Erkennen Sie Wartungsbedarfe frühzeitig, lesen Sie Warn- und Kontrollleuchten aus und planen Sie Service-Termine vorausschauend bei Ihrem präferierten Service Partner. Das hilft, ungeplante Ausfallzeiten zu reduzieren und die Einsatzbereitschaft Ihrer Flotte zu unterstützen.</p></div>
+      <div class="tot__links"></div>
+     </div><div class="tot__foot"></div></div></div>
+     <div class="tot__item"><div class="tot__card"><div class="tot__in">
+      <h3 class="t-h3 rt"><span><b>Fahrzeuge lokalisieren&nbsp;</b></span></h3>
+      <div class="t-body rt"><p>Sehen Sie Fahrzeugstandorte nahezu in Echtzeit, prüfen Sie zurückgelegte Routen und Fahrhistorien und nutzen Sie Gebietsbenachrichtigungen für definierte Bereiche, um Einsätze, Wege und Fahrzeugverfügbarkeit besser zu koordinieren.</p></div>
+      <div class="tot__links"></div>
+     </div><div class="tot__foot"></div></div></div>
+     <div class="tot__item"><div class="tot__card"><div class="tot__in">
+      <h3 class="t-h3 rt"><span><b>Fahrzeugfunktionen zentral steuern</b></span></h3>
+      <div class="t-body rt"><p>Aktivieren Sie ausgewählte VW Connect Dienste zentral, steuern Sie verfügbare Fahrzeugfunktionen digital und aktivieren Sie Software-Updates over-the-air. Das integrierte Lademanagement unterstützt Sie zusätzlich bei der Elektrifizierung Ihrer Flotte.</p></div>
+      <div class="tot__links"></div>
+     </div><div class="tot__foot"></div></div></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- LIVE-DEMO: section group (h2 + power teaser: heading | media, copy, button) -->
+ <section class="band sg" id="produktvorstellung">
+  <div class="sg__head"><h2 class="t-h1 rt"><span><b>Connect Pro<sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 1">1</button></sup> live kennenlernen&nbsp;</b></span></h2></div>
+  <div class="sg__mods">
+   <div class="pt">
+    <div class="pt__head"><div class="pt__eyebrow"></div><h3 class="t-h2 rt"><span>Kostenlose Live-Demo <b>mit Beratung&nbsp;</b></span></h3></div>
+    <div class="pt__media"><picture>
+     <source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_02_Group_0040_v5_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=">
+     <img src="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_02_Group_0040_v5_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=" alt="Mitarbeiterin mit Headset und Tablet vor einer Flotte von Volkswagen Nutzfahrzeugen in der Boxengasse."></picture></div>
+    <div class="pt__copy t-body rt"><p>Vereinbaren Sie einen Termin für eine kostenlose Produktvorstellung und lernen Sie Connect Pro in einer individuellen Beratung mit einem unserer Experten kennen. Gemeinsam schauen wir auf die Funktionen und Mehrwerte, die für Ihre Flotte besonders relevant sind.</p></div>
+    <div class="pt__btns"><div class="pt__btnrow"><div><a class="btn btn--primary" href="https://connect-pro.io/de/?openModal=requestProductPresentation" title="Produktvorstellung buchen "><span>Produktvorstellung buchen</span></a></div></div></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- ZUGANG: section group (h2 + copy with numbered list + link) -->
+ <section class="band sg" id="zugang">
+  <div class="sg__head"><h2 class="t-h1 rt"><span><b>Zugang zu Connect Pro<sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 1">1</button></sup></b></span></h2></div>
+  <div class="sg__mods">
+   <div class="scs">
+    <div class="scs__body">
+     <div class="scs__text t-body rt"><p>Mit Ihrer ONE <span class="nb">Business</span> ID erhalten Sie Zugang zu Connect Pro und weiteren angebundenen digitalen Geschäftskundenservices von <span class="nb">Volkswagen</span>.</p>
+      <ol class="olist">
+       <li><div class="olist__row"><div class="olist__n"></div><div class="olist__t"><span><b>ONE <span class="nb">Business</span> ID erstellen</b><br>Registrieren Sie Ihr Unternehmen und erstellen Sie Ihre persönliche ONE <span class="nb">Business</span> ID.</span></div></div></li>
+       <li><div class="olist__row"><div class="olist__n"></div><div class="olist__t"><span><b>Bei Connect Pro anmelden</b><br>Melden Sie sich mit Ihrer ONE <span class="nb">Business</span> ID bei <a class="tlink" href="https://connect-pro.io/de-DE?country=DE&amp;publisher=VWN&amp;campaign=VWN_ConnectPro2026"><span>Connect Pro<span class="ext"><svg width="14" height="11" viewBox="0 0 24 24" fill="currentColor" role="img"><title>Öffnet einen externen Link</title><path d="M23.489.483c-.621-.611-.728-.645-10.934-.085l.184 3.39c2.268-.123 4.02-.338 5.427-.39L7.635 13.866l2.398 2.408L20.562 5.777c-.061 1.34-.265 3.162-.404 5.404l3.394.21c.623-10.06.591-10.237-.063-10.908"/><path d="M19.6 15.014h3.398V24H0V1h9v3.395H3.399v16.21H19.6Z"/></svg></span></span></a> an.</span></div></div></li>
+       <li><div class="olist__row"><div class="olist__n"></div><div class="olist__t"><span><b>Connect Pro nutzen</b><br>Nach erfolgreicher Einrichtung können Sie auf die für Ihre Flotte verfügbaren Funktionen zugreifen.</span></div></div></li>
+      </ol></div>
+     <div class="scs__text scs__links"><div class="t-body t-bold"><a class="tlink" href="/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html"><span><span>Weitere Informationen zu ONE <span class="nb">Business</span> ID</span></span></a></div></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- UPTIME band (newsletter-signup section: dark, h2 + button) -->
+ <section class="band nl">
+  <div class="nl__in">
+   <div class="nl__head"><h2 class="t-h1 rt"><span>Your UPTIME matters.&nbsp;<b>Jetzt mit Connect Pro starten und Ihre Flotte digital verwalten</b></span></h2></div>
+   <div class="nl__copy"></div>
+   <div><a class="btn btn--light" href="https://connect-pro.io/de-DE?country=DE&amp;publisher=VWN&amp;campaign=VWN_ConnectPro2026" title="Jetzt Anmelden | Registrieren "><span>Jetzt Anmelden | Registrieren</span></a></div>
+  </div>
+ </section>
+
+ <!-- FAQ: section group (h2 + accordion, 4 of 6 shown, "Mehr anzeigen (2)") -->
+ <section class="band sg" id="faq">
+  <div class="sg__head"><h2 class="t-h1 rt"><span>Häufig gestellte Fragen</span></h2></div>
+  <div class="sg__mods">
+   <div class="acc">
+    <div class="acc__top"></div>
+    <ul class="acc__list">
+     <li class="acc__item"><button class="acc__head" type="button" aria-expanded="false"><h3 class="t-h4 rt"><span>Was ist Connect Pro von <span class="nb">Volkswagen</span> <span class="nb">Nutzfahrzeuge</span>?&nbsp;</span></h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button>
+      <div class="acc__body" hidden><div class="acc__in t-body rt"><p>Connect Pro ist die digitale Flottenlösung von <span class="nb">Volkswagen</span> <span class="nb">Nutzfahrzeuge</span>. Die Lösung bündelt wichtige Informationen zu Ihren angebundenen Fahrzeugen an einem zentralen Ort und unterstützt Sie dabei, Fahrzeugstatus, Standorte, Wartungsbedarf und weitere Flottendaten digital im Blick zu behalten.</p></div></div></li>
+     <li class="acc__item"><button class="acc__head" type="button" aria-expanded="false"><h3 class="t-h4 rt"><span>Für wen eignet sich Connect Pro?&nbsp;</span></h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button>
+      <div class="acc__body" hidden><div class="acc__in t-body rt"><p>Connect Pro eignet sich für Unternehmen, die ihre <span class="nb">Volkswagen</span> <span class="nb">Nutzfahrzeuge</span> zentral digital verwalten und Flottenprozesse einfacher koordinieren möchten. Welche Funktionen zur Verfügung stehen, hängt unter anderem von den eingesetzten Fahrzeugen, deren Ausstattung und den aktivierten Services ab.</p></div></div></li>
+     <li class="acc__item"><button class="acc__head" type="button" aria-expanded="false"><h3 class="t-h4 rt"><span>Welche Fahrzeugdaten kann ich in Connect Pro sehen?</span></h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button>
+      <div class="acc__body" hidden><div class="acc__in t-body rt"><p>Je nach Fahrzeug und verfügbaren Diensten können in Connect Pro unter anderem Informationen zu Fahrzeugstatus, Standort, Wartungsbedarf, Kilometerständen, Verbrauch und Reichweite bereitgestellt werden. Damit haben Sie wichtige Flottendaten zentral verfügbar und können Ihre Fahrzeuge gezielter koordinieren.</p></div></div></li>
+     <li class="acc__item"><button class="acc__head" type="button" aria-expanded="false"><h3 class="t-h4 rt"><span>Kann ich Fahrzeuge in Connect Pro orten?&nbsp;</span></h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button>
+      <div class="acc__body" hidden><div class="acc__in t-body rt"><p>Ja, bei entsprechend ausgestatteten und angebundenen Fahrzeugen können Standortinformationen in Connect Pro angezeigt werden. So lassen sich Fahrzeugpositionen für die Flottenplanung und Koordination nutzen. Die genaue Verfügbarkeit der Funktion hängt vom Fahrzeug und den aktivierten Diensten ab.</p></div></div></li>
+     <li class="acc__item acc__item--more"><button class="acc__head" type="button" aria-expanded="false" tabindex="-1"><h3 class="t-h4 rt"><span>Brauche ich für Connect Pro eine ONE <span class="nb">Business</span> ID?&nbsp;</span></h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button>
+      <div class="acc__body" hidden><div class="acc__in t-body rt"><p>Ja. Die ONE <span class="nb">Business</span> ID ist der zentrale Geschäftskundenzugang für Connect Pro. Nach der Registrierung können Sie sich damit anmelden und die für Ihr Unternehmen und Ihre Fahrzeuge verfügbaren Funktionen einrichten.</p></div></div></li>
+     <li class="acc__item acc__item--more"><button class="acc__head" type="button" aria-expanded="false" tabindex="-1"><h3 class="t-h4 rt"><span>Was ist der Unterschied zwischen Connect Pro und Fleet Interface Data?&nbsp;</span></h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button>
+      <div class="acc__body" hidden><div class="acc__in t-body rt"><p>Connect Pro stellt Funktionen und Fahrzeugdaten direkt in einer eigenen digitalen Oberfläche bereit. Fleet Interface Data ist dagegen für Unternehmen gedacht, die Fahrzeugdaten über eine Schnittstelle in ihre bereits vorhandenen Flotten- oder Unternehmenssysteme integrieren möchten.</p></div></div></li>
+    </ul>
+    <div class="acc__more"><button class="tlink acc__morebtn" type="button"><span class="acc__morein"><span class="acc__plus"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" fill="currentColor"><path d="M11 5.3H6.7V1H5.3v4.3H1v1.4h4.3V11h1.4V6.7H11z"/></svg></span><span><span>Mehr anzeigen (2)</span></span></span></button></div>
+   </div>
+  </div>
+ </section>
+
+ <!-- KONTAKT: section group (h2 + power teaser with bullets) -->
+ <section class="band sg">
+  <div class="sg__head"><h2 class="t-h1 rt"><span><b>Kontakt</b></span></h2></div>
+  <div class="sg__mods">
+   <div class="pt" id="kontakt">
+    <div class="pt__head"><div class="pt__eyebrow"></div><h3 class="t-h2 rt"><span>Wir helfen Ihnen weiter</span></h3></div>
+    <div class="pt__media"><picture>
+     <source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_06_Office_11774_v4_cc01_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=">
+     <img src="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_06_Office_11774_v4_cc01_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=" alt="Mitarbeiterin mit Headset am Computer. "></picture></div>
+    <div class="pt__copy t-body rt"><p>Sie haben Fragen zu Connect Pro oder benötigen Unterstützung? Unser Team hilft Ihnen gerne weiter.</p></div>
+    <div class="pt__bullets">
+     <div class="pt__bullet"><div class="pt__icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="assets/icons/Mail/default.svg#main"/></svg></div><div class="t-body">connectpro@volkswagen.de</div></div>
+     <div class="pt__bullet"><div class="pt__icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="assets/icons/CustomerCenter/default.svg#main"/></svg></div><div class="t-body">00800 66335338</div></div>
+     <div class="pt__bullet"><div class="pt__icon"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="assets/icons/Timer/default.svg#main"/></svg></div><div class="t-body">Täglich von 07:00 bis 23:00 Uhr (MESZ: April bis Oktober; MEZ: November bis März)</div></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <!-- DAS KÖNNTE SIE AUCH INTERESSIEREN: editorial teasers (3 columns desktop, carousel mobile) -->
+ <section class="band et et--cp">
+  <div class="et__desk">
+   <div class="et__head"><h2 class="t-h2 rt"><span>Das könnte Sie auch <b>interessieren:</b></span></h2></div>
+   <div class="et__cols">
+    <div class="et__col"><a class="et__img" href="/de/connect-pro-dienste/proactive-service.html"><picture><source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc="><img src="https://assets.volkswagen.com/is/image/volkswagenag/Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=" alt="VW Connect Boxenstopp Team tauscht Reifen eines Caddy Cargo."></picture></a>
+     <div class="et__txt"><div class="et__kicker t-body t-bold"><a class="tlink tlink--plain" href="/de/connect-pro-dienste.html"><span><span>Connect Pro Dienste</span></span></a></div><div class="et__title"><h3 class="t-h3 rt"><span><b>Proactive Service<sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 1">1</button></sup><sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 2">2</button></sup></b></span></h3></div></div><div class="et__more t-body t-bold"><a class="tlink" href="/de/connect-pro-dienste/proactive-service.html"><span>Mehr zu Proactive Service</span></a></div></div>
+    <div class="et__col"><a class="et__img" href="/de/connect-pro-dienste/fleet-interface-data.html"><picture><source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc="><img src="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=" alt="Servicekräfte mit Tablet und Monitoren neben einem Volkswagen ID. Buzz in der Boxengasse."></picture></a>
+     <div class="et__txt"><div class="et__kicker t-body t-bold"><a class="tlink tlink--plain" href="/de/connect-pro-dienste.html"><span><span>Connect Pro Dienste</span></span></a></div><div class="et__title"><h3 class="t-h3 rt"><span><b>Fleet Interface Data</b></span></h3></div></div><div class="et__more t-body t-bold"><a class="tlink" href="/de/connect-pro-dienste/fleet-interface-data.html"><span>Mehr zu Fleet Interface Data</span></a></div></div>
+    <div class="et__col"><a class="et__img" href="/de/connect-pro-dienste/myvolkswagen-business.html"><picture><source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Motiv_04_Lollipop_v7_3x4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc="><img src="https://assets.volkswagen.com/is/image/volkswagenag/Motiv_04_Lollipop_v7_3x4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=" alt="VW Connect Pro Boxenstopp-Team arbeitet an einem VW Transporter Kastenwagen."></picture></a>
+     <div class="et__txt"><div class="et__kicker t-body t-bold"><a class="tlink tlink--plain" href="/de/connect-pro-dienste.html"><span><span>Connect Pro Dienste</span></span></a></div><div class="et__title"><h3 class="t-h3 rt"><span><b><span class="nb">myVolkswagen</span> <span class="nb">Business</span></b></span></h3></div></div><div class="et__more t-body t-bold"><a class="tlink" href="/de/connect-pro-dienste/myvolkswagen-business.html"><span>Mehr zu myVolkswagen Business</span></a></div></div>
+   </div>
+  </div>
+  <div class="et__mob" aria-label="Mediengalerie" role="group">
+   <div class="et__head"><h2 class="t-h2 rt"><span>Das könnte Sie auch <b>interessieren:</b></span></h2></div>
+   <div class="et__viewport">
+    <div class="et__track">
+     <div class="et__slide" aria-hidden="false"><a class="et__img" href="/de/connect-pro-dienste/proactive-service.html" tabindex="-1"><picture><source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc="><img src="https://assets.volkswagen.com/is/image/volkswagenag/Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=" alt=""></picture></a><div class="et__txt"><div class="et__kicker t-body t-bold"><a class="tlink tlink--plain" href="/de/connect-pro-dienste.html"><span><span>Connect Pro Dienste</span></span></a></div><div class="et__title"><h3 class="t-h3 rt"><span><b>Proactive Service<sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 1">1</button></sup><sup class="fn-sup">&#8288;<button class="fn" type="button" aria-label="Fußnoten-Nummerierung anzeigen 2">2</button></sup></b></span></h3></div></div><div class="et__more t-body t-bold"><a class="tlink" href="/de/connect-pro-dienste/proactive-service.html"><span>Mehr zu Proactive Service</span></a></div></div>
+     <div class="et__slide" aria-hidden="true"><a class="et__img" href="/de/connect-pro-dienste/fleet-interface-data.html" tabindex="-1"><picture><source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc="><img src="https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=" alt=""></picture></a><div class="et__txt"><div class="et__kicker t-body t-bold"><a class="tlink tlink--plain" href="/de/connect-pro-dienste.html" tabindex="-1"><span><span>Connect Pro Dienste</span></span></a></div><div class="et__title"><h3 class="t-h3 rt"><span><b>Fleet Interface Data</b></span></h3></div></div><div class="et__more t-body t-bold"><a class="tlink" href="/de/connect-pro-dienste/fleet-interface-data.html" tabindex="-1"><span>Mehr zu Fleet Interface Data</span></a></div></div>
+     <div class="et__slide" aria-hidden="true"><a class="et__img" href="/de/connect-pro-dienste/myvolkswagen-business.html" tabindex="-1"><picture><source media="(max-width: 559px)" srcset="https://assets.volkswagen.com/is/image/volkswagenag/Motiv_04_Lollipop_v7_3x4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc="><img src="https://assets.volkswagen.com/is/image/volkswagenag/Motiv_04_Lollipop_v7_3x4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=" alt=""></picture></a><div class="et__txt"><div class="et__kicker t-body t-bold"><a class="tlink tlink--plain" href="/de/connect-pro-dienste.html" tabindex="-1"><span><span>Connect Pro Dienste</span></span></a></div><div class="et__title"><h3 class="t-h3 rt"><span><b><span class="nb">myVolkswagen</span> <span class="nb">Business</span></b></span></h3></div></div><div class="et__more t-body t-bold"><a class="tlink" href="/de/connect-pro-dienste/myvolkswagen-business.html" tabindex="-1"><span>Mehr zu myVolkswagen Business</span></a></div></div>
+    </div>
+   </div>
+   <div class="lentils"><div class="lentils__pill"><div class="lentils__row" style="width:72px"><button class="lentil" type="button" role="radio" aria-checked="true" aria-label="Seiten der Mediengalerie 1"></button><button class="lentil" type="button" role="radio" aria-checked="false" aria-label="Seiten der Mediengalerie 2"></button><button class="lentil" type="button" role="radio" aria-checked="false" aria-label="Seiten der Mediengalerie 3"></button></div></div></div>
+  </div>
+ </section>
+
+ </div>
+</main>
+
+<footer class="footer">
+ <div class="footer__wrap">
+  <div class="footer__body">
+   <div class="footer__main">
+    <nav><h2>Über Volkswagen</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-newsroom.com/de"><span>News</span></a></li>
+     <li><a class="footer__link" href="/de/unternehmen.html"><span>Unternehmen</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-karriere.de/de.html"><span>Karriere</span></a></li>
+     <li><a class="footer__link" href="/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"><span>Großkunden</span></a></li>
+     <li><a class="footer__link" href="/de/unternehmen/erklaerung-zur-barrierefreiheit.html"><span>Erklärung zur Barrierefreiheit</span></a></li>
+    </ul></nav>
+    <nav><h2>Konzern</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de"><span>Volkswagen Konzern</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/investoren-15766"><span>Investor Relations</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/integritaet-und-compliance-15705"><span>Compliance im Konzern</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/kontakt-cyber-security.html"><span>Kontakt Cyber Security</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen.de/de.sso.html"><span>Volkswagen PKW</span></a></li>
+    </ul></nav>
+    <nav><h2>Social Media</h2><ul>
+     <li><a class="footer__link" href="https://www.facebook.com/VolkswagenNutzfahrzeuge"><span>Facebook</span></a></li>
+     <li><a class="footer__link" href="https://www.instagram.com/volkswagen_nutzfahrzeuge"><span>Instagram</span></a></li>
+     <li><a class="footer__link" href="http://www.youtube.com/c/vwnutzfahrzeuge"><span>YouTube</span></a></li>
+     <li><a class="footer__link" href="https://www.tiktok.com/@volkswagen_nutzfahrzeuge"><span>TikTok</span></a></li>
+     <li><a class="footer__link" href="https://www.linkedin.com/company/volkswagen-commercial-vehicles-/"><span>LinkedIn</span></a></li>
+    </ul></nav>
+   </div>
+   <nav class="footer__bottom" aria-label="Zusätzliche Navigation im Seitenfuß">
+    <div class="footer__lang"><nav aria-label="Sprache wechseln"></nav></div>
+    <ul class="footer__legal">
+     <li><a class="footer__link" href="/de/rechtliches/impressum.html"><span>Impressum</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/nutzungsbedingungen.html"><span>Nutzungsbedingungen</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/datenschutzerklaerungen.html"><span>Datenschutzerklärungen</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/cookie.html"><span>Cookie-Richtlinie</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/lizenzhinweise-dritter.html"><span>Lizenzhinweise Dritter</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/digital-service-act.html"><span>Angaben zum Digital Service Act (DSA)</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/eu-data-act.html"><span>EU Data Act</span></a></li>
+     <li><a class="footer__link" href="/de/rechtliches/produktsicherheitsinformationen.html"><span>Produktsicherheitsinformationen</span></a></li>
+     <li><a class="footer__link" href="/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"><span>Rückrufe</span></a></li>
+     <li><a class="footer__link" href="/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"><span>Vorschriften</span></a></li>
+     <li><a class="footer__link" href="/de/kontakt/hilfe-und-dialogcenter.html"><span>Kontakt</span></a></li>
+     <li><a class="footer__link" href="/de/haendlersuche.html"><span>Händlersuche</span></a></li>
+     <li><a class="footer__link" href="/de/kontakt/newsletter.html"><span>Newsletter</span></a></li>
+     <li><a class="footer__link is-withdraw" href="https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"><span>VERTRAG WIDERRUFEN</span></a></li>
+    </ul>
+   </nav>
+   <div class="footer__copy"><div><div>© Volkswagen 2026</div></div></div>
+  </div>
+  <div class="footer__discl">
+   <section>
+    <h2>Disclaimer von Volkswagen AG</h2>
+    <div class="footer__discl-list">
+     <ol>
+      <li><span>1.</span><div>Die Anmeldung und Nutzung des Connect Pro Portals ist für Sie kostenfrei. Ausgewählte Services können bei Aktivierung kostenpflichtig sein. Bitte beachten Sie, dass die Verfügbarkeit von Connect Pro und der einzelnen Dienste von Land, Modell, Modelljahr, Ausstattung und Softwareversion des Fahrzeugs abhängt. Eine Übersicht mit den von Connect Pro unterstützten Fahrzeugmodellen finden Sie unter „<a href="https://connect-pro.io/de/?open=faq"><span>Fragen und Antworten</span></a>“. Zur Verfügung stehen ausgewählte Dienste der Pakete VW Connect / We Connect und VW Connect Plus / We Connect Plus. Weitere Informationen zu den Voraussetzungen einer Nutzung dieser Dienste und deren Inhalte finden Sie im Abschnitt „<a href="https://connect-pro.io/de/?open=legal"><span>Rechtliches</span></a>“. Eine gleichzeitige Nutzung von Connect Pro (mit ONE <span class="nb">Business</span> ID) und VW Connect bzw. VW Connect Plus (mit <span class="nb">Volkswagen</span> ID) ist aus rechtlichen Gründen nur für den ID. <span class="nb">Buzz</span> erlaubt. Für alle anderen Fahrzeugmodelle ist eine gleichzeitige Nutzung von geschäftlichen und privaten Funktionen nicht zulässig.</div></li>
+      <li><span>2.</span><div>Die Markteinführung von Proactive Service erfolgt in Deutschland sukzessive ab Q4/2026.</div></li>
+     </ol>
+     <ol>
+      <li><span></span><div>Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzelnen Details vom aktuellen deutschen Lieferprogramm abweichen. Abgebildet sind teilweise Sonderausstattungen der Fahrzeuge gegen Mehrpreis.<br>Bitte beachten Sie auch unseren Konfigurator für eine Übersicht der aktuell verfügbaren Modelle und Ausstattungen.<br><br>Die angegebenen Verbrauchs- und Emissionswerte beziehen sich nicht auf ein einzelnes Fahrzeug und sind nicht Bestandteil des Angebots, sondern dienen allein Vergleichszwecken zwischen den verschiedenen Fahrzeugtypen. Zusatzausstattungen und Zubehör (Anbauteile, Reifenformat usw.) können relevante Fahrzeugparameter, wie <span class="nb">z.&nbsp;B.</span> Gewicht, Rollwiderstand und Aerodynamik verändern und neben Witterungs- und Verkehrsbedingungen sowie dem individuellen Fahrverhalten den Kraftstoffverbrauch, den Stromverbrauch, die CO₂-Emissionen&nbsp;und die Fahrleistungswerte eines Fahrzeugs beeinflussen.<br><br>Weitere Informationen zum offiziellen Kraftstoffverbrauch und den offiziellen spezifischen CO₂-Emissionen&nbsp;neuer Personenkraftwagen können dem „Leitfaden über den Kraftstoffverbrauch, die CO₂-Emissionen&nbsp;und den Stromverbrauch neuer Personenkraftwagen“ entnommen werden, der an allen Verkaufsstellen und bei der DAT Deutsche Automobil Treuhand GmbH, Hellmuth-Hirth-Str. 1, D-73760 Ostfildern oder unter <a href="https://www.dat.de/co2"><span>www.dat.de/co2</span></a> erhältlich ist.</div></li>
+     </ol>
+    </div>
+   </section>
+  </div>
+ </div>
+</footer>
+<script>
+/* Minimal prototype JS (logged): topbar scroll-state morph + in-page anchor row with scroll-spy, floating action bar
+   reveal (fixed chrome, recreation-procedure § Fixed and sticky chrome), accordion + "Mehr anzeigen" toggles,
+   video play/pause (interaction parity). Observed on live 2026-12-07 (stardust/replica/motion/<slug>-live.json). */
+(function(){
+  /* header: observed 3-state machine — top (64px, transparent) until the stage has scrolled away (restore observed
+     between y 500 and 800, the stage ends at 765); scrolling down: white bar slid -64px keeping the 53px anchor row;
+     scrolling up: full 117px header; transform 0.3s (source). Scroll-spy marks the current anchor. */
+  var tb=document.getElementById('topbar'), st=document.getElementById('connect-pro'), last=window.scrollY;
+  var links=[].slice.call(document.querySelectorAll('.topbar__anchors a')), cur=document.querySelector('.topbar__anchors-cur');
+  function th(){return st?st.offsetTop+st.offsetHeight:800;}
+  function spy(){var y=window.scrollY+120, on=null;links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t&&t.getBoundingClientRect().top+window.scrollY<=y)on=a;});
+    links.forEach(function(a){a.setAttribute('aria-current',a===on?'true':'false');});if(on&&cur)cur.textContent=on.textContent;}
+  /* floating action bar: observed — its visually-hidden panel wrapper is released past y 300–400 on the way down and
+     re-hidden at the top; the bar fades/slides in (opacity + translateY 104px, 400 ms linear). */
+  var fab=document.getElementById('fab'), FAB=350;
+  function onScroll(){var y=window.scrollY;
+    if(y<=th()){tb.classList.remove('topbar--scrolled','topbar--hidden');}
+    else{tb.classList.add('topbar--scrolled');if(y>last)tb.classList.add('topbar--hidden');else if(y<last)tb.classList.remove('topbar--hidden');spy();}
+    if(fab){if(y>FAB&&y>last)fab.classList.add('is-shown');else if(y<=FAB)fab.classList.remove('is-shown');}
+    last=y;}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  /* accordion: one item open at a time; the head toggles its body */
+  document.querySelectorAll('.acc__head').forEach(function(h){h.addEventListener('click',function(){var it=h.closest('.acc__item');var o=!it.classList.contains('is-open');
+    it.parentNode.querySelectorAll('.acc__item.is-open').forEach(function(x){x.classList.remove('is-open');x.querySelector('.acc__body').hidden=true;x.querySelector('.acc__head').setAttribute('aria-expanded','false');});
+    if(o){it.classList.add('is-open');it.querySelector('.acc__body').hidden=false;h.setAttribute('aria-expanded','true');}});});
+  /* "Mehr anzeigen (2)": reveals the items past the fourth, then hides itself */
+  document.querySelectorAll('.acc__morebtn').forEach(function(b){b.addEventListener('click',function(){var a=b.closest('.acc');a.classList.add('is-all');
+    a.querySelectorAll('.acc__item--more .acc__head').forEach(function(x){x.removeAttribute('tabindex');});b.closest('.acc__more').hidden=true;});});
+  /* video: play/pause from the toolbar button or a click on the frame */
+  document.querySelectorAll('.vp').forEach(function(f){var v=f.querySelector('video'), b=f.querySelector('.vp__btn');
+    function t(){if(v.paused){v.play();b.setAttribute('aria-label','Video pausieren');}else{v.pause();b.setAttribute('aria-label','Video starten');}}
+    b.addEventListener('click',t);f.querySelector('.vp__shade').addEventListener('click',t);
+    /* toolbar: observed fade (fadeClassName enter/exit, opacity 0.3s) — hidden 3 s after the last pointer move while playing */
+    var idle=null;function wake(){f.classList.remove('is-idle');clearTimeout(idle);if(!v.paused)idle=setTimeout(function(){f.classList.add('is-idle');},3000);}
+    f.addEventListener('mousemove',wake);v.addEventListener('play',wake);v.addEventListener('pause',wake);});
+})();
+</script>
+</body>
+</html>

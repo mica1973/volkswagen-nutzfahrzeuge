@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T13:54:28.303Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T13:59:35.317Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T14:07:59.035Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; pixel PASS (1440 0.75%, 360 0.66%); remaining residuals are capture-state: custom-solutions feature app shows a random conversion set per session (Zufallsprinzip) -> Δh 10/25px and its headings/bodies in content-diff; footnote-4 innerText whitespace (::after line breaks) in chrome-parity; floating action bar kept hidden; visualizer settled frame",
+          "at": "2026-12-07T14:15:09.381Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T19-50-59-851Z",
+          "at": "2026-12-07T19:55:03.440Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T20-03-45-251Z",
+          "at": "2026-12-07T20:07:59.234Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T20-15-06-339Z",
+          "at": "2026-12-07T20:19:18.606Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T20-21-24-993Z",
+          "at": "2026-12-07T20:25:32.023Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T20-42-37-920Z",
+          "at": "2026-12-07T20:44:26.871Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-20-23-235Z",
+          "at": "2026-12-08T09:23:14.240Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

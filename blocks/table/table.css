@@ -1,0 +1,67 @@
+/* table — data table (source: richtext table, cookie list) */
+.table .table-wrap {
+  padding-inline: var(--g1);
+  overflow-x: auto;
+}
+
+.table table {
+  width: calc(100% + 48px);
+  margin-inline: -24px;
+  border-collapse: separate;
+  border-spacing: 24px 0;
+  color: var(--c-ink);
+  table-layout: fixed;
+  min-width: calc(var(--cols, 1) * 177px + 24px);
+}
+
+.table :is(th, td) {
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--c-line);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
+.table th {
+  font-weight: 700;
+}
+
+.table :is(th, td) p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 150%;
+}
+
+.table th p {
+  font-weight: 700;
+}
+
+/* comparison table (source: product comparison with row headers — header row starts with an empty
+   cell, e.g. wartungsvertraege): tinted header row and sticky bold row-header column, paragraph gaps.
+   Scoped to narrow viewports, where the source pages the plan columns beside the fixed labels. */
+@media (width < 960px) {
+  .table:has(thead th:first-child:empty) table {
+    background: rgb(246 245 242);
+  }
+
+  .table:has(thead th:first-child:empty) th,
+  .table:has(thead th:first-child:empty) td:first-child {
+    background: rgb(240 238 233);
+  }
+
+  .table:has(thead th:first-child:empty) td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    padding-right: 40px;
+    font-weight: 700;
+  }
+
+  .table:has(thead th:first-child:empty) td:first-child p {
+    font-weight: 700;
+  }
+
+  .table:has(thead th:first-child:empty) td p + p {
+    margin-top: 16px;
+  }
+}

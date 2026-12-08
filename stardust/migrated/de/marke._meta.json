@@ -1,0 +1,324 @@
+{
+  "slug": "de-marke-html",
+  "type": "landing",
+  "renderBranch": "A'",
+  "template": "de-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "teaser",
+    "accordion",
+    "default-content",
+    "newsletter",
+    "cards",
+    "footnotes",
+    "focus-teaser",
+    "mood-gallery"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "45954cd65b0a",
+    "footer": "b1ebc4e1a155",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Volkswagen Nutzfahrzeuge: Raum für unendliche Möglichkeiten",
+    "description": "Volkswagen Nutzfahrzeuge schaffen Raum für unendliche Möglichkeiten – für Arbeit, Abenteuer und Familie. Jetzt entdecken, was sich bewegen lässt.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Volkswagen Nutzfahrzeuge: Raum für unendliche Möglichkeiten",
+    "description": "Volkswagen Nutzfahrzeuge schaffen Raum für unendliche Möglichkeiten – für Arbeit, Abenteuer und Familie. Jetzt entdecken, was sich bewegen lässt.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html"
+  },
+  "migratedAt": "2026-12-07T17:02:57Z",
+  "designSha": "a220b72efee3",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "f41ce92e989f",
+  "sourceProposedSha": "0428598bf561",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-html",
+  "archetypeSha": "3abf171c2286",
+  "variants": [
+    "accordion.faq cards.links hero.basic single-column.full single-column.large single-column.wide teaser.heading"
+  ],
+  "gatesPassed": [
+    "delivery-lint",
+    "variance-probe",
+    "media-reconcile",
+    "pixel-gate-1440",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: units off 0 hidden 0 missing 3 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 8.90% (unaligned 21.66%), offsets 419px, height delta -209px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel aligned 17.03% (unaligned 33.07%) > 10%; units off 1 hidden 0 missing 2 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 17.03% (unaligned 33.07%), offsets 792px, height delta -384px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 6 P2 (delivery-lint --path /de/marke)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-landing/variance.json): hero/card/h2 deltas budgeted as variants (hero basic, single-column sizes, mood-gallery counts)",
+    "media-reconcile": "media-reconcile: all content.da.live images hosted in stardust/deploy/media-ledger.json, 0 omit/unresolved",
+    "content-fidelity": "content-presence on the published preview: MISSING 0 / HIDDEN 0 links+headings at 1440 and 360 (gate-all rows stardust/replica/gates/all-1440/runs/2026-12-07T18-42-20-160Z-de-connect-pro-dienste-connect-pro-html.json, stardust/replica/gates/all-360/runs/2026-12-07T18-37-24-160Z-de-california-welt-html.json)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/konfigurator.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/media/marke/vw-space-30s-loop-8s-0x720-3000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/nf00295movde-90s-16x9-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/worker-cinemagraph-1920x1280-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/tr00186movde-15s-16x9-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/vwn-cinemagraph-spark-1920x1080-04-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/sky-cinemagraph-1920x1200-0x720-3000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/nf00310movde-15s-16x9-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/connect-pro.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/cr00063movde-15s-16x9-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/service-und-mobile-werkstaetten.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/service-und-mobile-werkstaetten.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/menschen-mit-behinderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/menschen-mit-behinderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/kommunen-und-behoerden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/kommunen-und-behoerden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/ca00577movde-15s-16x9-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/ca001737pic-california-cinemagraph-1920x1200-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/california-configurations-video-de-54s-16x9-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien/familienautos.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/family-cinemagraph-1920x1200-0x720-3000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/marke/vwn-cinemagraph-blinker-v05-1920x1080-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/autonomes-fahren",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/newsletter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/marke.html",
+  "outputPathDefault": null,
+  "sidecar": "de/marke._meta.json",
+  "driverVersion": "1"
+}

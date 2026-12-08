@@ -1,0 +1,775 @@
+[live-session] waiting to pace live navigations to www.volkswagen-nutzfahrzeuge.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/de-connect-pro-dienste-connect-pro-html-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • HEADING FACE ×29: "vw-head" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • IMAGE DID NOT LOAD: Sideshot_06_Office_11774_v4_cc01_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhOD%E2%80%A6 rendered 780x439 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6194,
+  "textLen": 4137,
+  "images": [
+   {
+    "src": "Motiv_05_ConnectPro_v6_2560x1440px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+    "natural": "1440x810",
+    "rendered": "1440x750",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Motiv_02_Crew_v6_2560x1440px?Zm10PXdlYnAmcWx0PTc5JndpZD0xOTIwJmJmYz1vZmYmZDY2Mg==",
+    "natural": "1440x810",
+    "rendered": "950x535",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sideshot_02_Group_0040_v5_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "839x472",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sideshot_06_Office_11774_v4_cc01_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "839x472",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Motiv_04_Lollipop_v7_3x4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Connect Pro⁠1",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Die digitale Flottenlösung von V",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Vorteile",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flotte zentral im Blick",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fahrzeugstatus prüfen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fahrzeuge lokalisieren",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fahrzeugfunktionen zentral steue",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Connect Pro⁠1 live kennenlernen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Kostenlose Live-Demo mit Beratun",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Zugang zu Connect Pro⁠1",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your UPTIME matters. Jetzt mit C",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Häufig gestellte Fragen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Was ist Connect Pro von Volkswag",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Für wen eignet sich Connect Pro?",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Welche Fahrzeugdaten kann ich in",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Kann ich Fahrzeuge in Connect Pr",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Brauche ich für Connect Pro eine",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Was ist der Unterschied zwischen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Kontakt",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Wir helfen Ihnen weiter",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive Service⁠1⁠2",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fleet Interface Data",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "myVolkswagen Business",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive Service⁠1⁠2",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fleet Interface Data",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "myVolkswagen Business",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "sc-guNwuy",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-cKccrX",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-cKccrX",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-cKccrX",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-kQwWFH",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-hiEoHn",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-cKccrX",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 6196,
+  "textLen": 4086,
+  "images": [
+   {
+    "src": "Motiv_05_ConnectPro_v6_2560x1440px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+    "natural": "1920x1080",
+    "rendered": "1440x750",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sideshot_02_Group_0040_v5_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "960x540",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sideshot_06_Office_11774_v4_cc01_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhOD%E2%80%A6",
+    "natural": "0x0",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "800x600",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "800x600",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Motiv_04_Lollipop_v7_3x4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "800x600",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "800x600",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "800x600",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Motiv_04_Lollipop_v7_3x4?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "800x600",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Connect Pro⁠1",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Die digitale Flottenlösung von V",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Vorteile",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flotte zentral im Blick",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fahrzeugstatus prüfen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fahrzeuge lokalisieren",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fahrzeugfunktionen zentral steue",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Connect Pro⁠1 live kennenlernen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Kostenlose Live-Demo mit Beratun",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Zugang zu Connect Pro⁠1",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your UPTIME matters. Jetzt mit C",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Häufig gestellte Fragen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Was ist Connect Pro von Volkswag",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Für wen eignet sich Connect Pro?",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Welche Fahrzeugdaten kann ich in",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Kann ich Fahrzeuge in Connect Pr",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Brauche ich für Connect Pro eine",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Was ist der Unterschied zwischen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Kontakt",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Wir helfen Ihnen weiter",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive Service⁠1⁠2",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fleet Interface Data",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "myVolkswagen Business",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Proactive Service⁠1⁠2",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Fleet Interface Data",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "myVolkswagen Business",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "bstage__bar",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "scs__body",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "scs__body",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sg__head",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "scs__body",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "tot__items",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sg__head",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "pt",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sg__head",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "scs__body",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "nl__head",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sg__head",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}

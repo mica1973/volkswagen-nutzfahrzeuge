@@ -1,0 +1,565 @@
+/* model-tiles — model recommendation slider (source: MOFA cartile) */
+/* stylelint-disable no-descending-specificity -- variant rules follow the base rules */
+.model-tiles .model-tiles-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-block-end: 30px;
+  text-align: center;
+}
+
+.model-tiles .model-tiles-head > * + * {
+  margin-block-start: 12px;
+}
+
+.model-tiles .model-tiles-head :is(h2, h3) {
+  color: var(--c-ink);
+  font-size: var(--fs-h1);
+  font-weight: 700;
+}
+
+.model-tiles .model-tiles-all a {
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.model-tiles .model-tiles-slider {
+  --om: var(--g2);
+
+  position: relative;
+  display: flow-root;
+}
+
+.model-tiles .model-tiles-arrows {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8px;
+  pointer-events: none;
+}
+
+.model-tiles .model-tiles-arrows button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 100px;
+  background: var(--c-ink-2);
+  color: var(--c-white);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.model-tiles .model-tiles-arrows button:disabled {
+  visibility: hidden;
+}
+
+.model-tiles .model-tiles-list {
+  --sw: 100%;
+
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  width: 100%;
+  margin: 24px 0 0;
+  padding: 0 20px 12px;
+  overflow: scroll hidden;
+  list-style: none;
+  scrollbar-width: none;
+}
+
+.model-tiles .model-tiles-slide {
+  display: inline-block;
+  min-width: var(--sw);
+  max-width: var(--sw);
+  min-height: 100%;
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+
+.model-tiles .model-tiles-slide.is-off {
+  opacity: 0.5;
+}
+
+.model-tiles .model-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--c-white);
+  box-shadow: rgb(49 25 2 / 6%) 0 2px 4px 0;
+  transition: box-shadow 0.3s;
+}
+
+.model-tiles .model-tile:hover,
+.model-tiles .model-tile:focus-within {
+  box-shadow: rgb(49 25 2 / 16%) 0 4px 10px 0;
+}
+
+.model-tiles .model-tile-top {
+  position: absolute;
+  top: 20px;
+  inset-inline: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 8px;
+}
+
+.model-tiles .model-tile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.model-tiles .tag {
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  height: 24px;
+  padding: 8px;
+  border-radius: 100px;
+  background: var(--c-line-2);
+  white-space: nowrap;
+}
+
+.model-tiles .tag p {
+  color: var(--c-ink);
+  font-size: 0.88rem;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.model-tiles .tag.tag-new {
+  background: rgb(122 55 181);
+}
+
+.model-tiles .tag.tag-new p,
+.model-tiles .tag.tag-new strong {
+  color: var(--c-white);
+  font-weight: 400;
+}
+
+.model-tiles .model-tile-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 32px 0;
+}
+
+.model-tiles .model-tile-img :is(p, picture) {
+  width: 100%;
+  margin: 0;
+}
+
+.model-tiles .model-tile-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+}
+
+.model-tiles .model-tile-body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 12px;
+  padding: 8px 20px 20px;
+}
+
+.model-tiles .model-tile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.model-tiles .model-tile-info :is(h2, h3, h4) {
+  color: var(--c-ink);
+  font-size: var(--fs-h4);
+  font-weight: 700;
+}
+
+.model-tiles .model-tile-prices {
+  display: flex;
+  flex-flow: column;
+  align-items: flex-start;
+}
+
+.model-tiles .model-tile-prices p {
+  color: var(--c-ink);
+  font-size: 0.88rem;
+  line-height: 120%;
+}
+
+.model-tiles .model-tile-prices strong {
+  font-weight: 700;
+}
+
+
+.model-tiles .model-tile-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--c-line);
+}
+
+.model-tiles .model-tile-ctas p {
+  display: flex;
+  flex-grow: 1;
+}
+
+.model-tiles .model-tile-ctas a.button {
+  flex-grow: 1;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 4px 16px;
+}
+
+.model-tiles .model-tiles-lentils {
+  padding-block: 0;
+}
+
+@media (hover: hover) {
+  .model-tiles .model-tiles-list {
+    padding-inline: 64px;
+  }
+}
+
+@media (width >= 768px) {
+  .model-tiles .model-tiles-list {
+    --sw: 50%;
+
+    padding-inline: var(--om);
+  }
+
+  .model-tiles .model-tiles-slide {
+    min-width: calc(var(--sw) - 8px);
+  }
+}
+
+@media (width >= 1280px) {
+  .model-tiles .model-tiles-list {
+    --sw: 33.3333%;
+  }
+
+  .model-tiles .model-tiles-lentils {
+    display: none;
+  }
+
+  .model-tiles .model-tiles-arrows {
+    padding: 0 20px;
+  }
+}
+
+@media (width >= 1920px) {
+  .model-tiles .model-tiles-list {
+    --sw: 25%;
+  }
+}
+
+@media (width >= 2560px) {
+  .model-tiles .model-tiles-list {
+    --sw: 20%;
+  }
+}
+
+/* footnote reference (authored <sup>): the source DisclaimerReference pill */
+.model-tiles sup {
+  --vbw: 1.25em;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+  margin: 0 2px;
+  padding: 0.125em 0.5em;
+  font-family: var(--font-text);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: normal;
+  white-space: nowrap;
+  vertical-align: baseline;
+  isolation: isolate;
+}
+
+.model-tiles sup::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-block: calc((24px - var(--vbw)) / 2);
+  inset-inline: max(0px, calc((24px - var(--vbw)) / 2 - (100% - 24px) * 100));
+  border-radius: 100px;
+  background: var(--c-line);
+  box-shadow: var(--c-muted) 0 0 0 1px inset;
+}
+
+/* tile extras: promo tag, drive-type icon, combined consumption line */
+.model-tiles .tag.tag-promo {
+  background: rgb(255 209 0);
+}
+
+.model-tiles .tag.tag-promo em {
+  font-style: normal;
+}
+
+.model-tiles .model-tile-icon {
+  flex: none;
+  width: 24px;
+  color: var(--c-ink);
+}
+
+.model-tiles .model-tile-icon :is(p, .icon) {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+}
+
+.model-tiles .model-tile-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.model-tiles .model-tile-cons {
+  padding-top: 12px;
+  border-top: 1px solid var(--c-line);
+}
+
+.model-tiles .model-tile-cons ul {
+  margin: 0;
+  padding: 0;
+  color: var(--c-ink);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 1.2;
+  list-style: none;
+}
+
+.model-tiles .model-tile-cons li {
+  display: inline;
+  font-size: 0.88rem;
+  line-height: 120%;
+  letter-spacing: var(--ls);
+}
+
+.model-tiles .model-tile-cons li + li::before {
+  content: "\00a0• ";
+  font-size: 1rem;
+}
+
+/* ---------- variant `grid`: model overview (source MOFA list, settled) ---------- */
+main:has(.model-tiles.grid) {
+  padding-bottom: 96px;
+}
+
+main > .section:has(.model-tiles.grid) {
+  margin-bottom: 56px;
+}
+
+.model-tiles.grid {
+  padding-inline: var(--g1);
+}
+
+.model-tiles.grid .model-tiles-head {
+  align-items: flex-start;
+  margin: 0;
+  padding: 32px 0 46px;
+  text-align: start;
+}
+
+.model-tiles.grid .model-tiles-head h1 {
+  color: var(--c-ink);
+  font-size: var(--fs-h2);
+  font-weight: 200;
+}
+
+.model-tiles.grid .model-tiles-head h1 strong {
+  font-weight: 700;
+}
+
+.model-tiles.grid .model-tiles-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+}
+
+.model-tiles.grid .model-tiles-slide {
+  display: block;
+  min-width: 0;
+  max-width: none;
+}
+
+.model-tiles.grid .model-tile {
+  cursor: pointer;
+  transition: none;
+}
+
+.model-tiles.grid .model-tile-top {
+  z-index: 1;
+}
+
+.model-tiles.grid .model-tile-img {
+  transition: transform 0.3s cubic-bezier(0.14, 1.12, 0.67, 0.99);
+}
+
+.model-tiles.grid .model-tile:hover .model-tile-img {
+  transform: scale(1.05);
+}
+
+/* promo teaser inside the grid (spans two rows) */
+.model-tiles.grid .model-tiles-promo {
+  grid-row: span 2;
+}
+
+.model-tiles .model-promo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 581px;
+  overflow: clip;
+  border-radius: 16px;
+  background: var(--c-ink);
+}
+
+.model-tiles .model-promo-media {
+  position: absolute;
+  inset: 0;
+}
+
+.model-tiles .model-promo-media :is(p, picture) {
+  height: 100%;
+  margin: 0;
+}
+
+.model-tiles .model-promo-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* scrim measured off the reference: ~0.6 black at both edges, clear between 30 % and 68 % */
+.model-tiles .model-promo-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(0 0 0 / 60%) 0%, rgb(0 0 0 / 0%) 30%,
+    rgb(0 0 0 / 0%) 68%, rgb(0 0 0 / 60%) 100%);
+  pointer-events: none;
+}
+
+.model-tiles .model-promo-top,
+.model-tiles .model-promo-bottom {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.model-tiles .model-promo-top {
+  padding: 20px 24px 0;
+}
+
+.model-tiles .model-promo-bottom {
+  padding: 0 24px 24px;
+}
+
+.model-tiles .model-promo-title :is(h2, h3) {
+  color: var(--c-white);
+  font-size: var(--fs-h2);
+  font-weight: 200;
+}
+
+.model-tiles .model-promo-copy {
+  display: flex;
+  align-items: flex-end;
+  height: 96px;
+}
+
+.model-tiles .model-promo-copy p {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--c-white);
+  line-height: 24px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.model-tiles .model-promo-link p {
+  line-height: 1.15;
+}
+
+.model-tiles .model-promo-link a:any-link {
+  color: var(--c-white);
+  font-weight: 400;
+  line-height: 1.15;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.2em;
+}
+
+.model-tiles .model-promo-link a:hover {
+  color: var(--c-hover);
+}
+
+@media (width >= 768px) {
+  .model-tiles.grid .model-tiles-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .model-tiles .model-promo {
+    min-height: 0;
+  }
+
+  .model-tiles .model-promo-copy {
+    height: auto;
+  }
+}
+
+@media (width >= 960px) {
+  main:has(.model-tiles.grid) {
+    padding-bottom: 80px;
+  }
+
+  main > .section:has(.model-tiles.grid) {
+    margin-bottom: 112px;
+  }
+
+  .model-tiles.grid .model-tiles-head {
+    padding: 40px 0 22px;
+  }
+}
+
+@media (width >= 1920px) {
+  .model-tiles.grid .model-tiles-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* the bold price line boxes its footnote pill like the source price row (24px line) */
+.model-tiles.grid .model-tile-prices strong {
+  display: inline-block;
+}

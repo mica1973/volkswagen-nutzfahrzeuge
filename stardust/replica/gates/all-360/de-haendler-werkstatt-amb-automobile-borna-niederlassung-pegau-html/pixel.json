@@ -1,0 +1,436 @@
+{
+  "a": "stardust/replica/gates/all-360/de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9449,
+    "mode": "overlap"
+  },
+  "heightDelta": -60,
+  "differingPixels": 403403,
+  "pct": 11.86,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.26,
+  "textBoxes": 220,
+  "textPixels": 618733,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 24.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 6.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 20.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 16.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 20.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 16.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 34.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 4.4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 2.8
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 4.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 10.2
+    },
+    {
+      "y0": 9000,
+      "y1": 9449,
+      "pct": 7.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.38,
+    "differingPixels": 185632,
+    "compared": {
+      "width": 360,
+      "height": 9587,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 223,
+        "shift": -34,
+        "cumulative": -34
+      },
+      {
+        "y": 1043,
+        "shift": 12,
+        "cumulative": -22
+      },
+      {
+        "y": 2146,
+        "shift": 13,
+        "cumulative": -9
+      },
+      {
+        "y": 3172,
+        "shift": -44,
+        "cumulative": -53
+      },
+      {
+        "y": 5793,
+        "shift": 72,
+        "cumulative": 19
+      },
+      {
+        "y": 7284,
+        "shift": 41,
+        "cumulative": 60
+      }
+    ],
+    "maxOffset": 60,
+    "totalShift": 216,
+    "insertedRows": 138,
+    "deletedRows": 78,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 7.5,
+        "unaligned": 24.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.6,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 20.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.3,
+        "unaligned": 12.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.7,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 15.4,
+        "unaligned": 12
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 9.6,
+        "unaligned": 16.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.6,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.7,
+        "unaligned": 20.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 13,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4.8,
+        "unaligned": 16.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 20.8,
+        "unaligned": 34.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 10,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.7,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 9000,
+        "y1": 9449,
+        "pct": 0.5,
+        "unaligned": 7.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 94,
+    "totalShift": 216,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 216px total — −34px at y=223, +12px at y=1043, +13px at y=2146, −44px at y=3172, +72px at y=5793, +41px at y=7284 (bound 94px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "6cba2578a541166a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "693759855974a026",
+      "instruments": "d6218edebfcf3990",
+      "page content": "626caccb09b7f628",
+      "shared code": "f5cdeaeeeb66526e",
+      "block cards": "8c6f18deba59530f",
+      "block carousel": "39b5399be1477025",
+      "block dealer-contacts": "d556b7639aa9e5ff",
+      "block dealer-profile": "619186e86c8fb9f2",
+      "block dealer-reviews": "f66f8bbd8ff5a935",
+      "block dealer-search": "d3a0fa4a07f961e4",
+      "block dealer-services": "d00655e8dd6690d4",
+      "block social-links": "1240233ded736cd6",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 2,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 1,
+          "extraLinks": 7,
+          "missingButtons": 9,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 15,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 11,
+          "offPage": 32,
+          "textNodes": 161,
+          "controls": 94,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-title > p > a",
+            "text": "mehr erfahren",
+            "cutMin": 77,
+            "cutMax": 258
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-title > p > a",
+            "text": "mehr erfahren",
+            "cutMin": 77,
+            "cutMax": 208
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "ul.cards-list > li.cards-card > div.cards-kicker.tlink-wrap > p",
+            "text": "original teile®",
+            "cutMin": 91,
+            "cutMax": 237
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "ul.cards-list > li.cards-card > div.cards-title > h3#lang-lebe-ihr-fahrzeug",
+            "text": "lang lebe ihr fahrzeug",
+            "cutMin": 206,
+            "cutMax": 206
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cards-img.media",
+            "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+            "text": "",
+            "cutMin": 258,
+            "cutMax": 258
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "div.cards-title > h3#entspannt-in-die-werkstatt-mit-dem-passenden-wartungsvertrag > a > strong",
+            "text": "mit dem passenden wartungsvertrag",
+            "cutMin": 131,
+            "cutMax": 131
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 7,
+          "offPage": 38,
+          "textNodes": 304,
+          "controls": 229,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:42:49.114Z"
+  }
+}

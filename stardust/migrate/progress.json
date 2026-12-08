@@ -1,0 +1,191 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "listing",
+        "unique",
+        "static",
+        "program",
+        "article",
+        "form",
+        "dealer"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-07T14:59:50Z",
+      "endedAt": "2026-12-07T14:59:59.674Z",
+      "verdict": "plan: 8 Path A archetypes, 92 Path A-prime siblings in 15 render clusters, 0 Path B"
+    },
+    "landing": {
+      "status": "failed",
+      "kind": "render",
+      "templates": [
+        "landing"
+      ],
+      "pages": 3,
+      "startedAt": "2026-12-07T16:39:18.090Z",
+      "endedAt": "2026-12-07T18:04:13.055Z",
+      "verdict": "landing: rendered 3/3 (rendered 3, unchanged 0, refused 0); content-count/content-diff not run, state still directed"
+    },
+    "listing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-07T17:08:59.184Z",
+      "endedAt": "2026-12-07T18:26:28.410Z",
+      "verdict": "7 siblings rendered and migrated; open: variance-probe, content-count on 4 pages"
+    },
+    "unique": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "unique"
+      ],
+      "pages": 2,
+      "startedAt": "2026-12-07T21:58:50Z",
+      "endedAt": "2026-12-08T00:15:19Z",
+      "verdict": "unique: rendered 2/2 (rendered 2, unchanged 0, refused 0, passthrough 0), content-count ok"
+    },
+    "static-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 6,
+      "endedAt": "2026-12-07T21:48:05Z",
+      "verdict": "static-1: rendered 6/6, content-count ok"
+    },
+    "static-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 6,
+      "endedAt": "2026-12-07T21:48:05Z",
+      "verdict": "static-2: rendered 6/6, content-count ok"
+    },
+    "program-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 6,
+      "endedAt": "2026-12-08T00:15:26Z",
+      "verdict": "program-1: rendered 6/6 (crafter, caddy, caddy-cargo, california, amarok, id-buzz), refused 0"
+    },
+    "program-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "program"
+      ],
+      "pages": 6,
+      "endedAt": "2026-12-08T00:15:26Z",
+      "verdict": "program-2: rendered 6/6 (id-buzz-cargo, grand-california, caravelle, multivan, caddy-california, id-california-cruise), refused 0"
+    },
+    "article-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 6,
+      "endedAt": "2026-12-08T04:39:10Z",
+      "verdict": "article-1: rendered 6/6 (digitale-extras, ersatzteile-und-betriebsfluessigkeiten, myvolkswagen-business, myvolkswagen, original-zubehoer-und-lifestyle-produkte, auf-und-umbauten-gewerbekunden), refused 0"
+    },
+    "article-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 7,
+      "endedAt": "2026-12-08T04:39:10Z",
+      "verdict": "article-2: rendered 7/7 (exklusive-vorteile-fuer-gewerbekunden, california-club, california-erlebnisse, california-zubehoer, fleet-interface-data, myvolkswagen-business, proactive-service), refused 0"
+    },
+    "article-3": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 7,
+      "endedAt": "2026-12-08T04:39:10Z",
+      "verdict": "article-3: rendered 7/7 (autonomes-fahren, autonomous-driving, elektromobilitaet, elektromobilitaet-vwnde-6286, reichweite-und-ladeloesungen, digitaler-marktplatz, online-fahrzeugbewertung), refused 0"
+    },
+    "article-4": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 7,
+      "endedAt": "2026-12-08T04:39:10Z",
+      "verdict": "article-4: rendered 7/7 (wartungsvertraege, hilfe-und-dialogcenter, multistop-pathfinder, 75-jahre-bulli, fahrzeugabholung, karriere, nachhaltigkeit), refused 0"
+    },
+    "form": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "form"
+      ],
+      "pages": 5,
+      "startedAt": "2026-12-08T00:20:36Z",
+      "endedAt": "2026-12-08T01:32:09Z",
+      "verdict": "form: rendered 5/5 (rendered 5, unchanged 0, refused 0, passthrough 0; newsletter re-rendered once); content-diff ran on all 5 (looks-same 0 / nothing-lost 0, form-cdiff-*.log); variance-probe exit 2 budgeted as variants (hero.editorial, form.accordion, feature-app.form)"
+    },
+    "dealer-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "dealer"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-07T17:14:52.918Z",
+      "endedAt": "2026-12-07T21:27:31Z",
+      "verdict": "dealer-1: rendered 8/8, content-count ok"
+    },
+    "dealer-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "dealer"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-07T17:14:53.064Z",
+      "endedAt": "2026-12-07T21:27:31Z",
+      "verdict": "dealer-2: rendered 8/8, content-count ok"
+    },
+    "dealer-3": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "dealer"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-07T17:14:53.155Z",
+      "endedAt": "2026-12-07T21:27:31Z",
+      "verdict": "dealer-3: rendered 8/8, content-count ok"
+    },
+    "assets": {
+      "status": "pending",
+      "kind": "assets",
+      "templates": [],
+      "pages": 0
+    },
+    "report": {
+      "status": "pending",
+      "kind": "report",
+      "templates": [],
+      "pages": 0
+    }
+  }
+}

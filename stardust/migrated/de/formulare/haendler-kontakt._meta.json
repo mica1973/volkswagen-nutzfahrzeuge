@@ -1,0 +1,102 @@
+{
+  "slug": "de-formulare-haendler-kontakt-html",
+  "type": "form",
+  "renderBranch": "A'",
+  "template": "de-formulare-probefahrtanfrage-html",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "form"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "cf7e9f6e0f10",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Händler-Kontakt: Schnell &amp; direkt zu Ihrem Händler",
+    "description": "Jetzt Händler kontaktieren: Hier erhalten Sie schnelle Antworten auf alle Fragen rund um unsere Fahrzeuge und Services.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Händler-Kontakt: Schnell &amp; direkt zu Ihrem Händler",
+    "description": "Jetzt Händler kontaktieren: Hier erhalten Sie schnelle Antworten auf alle Fragen rund um unsere Fahrzeuge und Services.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/haendler-kontakt.html"
+  },
+  "migratedAt": "2026-12-08T00:35:19Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "6f19a250473a",
+  "sourceProposedSha": "98941bd4368b",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-formulare-probefahrtanfrage-html",
+  "archetypeSha": null,
+  "variants": [
+    "form.test-drive hero.headline"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "delivery-lint",
+    "content-fidelity",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "2.19%, height delta 54px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 1.99% (unaligned 5.04%), offsets 47px, height delta 47px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "content-count": "content-diff: 275 (0 structural 🔴) (form-cdiff-haendler.log)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/formulare/haendler-kontakt)",
+    "content-fidelity": "gen-form-sib.mjs from the hydrated capture: headings, copy, field labels, options, placeholders, button labels and links verbatim (ZWSP kept); dropped only hCaptcha/recaptcha response fields (dynamic-features rows 8/16) and empty paragraphs; content-diff looks-same 0 / nothing-lost 0 (form-cdiff-*.log)",
+    "variance-probe": "■ https://www.volkswagen-nutzfahrzeuge.de/de/formulare/haendler-kontakt.html: 2 delta(s) — variants [form.test-drive hero.headline] (form-variance2.log)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/formulare/haendler-kontakt.html",
+  "outputPathDefault": null,
+  "sidecar": "de/formulare/haendler-kontakt._meta.json",
+  "driverVersion": "1"
+}

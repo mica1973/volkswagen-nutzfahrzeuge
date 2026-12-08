@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "action-bar",
+  "title": "Action bar",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "is-more",
+      "class": "is-more"
+    },
+    {
+      "name": "is-visible",
+      "class": "is-visible"
+    },
+    {
+      "name": "release",
+      "class": "release",
+      "description": "visually-hidden at rest, released past 350px, icons, main action rightmost"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".action-bar",
+      "description": "fixed bottom bar, slides in past 800px scroll"
+    },
+    {
+      "part": "main",
+      "selector": ".action-bar .action-bar-main",
+      "description": "primary action"
+    },
+    {
+      "part": "subs",
+      "selector": ".action-bar .action-bar-subs",
+      "description": "secondary actions (behind \"Mehr\" below 960)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "actions",
+      "type": "list",
+      "part": "bar",
+      "description": "rows: one link paragraph each; bold = main action",
+      "of": [
+        {
+          "name": "action",
+          "type": "link",
+          "part": "bar",
+          "description": "link"
+        }
+      ]
+    }
+  ]
+}

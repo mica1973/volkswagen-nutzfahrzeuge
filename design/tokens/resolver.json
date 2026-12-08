@@ -1,0 +1,397 @@
+{
+  "version": "2025.10",
+  "sets": {
+    "base": {
+      "sources": [
+        {
+          "$ref": "tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "media": {
+      "contexts": {
+        "base": [],
+        "width-560px": [
+          {
+            "s020": {
+              "$type": "dimension",
+              "$value": {
+                "value": 4,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s020"
+                }
+              }
+            },
+            "s040": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s040"
+                }
+              }
+            },
+            "s050": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s050"
+                }
+              }
+            },
+            "s100": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s100"
+                }
+              }
+            },
+            "s120": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s120"
+                }
+              }
+            },
+            "s130": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s130"
+                }
+              }
+            },
+            "s140": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s140"
+                }
+              }
+            },
+            "s150": {
+              "$type": "dimension",
+              "$value": {
+                "value": 52,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s150"
+                }
+              }
+            },
+            "s200": {
+              "$type": "dimension",
+              "$value": {
+                "value": 56,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s200"
+                }
+              }
+            },
+            "s250": {
+              "$type": "dimension",
+              "$value": {
+                "value": 68,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s250"
+                }
+              }
+            },
+            "s270": {
+              "$type": "dimension",
+              "$value": {
+                "value": 80,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s270"
+                }
+              }
+            },
+            "s300": {
+              "$type": "dimension",
+              "$value": {
+                "value": 96,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s300"
+                }
+              }
+            },
+            "s350": {
+              "$type": "dimension",
+              "$value": {
+                "value": 132,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s350"
+                }
+              }
+            },
+            "s450": {
+              "$type": "dimension",
+              "$value": {
+                "value": 172,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s450"
+                }
+              }
+            }
+          }
+        ],
+        "width-1600px": [
+          {
+            "s020": {
+              "$type": "dimension",
+              "$value": {
+                "value": 8,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s020"
+                }
+              }
+            },
+            "s040": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s040"
+                }
+              }
+            },
+            "s050": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s050"
+                }
+              }
+            },
+            "s100": {
+              "$type": "dimension",
+              "$value": {
+                "value": 28,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s100"
+                }
+              }
+            },
+            "s120": {
+              "$type": "dimension",
+              "$value": {
+                "value": 20,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s120"
+                }
+              }
+            },
+            "s130": {
+              "$type": "dimension",
+              "$value": {
+                "value": 52,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s130"
+                }
+              }
+            },
+            "s140": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s140"
+                }
+              }
+            },
+            "s150": {
+              "$type": "dimension",
+              "$value": {
+                "value": 64,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s150"
+                }
+              }
+            },
+            "s200": {
+              "$type": "dimension",
+              "$value": {
+                "value": 72,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s200"
+                }
+              }
+            },
+            "s250": {
+              "$type": "dimension",
+              "$value": {
+                "value": 84,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s250"
+                }
+              }
+            },
+            "s270": {
+              "$type": "dimension",
+              "$value": {
+                "value": 100,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s270"
+                }
+              }
+            },
+            "s300": {
+              "$type": "dimension",
+              "$value": {
+                "value": 120,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s300"
+                }
+              }
+            },
+            "s350": {
+              "$type": "dimension",
+              "$value": {
+                "value": 196,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s350"
+                }
+              }
+            },
+            "s450": {
+              "$type": "dimension",
+              "$value": {
+                "value": 184,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s450"
+                }
+              }
+            }
+          }
+        ],
+        "width-2560px": [
+          {
+            "s040": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--s040"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "default": "base",
+      "$extensions": {
+        "com.stardust": {
+          "conditions": {
+            "width-560px": "@media (width >= 560px)",
+            "width-1600px": "@media (width >= 1600px)",
+            "width-2560px": "@media (width >= 2560px)"
+          }
+        }
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/base"
+    },
+    {
+      "$ref": "#/modifiers/media"
+    }
+  ]
+}

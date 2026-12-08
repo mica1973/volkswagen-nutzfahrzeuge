@@ -1,0 +1,204 @@
+{
+  "decisions": [
+    {
+      "finding": "panel-content@390 Ausschließlich Service [click]",
+      "class": "owner",
+      "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+    },
+    {
+      "finding": "motion@390 Ausschließlich Service [click]",
+      "class": "owner",
+      "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+    },
+    {
+      "finding": "close-path@390 Ausschließlich Service",
+      "class": "owner",
+      "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+    },
+    {
+      "finding": "motion@390 Suche [click]",
+      "class": "owner",
+      "reason": "dynamics row header-search: the source search layer is the VW search.feature-app.io overlay (2000 ms keyframe intro, full-height suggestions); the build's header search is rebuilt index-backed (/query-index.json, submit → /search?q=) as a compact full-width sheet that covers the trigger (closes by Schließen/Escape, not toggle). Note /widgets/search/search.{js,css} still answer a CDN-cached 404 on aem.live at the time of this record (200 on aem.page)."
+    },
+    {
+      "finding": "close-path@390 Suche",
+      "class": "owner",
+      "reason": "dynamics row header-search: the source search layer is the VW search.feature-app.io overlay (2000 ms keyframe intro, full-height suggestions); the build's header search is rebuilt index-backed (/query-index.json, submit → /search?q=) as a compact full-width sheet that covers the trigger (closes by Schließen/Escape, not toggle). Note /widgets/search/search.{js,css} still answer a CDN-cached 404 on aem.live at the time of this record (200 on aem.page)."
+    },
+    {
+      "finding": "close-path@390 Anmelden",
+      "class": "owner",
+      "reason": "dynamics row account-commerce: the source \"Anmelden\" layer is the VW ID account panel (vwid.vwgroup.io, dealer-parameterised links); the build ships a static stand-in sheet (full-width below 560px, covers the trigger, so no outside/toggle close; Schließen + Escape close it) pending the owner's auth/commerce statement."
+    },
+    {
+      "finding": "motion@390 Menü [click]",
+      "class": "accept-residual",
+      "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+    },
+    {
+      "finding": "panel-content@390 Menü > Modelle & Konfigurator [click]",
+      "class": "accept-residual",
+      "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+    },
+    {
+      "finding": "control-missing@390 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+      "class": "instrument",
+      "reason": "the build record never acted on this control: at 390 the record stopped after 10 states with truncated:null — \"Connect Pro Dienste\" is listed with no click/key action recorded and \"Modelle & Konfigurator\" with no children explored — so the comparer reports missing states from absent evidence, not from an observed failure. The same nav document drives 1440, where the build record opened both (Connect Pro Dienste click/key opened; Vorgängermodelle und Oldtimer click/key opened)."
+    },
+    {
+      "finding": "state-missing@390 Menü > Connect Pro Dienste [click]",
+      "class": "instrument",
+      "reason": "the build record never acted on this control: at 390 the record stopped after 10 states with truncated:null — \"Connect Pro Dienste\" is listed with no click/key action recorded and \"Modelle & Konfigurator\" with no children explored — so the comparer reports missing states from absent evidence, not from an observed failure. The same nav document drives 1440, where the build record opened both (Connect Pro Dienste click/key opened; Vorgängermodelle und Oldtimer click/key opened)."
+    },
+    {
+      "finding": "keyboard@390 Menü > Connect Pro Dienste [key]",
+      "class": "instrument",
+      "reason": "the build record never acted on this control: at 390 the record stopped after 10 states with truncated:null — \"Connect Pro Dienste\" is listed with no click/key action recorded and \"Modelle & Konfigurator\" with no children explored — so the comparer reports missing states from absent evidence, not from an observed failure. The same nav document drives 1440, where the build record opened both (Connect Pro Dienste click/key opened; Vorgängermodelle und Oldtimer click/key opened)."
+    },
+    {
+      "finding": "scroll-state@390 (header) [top]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "scroll-state@390 (header) [down]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "scroll-state@390 (header) [up]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "scroll-state@390 (header) [back]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "motion@1440 Menü [click]",
+      "class": "accept-residual",
+      "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+    },
+    {
+      "finding": "close-path@1440 Menü",
+      "class": "instrument",
+      "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop."
+    },
+    {
+      "finding": "state-missing@1440 Menü > Menü schließen [click]",
+      "class": "owner",
+      "reason": "third party: the source \"Menü schließen\" opens a feedback survey layer (\"Wir bitten um Ihr Feedback\", Abbrechen + Impressum link) injected by the source tag stack — dynamics row martech-tag-stack (scaffolded-awaiting-owner); the build closes the drawer, the survey is the owner's tag decision."
+    },
+    {
+      "finding": "panel-content@1440 Menü > Modelle & Konfigurator [click]",
+      "class": "accept-residual",
+      "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+    },
+    {
+      "finding": "motion@1440 Menü > Modelle & Konfigurator [click]",
+      "class": "accept-residual",
+      "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+    },
+    {
+      "finding": "close-path@1440 Menü > Modelle & Konfigurator",
+      "class": "instrument",
+      "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop."
+    },
+    {
+      "finding": "panel-content@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+      "class": "accept-residual",
+      "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+    },
+    {
+      "finding": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+      "class": "accept-residual",
+      "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+    },
+    {
+      "finding": "close-path@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+      "class": "instrument",
+      "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop."
+    },
+    {
+      "finding": "panel-content@1440 Menü > Connect Pro Dienste [click]",
+      "class": "accept-residual",
+      "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+    },
+    {
+      "finding": "motion@1440 Menü > Connect Pro Dienste [click]",
+      "class": "accept-residual",
+      "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+    },
+    {
+      "finding": "close-path@1440 Menü > Connect Pro Dienste",
+      "class": "instrument",
+      "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop. The second finding on this key (toggle): at a deep drawer level the build replaces the level list (title + Zurück), so the level trigger is no longer on screen to click again; the level closes with Zurück, Menü schließen, Escape or the backdrop."
+    },
+    {
+      "finding": "scroll-state@1440 (header) [top]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "scroll-state@1440 (header) [down]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "scroll-state@1440 (header) [up]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "scroll-state@1440 (header) [back]",
+      "class": "instrument",
+      "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+    },
+    {
+      "finding": "panel-visual@390 Ausschließlich Service [click]",
+      "class": "owner",
+      "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+    },
+    {
+      "finding": "panel-visual@390 Suche [click]",
+      "class": "owner",
+      "reason": "dynamics row header-search: the source search layer is the VW search.feature-app.io overlay (2000 ms keyframe intro, full-height suggestions); the build's header search is rebuilt index-backed (/query-index.json, submit → /search?q=) as a compact full-width sheet that covers the trigger (closes by Schließen/Escape, not toggle). Note /widgets/search/search.{js,css} still answer a CDN-cached 404 on aem.live at the time of this record (200 on aem.page)."
+    },
+    {
+      "finding": "panel-visual@390 Anmelden [click]",
+      "class": "owner",
+      "reason": "dynamics row account-commerce: the source \"Anmelden\" layer is the VW ID account panel (vwid.vwgroup.io, dealer-parameterised links); the build ships a static stand-in sheet (full-width below 560px, covers the trigger, so no outside/toggle close; Schließen + Escape close it) pending the owner's auth/commerce statement."
+    },
+    {
+      "finding": "panel-visual@390 Menü [click]",
+      "class": "accept-residual",
+      "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+    },
+    {
+      "finding": "panel-visual@390 Menü > Modelle & Konfigurator [click]",
+      "class": "accept-residual",
+      "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+    },
+    {
+      "finding": "panel-visual@1440 Menü [click]",
+      "class": "accept-residual",
+      "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+    },
+    {
+      "finding": "panel-visual@1440 Menü > Modelle & Konfigurator [click]",
+      "class": "accept-residual",
+      "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+    },
+    {
+      "finding": "panel-visual@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+      "class": "accept-residual",
+      "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+    },
+    {
+      "finding": "panel-visual@1440 Menü > Connect Pro Dienste [click]",
+      "class": "accept-residual",
+      "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+    }
+  ]
+}

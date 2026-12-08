@@ -1,0 +1,2313 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T11:50:19.460Z",
+  "tol": 4,
+  "n": 6,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen.html",
+  "at": "2026-12-08T11:49:49.041Z",
+  "docH": 14697
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/unternehmen",
+  "at": "2026-12-08T11:50:19.385Z",
+  "docH": 13034
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"cartile\"]=.model-tiles .model-tile",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 7,
+   "edsMatches": 7,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.eQTmAM"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:die logos der marken im volkswagen konze",
+       "role": "image",
+       "text": "die logos der marken im volkswagen konzern.",
+       "edsText": "die logos der marken im volkswagen konzern.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:volkswagen aktiengesellschaft",
+       "role": "heading",
+       "text": "volkswagen aktiengesellschaft",
+       "edsText": "volkswagen aktiengesellschaft",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#volkswagen-aktiengesellschaft",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "text:das konzernportrait gibt einen überblick",
+       "role": "text",
+       "text": "das konzernportrait gibt einen überblick über die marken und",
+       "edsText": "das konzernportrait gibt einen überblick über die marken und",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:zur webseite der volkswagen ag",
+       "role": "link",
+       "text": "zur webseite der volkswagen ag",
+       "edsText": "zur webseite der volkswagen ag",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 562,
+        "w": 245,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 562,
+        "w": 227,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -18,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 231,
+        "y": 569,
+        "w": 14,
+        "h": 11
+       },
+       "eds": {
+        "x": 332,
+        "y": 544,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 101,
+       "dy": -25,
+       "dw": 10,
+       "dh": 13,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.jcXeHy",
+       "text": "aktiengesellschaft",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 396,
+       "h": 34,
+       "absY": 1765,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:aktiengesellschaft"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 154,
+       "h": 34,
+       "absY": 1765,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.dwHNpX",
+       "text": "zur webseite der ag",
+       "boxed": false,
+       "x": 0,
+       "y": 564,
+       "w": 227,
+       "h": 20,
+       "absY": 1889,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "text:zur webseite der ag"
+      }
+     ],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-fade",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 458,
+       "w": 687,
+       "h": 100,
+       "absY": 1759,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "absolute",
+       "key": "box:div.accordion-fade#1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-line",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 557,
+       "w": 687,
+       "h": 1,
+       "absY": 1859,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgb(208, 209, 213)",
+       "position": "absolute",
+       "key": "box:div.accordion-line#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.accordion-btn",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 534,
+       "w": 687,
+       "h": 44,
+       "absY": 1835,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:button.accordion-btn#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span",
+       "text": "",
+       "boxed": true,
+       "x": 322,
+       "y": 534,
+       "w": 44,
+       "h": 44,
+       "absY": 1835,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": "rgb(246, 245, 242)",
+       "position": "relative",
+       "key": "box:span#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 229,
+       "y": 1325,
+       "w": 687,
+       "h": 586
+      },
+      "eds": {
+       "x": 229,
+       "y": 1301,
+       "w": 687,
+       "h": 582
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": -4
+     },
+     "summary": {
+      "elements": 9,
+      "within": 4,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 4,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.dwVqdt"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:zwei männer und eine frau blicken auf ei",
+       "role": "image",
+       "text": "zwei männer und eine frau blicken auf einen zettel.",
+       "edsText": "zwei männer und eine frau blicken auf einen zettel.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:financial services",
+       "role": "text",
+       "text": "financial services",
+       "edsText": "financial services",
+       "byPosition": false,
+       "origin": {
+        "x": 160,
+        "y": 439,
+        "w": 222,
+        "h": 34
+       },
+       "eds": {
+        "x": 160,
+        "y": 439,
+        "w": 222,
+        "h": 34,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/900"
+       }
+      },
+      {
+       "key": "heading:volkswagen financial services",
+       "role": "heading",
+       "text": "volkswagen financial services",
+       "edsText": "volkswagen financial services",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#volkswagen-financial-services",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 458,
+        "w": 687,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 458,
+        "w": 687,
+        "h": 100,
+        "sel": "div.accordion-fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:der zuverlässige partner für finanzierun",
+       "role": "text",
+       "text": "der zuverlässige partner für finanzierung, leasing, versiche",
+       "edsText": "der zuverlässige partner für finanzierung, leasing, versiche",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:achtung! kreditaufnahme kostet geld.",
+       "role": "text",
+       "text": "achtung! kreditaufnahme kostet geld.",
+       "edsText": "achtung! kreditaufnahme kostet geld.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 532,
+        "w": 277,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 532,
+        "w": 277,
+        "h": 20,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 534,
+        "w": 687,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 534,
+        "w": 687,
+        "h": 44,
+        "sel": "button.accordion-btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 322,
+        "y": 534,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 322,
+        "y": 534,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 332,
+        "y": 544,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 332,
+        "y": 544,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 557,
+        "w": 687,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 557,
+        "w": 687,
+        "h": 1,
+        "sel": "div.accordion-line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:zur webseite von volkswagen financial se",
+       "role": "link",
+       "text": "zur webseite von volkswagen financial services",
+       "edsText": "zur webseite von volkswagen financial services",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 586,
+        "w": 351,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 586,
+        "w": 333,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -18,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 154,
+       "h": 34,
+       "absY": 1765,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.dwHNpX",
+       "text": "zur webseite von financial services",
+       "boxed": false,
+       "x": 0,
+       "y": 588,
+       "w": 333,
+       "h": 20,
+       "absY": 1913,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "text:zur webseite von financial services"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 337,
+       "y": 593,
+       "w": 14,
+       "h": 11,
+       "absY": 1918,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#2"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 936,
+       "y": 1325,
+       "w": 687,
+       "h": 586
+      },
+      "eds": {
+       "x": 936,
+       "y": 1301,
+       "w": 687,
+       "h": 582
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": -4
+     },
+     "summary": {
+      "elements": 15,
+      "within": 11,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.ihxuNa"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:volkswagen nutzfahrzeuge mit zubehör auf",
+       "role": "image",
+       "text": "volkswagen nutzfahrzeuge mit zubehör auf der straße in einer",
+       "edsText": "volkswagen nutzfahrzeuge mit zubehör auf der straße in einer",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:volkswagen zubehör gmbh",
+       "role": "heading",
+       "text": "volkswagen zubehör gmbh",
+       "edsText": "volkswagen zubehör gmbh",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#volkswagen-zubehör-gmbh",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "text:die zubehör gmbh mit hauptsitz in dreiei",
+       "role": "text",
+       "text": "die zubehör gmbh mit hauptsitz in dreieich bei frankfurt am ",
+       "edsText": "die volkswagen zubehör gmbh mit hauptsitz in dreieich bei fr",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:zur webseite der volkswagen zubehör gmbh",
+       "role": "link",
+       "text": "zur webseite der volkswagen zubehör gmbh",
+       "edsText": "zur webseite der volkswagen zubehör gmbh",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 562,
+        "w": 333,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 562,
+        "w": 312,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -21,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 319,
+        "y": 569,
+        "w": 14,
+        "h": 11
+       },
+       "eds": {
+        "x": 332,
+        "y": 544,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 13,
+       "dy": -25,
+       "dw": 10,
+       "dh": 13,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.jcXeHy",
+       "text": "zubehör gmbh",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 351,
+       "h": 34,
+       "absY": 1765,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:zubehör gmbh"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 154,
+       "h": 34,
+       "absY": 1765,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.dwHNpX",
+       "text": "zur webseite der zubehör gmbh",
+       "boxed": false,
+       "x": 0,
+       "y": 564,
+       "w": 315,
+       "h": 20,
+       "absY": 1889,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "text:zur webseite der zubehör gmbh"
+      }
+     ],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-fade",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 458,
+       "w": 687,
+       "h": 100,
+       "absY": 1759,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "absolute",
+       "key": "box:div.accordion-fade#1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-line",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 557,
+       "w": 687,
+       "h": 1,
+       "absY": 1859,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgb(208, 209, 213)",
+       "position": "absolute",
+       "key": "box:div.accordion-line#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.accordion-btn",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 534,
+       "w": 687,
+       "h": 44,
+       "absY": 1835,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:button.accordion-btn#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span",
+       "text": "",
+       "boxed": true,
+       "x": 322,
+       "y": 534,
+       "w": 44,
+       "h": 44,
+       "absY": 1835,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": "rgb(246, 245, 242)",
+       "position": "relative",
+       "key": "box:span#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1644,
+       "y": 1325,
+       "w": 687,
+       "h": 586
+      },
+      "eds": {
+       "x": 1644,
+       "y": 1301,
+       "w": 687,
+       "h": 582
+      },
+      "dx": 0,
+      "dy": -24,
+      "dw": 0,
+      "dh": -4
+     },
+     "summary": {
+      "elements": 9,
+      "within": 4,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 4,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.eQTmAM"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "heading:hinweisgebersystem",
+       "role": "heading",
+       "text": "hinweisgebersystem",
+       "edsText": "hinweisgebersystem",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#hinweisgebersystem",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 18,
+        "w": 687,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 18,
+        "w": 687,
+        "h": 100,
+        "sel": "div.accordion-fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:die einhaltung gesetzlicher vorschriften",
+       "role": "text",
+       "text": "die einhaltung gesetzlicher vorschriften und interner regeln",
+       "edsText": "die einhaltung gesetzlicher vorschriften und interner regeln",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 42,
+        "w": 687,
+        "h": 168
+       },
+       "eds": {
+        "x": 0,
+        "y": 42,
+        "w": 687,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 94,
+        "w": 687,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 94,
+        "w": 687,
+        "h": 44,
+        "sel": "button.accordion-btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 322,
+        "y": 94,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 322,
+        "y": 94,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 332,
+        "y": 104,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 332,
+        "y": 104,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 117,
+        "w": 687,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 117,
+        "w": 687,
+        "h": 1,
+        "sel": "div.accordion-line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:kontaktkanäle und mehr zum hinweisgebers",
+       "role": "link",
+       "text": "kontaktkanäle und mehr zum hinweisgebersystem von volkswagen",
+       "edsText": "kontaktkanäle und mehr zum hinweisgebersystem von volkswagen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 242,
+        "w": 570,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 242,
+        "w": 573,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 537,
+       "y": 68,
+       "w": 82,
+       "h": 20,
+       "absY": 6441,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "nutzfahrzeuge",
+       "boxed": false,
+       "x": 0,
+       "y": 92,
+       "w": 100,
+       "h": 20,
+       "absY": 6465,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:nutzfahrzeuge"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.dwHNpX",
+       "text": "kontaktkanäle und mehr zum hinweisgebersystem von",
+       "boxed": false,
+       "x": 0,
+       "y": 244,
+       "w": 570,
+       "h": 20,
+       "absY": 6617,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "text:kontaktkanäle und mehr zum hinweisgebers"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 229,
+       "y": 6373,
+       "w": 687,
+       "h": 142
+      },
+      "eds": {
+       "x": 229,
+       "y": 5855,
+       "w": 687,
+       "h": 142
+      },
+      "dx": 0,
+      "dy": -518,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 11,
+      "within": 8,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.dwVqdt"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "heading:code of conduct für geschäftspartner",
+       "role": "heading",
+       "text": "code of conduct für geschäftspartner",
+       "edsText": "code of conduct für geschäftspartner",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#code-of-conduct-für-geschäftspartner",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 18,
+        "w": 687,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 18,
+        "w": 687,
+        "h": 100,
+        "sel": "div.accordion-fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:der code of conduct für geschäftspartner",
+       "role": "text",
+       "text": "der code of conduct für geschäftspartner fasst zusammen, wel",
+       "edsText": "der code of conduct für geschäftspartner fasst zusammen, wel",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 42,
+        "w": 687,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 42,
+        "w": 687,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 94,
+        "w": 687,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 94,
+        "w": 687,
+        "h": 44,
+        "sel": "button.accordion-btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 322,
+        "y": 94,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 322,
+        "y": 94,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 332,
+        "y": 104,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 332,
+        "y": 104,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 117,
+        "w": 687,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 117,
+        "w": 687,
+        "h": 1,
+        "sel": "div.accordion-line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:code of conduct für geschäftspartner her",
+       "role": "link",
+       "text": "code of conduct für geschäftspartner herunterladen (pdf)",
+       "edsText": "code of conduct für geschäftspartner herunterladen (pdf)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 118,
+        "w": 403,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 122,
+        "w": 403,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:code of conduct for commercial-vehicles ",
+       "role": "link",
+       "text": "code of conduct for commercial-vehicles (pdf)",
+       "edsText": "code of conduct for commercial-vehicles (pdf)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 170,
+        "w": 326,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 178,
+        "w": 326,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 8,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 936,
+       "y": 6373,
+       "w": 687,
+       "h": 142
+      },
+      "eds": {
+       "x": 936,
+       "y": 5855,
+       "w": 687,
+       "h": 142
+      },
+      "dx": 0,
+      "dy": -518,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 9,
+      "within": 8,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.ihxuNa"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "heading:anti-korruption",
+       "role": "heading",
+       "text": "anti-korruption",
+       "edsText": "anti-korruption",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#anti-korruption",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 18,
+        "w": 687,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 18,
+        "w": 687,
+        "h": 100,
+        "sel": "div.accordion-fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:korruption hat bei keinen platz. das hat",
+       "role": "text",
+       "text": "korruption hat bei keinen platz. das hat in seinen verhalten",
+       "edsText": "korruption hat bei volkswagen keinen platz. das hat volkswag",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 42,
+        "w": 687,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 42,
+        "w": 687,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 94,
+        "w": 687,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 94,
+        "w": 687,
+        "h": 44,
+        "sel": "button.accordion-btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 322,
+        "y": 94,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 322,
+        "y": 94,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 332,
+        "y": 104,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 332,
+        "y": 104,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 117,
+        "w": 687,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 117,
+        "w": 687,
+        "h": 1,
+        "sel": "div.accordion-line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:leitfaden anti-korruption herunterladen ",
+       "role": "link",
+       "text": "leitfaden anti-korruption herunterladen (pdf)",
+       "edsText": "leitfaden anti-korruption herunterladen (pdf)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 142,
+        "w": 322,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 146,
+        "w": 322,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:corruption has no place at . has firmly ",
+       "role": "text",
+       "text": "corruption has no place at . has firmly anchored this princi",
+       "edsText": "corruption has no place at volkswagen. volkswagen has firmly",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 194,
+        "w": 687,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 170,
+        "w": 687,
+        "h": 48,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -24,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:download anti-corruption guideline (pdf)",
+       "role": "link",
+       "text": "download anti-corruption guideline (pdf)",
+       "edsText": "download anti-corruption guideline (pdf)",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 270,
+        "w": 293,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 250,
+        "w": 293,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": -20,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 128,
+       "y": 44,
+       "w": 82,
+       "h": 20,
+       "absY": 6417,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1644,
+       "y": 6373,
+       "w": 687,
+       "h": 142
+      },
+      "eds": {
+       "x": 1644,
+       "y": 5855,
+       "w": 687,
+       "h": 142
+      },
+      "dx": 0,
+      "dy": -518,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 11,
+      "within": 8,
+      "off": 1,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#lifestylecategoryfilter-gallery li=.carousel .carousel-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 43,
+  "off": 7,
+  "hidden": 0,
+  "missing": 13,
+  "errors": 2,
+  "requiredOff": 20
+ }
+}
