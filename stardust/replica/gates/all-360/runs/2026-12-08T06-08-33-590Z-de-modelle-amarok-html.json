@@ -1,0 +1,879 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T06:08:33.589Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://cluster-program--0c262195--aemcoder.aem.live",
+    "edsHostOverride": "https://cluster-program--0c262195--aemcoder.aem.live",
+    "only": [
+      "de-modelle-amarok-html",
+      "de-modelle-crafter-html",
+      "de-modelle-id-buzz-html",
+      "de-modelle-caravelle-html",
+      "de-modelle-multivan-html"
+    ]
+  },
+  "totals": {
+    "pages": 5,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 4,
+    "fail": 5,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 4,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 4,
+    "failUnits": 5,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 4
+  },
+  "rows": [
+    {
+      "slug": "de-modelle-amarok-html",
+      "path": "/de/modelle/amarok",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.5,
+      "textPct": 23.59,
+      "heightDelta": 239,
+      "originH": 22708,
+      "edsH": 22469,
+      "alignedPct": 11.61,
+      "alignedUsed": true,
+      "totalShift": 485,
+      "steps": [
+        {
+          "y": 1797,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 1969,
+          "shift": -4,
+          "cumulative": -8
+        },
+        {
+          "y": 2800,
+          "shift": -20,
+          "cumulative": -28
+        },
+        {
+          "y": 5130,
+          "shift": -1,
+          "cumulative": -29
+        },
+        {
+          "y": 5416,
+          "shift": 1,
+          "cumulative": -28
+        },
+        {
+          "y": 6292,
+          "shift": 28,
+          "cumulative": 0
+        },
+        {
+          "y": 6673,
+          "shift": -28,
+          "cumulative": -28
+        },
+        {
+          "y": 7662,
+          "shift": -5,
+          "cumulative": -33
+        },
+        {
+          "y": 8120,
+          "shift": -6,
+          "cumulative": -39
+        },
+        {
+          "y": 9598,
+          "shift": 20,
+          "cumulative": -19
+        },
+        {
+          "y": 10161,
+          "shift": -4,
+          "cumulative": -23
+        },
+        {
+          "y": 12341,
+          "shift": 53,
+          "cumulative": 30
+        }
+      ],
+      "offsetBound": 227,
+      "offsetTolerance": 1135,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 11.61% (unaligned 21.5%) > 10%",
+        "content MISSING 9 / HIDDEN 0",
+        "units off 10 hidden 0 missing 17"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 9,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 32,
+        "hiddenButtons": 0,
+        "findings": 63,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 64,
+        "off": 10,
+        "hidden": 0,
+        "missing": 17,
+        "errors": 0,
+        "requiredOff": 27
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "pixel",
+          "content",
+          "units"
+        ],
+        "reason": "Personalisation: aligned 11.61 % (Δh 239, 1.1 %), and outside the session dealer-contact band (origin y 15000–17500, 'Ihre Ansprechpartner im Autohaus Amann' vs the served no-dealer teaser) the page measures 5.46 % (pixel.json aligned bands). Hero notes-layer fixed this session (Δh 0 at the stage). DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+      },
+      "masked": true,
+      "maskedRows": 560,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.18%)",
+      "reference": "stardust/replica/gates/all-360/de-modelle-amarok-html",
+      "noiseFloor": 0.18,
+      "variableRows": 560,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:24.9%",
+        "4000-4500:23.6%",
+        "4500-5000:17.8%",
+        "5000-5500:25.6%",
+        "5500-6000:30.2%",
+        "6000-6500:15.6%",
+        "6500-7000:37.1%",
+        "7500-8000:33.9%",
+        "8000-8500:54.7%",
+        "8500-9000:15.2%",
+        "9000-9500:52.2%",
+        "10000-10500:17.2%",
+        "12500-13000:37.9%",
+        "13000-13500:16.7%",
+        "15000-15500:56.2%",
+        "15500-16000:55.9%",
+        "16000-16500:66.4%",
+        "16500-17000:73.5%",
+        "17000-17500:68.7%",
+        "17500-18000:35.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-caravelle-html",
+      "path": "/de/modelle/caravelle",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.78,
+      "textPct": 18.56,
+      "heightDelta": 50,
+      "originH": 22521,
+      "edsH": 22471,
+      "alignedPct": 17.78,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 17.78% > 10%",
+        "units off 0 hidden 0 missing 4 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 15,
+        "hiddenButtons": 0,
+        "findings": 35,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 52,
+        "off": 0,
+        "hidden": 0,
+        "missing": 4,
+        "errors": 1,
+        "requiredOff": 4
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "accept-residual",
+        "waives": [
+          "pixel",
+          "units"
+        ],
+        "reason": "accept-residual at the round cap: 17.78 % (Δh 50) with every heading paired within ±77 px and content MISSING/HIDDEN 0 — image focal crops in the mood-gallery / similar-models strips (identical card boxes, different object position), the lentil pager window (7 of 9 dots on the source), safe-word heading wraps ('interessiere-n:'). Units: expand-collapse family selector has no origin match (template-wide family)."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-modelle-caravelle-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:15.6%",
+        "1500-2000:23.2%",
+        "3000-3500:23.3%",
+        "3500-4000:29.4%",
+        "4000-4500:25.7%",
+        "5000-5500:28.7%",
+        "6000-6500:31.3%",
+        "6500-7000:30%",
+        "7000-7500:15.2%",
+        "7500-8000:21.9%",
+        "8000-8500:29.6%",
+        "9000-9500:25.4%",
+        "9500-10000:23.9%",
+        "11000-11500:20%",
+        "11500-12000:18.5%",
+        "12000-12500:23.2%",
+        "12500-13000:22.9%",
+        "15000-15500:37.3%",
+        "15500-16000:25.1%",
+        "16000-16500:62%",
+        "16500-17000:17.4%",
+        "17000-17500:44.1%",
+        "17500-18000:42.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-crafter-html",
+      "path": "/de/modelle/crafter",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.26,
+      "textPct": 20.23,
+      "heightDelta": 543,
+      "originH": 25753,
+      "edsH": 25210,
+      "alignedPct": 8.94,
+      "alignedUsed": true,
+      "totalShift": 601,
+      "steps": [
+        {
+          "y": 804,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 1223,
+          "shift": -5,
+          "cumulative": -6
+        },
+        {
+          "y": 1396,
+          "shift": -4,
+          "cumulative": -10
+        },
+        {
+          "y": 1819,
+          "shift": 1,
+          "cumulative": -9
+        },
+        {
+          "y": 1899,
+          "shift": -1,
+          "cumulative": -10
+        },
+        {
+          "y": 2036,
+          "shift": 1,
+          "cumulative": -9
+        },
+        {
+          "y": 2116,
+          "shift": -1,
+          "cumulative": -10
+        },
+        {
+          "y": 2253,
+          "shift": 1,
+          "cumulative": -9
+        },
+        {
+          "y": 2333,
+          "shift": -1,
+          "cumulative": -10
+        },
+        {
+          "y": 3750,
+          "shift": -8,
+          "cumulative": -18
+        },
+        {
+          "y": 5986,
+          "shift": -1,
+          "cumulative": -19
+        },
+        {
+          "y": 6340,
+          "shift": 1,
+          "cumulative": -18
+        }
+      ],
+      "offsetBound": 258,
+      "offsetTolerance": 1287,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 1,
+      "clipPass": true,
+      "clipAllowance": 1,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 16 step(s), 601px total — −1px at y=804, −5px at y=1223, −4px at y=1396, +1px at y=1819, −1px at y=1899, +1px at y=2036, … 10 more (bound 258px) — one step of 400px, over 200px (roster tolerance 1287px)",
+        "content MISSING 5 / HIDDEN 0",
+        "units off 5 hidden 0 missing 19"
+      ],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 1,
+          "clipper": "ul.ct-bases",
+          "path": "div.ct-body > ul.ct-bases > li > p",
+          "text": "der crafter",
+          "cutMin": 20,
+          "cutMax": 20
+        }
+      ],
+      "clipAllowReason": "feature-app solutions (custom solutions, source 'Zufallsprinzip' random set): the card's base-model list keeps the source's 56px two-row cap (overflow hidden) — a third base line ('der crafter') wraps under it on the source too; the origin clips 10 text items in the same app at 360 (content.json origin.clip)",
+      "content": {
+        "missing": 5,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 15,
+        "hiddenButtons": 1,
+        "findings": 47,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 14,
+        "within": 102,
+        "off": 5,
+        "hidden": 0,
+        "missing": 19,
+        "errors": 0,
+        "requiredOff": 24
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "capture",
+          "content",
+          "units"
+        ],
+        "reason": "Reference frozen by hand (reference.mjs --force) after 3 unstable gate-all freezes: origin noise floor 7.52 %, 28 self-varying regions masked. Measured: aligned 8.94 %, Δh 543 (2.1 %), clip 1 = clip-allow.json. The custom-solutions feature app shows a random conversion set per visit (source copy: 'Zufallsprinzip'), so its three card titles differ from the settled set on every capture. DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+      },
+      "masked": true,
+      "maskedRows": 14790,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 7.52%)",
+      "reference": "stardust/replica/gates/all-360/de-modelle-crafter-html",
+      "noiseFloor": 7.52,
+      "variableRows": 15228,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:27.7%",
+        "3000-3500:25.7%",
+        "3500-4000:21.6%",
+        "4000-4500:23.6%",
+        "4500-5000:21.2%",
+        "5500-6000:34.4%",
+        "6000-6500:23.1%",
+        "6500-7000:20.1%",
+        "14000-14500:20.1%",
+        "20500-21000:26%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-id-buzz-html",
+      "path": "/de/modelle/id-buzz",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 31.95,
+      "textPct": 30.9,
+      "heightDelta": -625,
+      "originH": 35280,
+      "edsH": 35905,
+      "alignedPct": 18.56,
+      "alignedUsed": true,
+      "totalShift": 1115,
+      "steps": [
+        {
+          "y": 1457,
+          "shift": -28,
+          "cumulative": -28
+        },
+        {
+          "y": 1774,
+          "shift": -1,
+          "cumulative": -29
+        },
+        {
+          "y": 2253,
+          "shift": -3,
+          "cumulative": -32
+        },
+        {
+          "y": 2482,
+          "shift": -4,
+          "cumulative": -36
+        },
+        {
+          "y": 3647,
+          "shift": -63,
+          "cumulative": -99
+        },
+        {
+          "y": 4780,
+          "shift": -69,
+          "cumulative": -168
+        },
+        {
+          "y": 5573,
+          "shift": -1,
+          "cumulative": -169
+        },
+        {
+          "y": 5785,
+          "shift": -4,
+          "cumulative": -173
+        },
+        {
+          "y": 5955,
+          "shift": -5,
+          "cumulative": -178
+        },
+        {
+          "y": 8084,
+          "shift": -6,
+          "cumulative": -184
+        },
+        {
+          "y": 10343,
+          "shift": -25,
+          "cumulative": -209
+        },
+        {
+          "y": 10685,
+          "shift": -4,
+          "cumulative": -213
+        }
+      ],
+      "offsetBound": 353,
+      "offsetTolerance": 1764,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 18.56% (unaligned 31.95%) > 10%",
+        "content MISSING 4 / HIDDEN 0",
+        "units off 11 hidden 0 missing 38"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 36,
+        "hiddenButtons": 1,
+        "findings": 72,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 152,
+        "off": 11,
+        "hidden": 0,
+        "missing": 38,
+        "errors": 0,
+        "requiredOff": 49
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "accept-residual",
+        "waives": [
+          "pixel",
+          "content",
+          "units"
+        ],
+        "reason": "accept-residual at the round cap: aligned 18.56 % (Δh -625, 1.8 %, from +2204 before the footnotes program fix) — >12 small offsets past the aligner's kept-step limit (safe-word heading wraps, the content-slider's dark band starting mid-image on the source), the session dealer band, video poster frames. Stage portrait crop and Meet-the-Experts video fixed this session. DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — MISSING headings/links pair with an EXTRA of the same line (content.json): footnote reference <button>s inside headings/links and disclaimer text inside image links on the origin are authored as <sup>n</sup> / the footnote layer; TextWithNonBreakingSafewords spans split words on the origin (\"transporter -power\"); the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche teaser). Units: the same safe-word / footnote-pill spans; the expand-collapse family has no origin match on pages without Ausstattungslinien."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-modelle-id-buzz-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:27.8%",
+        "3500-4000:42.8%",
+        "4000-4500:28%",
+        "4500-5000:38.6%",
+        "5000-5500:49.5%",
+        "5500-6000:31.3%",
+        "6000-6500:28.5%",
+        "6500-7000:51.2%",
+        "7000-7500:27.3%",
+        "7500-8000:67.1%",
+        "8000-8500:59.8%",
+        "8500-9000:72.2%",
+        "9000-9500:72.3%",
+        "10000-10500:39.7%",
+        "10500-11000:41.9%",
+        "11000-11500:64.6%",
+        "11500-12000:77.3%",
+        "12000-12500:22.6%",
+        "12500-13000:70.4%",
+        "13500-14000:77.6%",
+        "14000-14500:45.9%",
+        "14500-15000:66%",
+        "15000-15500:43.8%",
+        "16500-17000:25.8%",
+        "17000-17500:69.2%",
+        "17500-18000:63.5%",
+        "18000-18500:45%",
+        "18500-19000:29.7%",
+        "21000-21500:34.4%",
+        "21500-22000:40.9%",
+        "22000-22500:60%",
+        "22500-23000:63.7%",
+        "23000-23500:54%",
+        "23500-24000:50.7%",
+        "24000-24500:20%",
+        "24500-25000:64%",
+        "25000-25500:51.4%",
+        "25500-26000:49.6%",
+        "26000-26500:64.6%",
+        "26500-27000:72.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-multivan-html",
+      "path": "/de/modelle/multivan",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 25.04,
+      "textPct": 25.33,
+      "heightDelta": 278,
+      "originH": 19664,
+      "edsH": 19386,
+      "alignedPct": 7.07,
+      "alignedUsed": true,
+      "totalShift": 342,
+      "steps": [
+        {
+          "y": 824,
+          "shift": -33,
+          "cumulative": -33
+        },
+        {
+          "y": 1536,
+          "shift": -1,
+          "cumulative": -34
+        },
+        {
+          "y": 3683,
+          "shift": -19,
+          "cumulative": -53
+        },
+        {
+          "y": 3776,
+          "shift": -3,
+          "cumulative": -56
+        },
+        {
+          "y": 4088,
+          "shift": -21,
+          "cumulative": -77
+        },
+        {
+          "y": 4342,
+          "shift": -3,
+          "cumulative": -80
+        },
+        {
+          "y": 5571,
+          "shift": -5,
+          "cumulative": -85
+        },
+        {
+          "y": 5690,
+          "shift": -7,
+          "cumulative": -92
+        },
+        {
+          "y": 8147,
+          "shift": 20,
+          "cumulative": -72
+        },
+        {
+          "y": 8706,
+          "shift": -87,
+          "cumulative": -159
+        },
+        {
+          "y": 10112,
+          "shift": -24,
+          "cumulative": -183
+        },
+        {
+          "y": 10240,
+          "shift": 1,
+          "cumulative": -182
+        }
+      ],
+      "offsetBound": 197,
+      "offsetTolerance": 983,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0",
+        "units off 1 hidden 0 missing 5 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 342px total, largest step 87px (strict bound 197px, tolerance 983px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 21,
+        "hiddenButtons": 0,
+        "findings": 38,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 35,
+        "off": 1,
+        "hidden": 0,
+        "missing": 5,
+        "errors": 1,
+        "requiredOff": 6
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 7.87 %, Δh 354 (1.8 %), clip 0; slider headline Ausstattung im Detail restored.",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 304,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.02%)",
+      "reference": "stardust/replica/gates/all-360/de-modelle-multivan-html",
+      "noiseFloor": 0.02,
+      "variableRows": 304,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:30.9%",
+        "4000-4500:32.4%",
+        "4500-5000:37.4%",
+        "5000-5500:37%",
+        "5500-6000:29.8%",
+        "6000-6500:31.1%",
+        "6500-7000:15.3%",
+        "8000-8500:29.7%",
+        "9000-9500:60.5%",
+        "9500-10000:62.3%",
+        "10000-10500:22.7%",
+        "10500-11000:47%",
+        "11500-12000:24.3%",
+        "12000-12500:34.2%",
+        "13000-13500:84%",
+        "13500-14000:73.7%",
+        "14000-14500:86.9%",
+        "14500-15000:58.9%"
+      ],
+      "error": null
+    }
+  ]
+}

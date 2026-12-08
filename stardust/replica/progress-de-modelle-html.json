@@ -1,0 +1,93 @@
+{
+  "de-modelle-html": {
+    "pageType": "listing",
+    "archetype": "de-modelle-html",
+    "covers": ["listing (8 overview pages)"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html",
+    "prototype": "stardust/prototypes/de-modelle-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-modelle-html-proposed.css"],
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE (gate.sh default timer hold; references frozen 1440 2026-12-07T13:36:18Z, 360 2026-12-07T13:39:00Z; default consent dismissal; noise floor 0.00% both widths)",
+    "sourceSpecCompare": {
+      "1440": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra",
+      "360": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 3,
+        "decision": "pass (rounds.mjs: iter1 fail, iter2 pass, iter3 pass/confirm — 2 of 3 counted rounds; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.01,
+          "heightDelta": 0,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "PASS (model-tile family, 6 compared, 0 off)",
+          "chromeParity": "quiet",
+          "overflow": "none (scrollWidth 1440)",
+          "visualFlags": "1 justified",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE ×22 'vw-head' → 'Liberation Sans' (advisory)", "why": "probe reads the declared fallback name; the build loads the self-hosted vw-head face (gate: every declared face loaded on both captures) — R-01 fonts policy, same advisory as de-html", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "model overview feature app (MOFA) as settled in the reference session: 21 tiles, order, tags, prices and footnote numbers 1/2/3", "where": "model grid", "restoreAtDelivery": "live feature-app data (model list, prices, tags) — shipped as settled DOM content per dynamic-features.md" },
+          { "what": "header dealer state 'ABB Autohaus Görlitz' (geo-resolved myDealerId=20315)", "where": "topbar", "restoreAtDelivery": "dealer name from the myDealer service; zero state 'Händler auswählen' otherwise" },
+          { "what": "lazyload class swaps on tile images (lazyloading → lazyloaded)", "where": "model grid", "restoreAtDelivery": "native loading=lazy at delivery; no visual state" }
+        ]
+      },
+      "360": {
+        "iterations": 3,
+        "decision": "pass (rounds.mjs: iter1 fail, iter2 pass, iter3 pass/confirm — 2 of 3 counted rounds; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.07,
+          "heightDelta": 0,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "PASS (model-tile family, 6 compared, 0 off)",
+          "chromeParity": "quiet",
+          "overflow": "none (scrollWidth 360)",
+          "visualFlags": "1 justified",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE ×22 (advisory)", "why": "as at 1440", "permanent": true },
+          { "probe": "content", "flag": "🟡 EXTRA [header] 'ABB Autohaus Görlitz' (advisory tier)", "why": "canon header carries the dealer name, hidden below 960 as on live (live hides the node from the probe); canon chrome, not this page", "permanent": true },
+          { "probe": "clip", "flag": "advisory clamped 1 (promo teaser copy)", "why": "live clamps the promo copy to 3 lines with an ellipsis at 360 ('…Platz für…'); the build reproduces it with -webkit-line-clamp: 3 inside the same 96px box" }
+        ],
+        "residuals": [
+          { "band": "y 6500–7000", "pct": 1.0, "cause": "image resampling of the partner tile rendition (same file, same box) — antialiasing", "flaggedFor": "user" }
+        ],
+        "captureState": [
+          { "what": "as at 1440 (settled MOFA DOM, dealer state)", "where": "model grid, topbar", "restoreAtDelivery": "see 1440" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 3 rows failed (stardust/replica/gates/de-modelle-html-2560/cap-iter.json)",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-modelle-html-live.json + tile image-area probe): header static (relative, 65px, no scroll morph on this template), tile hover box-shadow 0.06 0 2px 4px → 0.16 0 4px 10px, tile image area hover scale(1.05) transform 0.3s cubic-bezier(0.14,1.12,0.67,0.99), link-band hover colour rgb(246,245,242)→rgb(240,130,3), promo CTA hover white→rgb(204,189,171), breadcrumb link hover rgb(41,48,67)→rgb(115,62,1), lazyload class mutations",
+      "implemented": "tile hover shadow + image-area scale 1.05 (0.3 s, source easing), link-band / promo CTA / breadcrumb hover colours — motion-compare: 5 parity (stardust/replica/motion/de-modelle-html-compare.json); confirmation round after implementation returns 1440 0.01 % / 360 0.07 %",
+      "dead": [
+        "header scroll-morph: dead on live for this template (static across the traversal) — no header JS shipped",
+        "box-shadow transition event (0 ms on live: instant swap, reproduced as an instant :hover swap)",
+        "lazyloading/lazyloaded class mutations (loader bookkeeping, no visual motion)"
+      ]
+    },
+    "captureState": [
+      { "what": "settled MOFA feature app + dealer personalisation", "where": "see breakpoints", "restoreAtDelivery": "see breakpoints" }
+    ],
+    "residuals": [
+      { "region": "canon header", "cause": "this template's header is solid at rest (white, 1px rule, ink rgb(41,48,67)) — compensated page-side as .topbar--solid; back-port requested in stardust/replica/canon-requests.md", "flaggedFor": "user" },
+      { "region": "model tile", "cause": "tile/tag/price rules duplicate the de-html .cartile family (both archetypes author it) — promotion to canon requested in canon-requests.md", "flaggedFor": "user" },
+      { "region": "breakpoints not gated", "cause": "grid column steps between 360 and 1440 (1 col <768, 3 cols ≥768, 4 cols ≥1920) and breadcrumb display ≥960 are inferred from the live img sizes attribute, not measured", "flaggedFor": "delivery" }
+    ],
+    "notes": [
+      "Prototype source of truth: stardust/replica/build/de-modelle-html/src.html + build.cjs (tiles from cards.json and live img src/srcset/sizes from imgs.json, both extracted verbatim from the captured DOM; icon sprite shared with build/de-html/sprite.html).",
+      "New icon harvested: stardust/current/assets/icons/ArrowRight/default.svg (link-band arrow, inlined by build.cjs).",
+      "No JS on this page (static header observed). Units family 'model-tile' added to stardust/replica/units.json."
+    ]
+  }
+}

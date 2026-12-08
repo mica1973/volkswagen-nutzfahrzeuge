@@ -1,0 +1,369 @@
+{
+  "slug": "de-modelle-crafter-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "tech-data",
+    "focus-teaser",
+    "teaser",
+    "usp",
+    "accordion",
+    "content-slider",
+    "newsletter",
+    "feature-app",
+    "single-column",
+    "cards",
+    "action-bar",
+    "footnotes",
+    "mood-gallery"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "36c06429cb0b",
+    "footer": "203076f2a95d",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der Crafter: Die robuste Lösung für Ihr Business",
+    "description": "Mit hoher Nutzlast, effizienter Technik und ganz viel Stauraum: So unterstützt der Crafter Ihr Business. Jetzt starten!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der Crafter: Die robuste Lösung für Ihr Business",
+    "description": "Mit hoher Nutzlast, effizienter Technik und ganz viel Stauraum: So unterstützt der Crafter Ihr Business. Jetzt starten!",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html"
+  },
+  "migratedAt": "2026-12-07T22:12:25Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "4ee8010dfaf8",
+  "sourceProposedSha": "efb5c73ce400",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "accordion.faq.flat accordion.teasers action-bar.release cards.related content-slider.no-chips feature-app.band.config feature-app.saved feature-app.solutions feature-app.visualizer focus-teaser.media-left hero.basic.notes-below mood-gallery.right teaser.heading"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: pixel aligned 13% (unaligned 14.63%) > 10%; content MISSING 6 / HIDDEN 0; units off 16 hidden 0 missing 30 — aligned 13.00% (unaligned 14.63%), offsets 450px, height delta -410px, clipped 0, content MISSING 6 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: offsets: 16 step(s), 601px total — −1px at y=804, −5px at y=1223, −4px at y=1396, +1px at y=1819, −1px at y=1899, +1px at y=2036, … 10 more (bound 258px) — one step of 400px, over 200px (roster tolerance 1287px); content MISSING 5 / HIDDEN 0; units off 5 hidden 0 missing 19 — aligned 8.94% (unaligned 17.26%), offsets 601px, height delta 543px, clipped 1, content MISSING 5 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 5 P2 (delivery-lint --path /de/modelle/crafter)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-transform",
+      "source": "action:visualizer::configurator-transition",
+      "target": "#",
+      "reason": "feature-app action command, not a URL; authored as #"
+    }
+  ],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__layer/layers/modelle/crafter_2024/technische-daten/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-crafter/vwn-crafter-40sec-cutdown-16x9-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter/technische-daten.html#kastenwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter/technische-daten.html#pritschenwagen-einzelkabine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter/technische-daten.html#fahrgestell-einzelkabine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Laderaumvolumen%20und%20-fl%C3%A4che/sectiongroup_269269106/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Laderaum/sectiongroup_269269106/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Ladungssicherung/sectiongroup_269269106/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Anh%C3%A4ngervorrichtungen%20und%20Trittstufen/sectiongroup_269269106/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Ablagen%20und%20F%C3%A4cher/sectiongroup_269269106/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Sitzangebot/sectiongroup_269269106/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Licht-Innenraum-Dachmodul/sectiongroup_269269106/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Beleuchtung/sectiongroup_269269106/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Digital%20Cockpit%20Pro/sectiongroup_1884823714/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Infotainment-Systeme/sectiongroup_1884823714/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Sprachassistent%20IDA/sectiongroup_1884823714/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Schnittstellen%20und%20Anschl%C3%BCsse/sectiongroup_1884823714/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Multifunktionslenkrad/sectiongroup_1884823714/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Klimatisierung/sectiongroup_1884823714/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Fahrerassistenzsysteme/sectiongroup_1884823714/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Sicherheitssysteme/sectiongroup_1884823714/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Standregenration/sectiongroup_1884823714/groupParsys/contentslidersection/9.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/service-und-mobile-werkstaetten.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/rettungsdienste.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/gewerbliche-personenbefoerderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-crafter/cr200043movclean-36s-16x9-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Connect%20Pro/sectiongroup_50113108/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/myVolkswagen%20Business/sectiongroup_50113108/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/VW%20Connect%20Dienste/sectiongroup_50113108/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__cslider/Volkswagen%20App/sectiongroup_50113108/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html?---=%7B%22modelle_vergleichen_featureappsection%22%3A%22%2F%3Fconfigurations%3D%255B%257B%2522category%2522%253A%2522commercial%2522%252C%2522carlineId%2522%253A%252270281%2522%252C%2522salesGroupId%2522%253A%252278117%2522%252C%2522trimName%2522%253A%2522Kastenwagen%2522%257D%252C%257B%2522category%2522%253A%2522commercial%2522%252C%2522carlineId%2522%253A%252270281%2522%252C%2522salesGroupId%2522%253A%252278127%2522%252C%2522trimName%2522%253A%2522Kastenwagen%2BHochdach%2522%257D%252C%257B%2522category%2522%253A%2522commercial%2522%252C%2522carlineId%2522%253A%252270281%2522%252C%2522salesGroupId%2522%253A%252278137%2522%252C%2522trimName%2522%253A%2522Kastenwagen%2BSuperhochdach%2522%257D%255D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQQN&t_model-app=BQQP&t_model-app=BQQO&t_model-app=BQQQ&t_model-app=BQQR&t_model-app=BQQK&t_model-app=BQQM&t_model-app=BQQL&t_model-app=BQQH&t_model-app=BQQJ&t_model-app=BQQI",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/crafter.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/crafter._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,98 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-formulare-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-formulare-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1839,
+    "mode": "overlap"
+  },
+  "heightDelta": -15,
+  "differingPixels": 60715,
+  "pct": 1.29,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-formulare-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.4
+    },
+    {
+      "y0": 1500,
+      "y1": 1839,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.07,
+    "differingPixels": 50625,
+    "compared": {
+      "width": 2560,
+      "height": 1854,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 540,
+        "shift": 15,
+        "cumulative": 15
+      }
+    ],
+    "maxOffset": 15,
+    "totalShift": 15,
+    "insertedRows": 15,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.1,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1500,
+        "y1": 1839,
+        "pct": 0,
+        "unaligned": 3.6
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-formulare-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 18,
+    "totalShift": 15,
+    "pass": true
+  },
+  "reason": null
+}

@@ -1,0 +1,397 @@
+{
+  "slug": "de-html",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "teaser",
+    "columns",
+    "video",
+    "model-tiles",
+    "accordion",
+    "carousel",
+    "cards",
+    "newsletter",
+    "feature-app"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "fab-anchor",
+    "stage",
+    "page-sections"
+  ],
+  "canonShas": {
+    "header": "45954cd65b0a",
+    "footer": "b1ebc4e1a155",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Volkswagen Nutzfahrzeuge: Modelle, Services & Angebote",
+    "description": "Unsere Modelle, Neuheiten und Serviceangebote für Ihr Volkswagen Nutzfahrzeug. Jetzt entdecken und Probefahrt vereinbaren.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Volkswagen Nutzfahrzeuge: Modelle, Services & Angebote",
+    "description": "Unsere Modelle, Neuheiten und Serviceangebote für Ihr Volkswagen Nutzfahrzeug. Jetzt entdecken und Probefahrt vereinbaren.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html"
+  },
+  "migratedAt": "2026-12-07T15:00:02Z",
+  "designSha": "db1e1a490ff5",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8509d81e7e4b",
+  "sourceProposedSha": "3abf171c2286",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 1 / HIDDEN 0 (+1 control state); units off 15 hidden 0 missing 30 — aligned 7.20% (unaligned 13.99%), offsets 130px, height delta -80px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: content MISSING 1 / HIDDEN 0; units off 15 hidden 0 missing 29 — aligned 4.84% (unaligned 15.09%), offsets 115px, height delta -5px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "content-count": "OPEN: content-diff: 84 (5 structural 🔴) (de-html-cd360.log)",
+    "delivery-lint": "FAIL: 0 P0 · 1 P1 · 1 P2 (delivery-lint --path /de)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 20,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/konfigurator.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/connect-pro-dienste.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/relax-paket.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caddy-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/multivan.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/privatkunden.html#entdeckerwochen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/konfigurator.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/konfigurator.html/__app/neuer-transporter.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator.html/__app/caravelle.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caravelle.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/konfigurator.html/__app/id-buzz-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/konfigurator.html/__app/caddy-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caddy-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/konfigurator.html/__app/multivan.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/multivan.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/id-buzz-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/caddy-cargo.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/caddy-california.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/multivan.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/california.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de.html/__layer/layers/iaa/iaa-film/transporter.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caddy.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&pageIndex-app=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQXH%2CBQTA%2CBQGC%2CBQGD%2CBQXA%2CBQXE%2CBQTB%2CBQJP%2CBQII%2CBQHS%2CBQHT&t_smod-app=BQXADI%2CBQXEDI&pageIndex-app=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQTA%2CBQEZ%2CBQGC%2CBQGD&pageIndex-app=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQXH&pageIndex-app=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQII%2CBQIJ%2CBQTQ%2CBQJN%2CBQTR%2CBQJO&t_petr-app=E&pageIndex-app=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQIA%2CBQTB%2CBQJP%2CBQQP%2CBQQO%2CBQQQ%2CBQQR%2CBQQM%2CBQQL%2CBQTQ%2CBQJN%2CBQTR%2CBQJO&pageIndex-app=1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/serviceplus.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/reparatur-und-service/raeder-und-reifen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/software-konnektivitaet-und-apps/vw-connect.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen-business.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/software-konnektivitaet-und-apps/connect-pro.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/software-konnektivitaet-und-apps/volkswagen-fleet-interface.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/software-konnektivitaet-und-apps/california-app.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/hilfreiches/kontrollleuchten/kontrollleuchten-rot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet/unser-ansatz.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de.html",
+  "outputPathDefault": null,
+  "sidecar": "de._meta.json",
+  "driverVersion": "1"
+}

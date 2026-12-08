@@ -1,0 +1,379 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-07T15:02:02.496Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-08T13:02:39.039Z",
+  "blocks": [
+    {
+      "id": "accordion",
+      "label": "accordion",
+      "kind": "module",
+      "signature": "module:accordion",
+      "source": null,
+      "usedByTemplates": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "accordion",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "cards",
+      "label": "cards",
+      "kind": "module",
+      "signature": "module:cards",
+      "source": null,
+      "usedByTemplates": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "carousel",
+      "label": "carousel",
+      "kind": "module",
+      "signature": "module:carousel",
+      "source": null,
+      "usedByTemplates": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "columns",
+      "label": "columns",
+      "kind": "module",
+      "signature": "module:columns",
+      "source": null,
+      "usedByTemplates": [
+        "de-html",
+        "de-modelle-transporter-html",
+        "de-rechtliches-impressum-html"
+      ],
+      "usedByPages": [
+        "de-html",
+        "de-modelle-transporter-html",
+        "de-rechtliches-impressum-html"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "columns",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "dealer-contacts",
+      "label": "dealer-contacts",
+      "kind": "module",
+      "signature": "module:dealer-contacts",
+      "source": null,
+      "usedByTemplates": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html"
+      ],
+      "usedByPages": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "dealer-contacts",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "dealer-profile",
+      "label": "dealer-profile",
+      "kind": "module",
+      "signature": "module:dealer-profile",
+      "source": null,
+      "usedByTemplates": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html"
+      ],
+      "usedByPages": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "dealer-profile",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "dealer-reviews",
+      "label": "dealer-reviews",
+      "kind": "module",
+      "signature": "module:dealer-reviews",
+      "source": null,
+      "usedByTemplates": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html"
+      ],
+      "usedByPages": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "dealer-reviews",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "dealer-search",
+      "label": "dealer-search",
+      "kind": "module",
+      "signature": "module:dealer-search",
+      "source": null,
+      "usedByTemplates": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-haendlersuche-html"
+      ],
+      "usedByPages": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-haendlersuche-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "dealer-search",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "feature-app",
+      "label": "feature-app",
+      "kind": "module",
+      "signature": "module:feature-app",
+      "source": null,
+      "usedByTemplates": [
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "feature-app",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "form",
+      "label": "form",
+      "kind": "module",
+      "signature": "module:form",
+      "source": null,
+      "usedByTemplates": [
+        "de-formulare-probefahrtanfrage-html"
+      ],
+      "usedByPages": [
+        "de-formulare-probefahrtanfrage-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "form",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero",
+      "label": "hero",
+      "kind": "module",
+      "signature": "module:hero",
+      "source": null,
+      "usedByTemplates": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-formulare-probefahrtanfrage-html",
+        "de-html",
+        "de-modelle-transporter-html",
+        "de-rechtliches-impressum-html"
+      ],
+      "usedByPages": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-formulare-probefahrtanfrage-html",
+        "de-html",
+        "de-modelle-transporter-html",
+        "de-rechtliches-impressum-html"
+      ],
+      "instanceCount": 5,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "model-tiles",
+      "label": "model-tiles",
+      "kind": "module",
+      "signature": "module:model-tiles",
+      "source": null,
+      "usedByTemplates": [
+        "de-html",
+        "de-modelle-html"
+      ],
+      "usedByPages": [
+        "de-html",
+        "de-modelle-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "model-tiles",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "newsletter",
+      "label": "newsletter",
+      "kind": "module",
+      "signature": "module:newsletter",
+      "source": null,
+      "usedByTemplates": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "newsletter",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "teaser",
+      "label": "teaser",
+      "kind": "module",
+      "signature": "module:teaser",
+      "source": null,
+      "usedByTemplates": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "teaser",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "usp",
+      "label": "usp",
+      "kind": "module",
+      "signature": "module:usp",
+      "source": null,
+      "usedByTemplates": [
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "usp",
+        "blockPath": null,
+        "convertedAt": "2026-12-07T18:42:56.203Z"
+      }
+    },
+    {
+      "id": "video",
+      "label": "video",
+      "kind": "module",
+      "signature": "module:video",
+      "source": null,
+      "usedByTemplates": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "usedByPages": [
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-html",
+        "de-modelle-transporter-html"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "video",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,3940 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+ "at": "2026-12-07T11:27:30.356Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header",
+   "controls": [
+    {
+     "name": "Volkswagen Nutzfahrzeuge",
+     "key": "volkswagen nutzfahrzeuge",
+     "role": "link",
+     "kind": "link",
+     "sel": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header>nav>div>div>span>a",
+     "href": "https://www.volkswagen-nutzfahrzeuge.de/de.html?myDealerId=20315",
+     "expanded": null,
+     "rect": [
+      16,
+      17,
+      30,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Ausschließlich Service",
+     "key": "ausschließlich service",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header>nav>ul>li:nth-of-type(1)>div>button",
+     "expanded": null,
+     "rect": [
+      222,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Ihr ausgewählter Händler",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Hier klicken um abzubrechen und den Dialog zu schließen",
+         "Zum Händler",
+         "Händler entfernen"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         844
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-eCzpMH"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-jvIDnw"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-hQfNDv"
+        },
+        {
+         "kind": "animation",
+         "prop": "jUzXzH",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kxVBnB"
+        }
+       ],
+       "shot": "390-001-Ausschlie-lich-Service-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Ihr ausgewählter Händler",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Hier klicken um abzubrechen und den Dialog zu schließen",
+         "Zum Händler",
+         "Händler entfernen"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         844
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-eCzpMH"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-jvIDnw"
+        }
+       ],
+       "shot": "390-002-Ausschlie-lich-Service-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Hier klicken um abzubrechen und den Dialog zu schließen",
+       "key": "hier klicken um abzubrechen und den dialog zu schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>div>div>div>div>div>div>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        340,
+        10,
+        44,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 5
+        },
+        "key": {
+         "opened": false,
+         "hides": 5
+        }
+       }
+      },
+      {
+       "name": "Zum Händler",
+       "key": "zum händler",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>div>div>div>div>div>div>div:nth-of-type(2)>div>div>div>div>div:nth-of-type(4)>button",
+       "expanded": null,
+       "rect": [
+        40,
+        187,
+        116,
+        24
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 5
+        },
+        "key": {
+         "opened": false,
+         "hides": 5
+        }
+       }
+      },
+      {
+       "name": "Händler entfernen",
+       "key": "händler entfernen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>div>div>div>div>div>div>div:nth-of-type(2)>div>div>div>div>div:nth-of-type(7)>div:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        40,
+        768,
+        159,
+        32
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 5
+        },
+        "key": {
+         "opened": false,
+         "hides": 5
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Suche",
+     "key": "suche",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header>nav>ul>li:nth-of-type(2)>button",
+     "expanded": null,
+     "rect": [
+      262,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suche"
+        ],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Schließen",
+         "Schaltfläche, um Suchbegriff abzusenden"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         108,
+         390,
+         737
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "animation",
+         "prop": "eLxdOb",
+         "ms": 2000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "path.sc-hgRRfv"
+        },
+        {
+         "kind": "animation",
+         "prop": "bKULgu",
+         "ms": 2000,
+         "delay": 0,
+         "easing": "linear",
+         "target": "path.sc-hgRRfv"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "div.sc-gjQJPI"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-eCzpMH"
+        }
+       ],
+       "shot": "390-003-Suche-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suche"
+        ],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [
+         "Schließen",
+         "Schaltfläche, um Suchbegriff abzusenden"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         108,
+         390,
+         737
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "div.sc-gjQJPI"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-eCzpMH"
+        }
+       ],
+       "shot": "390-004-Suche-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>div>div>header>div:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        334,
+        108,
+        32,
+        32
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 4
+        },
+        "key": {
+         "opened": false,
+         "hides": 4
+        }
+       }
+      },
+      {
+       "name": "Wie können wir helfen?",
+       "key": "wie können wir helfen",
+       "role": "input",
+       "kind": "search",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>div>div>div>div>div>div:nth-of-type(1)>div>div:nth-of-type(1)>div>input",
+       "expanded": "false",
+       "rect": [
+        16,
+        192,
+        326,
+        46
+       ],
+       "actions": {},
+       "search": {
+        "probe": "nutzfahrzeuge",
+        "typeahead": {
+         "links": 0,
+         "options": 2
+        },
+        "submit": null
+       }
+      },
+      {
+       "name": "Schaltfläche, um Suchbegriff abzusenden",
+       "key": "schaltfläche um suchbegriff abzusenden",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>div>div>div>div>div>div:nth-of-type(1)>div>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        342,
+        192,
+        32,
+        46
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Anmelden",
+     "key": "anmelden",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header>nav>ul>li:nth-of-type(3)>button",
+     "expanded": null,
+     "rect": [
+      302,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Meine Konfigurationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/uds-my-configurations-list.html?myDealerId=20315"
+         },
+         {
+          "text": "Hilfe & Kontakt",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"
+         },
+         {
+          "text": "Meine Fahrzeuge & Produkte",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html?myDealerId=20315"
+         },
+         {
+          "text": "Meine Verträge",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html?---=%7B%22besitzer-und-service_software-konnektivitaet-und-apps_myvolkswagen_login_featureAppSection%22%3A%22%2Fcontractcenter%22%7D&myDealerId=20315"
+         },
+         {
+          "text": "Anmelden als Privatkunde",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de.html?myDealerId=20315&---=%7B%22featureappsection%22%3A%22%2F%22%7D"
+         },
+         {
+          "text": "Anmelden als Gewerbekunde",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de.html?myDealerId=20315&---=%7B%22featureappsection%22%3A%22%2F%22%7D"
+         }
+        ],
+        "headings": [
+         "Hallo Besucher"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Layer schließen"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         76,
+         390,
+         768
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-eCzpMH"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        }
+       ],
+       "shot": "390-005-Anmelden-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Meine Konfigurationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/uds-my-configurations-list.html?myDealerId=20315"
+         },
+         {
+          "text": "Hilfe & Kontakt",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"
+         },
+         {
+          "text": "Meine Fahrzeuge & Produkte",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html?myDealerId=20315"
+         },
+         {
+          "text": "Meine Verträge",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html?---=%7B%22besitzer-und-service_software-konnektivitaet-und-apps_myvolkswagen_login_featureAppSection%22%3A%22%2Fcontractcenter%22%7D&myDealerId=20315"
+         },
+         {
+          "text": "Anmelden als Privatkunde",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de.html?myDealerId=20315&---=%7B%22featureappsection%22%3A%22%2F%22%7D"
+         },
+         {
+          "text": "Anmelden als Gewerbekunde",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de.html?myDealerId=20315&---=%7B%22featureappsection%22%3A%22%2F%22%7D"
+         }
+        ],
+        "headings": [
+         "Hallo Besucher"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Layer schließen"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         76,
+         390,
+         768
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-eCzpMH"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-offset",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        }
+       ],
+       "shot": "390-006-Anmelden-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Layer schließen",
+       "key": "layer schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>aside>div>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        342,
+        76,
+        32,
+        32
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 8
+        },
+        "key": {
+         "opened": false,
+         "hides": 8
+        }
+       }
+      },
+      {
+       "name": "Anmelden als Privatkunde",
+       "key": "anmelden als privatkunde",
+       "role": "toggle",
+       "kind": "account",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>aside>div>div:nth-of-type(2)>div:nth-of-type(3)>a:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        49,
+        440,
+        325,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.volkswagen-nutzfahrzeuge.de/app/authproxy/login?fag=vwn-de,vwag-weconnect&scope-vwn-de=profile,profession,address,phone,dealers,carConfigurations,cars,vin&scope-vwag-weconnect=openid,mbb&prompt-vwn-de=login&prompt-vwag-weconnect=none&redirectUrl=https://www.volkswagen-nutzfahrzeuge.de/de.html%3FmyDealerId%3D20315%26---%3D%257B%2522featureappsection%2522%253A%2522%252F%2522%257D&sessionTimeout=1800&ui_locales=de-DE+de"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.volkswagen-nutzfahrzeuge.de/app/authproxy/login?fag=vwn-de,vwag-weconnect&scope-vwn-de=profile,profession,address,phone,dealers,carConfigurations,cars,vin&scope-vwag-weconnect=openid,mbb&prompt-vwn-de=login&prompt-vwag-weconnect=none&redirectUrl=https://www.volkswagen-nutzfahrzeuge.de/de.html%3FmyDealerId%3D20315%26---%3D%257B%2522featureappsection%2522%253A%2522%252F%2522%257D&sessionTimeout=1800&ui_locales=de-DE+de"
+        }
+       }
+      },
+      {
+       "name": "Anmelden als Gewerbekunde",
+       "key": "anmelden als gewerbekunde",
+       "role": "toggle",
+       "kind": "account",
+       "sel": "#reactmount>div>div>div>div:nth-of-type(3)>section>div>div:nth-of-type(4)>div>aside>div>div:nth-of-type(2)>div:nth-of-type(3)>a:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        49,
+        492,
+        325,
+        44
+       ],
+       "actions": {
+        "click": null,
+        "key": {
+         "opened": false,
+         "navigates": "https://www.volkswagen-nutzfahrzeuge.de/app/authproxy/login?fag=vwn-de-cidk&scope-vwn-de-cidk=openid&prompt-vwn-de-cidk=login&redirectUrl=https://www.volkswagen-nutzfahrzeuge.de/de.html%3FmyDealerId%3D20315%26---%3D%257B%2522featureappsection%2522%253A%2522%252F%2522%257D&sessionTimeout=1800&ui_locales=de-DE+de"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Menü",
+     "key": "menü",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header>nav>ul>li:nth-of-type(4)>button",
+     "expanded": "false",
+     "rect": [
+      342,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Marke",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html?myDealerId=20315"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/nutzungsbedingungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutzerklaerungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html?myDealerId=20315"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=20315"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html?myDealerId=20315"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html?myDealerId=20315"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=20315"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=20315"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=20315"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html?myDealerId=20315"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html?myDealerId=20315"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html?myDealerId=20315"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "Modelle & Konfigurator",
+         "Connect Pro Dienste",
+         "Fahrzeugsuche & Marktplatz",
+         "Branchenlösungen & Gewerbekunden",
+         "Kauf & Finanzierung",
+         "Besitzer & Service",
+         "Elektrisch & Autonom",
+         "California Welt",
+         "Unternehmen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         14,
+         343,
+         804
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-hQfNDv"
+        },
+        {
+         "kind": "animation",
+         "prop": "jUzXzH",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kxVBnB"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "animation",
+         "prop": "fHQnhc",
+         "ms": 200,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.sc-hRcwtX"
+        }
+       ],
+       "shot": "390-007-Men--click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Marke",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html?myDealerId=20315"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/nutzungsbedingungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutzerklaerungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html?myDealerId=20315"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=20315"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html?myDealerId=20315"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html?myDealerId=20315"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=20315"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=20315"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=20315"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html?myDealerId=20315"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html?myDealerId=20315"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html?myDealerId=20315"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "Modelle & Konfigurator",
+         "Connect Pro Dienste",
+         "Fahrzeugsuche & Marktplatz",
+         "Branchenlösungen & Gewerbekunden",
+         "Kauf & Finanzierung",
+         "Besitzer & Service",
+         "Elektrisch & Autonom",
+         "California Welt",
+         "Unternehmen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         14,
+         343,
+         804
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "outline-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-offset",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "animation",
+         "prop": "fHQnhc",
+         "ms": 200,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.sc-hRcwtX"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        }
+       ],
+       "shot": "390-008-Men--key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Menü schließen",
+       "key": "menü schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#navigation-level1>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        315,
+        14,
+        44,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 26
+        },
+        "key": {
+         "opened": false,
+         "hides": 26
+        }
+       }
+      },
+      {
+       "name": "Modelle & Konfigurator",
+       "key": "modelle konfigurator",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#navigation-level1>div:nth-of-type(2)>section:nth-of-type(1)>nav>div>ul>li:nth-of-type(1)>button",
+       "expanded": "false",
+       "rect": [
+        16,
+        112,
+        343,
+        43
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html"
+           },
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html?myDealerId=20315"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/konfiguration-laden.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Schnell verfügbare Fahrzeuge",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Modelle & Konfigurator",
+           "Modelle & Konfigurator"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen",
+           "Vorgängermodelle und Oldtimer"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           390,
+           824
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          }
+         ],
+         "shot": "390-009-Modelle-Konfigurator-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html"
+           },
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html?myDealerId=20315"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/konfiguration-laden.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Schnell verfügbare Fahrzeuge",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Modelle & Konfigurator",
+           "Modelle & Konfigurator"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen",
+           "Vorgängermodelle und Oldtimer"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           390,
+           824
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-offset",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          }
+         ],
+         "shot": "390-010-Modelle-Konfigurator-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_modelle>div:nth-of-type(1)>div>button",
+         "expanded": null,
+         "rect": [
+          16,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 15
+          },
+          "key": {
+           "opened": false,
+           "hides": 15
+          }
+         }
+        },
+        {
+         "name": "Menü schließen",
+         "key": "menü schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_modelle>div:nth-of-type(1)>button",
+         "expanded": null,
+         "rect": [
+          315,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 41
+          },
+          "key": {
+           "opened": false,
+           "hides": 41
+          }
+         }
+        },
+        {
+         "name": "Vorgängermodelle und Oldtimer",
+         "key": "vorgängermodelle und oldtimer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_modelle>div:nth-of-type(2)>section:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+         "expanded": "false",
+         "rect": [
+          16,
+          535,
+          343,
+          37
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Vorgängermodelle Bewährte Modelle und ihre Details entdecken.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle.html?myDealerId=20315"
+             },
+             {
+              "text": "Oldtimer Historische Bullis für Ausflüge und Anlässe mieten.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html?myDealerId=20315"
+             },
+             {
+              "text": "Bulli Historie Bulli Geschichte, Daten und Modelle kompakt erklärt.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html?myDealerId=20315"
+             }
+            ],
+            "headings": [
+             "Vorgängermodelle und Oldtimer",
+             "Vorgängermodelle und Oldtimer"
+            ],
+            "images": 3,
+            "inputs": [],
+            "buttons": [
+             "Zurück",
+             "Menü schließen"
+            ],
+            "options": 0,
+            "rect": [
+             0,
+             0,
+             390,
+             441
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-top-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "background-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-left-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-right-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "animation",
+             "prop": "fHQnhc",
+             "ms": 200,
+             "delay": 0,
+             "easing": "linear",
+             "target": "div.sc-hRcwtX"
+            }
+           ],
+           "shot": "390-011-Vorg-ngermodelle-und-Oldtimer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Vorgängermodelle Bewährte Modelle und ihre Details entdecken.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle.html?myDealerId=20315"
+             },
+             {
+              "text": "Oldtimer Historische Bullis für Ausflüge und Anlässe mieten.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html?myDealerId=20315"
+             },
+             {
+              "text": "Bulli Historie Bulli Geschichte, Daten und Modelle kompakt erklärt.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html?myDealerId=20315"
+             }
+            ],
+            "headings": [
+             "Vorgängermodelle und Oldtimer",
+             "Vorgängermodelle und Oldtimer"
+            ],
+            "images": 3,
+            "inputs": [],
+            "buttons": [
+             "Zurück",
+             "Menü schließen"
+            ],
+            "options": 0,
+            "rect": [
+             0,
+             0,
+             390,
+             441
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "border-top-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "background-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-left-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-right-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "outline-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "outline-offset",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "outline-width",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "box-shadow",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "animation",
+             "prop": "fHQnhc",
+             "ms": 200,
+             "delay": 0,
+             "easing": "linear",
+             "target": "div.sc-hRcwtX"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.sc-hQfNDv"
+            },
+            {
+             "kind": "animation",
+             "prop": "jUzXzH",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.sc-kxVBnB"
+            }
+           ],
+           "shot": "390-012-Vorg-ngermodelle-und-Oldtimer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": [
+          {
+           "name": "Zurück",
+           "key": "zurück",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#navigation-level3--_de_modelle_vorgaengermodelle-und-oldtimer>div:nth-of-type(1)>div>button",
+           "expanded": null,
+           "rect": [
+            16,
+            14,
+            44,
+            44
+           ],
+           "actions": {
+            "click": {
+             "opened": false,
+             "hides": 10
+            },
+            "key": {
+             "opened": false,
+             "hides": 10
+            }
+           }
+          },
+          {
+           "name": "Menü schließen",
+           "key": "menü schließen",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#navigation-level3--_de_modelle_vorgaengermodelle-und-oldtimer>div:nth-of-type(1)>button",
+           "expanded": null,
+           "rect": [
+            315,
+            14,
+            44,
+            44
+           ],
+           "actions": {
+            "click": {
+             "opened": false,
+             "hides": 51
+            },
+            "key": {
+             "opened": false,
+             "hides": 51
+            }
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Connect Pro Dienste",
+       "key": "connect pro dienste",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#navigation-level1>div:nth-of-type(2)>section:nth-of-type(1)>nav>div>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        16,
+        155,
+        343,
+        43
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Übersicht Connect Pro Dienste Digitale Lösungen für effiziente Flottenverwaltung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html?myDealerId=20315"
+           },
+           {
+            "text": "Connect Pro Die digitale Flottenlösung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html?myDealerId=20315"
+           },
+           {
+            "text": "Proactive Service Wartungsbedarfe frühzeitig erkennen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/proactive-service.html?myDealerId=20315"
+           },
+           {
+            "text": "Fleet Interface Data Die markenübergreifende Datenschnittstelle",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/fleet-interface-data.html?myDealerId=20315"
+           },
+           {
+            "text": "myVolkswagen Business Ihr Geschäftskundenportal",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/myvolkswagen-business.html?myDealerId=20315"
+           },
+           {
+            "text": "Multistop Pathfinder Effizienter Ausliefern",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Connect Pro Dienste"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           390,
+           725
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 1000,
+           "delay": 0,
+           "easing": "cubic-bezier(0.14, 1.12, 0.67, 0.99)",
+           "target": "img.sc-gvZAcH"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          }
+         ],
+         "shot": "390-013-Connect-Pro-Dienste-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Übersicht Connect Pro Dienste Digitale Lösungen für effiziente Flottenverwaltung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html?myDealerId=20315"
+           },
+           {
+            "text": "Connect Pro Die digitale Flottenlösung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html?myDealerId=20315"
+           },
+           {
+            "text": "Proactive Service Wartungsbedarfe frühzeitig erkennen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/proactive-service.html?myDealerId=20315"
+           },
+           {
+            "text": "Fleet Interface Data Die markenübergreifende Datenschnittstelle",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/fleet-interface-data.html?myDealerId=20315"
+           },
+           {
+            "text": "myVolkswagen Business Ihr Geschäftskundenportal",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/myvolkswagen-business.html?myDealerId=20315"
+           },
+           {
+            "text": "Multistop Pathfinder Effizienter Ausliefern",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Connect Pro Dienste"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           390,
+           725
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-offset",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          }
+         ],
+         "shot": "390-014-Connect-Pro-Dienste-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_connect-pro-dienste>div:nth-of-type(1)>div>button",
+         "expanded": null,
+         "rect": [
+          16,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 15
+          },
+          "key": {
+           "opened": false,
+           "hides": 15
+          }
+         }
+        },
+        {
+         "name": "Menü schließen",
+         "key": "menü schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_connect-pro-dienste>div:nth-of-type(1)>button",
+         "expanded": null,
+         "rect": [
+          315,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 41
+          },
+          "key": {
+           "opened": false,
+           "hides": 41
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 64,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -64,
+     "height": 111,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 64,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 64,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 14,
+   "truncated": "request-budget",
+   "loads": 12,
+   "requests": 600,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8039,
+    "samples": 14,
+    "excluded": 0,
+    "regions": []
+   }
+  },
+  "1440": {
+   "root": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header",
+   "controls": [
+    {
+     "name": "Volkswagen Nutzfahrzeuge",
+     "key": "volkswagen nutzfahrzeuge",
+     "role": "link",
+     "kind": "link",
+     "sel": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header>nav>div>div>span>a",
+     "href": "https://www.volkswagen-nutzfahrzeuge.de/de.html?myDealerId=20315",
+     "expanded": null,
+     "rect": [
+      60,
+      17,
+      30,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Menü",
+     "key": "menü",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#reactmount>div>div>div>div:nth-of-type(1)>div>div>header>nav>div>ul>li:nth-of-type(1)>button",
+     "expanded": "false",
+     "rect": [
+      240,
+      19,
+      38,
+      26
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Marke",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html?myDealerId=20315"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/nutzungsbedingungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutzerklaerungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html?myDealerId=20315"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=20315"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html?myDealerId=20315"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html?myDealerId=20315"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=20315"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=20315"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=20315"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html?myDealerId=20315"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html?myDealerId=20315"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html?myDealerId=20315"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "Modelle & Konfigurator",
+         "Connect Pro Dienste",
+         "Fahrzeugsuche & Marktplatz",
+         "Branchenlösungen & Gewerbekunden",
+         "Kauf & Finanzierung",
+         "Besitzer & Service",
+         "Elektrisch & Autonom",
+         "California Welt",
+         "Unternehmen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         60,
+         14,
+         405,
+         860
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "right",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kAyceB"
+        },
+        {
+         "kind": "transition",
+         "prop": "left",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kAyceB"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kAyceB"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kAyceB"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "animation",
+         "prop": "fHQnhc",
+         "ms": 200,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.sc-hRcwtX"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-hQfNDv"
+        },
+        {
+         "kind": "animation",
+         "prop": "jUzXzH",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kxVBnB"
+        }
+       ],
+       "shot": "1440-001-Men--click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Marke",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html?myDealerId=20315"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/nutzungsbedingungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutzerklaerungen.html?myDealerId=20315"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html?myDealerId=20315"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=20315"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html?myDealerId=20315"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html?myDealerId=20315"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=20315"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=20315"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=20315"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html?myDealerId=20315"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html?myDealerId=20315"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html?myDealerId=20315"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "Modelle & Konfigurator",
+         "Connect Pro Dienste",
+         "Fahrzeugsuche & Marktplatz",
+         "Branchenlösungen & Gewerbekunden",
+         "Kauf & Finanzierung",
+         "Besitzer & Service",
+         "Elektrisch & Autonom",
+         "California Welt",
+         "Unternehmen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         60,
+         14,
+         405,
+         860
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "outline-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-offset",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.sc-gsFSXq"
+        },
+        {
+         "kind": "animation",
+         "prop": "fHQnhc",
+         "ms": 200,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.sc-hRcwtX"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.sc-hQfNDv"
+        },
+        {
+         "kind": "animation",
+         "prop": "jUzXzH",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.sc-kxVBnB"
+        }
+       ],
+       "shot": "1440-002-Men--key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Menü schließen",
+       "key": "menü schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#navigation-level1>div:nth-of-type(1)>button",
+       "expanded": null,
+       "rect": [
+        421,
+        14,
+        44,
+        44
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 26,
+         "panel": {
+          "links": [
+           {
+            "text": "Abbrechen [x]",
+            "href": "javascript:void(0)"
+           },
+           {
+            "text": "Volkswagen Nutzfahrzeuge Impressum",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html"
+           }
+          ],
+          "headings": [
+           "Wir bitten um Ihr Feedback"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Abbrechen [x]",
+           "Ja, teilnehmen",
+           "Abbrechen"
+          ],
+          "options": 0,
+          "rect": [
+           420,
+           135,
+           602,
+           351
+          ]
+         },
+         "expanded": null,
+         "focus": "panel",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "right",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.CmsPlainLink__StyledPlainLink-sc-26ade311-0"
+          },
+          {
+           "kind": "transition",
+           "prop": "left",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.CmsPlainLink__StyledPlainLink-sc-26ade311-0"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.CmsPlainLink__StyledPlainLink-sc-26ade311-0"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.CmsPlainLink__StyledPlainLink-sc-26ade311-0"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.sc-kAyceB"
+          }
+         ],
+         "shot": "1440-003-Men-schlie-en-click.png"
+        },
+        "key": {
+         "opened": false,
+         "hides": 26
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Modelle & Konfigurator",
+       "key": "modelle konfigurator",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#navigation-level1>div:nth-of-type(2)>section:nth-of-type(1)>nav>div>ul>li:nth-of-type(1)>button",
+       "expanded": "false",
+       "rect": [
+        60,
+        112,
+        405,
+        47
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html"
+           },
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html?myDealerId=20315"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/konfiguration-laden.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Schnell verfügbare Fahrzeuge",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Modelle & Konfigurator",
+           "Modelle & Konfigurator"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen",
+           "Vorgängermodelle und Oldtimer"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           1440,
+           880
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          }
+         ],
+         "shot": "1440-004-Modelle-Konfigurator-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html"
+           },
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html?myDealerId=20315"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/konfiguration-laden.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html?myDealerId=20315"
+           },
+           {
+            "text": "Modelle entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html?myDealerId=20315"
+           },
+           {
+            "text": "Schnell verfügbare Fahrzeuge",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Modelle & Konfigurator",
+           "Modelle & Konfigurator"
+          ],
+          "images": 2,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen",
+           "Vorgängermodelle und Oldtimer"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           1440,
+           880
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-offset",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.sc-hQfNDv"
+          },
+          {
+           "kind": "animation",
+           "prop": "jUzXzH",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.sc-kxVBnB"
+          }
+         ],
+         "shot": "1440-005-Modelle-Konfigurator-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_modelle>div:nth-of-type(1)>div>button",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 15
+          },
+          "key": {
+           "opened": false,
+           "hides": 15
+          }
+         }
+        },
+        {
+         "name": "Menü schließen",
+         "key": "menü schließen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_modelle>div:nth-of-type(1)>button",
+         "expanded": null,
+         "rect": [
+          841,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 41
+          },
+          "key": {
+           "opened": false,
+           "hides": 41
+          }
+         }
+        },
+        {
+         "name": "Vorgängermodelle und Oldtimer",
+         "key": "vorgängermodelle und oldtimer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_modelle>div:nth-of-type(2)>section:nth-of-type(2)>ul>li:nth-of-type(4)>button",
+         "expanded": "false",
+         "rect": [
+          478,
+          362,
+          407,
+          37
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Vorgängermodelle Bewährte Modelle und ihre Details entdecken.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle.html?myDealerId=20315"
+             },
+             {
+              "text": "Oldtimer Historische Bullis für Ausflüge und Anlässe mieten.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html?myDealerId=20315"
+             },
+             {
+              "text": "Bulli Historie Bulli Geschichte, Daten und Modelle kompakt erklärt.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html?myDealerId=20315"
+             }
+            ],
+            "headings": [
+             "Vorgängermodelle und Oldtimer",
+             "Vorgängermodelle und Oldtimer"
+            ],
+            "images": 3,
+            "inputs": [],
+            "buttons": [
+             "Zurück",
+             "Menü schließen"
+            ],
+            "options": 0,
+            "rect": [
+             0,
+             0,
+             1440,
+             341
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": 200,
+             "delay": 0,
+             "easing": "ease",
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-top-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "background-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-left-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-right-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "animation",
+             "prop": "fHQnhc",
+             "ms": 200,
+             "delay": 0,
+             "easing": "linear",
+             "target": "div.sc-hRcwtX"
+            }
+           ],
+           "shot": "1440-006-Vorg-ngermodelle-und-Oldtimer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Vorgängermodelle Bewährte Modelle und ihre Details entdecken.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle.html?myDealerId=20315"
+             },
+             {
+              "text": "Oldtimer Historische Bullis für Ausflüge und Anlässe mieten.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html?myDealerId=20315"
+             },
+             {
+              "text": "Bulli Historie Bulli Geschichte, Daten und Modelle kompakt erklärt.",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html?myDealerId=20315"
+             }
+            ],
+            "headings": [
+             "Vorgängermodelle und Oldtimer",
+             "Vorgängermodelle und Oldtimer"
+            ],
+            "images": 3,
+            "inputs": [],
+            "buttons": [
+             "Zurück",
+             "Menü schließen"
+            ],
+            "options": 0,
+            "rect": [
+             0,
+             0,
+             1440,
+             341
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "border-top-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "background-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-bottom-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-left-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "border-right-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "opacity",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "span.sc-cfWevs"
+            },
+            {
+             "kind": "transition",
+             "prop": "outline-color",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "outline-offset",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "outline-width",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "transition",
+             "prop": "box-shadow",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "button.sc-gsFSXq"
+            },
+            {
+             "kind": "animation",
+             "prop": "fHQnhc",
+             "ms": 200,
+             "delay": 0,
+             "easing": "linear",
+             "target": "div.sc-hRcwtX"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.sc-hQfNDv"
+            },
+            {
+             "kind": "animation",
+             "prop": "jUzXzH",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.sc-kxVBnB"
+            }
+           ],
+           "shot": "1440-007-Vorg-ngermodelle-und-Oldtimer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": true,
+          "toggle": false
+         },
+         "children": [
+          {
+           "name": "Zurück",
+           "key": "zurück",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#navigation-level3--_de_modelle_vorgaengermodelle-und-oldtimer>div:nth-of-type(1)>div>button",
+           "expanded": null,
+           "rect": [
+            60,
+            14,
+            44,
+            44
+           ],
+           "actions": {
+            "hover": null,
+            "click": {
+             "opened": false,
+             "hides": 10
+            },
+            "key": {
+             "opened": false,
+             "hides": 10
+            }
+           }
+          },
+          {
+           "name": "Menü schließen",
+           "key": "menü schließen",
+           "role": "toggle",
+           "kind": "menu",
+           "sel": "#navigation-level3--_de_modelle_vorgaengermodelle-und-oldtimer>div:nth-of-type(1)>button",
+           "expanded": null,
+           "rect": [
+            841,
+            14,
+            44,
+            44
+           ],
+           "actions": {
+            "hover": null,
+            "click": {
+             "opened": false,
+             "hides": 51
+            },
+            "key": {
+             "opened": false,
+             "hides": 51
+            }
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "Connect Pro Dienste",
+       "key": "connect pro dienste",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#navigation-level1>div:nth-of-type(2)>section:nth-of-type(1)>nav>div>ul>li:nth-of-type(2)>button",
+       "expanded": "false",
+       "rect": [
+        60,
+        159,
+        405,
+        47
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Übersicht Connect Pro Dienste Digitale Lösungen für effiziente Flottenverwaltung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html?myDealerId=20315"
+           },
+           {
+            "text": "Connect Pro Die digitale Flottenlösung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html?myDealerId=20315"
+           },
+           {
+            "text": "Proactive Service Wartungsbedarfe frühzeitig erkennen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/proactive-service.html?myDealerId=20315"
+           },
+           {
+            "text": "Fleet Interface Data Die markenübergreifende Datenschnittstelle",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/fleet-interface-data.html?myDealerId=20315"
+           },
+           {
+            "text": "myVolkswagen Business Ihr Geschäftskundenportal",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/myvolkswagen-business.html?myDealerId=20315"
+           },
+           {
+            "text": "Multistop Pathfinder Effizienter Ausliefern",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Connect Pro Dienste"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           1440,
+           424
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 1000,
+           "delay": 0,
+           "easing": "cubic-bezier(0.14, 1.12, 0.67, 0.99)",
+           "target": "img.sc-gvZAcH"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.sc-hQfNDv"
+          },
+          {
+           "kind": "animation",
+           "prop": "jUzXzH",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.sc-kxVBnB"
+          }
+         ],
+         "shot": "1440-008-Connect-Pro-Dienste-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Übersicht Connect Pro Dienste Digitale Lösungen für effiziente Flottenverwaltung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html?myDealerId=20315"
+           },
+           {
+            "text": "Connect Pro Die digitale Flottenlösung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html?myDealerId=20315"
+           },
+           {
+            "text": "Proactive Service Wartungsbedarfe frühzeitig erkennen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/proactive-service.html?myDealerId=20315"
+           },
+           {
+            "text": "Fleet Interface Data Die markenübergreifende Datenschnittstelle",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/fleet-interface-data.html?myDealerId=20315"
+           },
+           {
+            "text": "myVolkswagen Business Ihr Geschäftskundenportal",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/myvolkswagen-business.html?myDealerId=20315"
+           },
+           {
+            "text": "Multistop Pathfinder Effizienter Ausliefern",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html?myDealerId=20315"
+           }
+          ],
+          "headings": [
+           "Connect Pro Dienste"
+          ],
+          "images": 6,
+          "inputs": [],
+          "buttons": [
+           "Zurück",
+           "Menü schließen"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           1440,
+           424
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "span.sc-DVSzx"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-offset",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.sc-gsFSXq"
+          },
+          {
+           "kind": "animation",
+           "prop": "fHQnhc",
+           "ms": 200,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.sc-hRcwtX"
+          }
+         ],
+         "shot": "1440-009-Connect-Pro-Dienste-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#navigation-level2--_de_connect-pro-dienste>div:nth-of-type(1)>div>button",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 15
+          },
+          "key": {
+           "opened": false,
+           "hides": 15
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 64,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -64,
+     "height": 117,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 64,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 64,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 9,
+   "truncated": "request-budget",
+   "loads": 16,
+   "requests": 645,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8561,
+    "samples": 15,
+    "excluded": 0,
+    "regions": []
+   }
+  }
+ },
+ "probe": "nutzfahrzeuge"
+}

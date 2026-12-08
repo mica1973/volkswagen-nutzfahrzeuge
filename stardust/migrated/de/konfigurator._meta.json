@@ -1,0 +1,150 @@
+{
+  "slug": "de-konfigurator-html",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "de-modelle-html",
+  "modules": [
+    "model-tiles",
+    "columns",
+    "metadata"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "cf7e9f6e0f10",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Konfigurator: Hier gestalten Sie Ihr Nutzfahrzeug",
+    "description": "Stellen Sie Ihr perfektes Nutzfahrzeug zusammen: individuell, flexibel und nach Ihren Wünschen. Jetzt konfigurieren!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Konfigurator: Hier gestalten Sie Ihr Nutzfahrzeug",
+    "description": "Stellen Sie Ihr perfektes Nutzfahrzeug zusammen: individuell, flexibel und nach Ihren Wünschen. Jetzt konfigurieren!",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html"
+  },
+  "migratedAt": "2026-12-07T17:23:32Z",
+  "designSha": "b4b54c4404ce",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e974023fb08f",
+  "sourceProposedSha": "751e1df73045",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-modelle-html",
+  "archetypeSha": "dc2b69a8bebc",
+  "variants": [
+    "model-tiles grid columns links"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: offsets: 8 step(s), 364px total — −52px at y=56, −34px at y=189, +1px at y=2287, +40px at y=3201, −234px at y=3751, −1px at y=4247, … 2 more (bound 50px) — over the roster tolerance 249px; Δh 280px > 5% of 4989; content MISSING 1 / HIDDEN 0 — aligned 8.03% (unaligned 17.58%), offsets 364px, height delta 280px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: content MISSING 1 / HIDDEN 0 — aligned 4.17% (unaligned 23.01%), offsets 348px, height delta 328px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 0 P2 (delivery-lint --path /de/konfigurator)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/modelle/caddy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/konfiguration-laden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/konfigurator.html",
+  "outputPathDefault": null,
+  "sidecar": "de/konfigurator._meta.json",
+  "driverVersion": "1"
+}

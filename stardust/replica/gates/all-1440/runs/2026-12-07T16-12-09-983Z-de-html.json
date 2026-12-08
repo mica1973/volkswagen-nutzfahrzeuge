@@ -1,0 +1,220 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T16:12:09.982Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-html",
+      "path": "/de",
+      "template": "de-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 29.88,
+      "textPct": 22.39,
+      "heightDelta": 199,
+      "originH": 12440,
+      "edsH": 12241,
+      "alignedPct": 8.53,
+      "alignedUsed": true,
+      "totalShift": 369,
+      "steps": [
+        {
+          "y": 2345,
+          "shift": -19,
+          "cumulative": -19
+        },
+        {
+          "y": 2646,
+          "shift": -14,
+          "cumulative": -33
+        },
+        {
+          "y": 4649,
+          "shift": -48,
+          "cumulative": -81
+        },
+        {
+          "y": 7148,
+          "shift": -198,
+          "cumulative": -279
+        },
+        {
+          "y": 8277,
+          "shift": -1,
+          "cumulative": -280
+        },
+        {
+          "y": 8661,
+          "shift": 1,
+          "cumulative": -279
+        },
+        {
+          "y": 10625,
+          "shift": 80,
+          "cumulative": -199
+        },
+        {
+          "y": 10799,
+          "shift": -1,
+          "cumulative": -200
+        },
+        {
+          "y": 11216,
+          "shift": 1,
+          "cumulative": -199
+        },
+        {
+          "y": 11558,
+          "shift": -1,
+          "cumulative": -200
+        },
+        {
+          "y": 11602,
+          "shift": 1,
+          "cumulative": -199
+        },
+        {
+          "y": 11727,
+          "shift": -1,
+          "cumulative": -200
+        }
+      ],
+      "offsetBound": 124,
+      "offsetTolerance": 622,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 4 / HIDDEN 0 (+1 control state)",
+        "units off 0 hidden 0 missing 0 — 3 selector error(s): [data-testid=\"cartile\"]=.cartile — no visible unit on the served side (5 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.xc > li — no visible unit on the served side (9 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 369px total, largest step 198px (strict bound 124px, tolerance 622px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 25,
+        "hiddenButtons": 0,
+        "findings": 59,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 376,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.34%)",
+      "reference": "stardust/replica/gates/de-html-1440",
+      "noiseFloor": 0.34,
+      "variableRows": 376,
+      "hint": null,
+      "hotBands": [
+        "0-500:59.5%",
+        "500-1000:26.9%",
+        "1500-2000:15.3%",
+        "2500-3000:17.8%",
+        "3000-3500:44.4%",
+        "3500-4000:30.9%",
+        "4500-5000:25.1%",
+        "5000-5500:18.8%",
+        "5500-6000:39.2%",
+        "6000-6500:48.4%",
+        "7000-7500:17%",
+        "7500-8000:34.9%",
+        "8000-8500:68.9%",
+        "8500-9000:64.2%",
+        "9000-9500:37.9%",
+        "9500-10000:54.1%",
+        "10000-10500:57%"
+      ],
+      "error": null
+    }
+  ]
+}

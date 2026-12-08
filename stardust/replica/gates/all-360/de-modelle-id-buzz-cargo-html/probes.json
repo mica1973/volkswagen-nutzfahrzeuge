@@ -1,0 +1,222 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T10:04:31.703Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 3,
+   "hiddenHeadings": 0,
+   "extraHeadings": 6,
+   "missingLinks": 7,
+   "hiddenLinks": 0,
+   "movedLinks": 2,
+   "extraLinks": 22,
+   "missingButtons": 29,
+   "hiddenButtons": 1,
+   "controlState": 0,
+   "countDeltas": 5,
+   "findings": 69,
+   "structural": 9,
+   "missing": 10,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 2,
+   "horizontal": 31,
+   "offPage": 144,
+   "textNodes": 405,
+   "controls": 245,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zu den türen",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der caddy cargo",
+    "cutMin": 44,
+    "cutMax": 225
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der caddy cargo",
+    "cutMin": 44,
+    "cutMax": 170
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.tech-data-list",
+    "path": "ul.tech-data-list > li > div.tech-data-label > p",
+    "text": "maximale nutzlast",
+    "cutMin": 50,
+    "cutMax": 54
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "4. id. buzz cargo - energieverbrauch kombiniert: 20,9 – 18,9",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "exterieur (5)",
+    "cutMin": 46,
+    "cutMax": 155
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "exterieur (5)",
+    "cutMin": 34,
+    "cutMax": 143
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#digital-flexibel-und-dennoch-robust > a > strong",
+    "text": "und dennoch robust",
+    "cutMin": 20,
+    "cutMax": 105
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-den-türen",
+    "text": "details zu den",
+    "cutMin": 99,
+    "cutMax": 99
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-radio-und-navigation",
+    "text": "details zu",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-myvolkswagen-business",
+    "text": "details zu",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-unterwegs-laden",
+    "text": "details zu",
+    "cutMin": 65,
+    "cutMax": 65
+   }
+  ],
+  "origin": {
+   "textClipped": 5,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 3,
+   "scrollHidden": 3,
+   "horizontal": 36,
+   "offPage": 209,
+   "textNodes": 901,
+   "controls": 417,
+   "total": 6
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 13,
+   "within": 102,
+   "off": 3,
+   "hidden": 0,
+   "missing": 15,
+   "errors": 0,
+   "requiredOff": 18
+  },
+  "required": true,
+  "errors": []
+ }
+}

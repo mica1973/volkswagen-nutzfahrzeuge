@@ -1,0 +1,39 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footnotes",
+  "title": "Footnotes",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".footnotes ol",
+      "description": "numbered page disclaimers; moved into the footer disclaimer band"
+    }
+  ],
+  "properties": [
+    {
+      "name": "notes",
+      "type": "list",
+      "part": "list",
+      "description": "rows [number | text]",
+      "of": [
+        {
+          "name": "number",
+          "type": "text",
+          "part": "list",
+          "description": "e.g. 1."
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "part": "list",
+          "description": "paragraphs"
+        }
+      ]
+    }
+  ]
+}

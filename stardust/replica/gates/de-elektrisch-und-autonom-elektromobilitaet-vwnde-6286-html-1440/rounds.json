@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T03-53-41-453Z",
+          "at": "2026-12-08T03:58:44.297Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T05-24-04-775Z",
+          "at": "2026-12-08T05:26:58.268Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.308Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "second counted round (all-2026-12-08T05-24-04-775Z, decided at 2 of 3 — the residual classes are probe/transport, not fixable in this unit): pixel aligned 6.03% and Δh -239 pass; content MISSING 12 — the nbab (newsletter/advisor) at-rest state, model-card footnote reference link texts (footnote <button>s authored as <sup>n</sup>), the Der California card; units off 26 / missing 3 — text-teaser card offsets (dx 47-59 px) — probe/transport classes, no visible content lost beyond those",
+          "at": "2026-12-08T06:31:51.085Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

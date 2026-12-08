@@ -1,0 +1,291 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-rechtliches-kontakt-cyber-security-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-rechtliches-kontakt-cyber-security-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5008,
+    "mode": "overlap"
+  },
+  "heightDelta": 37,
+  "differingPixels": 184034,
+  "pct": 2.55,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-rechtliches-kontakt-cyber-security-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.25,
+  "textBoxes": 176,
+  "textPixels": 1142859,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5008,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.08,
+    "differingPixels": 78610,
+    "compared": {
+      "width": 1440,
+      "height": 5046,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1310,
+        "shift": -8,
+        "cumulative": -8
+      },
+      {
+        "y": 1552,
+        "shift": -8,
+        "cumulative": -16
+      },
+      {
+        "y": 2056,
+        "shift": -3,
+        "cumulative": -19
+      },
+      {
+        "y": 3155,
+        "shift": -8,
+        "cumulative": -27
+      },
+      {
+        "y": 3396,
+        "shift": -8,
+        "cumulative": -35
+      },
+      {
+        "y": 3742,
+        "shift": -2,
+        "cumulative": -37
+      },
+      {
+        "y": 3903,
+        "shift": -1,
+        "cumulative": -38
+      },
+      {
+        "y": 4910,
+        "shift": 1,
+        "cumulative": -37
+      }
+    ],
+    "maxOffset": 38,
+    "totalShift": 39,
+    "insertedRows": 1,
+    "deletedRows": 38,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.4,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.9,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.6,
+        "unaligned": 4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3.9,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1,
+        "unaligned": 3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.8,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5045,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-rechtliches-kontakt-cyber-security-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 50,
+    "totalShift": 39,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/kontakt-cyber-security",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/kontakt-cyber-security",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/kontakt-cyber-security.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f6b1d9f79d82e56e",
+      "reference": "7810fcc78e3db752",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "993def7856d0b65b",
+      "instruments": "d6218edebfcf3990",
+      "page content": "5208f05396b5746c",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block hero": "588ba99ffeb7b3d6",
+      "block single-column": "3c70fecf8290ea0f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 111,
+          "controls": 43,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 270,
+          "controls": 173,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:17:08.612Z"
+  }
+}

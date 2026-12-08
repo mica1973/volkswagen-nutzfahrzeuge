@@ -1,0 +1,638 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T08:57:45.721Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/online-fahrzeugbewertung.html",
+  "at": "2026-12-08T05:17:13.777Z",
+  "docH": 4725
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/kauf-und-finanzierung/online-fahrzeugbewertung",
+  "at": "2026-12-08T08:57:45.630Z",
+  "docH": 4669
+ },
+ "results": [
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:ich fahre keinen volkswagen . kann ich m",
+       "role": "button",
+       "text": "ich fahre keinen volkswagen . kann ich mein fahrzeug trotzde",
+       "edsText": "ich fahre keinen volkswagen. kann ich mein fahrzeug trotzdem",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:ich fahre keinen volkswagen . kann ich m",
+       "role": "heading",
+       "text": "ich fahre keinen volkswagen . kann ich mein fahrzeug trotzde",
+       "edsText": "ich fahre keinen volkswagen. kann ich mein fahrzeug trotzdem",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#ich-fahre-keinen-volkswagen-kann-ich-mein-fahrzeug-trotzdem-verkaufen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "ich fahre keinen . kann ich mein fahrzeug trotzdem verkaufen",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 614,
+       "h": 22,
+       "absY": 3406,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:ich fahre keinen . kann ich mein fahrzeu"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 138,
+       "y": 15,
+       "w": 100,
+       "h": 22,
+       "absY": 3406,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 3391,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 3266,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": -125,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wie wird der wert meines aktuellen fahrz",
+       "role": "button",
+       "text": "wie wird der wert meines aktuellen fahrzeugs berechnet?",
+       "edsText": "wie wird der wert meines aktuellen fahrzeugs berechnet?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:wie wird der wert meines aktuellen fahrz",
+       "role": "heading",
+       "text": "wie wird der wert meines aktuellen fahrzeugs berechnet?",
+       "edsText": "wie wird der wert meines aktuellen fahrzeugs berechnet?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#wie-wird-der-wert-meines-aktuellen-fahrzeugs-berechnet",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 3448,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 3323,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": -125,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:welche vorteile bietet die online-fahrze",
+       "role": "button",
+       "text": "welche vorteile bietet die online-fahrzeugbewertung?",
+       "edsText": "welche vorteile bietet die online-fahrzeugbewertung?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:welche vorteile bietet die online-fahrze",
+       "role": "heading",
+       "text": "welche vorteile bietet die online-fahrzeugbewertung?",
+       "edsText": "welche vorteile bietet die online-fahrzeugbewertung?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#welche-vorteile-bietet-die-online-fahrzeugbewertung",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 3505,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 3380,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": -125,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:gibt es zusätzliche gebühren oder kosten",
+       "role": "button",
+       "text": "gibt es zusätzliche gebühren oder kosten im zusammenhang mit",
+       "edsText": "gibt es zusätzliche gebühren oder kosten im zusammenhang mit",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:gibt es zusätzliche gebühren oder kosten",
+       "role": "heading",
+       "text": "gibt es zusätzliche gebühren oder kosten im zusammenhang mit",
+       "edsText": "gibt es zusätzliche gebühren oder kosten im zusammenhang mit",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#gibt-es-zusätzliche-gebühren-oder-kosten-im-zusammenhang-mit-der-fahrzeugbewertung-von-volkswagen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 778,
+       "y": 15,
+       "w": 100,
+       "h": 22,
+       "absY": 3577,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 3562,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 3437,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": -125,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 3,
+  "errors": 0,
+  "requiredOff": 3
+ }
+}

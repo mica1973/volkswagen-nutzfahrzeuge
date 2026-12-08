@@ -1,0 +1,199 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:26:24.837Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 4,
+   "missingButtons": 2,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 7,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 18,
+   "offPage": 94,
+   "textNodes": 162,
+   "controls": 147,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "mehr zu parkposition",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "digitale extras",
+    "cutMin": 57,
+    "cutMax": 86
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "digitale extras",
+    "cutMin": 57,
+    "cutMax": 86
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "ehybrid (1)",
+    "cutMin": 85,
+    "cutMax": 85
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "ehybrid (1)",
+    "cutMin": 43,
+    "cutMax": 43
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#mehr-zu-parkposition",
+    "text": "mehr zu",
+    "cutMin": 52,
+    "cutMax": 52
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "upgrades (5)",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#mehr-zu-sprachbedienungsprachassistent",
+    "text": "mehr zu",
+    "cutMin": 48,
+    "cutMax": 48
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#mehr-zu-sprachbedienungsprachassistent > strong",
+    "text": "sprachbedienung/sprachassistent",
+    "cutMin": 268,
+    "cutMax": 268
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "22. darstellung kann je nach app-version und software-versio",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "2. darstellung kann je nach app-version und software-version",
+    "cutMin": 176,
+    "cutMax": 176
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-title > h3#verbinden-sie-ihr-smartphone-ganz-einfach-mit-ihrem-volkswagen-nutzfahrzeug--für-musik-navigation-und-smarte-funktionen-direkt-auf-dem-infotainment-system > strong",
+    "text": "verbinden sie ihr smartphone ganz einfach mit ihrem volkswag",
+    "cutMin": 253,
+    "cutMax": 253
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.cards-list",
+    "path": "ul.cards-list > li.cards-card > div.cards-title > h3#verbinden-sie-ihr-smartphone-ganz-einfach-mit-ihrem-volkswagen-nutzfahrzeug--für-musik-navigation-und-smarte-funktionen-direkt-auf-dem-infotainment-system",
+    "text": "– für musik, navigation und smarte funktionen direkt auf dem",
+    "cutMin": 222,
+    "cutMax": 222
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 21,
+   "offPage": 98,
+   "textNodes": 320,
+   "controls": 281,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "sectionMetadata": "server-rendered: style -> classes on the section div, other keys -> data-* (verified on /nav.plain.html 2026-12-07); scripts/aem.js decorateSections does not read a section-metadata block",
+  "trustedTypes": "default policy in scripts/scripts.js (head.html CSP require-trusted-types-for 'script')",
+  "fonts": "styles/fonts.css via loadFonts(); metric-matched vw-head-fallback / vw-text-fallback in styles/styles.css",
+  "tokens": "styles/tokens.css generated from design/tokens, loaded before styles/styles.css in head.html",
+  "chrome": "overlay: body > header sticky, --nav-height 0; page metadata `header-style: solid` = white bar at rest + main padding-top 64px",
+  "documentLang": "de",
+  "breakpoints": [560, 960, 1280, 1600, 2560],
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "probedAt": "2026-12-07"
+}

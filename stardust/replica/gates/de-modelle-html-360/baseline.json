@@ -1,0 +1,68 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-07T13:39:00.052Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html",
+  "width": 360,
+  "vh": 900,
+  "height": 10116,
+  "settle": true,
+  "chunks": 12,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 33,
+    "intervals": 4,
+    "chains": 29,
+    "delays": [
+      2000,
+      2500,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 10116,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    10116,
+    10116
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-07T13:39:37.817Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

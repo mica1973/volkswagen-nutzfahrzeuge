@@ -1,0 +1,2863 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-08T09:52:33.012Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html",
+  "at": "2026-12-08T09:52:32.823Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3217,
+  "root": "main.sc-gTRfyF.jqlEsS",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.sc-bBeLUv.iFzeAy > span.TopBar__StyledLogoWrapper-sc-f00757e4-2.jzwAvr > a.CmsPlainLink__StyledPlainLink-sc-26ade311-0.iqQWlI",
+    "x": 15,
+    "y": 17,
+    "w": 30,
+    "h": 30,
+    "text": "volkswagen nutzfahrzeuge",
+    "href": "/de.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.sc-bBeLUv.iFzeAy > div.sc-ihgnxF.bjmCDa > span.sc-aXZVg.jrdyiy",
+    "x": 53,
+    "y": 24,
+    "w": 102,
+    "h": 16,
+    "text": "Nutzfahrzeuge"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > div.sc-bSoiow.DbSqE > button.sc-iMWBiJ.iFLIug",
+    "x": 193,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "ausschließlich service"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li > button.sc-iMWBiJ.dFMJzK",
+    "x": 233,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "suche"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li > button.sc-iMWBiJ.dFMJzK",
+    "x": 273,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "anmelden"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li.sc-hwdzOV.cBFZsb > button.sc-iMWBiJ.dFMJzK",
+    "x": 313,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "menü"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li.sc-hwdzOV.cBFZsb > button.sc-iMWBiJ.dFMJzK",
+    "x": 313,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "label": "menü",
+    "value": "menü",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.HeadlineWrapper-sc-1irwpef.cqbWLH > span.sc-lcDspb.omFQm > strong.sc-lcDspb.cuAQDU",
+    "x": 24,
+    "y": 79,
+    "w": 95,
+    "h": 20,
+    "text": "Händlersuche"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.sc-jwiwYR.dLnPeK > div.sc-feNsHI.iyaZhc > span.sc-htLNJe.bYWriF",
+    "x": 42,
+    "y": 123,
+    "w": 276,
+    "h": 14,
+    "text": "PLZ, Ort oder Name"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.sc-jwiwYR.dLnPeK > div.sc-feNsHI.iyaZhc > input.sc-ddfnNw.lcoLHz",
+    "x": 42,
+    "y": 137,
+    "w": 276,
+    "h": 24,
+    "label": "plz, ort oder name",
+    "value": "amann gmbh & co. kg",
+    "via": "combobox"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.FilterButtonsContainer-sc-w62t9m.kiOQzB > div.FilterTagWrapper-sc-1xv0iir.cetWRa > button.sc-cVrUCI.cFlRzA",
+    "x": 26,
+    "y": 189,
+    "w": 128,
+    "h": 32,
+    "text": "filterauswahl"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MobileDisplaySwitchContainer-sc-hlgjp4.jkqUGD > div.sc-fIyekj.csuEHm > button.sc-beFZkB.eNCvrU",
+    "x": 26,
+    "y": 241,
+    "w": 154,
+    "h": 38,
+    "text": "list"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.MobileDisplaySwitchContainer-sc-hlgjp4.jkqUGD > div.sc-fIyekj.csuEHm > button.sc-beFZkB.gmrerI",
+    "x": 180,
+    "y": 241,
+    "w": 154,
+    "h": 38,
+    "text": "map"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.sc-jCrQrq.bishJx > div.sc-lcDspb.fOViYh",
+    "x": 38,
+    "y": 311,
+    "w": 158,
+    "h": 17,
+    "text": "Amann GmbH & Co. KG"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ServiceTagsWrapper-sc-p9t5rx.gsMyiC > div.sc-fTZNKr.fpoUOK > div.sc-lcDspb.foJGRF",
+    "x": 46,
+    "y": 339,
+    "w": 43,
+    "h": 21,
+    "text": "Service"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.LeftContainer-sc-1377ly3.gVTJJk > div.AddressDetailContainer-sc-xaq6uu.kTHFOp > p.sc-lcDspb.eRuArP",
+    "x": 38,
+    "y": 382,
+    "w": 135,
+    "h": 38,
+    "text": "Ostbahnstraße 130 91217 Hersbruck"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.AddressDetailContainer-sc-xaq6uu.kTHFOp > div.RoutePlannerContainer-sc-qhst2t.hsCuHf > a.sc-eIGzw.jZrmJp",
+    "x": 38,
+    "y": 429,
+    "w": 105,
+    "h": 24,
+    "text": "routenplanung",
+    "href": "/maps/dir//Ostbahnstra%C3%9Fe%20130%20%0A91217%20Hersbruck/@49.49906,11.42617,10z"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sc-eZNQZU.hHHqwf > div.WorkingHoursContainer-sc-91zq0z.cjLJfu > div.AvailabilityContainer-sc-13d4j6s.gbVrdz",
+    "x": 38,
+    "y": 478,
+    "w": 284,
+    "h": 18,
+    "text": "Geöffnet bis 18:00"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.AverageRatingContainer-sc-1w5mxv6.dnGMTC > div.sc-lcDspb.eaUqJ > span",
+    "x": 119,
+    "y": 530,
+    "w": 22,
+    "h": 20,
+    "text": "4.8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.RatingContainer-sc-12thh3u.lkSJZm > div.LabelContainer-sc-appuv7.bolWJN > p.sc-lcDspb.eaUqJ",
+    "x": 180,
+    "y": 521,
+    "w": 113,
+    "h": 38,
+    "text": "56 Bewertungen"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ReviewContainer-sc-iwapbi.hNnShB > div.RatingContainer-sc-12thh3u.lkSJZm > button.sc-eIGzw.iPteCS",
+    "x": 298,
+    "y": 528,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.CTAContainer-sc-nanukx.jzKMKm > div > button.sc-eIGzw.jZrmJp",
+    "x": 38,
+    "y": 584,
+    "w": 28,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sc-eZNQZU.hHHqwf > div.CTAContainer-sc-nanukx.jzKMKm > button.sc-eIGzw.jZrmJp",
+    "x": 66,
+    "y": 589,
+    "w": 217,
+    "h": 18,
+    "text": "kontaktinformationen anzeigen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledMainNavWrap-sc-2e7c1bdb-2.gjNnTx > nav.sc-kWtpeL.dZabIg > h2.sc-aXZVg.kkRyhg",
+    "x": 45,
+    "y": 1078,
+    "w": 120,
+    "h": 17,
+    "level": 2,
+    "text": "über volkswagen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1115,
+    "w": 34,
+    "h": 29,
+    "text": "news",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1144,
+    "w": 84,
+    "h": 29,
+    "text": "unternehmen",
+    "href": "/de/unternehmen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1173,
+    "w": 48,
+    "h": 29,
+    "text": "karriere",
+    "href": "/de.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1202,
+    "w": 74,
+    "h": 29,
+    "text": "großkunden",
+    "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1231,
+    "w": 176,
+    "h": 29,
+    "text": "erklärung zur barrierefreiheit",
+    "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledMainNavWrap-sc-2e7c1bdb-2.gjNnTx > nav.sc-kWtpeL.dZabIg > h2.sc-aXZVg.kkRyhg",
+    "x": 45,
+    "y": 1301,
+    "w": 56,
+    "h": 17,
+    "level": 2,
+    "text": "konzern"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1337,
+    "w": 125,
+    "h": 29,
+    "text": "volkswagen konzern",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1367,
+    "w": 109,
+    "h": 29,
+    "text": "investor relations",
+    "href": "/de/investoren-15766"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1396,
+    "w": 142,
+    "h": 29,
+    "text": "compliance im konzern",
+    "href": "/de/integritaet-und-compliance-15705"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1425,
+    "w": 138,
+    "h": 29,
+    "text": "kontakt cyber security",
+    "href": "/de/rechtliches/kontakt-cyber-security.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1454,
+    "w": 105,
+    "h": 29,
+    "text": "volkswagen pkw",
+    "href": "/de.sso.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledMainNavWrap-sc-2e7c1bdb-2.gjNnTx > nav.sc-kWtpeL.dZabIg > h2.sc-aXZVg.kkRyhg",
+    "x": 45,
+    "y": 1523,
+    "w": 86,
+    "h": 17,
+    "level": 2,
+    "text": "social media"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1560,
+    "w": 58,
+    "h": 29,
+    "text": "facebook",
+    "href": "/VolkswagenNutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1589,
+    "w": 62,
+    "h": 29,
+    "text": "instagram",
+    "href": "/volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1618,
+    "w": 50,
+    "h": 29,
+    "text": "youtube",
+    "href": "/c/vwnutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1647,
+    "w": 38,
+    "h": 29,
+    "text": "tiktok",
+    "href": "/@volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1676,
+    "w": 51,
+    "h": 29,
+    "text": "linkedin",
+    "href": "/company/volkswagen-commercial-vehicles-/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1730,
+    "w": 67,
+    "h": 21,
+    "text": "impressum",
+    "href": "/de/rechtliches/impressum.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 137,
+    "y": 1730,
+    "w": 137,
+    "h": 21,
+    "text": "nutzungsbedingungen",
+    "href": "/de/rechtliches/nutzungsbedingungen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1766,
+    "w": 148,
+    "h": 21,
+    "text": "datenschutzerklärungen",
+    "href": "/de/rechtliches/datenschutzerklaerungen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1802,
+    "w": 104,
+    "h": 21,
+    "text": "cookie-richtlinie",
+    "href": "/de/rechtliches/cookie.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1838,
+    "w": 135,
+    "h": 21,
+    "text": "lizenzhinweise dritter",
+    "href": "/de/rechtliches/lizenzhinweise-dritter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1874,
+    "w": 232,
+    "h": 21,
+    "text": "angaben zum digital service act (dsa)",
+    "href": "/de/rechtliches/digital-service-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1910,
+    "w": 72,
+    "h": 21,
+    "text": "eu data act",
+    "href": "/de/rechtliches/eu-data-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1946,
+    "w": 200,
+    "h": 21,
+    "text": "produktsicherheitsinformationen",
+    "href": "/de/rechtliches/produktsicherheitsinformationen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1982,
+    "w": 54,
+    "h": 21,
+    "text": "rückrufe",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 124,
+    "y": 1982,
+    "w": 74,
+    "h": 21,
+    "text": "vorschriften",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 224,
+    "y": 1982,
+    "w": 47,
+    "h": 21,
+    "text": "kontakt",
+    "href": "/de/kontakt/hilfe-und-dialogcenter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2018,
+    "w": 83,
+    "h": 21,
+    "text": "händlersuche",
+    "href": "/de/haendlersuche.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 153,
+    "y": 2018,
+    "w": 67,
+    "h": 21,
+    "text": "newsletter",
+    "href": "/de/kontakt/newsletter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2054,
+    "w": 148,
+    "h": 21,
+    "text": "vertrag widerrufen",
+    "href": "/de/formulare/withdrawal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.bottom-nav__StyledCopyrightWrapper-sc-64b48924-3.bnhXVi > div.bottom-nav__StyledBottomNavCopyright-sc-64b48924-1.kJOqJM > div.sc-aXZVg.bzjUGM",
+    "x": 45,
+    "y": 2123,
+    "w": 150,
+    "h": 21,
+    "text": "© Volkswagen 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledFooterDisclaimers-sc-2e7c1bdb-3.SJJfQ > section.sc-dlWCHZ.cgBMLZ > h2.sc-hHOBiw.gOgCda",
+    "x": 30,
+    "y": 2222,
+    "w": 300,
+    "h": 18,
+    "level": 2,
+    "text": "disclaimer von volkswagen ag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.sc-EgOXT.bdWrOc > div.sc-aXZVg.fSnCTA > div.DisclaimersWithSafewords__StyledWrap-sc-ad59163-1.iBpGwM",
+    "x": 66,
+    "y": 2252,
+    "w": 264,
+    "h": 845,
+    "text": "Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzel"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.sc-aXZVg.fSnCTA > div.DisclaimersWithSafewords__StyledWrap-sc-ad59163-1.iBpGwM > a.sc-kAyceB.kIWqBA",
+    "x": 133,
+    "y": 3076,
+    "w": 101,
+    "h": 21,
+    "text": "www.dat.de/co2",
+    "href": "/co2"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 187,
+    "controls": 172,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/haendlersuche",
+  "at": "2026-12-08T09:52:32.431Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3217,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.topbar-brand > p.topbar-logo > a",
+    "x": 15,
+    "y": 17,
+    "w": 30,
+    "h": 30,
+    "text": "volkswagen nutzfahrzeuge",
+    "href": "/de"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.topbar-brand > p.topbar-wordmark > span",
+    "x": 53,
+    "y": 24,
+    "w": 102,
+    "h": 16,
+    "text": "Nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-dealer > a.topbar-trigger.topbar-dealer",
+    "x": 193,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "ausschließlich service",
+    "href": "/de/haendlersuche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-search > a.topbar-trigger.topbar-search",
+    "x": 233,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "suche",
+    "href": "/de/haendlersuche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-account > a.topbar-trigger.topbar-account",
+    "x": 273,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "anmelden",
+    "href": "/de/haendlersuche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-menu > a.topbar-trigger.topbar-menu",
+    "x": 313,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "menü",
+    "href": "/de/haendlersuche"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-head > div.dealer-search-title > h1#händlersuche",
+    "x": 24,
+    "y": 77,
+    "w": 95,
+    "h": 24,
+    "level": 1,
+    "text": "händlersuche"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-searchbox > label.dealer-search-field > p",
+    "x": 42,
+    "y": 123,
+    "w": 276,
+    "h": 14,
+    "text": "PLZ, Ort oder Name"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-searchbox > label.dealer-search-field > input",
+    "x": 42,
+    "y": 137,
+    "w": 276,
+    "h": 24,
+    "label": "plz, ort oder name",
+    "value": "abb autohaus görlitz gmbh",
+    "via": "combobox"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.dealer-search-suggest > li.dealer-search-option > p",
+    "x": 66,
+    "y": 186,
+    "w": 127,
+    "h": 18,
+    "text": "Standort ermitteln"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-head > div.dealer-search-filters > div.dealer-search-filter",
+    "x": 26,
+    "y": 189,
+    "w": 128,
+    "h": 32,
+    "text": "filterauswahl"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-head > div.dealer-search-switch > button.is-on",
+    "x": 26,
+    "y": 241,
+    "w": 154,
+    "h": 38,
+    "text": "list"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-head > div.dealer-search-switch > button",
+    "x": 180,
+    "y": 241,
+    "w": 154,
+    "h": 38,
+    "text": "map"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-panel > ul.dealer-search-list > li.dealer-search-card",
+    "x": 26,
+    "y": 293,
+    "w": 308,
+    "h": 313,
+    "label": "current",
+    "value": "abb autohaus görlitz gmbh service nieskyer straße 913 02828 ",
+    "via": "aria-current"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-name > p > strong",
+    "x": 38,
+    "y": 310,
+    "w": 196,
+    "h": 17,
+    "text": "ABB Autohaus Görlitz GmbH"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-tags > ul > li",
+    "x": 38,
+    "y": 337,
+    "w": 59,
+    "h": 24,
+    "text": "Service"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.dealer-search-card > div.dealer-search-sec.is-addr > p",
+    "x": 38,
+    "y": 382,
+    "w": 137,
+    "h": 38,
+    "text": "Nieskyer Straße 913 02828 Görlitz"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-sec.is-addr > p.dealer-search-link.is-route > a",
+    "x": 38,
+    "y": 428,
+    "w": 105,
+    "h": 24,
+    "text": "routenplanung",
+    "href": "/maps/dir//Nieskyer%20Stra%C3%9Fe%20913%20%0A02828%20G%C3%B6rlitz/@51.17305,14.96751,18z"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.dealer-search-card > div.dealer-search-sec.is-open > p",
+    "x": 63,
+    "y": 477,
+    "w": 128,
+    "h": 18,
+    "text": "Geöffnet bis 18:00"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-sec.is-rating > div.dealer-search-stars > p",
+    "x": 119,
+    "y": 523,
+    "w": 22,
+    "h": 19,
+    "text": "4.7"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-sec.is-rating > div.dealer-search-reviews > p",
+    "x": 188,
+    "y": 523,
+    "w": 105,
+    "h": 19,
+    "text": "7 Bewertungen"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.dealer-search-card > div.dealer-search-sec.is-cta > button.dealer-search-bookmark",
+    "x": 38,
+    "y": 570,
+    "w": 28,
+    "h": 24,
+    "text": "bookmark"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.dealer-search-sec.is-cta > p.dealer-search-link.is-web > a",
+    "x": 66,
+    "y": 574,
+    "w": 217,
+    "h": 20,
+    "text": "kontaktinformationen anzeigen",
+    "href": "/de/haendler-werkstatt/abb-autohaus-goerlitz"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > nav.footer-col > h2#über-volkswagen",
+    "x": 45,
+    "y": 1078,
+    "w": 120,
+    "h": 17,
+    "level": 2,
+    "text": "über volkswagen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1115,
+    "w": 34,
+    "h": 29,
+    "text": "news",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1144,
+    "w": 84,
+    "h": 29,
+    "text": "unternehmen",
+    "href": "/de/unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1173,
+    "w": 48,
+    "h": 29,
+    "text": "karriere",
+    "href": "/de.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1202,
+    "w": 74,
+    "h": 29,
+    "text": "großkunden",
+    "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1231,
+    "w": 176,
+    "h": 29,
+    "text": "erklärung zur barrierefreiheit",
+    "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > nav.footer-col > h2#konzern",
+    "x": 45,
+    "y": 1301,
+    "w": 56,
+    "h": 17,
+    "level": 2,
+    "text": "konzern"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1337,
+    "w": 125,
+    "h": 29,
+    "text": "volkswagen konzern",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1367,
+    "w": 109,
+    "h": 29,
+    "text": "investor relations",
+    "href": "/de/investoren-15766"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1396,
+    "w": 142,
+    "h": 29,
+    "text": "compliance im konzern",
+    "href": "/de/integritaet-und-compliance-15705"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1425,
+    "w": 138,
+    "h": 29,
+    "text": "kontakt cyber security",
+    "href": "/de/rechtliches/kontakt-cyber-security"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1454,
+    "w": 105,
+    "h": 29,
+    "text": "volkswagen pkw",
+    "href": "/de.sso.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > nav.footer-col > h2#social-media",
+    "x": 45,
+    "y": 1523,
+    "w": 86,
+    "h": 17,
+    "level": 2,
+    "text": "social media"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1560,
+    "w": 58,
+    "h": 29,
+    "text": "facebook",
+    "href": "/VolkswagenNutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1589,
+    "w": 62,
+    "h": 29,
+    "text": "instagram",
+    "href": "/volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1618,
+    "w": 50,
+    "h": 29,
+    "text": "youtube",
+    "href": "/c/vwnutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1647,
+    "w": 38,
+    "h": 29,
+    "text": "tiktok",
+    "href": "/@volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1676,
+    "w": 51,
+    "h": 29,
+    "text": "linkedin",
+    "href": "/company/volkswagen-commercial-vehicles-/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1730,
+    "w": 67,
+    "h": 21,
+    "text": "impressum",
+    "href": "/de/rechtliches/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 137,
+    "y": 1730,
+    "w": 137,
+    "h": 21,
+    "text": "nutzungsbedingungen",
+    "href": "/de/rechtliches/nutzungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1766,
+    "w": 148,
+    "h": 21,
+    "text": "datenschutzerklärungen",
+    "href": "/de/rechtliches/datenschutzerklaerungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1802,
+    "w": 104,
+    "h": 21,
+    "text": "cookie-richtlinie",
+    "href": "/de/rechtliches/cookie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1838,
+    "w": 135,
+    "h": 21,
+    "text": "lizenzhinweise dritter",
+    "href": "/de/rechtliches/lizenzhinweise-dritter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1874,
+    "w": 232,
+    "h": 21,
+    "text": "angaben zum digital service act (dsa)",
+    "href": "/de/rechtliches/digital-service-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1910,
+    "w": 72,
+    "h": 21,
+    "text": "eu data act",
+    "href": "/de/rechtliches/eu-data-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1946,
+    "w": 200,
+    "h": 21,
+    "text": "produktsicherheitsinformationen",
+    "href": "/de/rechtliches/produktsicherheitsinformationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1982,
+    "w": 54,
+    "h": 21,
+    "text": "rückrufe",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 124,
+    "y": 1982,
+    "w": 74,
+    "h": 21,
+    "text": "vorschriften",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 224,
+    "y": 1982,
+    "w": 47,
+    "h": 21,
+    "text": "kontakt",
+    "href": "/de/kontakt/hilfe-und-dialogcenter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2018,
+    "w": 83,
+    "h": 21,
+    "text": "händlersuche",
+    "href": "/de/haendlersuche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 153,
+    "y": 2018,
+    "w": 67,
+    "h": 21,
+    "text": "newsletter",
+    "href": "/de/kontakt/newsletter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.is-withdraw > a",
+    "x": 45,
+    "y": 2054,
+    "w": 148,
+    "h": 21,
+    "text": "vertrag widerrufen",
+    "href": "/de/formulare/withdrawal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-copy > div > p",
+    "x": 45,
+    "y": 2123,
+    "w": 150,
+    "h": 21,
+    "text": "© Volkswagen 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-discl > section > h2#disclaimer-von-volkswagen-ag",
+    "x": 30,
+    "y": 2222,
+    "w": 300,
+    "h": 18,
+    "level": 2,
+    "text": "disclaimer von volkswagen ag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-discl-generic > div > p",
+    "x": 66,
+    "y": 2252,
+    "w": 264,
+    "h": 845,
+    "text": "Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzel"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 133,
+    "y": 3076,
+    "w": 101,
+    "h": 21,
+    "text": "www.dat.de/co2",
+    "href": "/co2"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 58,
+    "controls": 41,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 6,
+    "text": 8,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "CONTROL STATE"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "CONTROL STATE",
+   "msg": "plz, ort oder name: origin \"amann gmbh & co. kg\" → served \"abb autohaus görlitz gmbh\" (band \"(top)\")",
+   "band": 0,
+   "label": "plz, ort oder name",
+   "origin": "amann gmbh & co. kg",
+   "eds": "abb autohaus görlitz gmbh"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"händlersuche\" (y 77) has no origin heading",
+   "text": "händlersuche"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"bookmark\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "bookmark"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 1,
+  "countDeltas": 0,
+  "findings": 3,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 53,
+    "y": 22,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 79,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 42,
+    "y": 122,
+    "w": 101,
+    "h": 15
+   },
+   {
+    "x": 59,
+    "y": 196,
+    "w": 8,
+    "h": 17
+   },
+   {
+    "x": 67,
+    "y": 196,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 93,
+    "y": 249,
+    "w": 22,
+    "h": 17
+   },
+   {
+    "x": 243,
+    "y": 249,
+    "w": 26,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 310,
+    "w": 158,
+    "h": 17
+   },
+   {
+    "x": 46,
+    "y": 341,
+    "w": 7,
+    "h": 17
+   },
+   {
+    "x": 53,
+    "y": 341,
+    "w": 36,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 381,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 38,
+    "y": 400,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 38,
+    "y": 431,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 477,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 119,
+    "y": 530,
+    "w": 22,
+    "h": 20
+   },
+   {
+    "x": 180,
+    "y": 520,
+    "w": 18,
+    "h": 20
+   },
+   {
+    "x": 180,
+    "y": 539,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 66,
+    "y": 588,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1077,
+    "w": 120,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1121,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1150,
+    "w": 84,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1179,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1208,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1237,
+    "w": 176,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1300,
+    "w": 56,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1343,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1373,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1402,
+    "w": 142,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1431,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1460,
+    "w": 105,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1522,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1566,
+    "w": 58,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1595,
+    "w": 62,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1624,
+    "w": 50,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1653,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1682,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1732,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 137,
+    "y": 1732,
+    "w": 137,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1768,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1804,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1840,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1876,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1912,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1948,
+    "w": 200,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1984,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 124,
+    "y": 1984,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 224,
+    "y": 1984,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2020,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 2020,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2056,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2125,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2221,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 66,
+    "y": 2254,
+    "w": 211,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2275,
+    "w": 244,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2297,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2318,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2339,
+    "w": 239,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2360,
+    "w": 171,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2381,
+    "w": 195,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2402,
+    "w": 256,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2423,
+    "w": 248,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2466,
+    "w": 209,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2487,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2508,
+    "w": 205,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2529,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2550,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2571,
+    "w": 185,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2592,
+    "w": 207,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2613,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2635,
+    "w": 207,
+    "h": 17
+   },
+   {
+    "x": 276,
+    "y": 2635,
+    "w": 25,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2656,
+    "w": 257,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2677,
+    "w": 233,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2698,
+    "w": 201,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2719,
+    "w": 191,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2740,
+    "w": 253,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2761,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2782,
+    "w": 217,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2804,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2846,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2867,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2888,
+    "w": 213,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2909,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2930,
+    "w": 247,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2951,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2973,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2994,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3015,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3036,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3057,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3078,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 3078,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 234,
+    "y": 3078,
+    "w": 82,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 53,
+    "y": 22,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 24,
+    "y": 79,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 42,
+    "y": 122,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 66,
+    "y": 185,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 59,
+    "y": 196,
+    "w": 82,
+    "h": 17
+   },
+   {
+    "x": 92,
+    "y": 251,
+    "w": 22,
+    "h": 17
+   },
+   {
+    "x": 244,
+    "y": 251,
+    "w": 26,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 310,
+    "w": 196,
+    "h": 17
+   },
+   {
+    "x": 46,
+    "y": 340,
+    "w": 43,
+    "h": 17
+   },
+   {
+    "x": 38,
+    "y": 381,
+    "w": 137,
+    "h": 20
+   },
+   {
+    "x": 38,
+    "y": 400,
+    "w": 93,
+    "h": 20
+   },
+   {
+    "x": 38,
+    "y": 430,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 63,
+    "y": 476,
+    "w": 128,
+    "h": 20
+   },
+   {
+    "x": 119,
+    "y": 522,
+    "w": 22,
+    "h": 20
+   },
+   {
+    "x": 188,
+    "y": 522,
+    "w": 105,
+    "h": 20
+   },
+   {
+    "x": 66,
+    "y": 574,
+    "w": 217,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1077,
+    "w": 120,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1121,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1150,
+    "w": 84,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1179,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1208,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1237,
+    "w": 176,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1300,
+    "w": 56,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1343,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1373,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1402,
+    "w": 142,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1431,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1460,
+    "w": 105,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1522,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1566,
+    "w": 58,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1595,
+    "w": 62,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1624,
+    "w": 50,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1653,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1682,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1732,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 137,
+    "y": 1732,
+    "w": 137,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1768,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1804,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1840,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1876,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1912,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1948,
+    "w": 200,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1984,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 124,
+    "y": 1984,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 224,
+    "y": 1984,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2020,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 2020,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2056,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2125,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2221,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 66,
+    "y": 2254,
+    "w": 211,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2275,
+    "w": 244,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2297,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2318,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2339,
+    "w": 239,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2360,
+    "w": 171,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2381,
+    "w": 195,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2402,
+    "w": 256,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2423,
+    "w": 248,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2466,
+    "w": 209,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2487,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2508,
+    "w": 205,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2529,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2550,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2571,
+    "w": 185,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2592,
+    "w": 207,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2613,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2635,
+    "w": 210,
+    "h": 17
+   },
+   {
+    "x": 276,
+    "y": 2635,
+    "w": 25,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2656,
+    "w": 257,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2677,
+    "w": 233,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2698,
+    "w": 201,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2719,
+    "w": 191,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2740,
+    "w": 253,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2761,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2782,
+    "w": 217,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2804,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2846,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2867,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2888,
+    "w": 213,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2909,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2930,
+    "w": 247,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2951,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2973,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2994,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3015,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3036,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3057,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3078,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 3078,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 234,
+    "y": 3078,
+    "w": 82,
+    "h": 17
+   }
+  ]
+ }
+}

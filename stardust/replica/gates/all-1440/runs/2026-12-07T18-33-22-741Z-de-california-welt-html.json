@@ -1,0 +1,345 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T18:33:22.740Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-california-welt-html",
+      "de-marke-html"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 0,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 2,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-california-welt-html",
+      "path": "/de/california-welt",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.18,
+      "textPct": 15.81,
+      "heightDelta": -129,
+      "originH": 12775,
+      "edsH": 12904,
+      "alignedPct": 9.72,
+      "alignedUsed": true,
+      "totalShift": 215,
+      "steps": [
+        {
+          "y": 4484,
+          "shift": -42,
+          "cumulative": -42
+        },
+        {
+          "y": 8991,
+          "shift": 30,
+          "cumulative": -12
+        },
+        {
+          "y": 11643,
+          "shift": 141,
+          "cumulative": 129
+        },
+        {
+          "y": 12128,
+          "shift": 1,
+          "cumulative": 130
+        },
+        {
+          "y": 12373,
+          "shift": -1,
+          "cumulative": 129
+        }
+      ],
+      "offsetBound": 128,
+      "offsetTolerance": 638,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 9 hidden 0 missing 33 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 215px total, largest step 141px (strict bound 128px, tolerance 638px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 10,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 25,
+        "off": 9,
+        "hidden": 0,
+        "missing": 33,
+        "errors": 2,
+        "requiredOff": 42
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 628,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 2.13%)",
+      "reference": "stardust/replica/gates/all-1440/de-california-welt-html",
+      "noiseFloor": 2.13,
+      "variableRows": 628,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:19.1%",
+        "3500-4000:56.8%",
+        "4000-4500:20.4%",
+        "4500-5000:24.3%",
+        "5000-5500:19%",
+        "5500-6000:35.3%",
+        "6000-6500:37.7%",
+        "6500-7000:31.4%",
+        "7000-7500:20.9%",
+        "7500-8000:21.9%",
+        "9000-9500:21.4%",
+        "9500-10000:18.1%",
+        "10000-10500:23.1%",
+        "10500-11000:19.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-marke-html",
+      "path": "/de/marke",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 21.66,
+      "textPct": 19.99,
+      "heightDelta": -209,
+      "originH": 19732,
+      "edsH": 19941,
+      "alignedPct": 8.9,
+      "alignedUsed": true,
+      "totalShift": 419,
+      "steps": [
+        {
+          "y": 2013,
+          "shift": 20,
+          "cumulative": 20
+        },
+        {
+          "y": 4093,
+          "shift": 8,
+          "cumulative": 28
+        },
+        {
+          "y": 5000,
+          "shift": -7,
+          "cumulative": 21
+        },
+        {
+          "y": 5076,
+          "shift": -1,
+          "cumulative": 20
+        },
+        {
+          "y": 5293,
+          "shift": 18,
+          "cumulative": 38
+        },
+        {
+          "y": 6265,
+          "shift": -38,
+          "cumulative": 0
+        },
+        {
+          "y": 10586,
+          "shift": 9,
+          "cumulative": 9
+        },
+        {
+          "y": 12462,
+          "shift": -1,
+          "cumulative": 8
+        },
+        {
+          "y": 12682,
+          "shift": 15,
+          "cumulative": 23
+        },
+        {
+          "y": 13408,
+          "shift": 14,
+          "cumulative": 37
+        },
+        {
+          "y": 13493,
+          "shift": 1,
+          "cumulative": 38
+        },
+        {
+          "y": 14267,
+          "shift": 18,
+          "cumulative": 56
+        }
+      ],
+      "offsetBound": 197,
+      "offsetTolerance": 986,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 3 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 419px total, largest step 114px (strict bound 197px, tolerance 986px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 37,
+        "hiddenButtons": 0,
+        "findings": 70,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 5,
+        "within": 21,
+        "off": 0,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 2,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 2972,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 2.34%)",
+      "reference": "stardust/replica/gates/all-1440/de-marke-html",
+      "noiseFloor": 2.34,
+      "variableRows": 2972,
+      "hint": null,
+      "hotBands": [
+        "0-500:22.7%",
+        "2000-2500:16.4%",
+        "2500-3000:42%",
+        "3000-3500:18.6%",
+        "4000-4500:17.2%",
+        "4500-5000:31.7%",
+        "5000-5500:23.3%",
+        "5500-6000:49.9%",
+        "6000-6500:21.4%",
+        "8000-8500:42%",
+        "8500-9000:45.8%",
+        "10500-11000:21.2%",
+        "12500-13000:23.7%",
+        "13000-13500:16.2%",
+        "13500-14000:22%",
+        "14500-15000:37.1%",
+        "15000-15500:35.8%",
+        "15500-16000:22.2%",
+        "16000-16500:22.5%",
+        "17500-18000:30.6%",
+        "18000-18500:66.4%"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing",
+        "listing",
+        "article",
+        "form",
+        "static",
+        "program",
+        "unique",
+        "dealer"
+      ],
+      "startedAt": "2026-12-07T15:07:03.345Z",
+      "endedAt": "2026-12-07T15:50:05.974Z",
+      "blocks": 2,
+      "files": 39,
+      "gates": {
+        "360": {
+          "chrome": "header 1 delta (colour only), 5/5 icons; footer parity 37/37"
+        },
+        "1440": {
+          "chrome": "header 7 deltas (colour only: /nav has no header-style solid metadata), 4/4 icons; footer parity 37/37"
+        },
+        "crop": "deferred to the archetype units (no content page before C-archetype)",
+        "chrome": "footer parity both widths; header colour-only on the metadata-less /nav"
+      },
+      "verdict": "foundation: files 39, nav+footer live, tokens check 0, lint 0, pushed beb2eb2; frozen 26 files"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "archetype": "de-html",
+      "startedAt": "2026-12-07T15:50:51.007Z",
+      "endedAt": "2026-12-07T16:38:10.981Z",
+      "blocks": 12,
+      "gates": {
+        "360": {
+          "pixel": "4.84%",
+          "dh": "-5px",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "5.93%",
+          "dh": "-80px (-0.6%)",
+          "clipped": 0,
+          "note": "content/units waived by override: live session state (stage h1), no-break spans"
+        },
+        "crop": "header 10.8%/23.5% (transparent bar over a different stage slide), footer 1.25%/0.01%",
+        "chrome": "0 header deltas"
+      },
+      "verdict": "archetype-landing: pages 1/1 live, blocks 12 (hero, teaser, video, model-tiles, columns, accordion, carousel, cards, newsletter, feature-app, footnotes, action-bar), gate 1440 5.93% Δh −80px / 360 4.84% Δh −5px, requests 4"
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "pages": 3,
+      "renderUnits": [
+        "landing"
+      ],
+      "startedAt": "2026-12-07T16:39:17.943Z",
+      "endedAt": "2026-12-07T18:43:24.945Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "california-welt": "5.90% Δh −111",
+          "marke": "17.03% Δh −384 (accept-residual: cinemagraphs, video bar)",
+          "unternehmen": "7.94% Δh −80"
+        },
+        "1440": {
+          "california-welt": "9.71% Δh −129",
+          "marke": "8.90% Δh −209",
+          "unternehmen": "9.33% Δh −253"
+        },
+        "de": "1440 5.93% Δh −80 · 360 4.84% Δh −5 (regression was a reference re-freeze under --consent, references restored, decide extend)",
+        "note": "MISSING 0 all; overrides waive units only; content-count open (content-diff noise on icons/links)"
+      },
+      "verdict": "cluster-landing: pages 3/3 live, blocks 4, gate 1440 9.71/8.90/9.33% / 360 5.90/17.03/7.94%, requests 0 — marke 360 accept-residual",
+      "resumedAt": "2026-12-07T18:06:17.966Z"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "pages": 1,
+      "archetype": "de-modelle-html",
+      "startedAt": "2026-12-07T16:39:17.993Z",
+      "endedAt": "2026-12-07T17:08:44.688Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "pixel": "0.5%",
+          "dh": "+16px",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "1.97%",
+          "dh": "0px",
+          "clipped": 0
+        },
+        "crop": "header/footer ≤0.03%",
+        "chrome": "0 deltas at both widths"
+      },
+      "verdict": "archetype-listing: pages 1/1 live, blocks 3 (breadcrumb new; model-tiles `grid`, columns `links`), gate 1440 1.97% Δh 0 / 360 0.5% Δh +16px, requests 1"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "pages": 7,
+      "renderUnits": [
+        "listing"
+      ],
+      "startedAt": "2026-12-07T17:08:59.022Z",
+      "endedAt": "2026-12-07T18:26:28.410Z",
+      "blocks": 0,
+      "gates": {
+        "note": "all 7 rows below bar at round cap; accept-residual recorded both widths (uncaptured feature apps: configurator, vehicle search, umbauten-finden shuffle, offer carousels, article pagination — dynamic-features rows 3,10)"
+      },
+      "verdict": "cluster-listing: pages 7/7 live, blocks 0 new, gate 1440 2.2–51.5% / 360 4.7–45.1%, requests 0 — accept-residual at round cap"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "pages": 1,
+      "archetype": "de-connect-pro-dienste-connect-pro-html",
+      "startedAt": "2026-12-07T18:26:47.463Z",
+      "endedAt": "2026-12-07T19:08:32.697Z",
+      "blocks": 7,
+      "gates": {
+        "360": "3.99% Δh +54",
+        "1440": "1.09% Δh −14",
+        "note": "content/units via recorded overrides (footnote-button headings, no-break spans)"
+      },
+      "verdict": "archetype-article: pages 1/1 live, blocks 7 (0 new, variants only), gate 1440 1.09% / 360 3.99%, requests 2"
+    },
+    "cluster-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "pages": 27,
+      "renderUnits": [
+        "article-1",
+        "article-2",
+        "article-3",
+        "article-4"
+      ],
+      "startedAt": "2026-12-08T00:20:36Z",
+      "resumeFrom": null,
+      "endedAt": "2026-12-08T08:27:46.055Z",
+      "blocks": 17,
+      "gates": {
+        "360": {
+          "pixel": "mean 12.3% max 40.15% (ersatzteile, origin renders no stage)",
+          "dh": "−1368…+6021px",
+          "pass": "27/27 (6 pass, 14 override-pass, 7 accept-residual: auf-und-umbauten 36.55%, california-club 30.66%, fahrzeugabholung 33.95% — decided after round 1, no fix in this unit; myvolkswagen 10.58%, wartungsvertraege 14.02% — after 2 rounds; elektromobilitaet 22.71%, elektromobilitaet-vwnde-6286 21.74% — at the cap)"
+        },
+        "1440": {
+          "pixel": "mean 8.8% max 47.71% (ersatzteile, origin renders no stage)",
+          "dh": "−778…+1974px",
+          "pass": "27/27 (4 pass, 16 override-pass, 7 accept-residual: auf-und-umbauten 17.17%, california-club 12.24%, autonomous-driving 14.8%, elektromobilitaet-vwnde-6286 content/units, fahrzeugabholung 34.31%, 75-jahre-bulli 12.34%, elektromobilitaet 9.21% offsets)"
+        },
+        "note": "no strict-pass majority: override classes are TextWithNonBreakingSafewords spans (units/content), footnote-badge image link text, nbab bar at rest, session dealer frame (personalisation), ersatzteile origin without stage; extend at 1440 for 4 pages on instrument evidence (selector errors + U+2060 normalisation, evidence file in each gate dir). 360 fix rounds gated on side branch cluster-article-2 (aem.page; aem.live edge served stale CSS) — block code commits 07b2e23, 1ca2914, d52f823 are on main but not on origin/main; changed blocks are unmeasured at 1440 on wartungsvertraege (columns lists), fleet-interface-data / multistop (lists), elektromobilitaet x2 (eyebrow pill, lists) — gate-all re-measures. Tables: stardust/.work/cluster-article/coverage/article-{1440,360}.json"
+      },
+      "verdict": "cluster-article: pages 27/27 live, blocks 17 (new variants: hero notes-layer on article stages, cards text-teasers three-up + lists + eyebrow pill, cards grid highlight, columns lists, single-column lists, steps timeline, faq own-head, table comparison row-header column), gate 1440 mean 8.8% / 360 mean 12.3%, 27/27 per width delivered (1440 7 / 360 7 accept-residual), requests 0"
+    },
+    "archetype-form": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "form"
+      ],
+      "pages": 1,
+      "archetype": "de-formulare-probefahrtanfrage-html",
+      "startedAt": "2026-12-07T19:08:44.210Z",
+      "endedAt": "2026-12-07T19:20:16.550Z",
+      "blocks": 3,
+      "gates": {
+        "360": "0.00% Δh 0",
+        "1440": "0.00% Δh 0",
+        "note": "steps 2–4 labels and the Keine Präferenz option are not in the capture (step 1 only) — authored placeholders, open content item"
+      },
+      "verdict": "archetype-form: pages 1/1 live, blocks 3 (1 new: form), gate 1440 0.00% / 360 0.00%, requests 0"
+    },
+    "cluster-form": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "form"
+      ],
+      "pages": 5,
+      "renderUnits": [
+        "form"
+      ],
+      "startedAt": "2026-12-08T00:20:36Z",
+      "endedAt": "2026-12-08T01:32:42Z",
+      "blocks": 4,
+      "gates": {
+        "360": "0–7.21%, Δh −40…+104 px, 5/5 pass (+ archetype re-gate 0% Δh 0)",
+        "1440": "0.02–2.9% aligned, Δh −64…+63 px, 5/5 pass (+ archetype re-gate 0.02% Δh 0)",
+        "note": "gated on side branch cluster-form (aem.page for later rounds); new variants form accordion, hero editorial; accordion page delivered at /de/formulare/angebotsanfrage-accordion; overrides 0; re-measured on main at gate-all"
+      },
+      "verdict": "cluster-form: pages 5/5 live, blocks 4, gate 1440 0.02–2.9% / 360 0–7.21%, requests 0"
+    },
+    "archetype-static": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "static"
+      ],
+      "pages": 1,
+      "archetype": "de-rechtliches-impressum-html",
+      "startedAt": "2026-12-07T18:43:32.202Z",
+      "endedAt": "2026-12-07T18:55:29.395Z",
+      "blocks": 4,
+      "gates": {
+        "360": "0.01% Δh 0",
+        "1440": "0.03% Δh 0"
+      },
+      "verdict": "archetype-static: pages 1/1 live, blocks 4 (0 new; variants hero headline, breadcrumb from-560, single-column copy, columns copy), gate 1440 0.03% / 360 0.01%, requests 1"
+    },
+    "cluster-static": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "pages": 12,
+      "renderUnits": [
+        "static-1",
+        "static-2"
+      ],
+      "startedAt": "2026-12-07T18:55:37.494Z",
+      "endedAt": "2026-12-07T21:48:05.438Z",
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "pixel": "1.4–9.75%",
+          "dh": "≤1.7%",
+          "pass": "12/12"
+        },
+        "1440": {
+          "pixel": "0.69–4.84%",
+          "dh": "≤3%",
+          "pass": "12/12"
+        },
+        "note": "datenschutz: content-only override both widths (source heading split by empty bold tag), accept-residual 1440"
+      },
+      "verdict": "cluster-static: pages 12/12 live, blocks 9 (new: steps, table), gate 1440 0.69–4.84% Δh ≤3% / 360 1.4–9.75% Δh ≤1.7%, requests 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "pages": 1,
+      "archetype": "de-modelle-transporter-html",
+      "startedAt": "2026-12-07T19:36:25Z",
+      "endedAt": "2026-12-07T20:47:51.573Z",
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "pixel": "6.61%",
+          "dh": "+78px",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "8.23%",
+          "dh": "+88px",
+          "clipped": 0
+        },
+        "crop": "header 0.00% / footer 1.69% (1440), 1.67% (360)",
+        "note": "content+units override in gates/all-<w>/overrides.json: custom-solutions app randomizes per visit, footnote buttons vs sup, video transcript link, ~5/17px pill/icon offsets"
+      },
+      "verdict": "archetype-program: pages 1/1 live, blocks 9 (new: tech-data, content-slider), gate 1440 8.23% Δh +88 / 360 6.61% Δh +78, requests 0",
+      "encoder": "stardust/.work/archetype-program/probes/gen-program.mjs"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 12,
+      "renderUnits": [
+        "program-1",
+        "program-2"
+      ],
+      "startedAt": "2026-12-07T21:49:19Z",
+      "resumeFrom": null,
+      "endedAt": "2026-12-08T06:09:37.226Z",
+      "blocks": 15,
+      "gates": {
+        "360": {
+          "pixel": "mean 11.4% max 26.41%",
+          "dh": "−625…+1224px",
+          "pass": "13/13 (10 override-pass, 3 accept-residual: caravelle 17.78%, grand-california 26.41% unaligned, id-buzz 18.56%)"
+        },
+        "1440": {
+          "pixel": "mean 9.6% max 35.08%",
+          "dh": "−753…+296px",
+          "pass": "13/13 (11 override-pass, 2 accept-residual: id-buzz 21.13%, id-buzz-cargo 35.08% unaligned)"
+        },
+        "note": "no strict pass (content/units probe classes: footnote pills, safe-word spans, session dealer frame); overrides: personalisation (dealer contact frame) amarok 360, instrument (origin self-variance, references frozen by hand) crafter/id-buzz-cargo; accept-residual at the cap recorded in rounds.json; gated against side branch cluster-program (aem.page/aem.live) — block fixes hero notes-layer, columns video+lists, footnotes program are on the branch and in the main working tree, not yet on main"
+      },
+      "verdict": "cluster-program: pages 12/12 live, blocks 15 (new variants: hero notes-layer, columns lists + mp4 cell video, footnotes program), gate 1440 mean aligned 9.6% (max 35.08%) / 360 mean aligned 11.4% (max 26.41%), requests 2"
+    },
+    "archetype-unique": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "unique"
+      ],
+      "pages": 1,
+      "archetype": "de-haendlersuche-html",
+      "startedAt": "2026-12-07T20:48:09Z",
+      "endedAt": "2026-12-07T21:03:13.773Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "pixel": "0.25%",
+          "dh": "0px",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.53%",
+          "dh": "0px",
+          "clipped": 0,
+          "note": "content override: 3 Google links inside the map iframe"
+        },
+        "crop": "99.7–100%",
+        "chrome": "footer 37/37; header dealer name only (shared cookie)"
+      },
+      "verdict": "archetype-unique: pages 1/1 live, blocks 2 (0 new; dealer-search app variant + breadcrumb from-560 reused), gate 1440 0.53% Δh 0 / 360 0.25% Δh 0, requests 0",
+      "encoder": "stardust/.work/archetype-unique/gen-unique.mjs"
+    },
+    "cluster-unique": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "unique"
+      ],
+      "pages": 2,
+      "renderUnits": [
+        "unique"
+      ],
+      "startedAt": "2026-12-07T21:49:19Z",
+      "endedAt": "2026-12-08T00:15:40Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "pixel": "0–0.78%",
+          "dh": "≤1px",
+          "pass": "2/2"
+        },
+        "1440": {
+          "pixel": "0.14–0.28%",
+          "dh": "≤1px",
+          "pass": "2/2"
+        },
+        "note": "round 3 of 3 gated on aem.page (aem.live edge served pre-push block files under max-age); aem.live recheck at gate-all; re-gated /de/haendlersuche and connect-pro (override passes)"
+      },
+      "verdict": "cluster-unique: pages 2/2 live, blocks 5 (new: none; variants breadcrumb.covered, single-column.status, action-bar.pinned, dealer-search.details), gate 1440 0.14–0.28% Δh 0…−1 / 360 0–0.78% Δh 0…1, requests 0"
+    },
+    "archetype-dealer": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "dealer"
+      ],
+      "pages": 1,
+      "archetype": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+      "startedAt": "2026-12-07T16:39:18.042Z",
+      "endedAt": "2026-12-07T17:14:39.804Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "pixel": "2.92%",
+          "dh": "+1px",
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "2.53%",
+          "dh": "-24px",
+          "clipped": 0,
+          "note": "content row override: 3 links inside the live Google map frame"
+        },
+        "crop": "header/footer 99–100% match",
+        "chrome": "0 deltas"
+      },
+      "verdict": "archetype-dealer: pages 1/1 live, blocks 5 (dealer-profile, dealer-services, dealer-contacts, dealer-search, dealer-reviews), gate 1440 2.53% Δh −24 / 360 2.92% Δh +1, requests 2"
+    },
+    "cluster-dealer": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "dealer"
+      ],
+      "pages": 24,
+      "renderUnits": [
+        "dealer-1",
+        "dealer-2",
+        "dealer-3"
+      ],
+      "startedAt": "2026-12-07T17:14:52.787Z",
+      "resumeFrom": null,
+      "endedAt": "2026-12-07T21:27:31.379Z",
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "pixel": "mean 4.4% max 9.34%",
+          "dh": "−60…+220px",
+          "pass": "25/25"
+        },
+        "1440": {
+          "pixel": "mean 5.0% max 9.82%",
+          "dh": "−89…+65px",
+          "pass": "25/25"
+        },
+        "note": "overrides: map-iframe links (all 1440), split-span teaser link (denk, atzinger)"
+      },
+      "verdict": "cluster-dealer: pages 24/24 live, blocks 6 (no new blocks; new variants: carousel stock, feature-app stock-search), gate 1440 mean aligned 5.0% (max 9.82%) / 360 mean aligned 4.4% (max 9.34%), requests 0"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "listing",
+        "article",
+        "form",
+        "static",
+        "program",
+        "unique",
+        "dealer"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-08T08:29:32.524Z",
+      "note": "C-final queue applied (icons, discl-scroll, footer wrap); gate-all 1440 → 360 → wide on aem.live",
+      "gates": {
+        "360": "100/100 (46 pass, 54 override-pass); references of de-html/de-modelle/transporter 360 re-frozen by the consent run restored from git; 6 new overrides for source drift after capture (dealer review counts, dealer stock, model-tile tag) + marke accept-residual promoted",
+        "1440": "100/100 (25 pass, 75 override-pass); transporter --live-origin (reference unstable); 7 listing accept-residual decisions promoted from rounds.json to overrides.json",
+        "wide": "report: 24 pass / 76 over (pixel 63, height 40) at 2560 — origin stitched live (frozen-reference freeze too slow at 2560), probes off"
+      },
+      "endedAt": "2026-12-08T11:53:58.131Z",
+      "verdict": "published-origin gate on main--0c262195--aemcoder.aem.live: 1440 100/100 (25 pass, 75 override-pass) · 360 100/100 (46 pass, 54 override-pass) · wide 2560px: 61 page(s) over 10% or off in height (report; live-origin, no probes) — top: schnell-verfuegbare 52.52% Δh −10816, auf-und-umbauten 39.14% Δh +9639, transporter 44.27% Δh +1760",
+      "resumeFrom": null
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "listing",
+        "article",
+        "form",
+        "static",
+        "program",
+        "unique",
+        "dealer"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-08T11:55:19.414Z",
+      "endedAt": "2026-12-08T11:55:19.414Z",
+      "verdict": "final: foundation-freeze check unchanged (32 files); queue applied at gate-all; coverage --gate 1440/360 100/100 rows matched, 0 flips; gate-evidence 100 sidecars filled"
+    }
+  }
+}

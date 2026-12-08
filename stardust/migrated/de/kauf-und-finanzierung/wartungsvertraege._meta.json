@@ -1,0 +1,195 @@
+{
+  "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "single-column",
+    "columns",
+    "accordion",
+    "cards",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Wartungsverträge: Voller Service für Ihr Fahrzeug",
+    "description": "Mit einem Wartungsvertrag sichern Sie sich Rundum-Service und Pflege für Ihr Nutzfahrzeug. Jetzt Ihr Angebot anfordern!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Wartungsverträge: Voller Service für Ihr Fahrzeug",
+    "description": "Mit einem Wartungsvertrag sichern Sie sich Rundum-Service und Pflege für Ihr Nutzfahrzeug. Jetzt Ihr Angebot anfordern!",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/wartungsvertraege.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8df7a9b8e305",
+  "sourceProposedSha": "7f643e6a30cf",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/kauf-und-finanzierung/wartungsvertraege.html: strings 97, missing 1 | h 28→24 li 27→19 a 46→32; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-kauf-und-finanzierung-wartungsvertraege-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: Δh 971px > 5% of 8782; content MISSING 13 / HIDDEN 0 — 9.99%, height delta 971px, clipped 0, content MISSING 13 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 14.02% > 10%; Δh 911px > 5% of 15090; content MISSING 7 / HIDDEN 0; units off 2 hidden 0 missing 0 — 14.02%, height delta 911px, clipped 0, content MISSING 7 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 5 P2 (delivery-lint --path /de/kauf-und-finanzierung/wartungsvertraege)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "mydealer contact frame (session dealer staff list, Impressum link)",
+      "target": "-",
+      "reason": "session-dealer personalisation (geo/session myDealer), not page content; dynamic-features"
+    }
+  ],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-kauf-und-finanzierung-wartungsvertraege/702355-w-und-i-720p-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/vorteile.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/vorteile.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/kauf-und-finanzierung/wartungsvertraege.html",
+  "outputPathDefault": null,
+  "sidecar": "de/kauf-und-finanzierung/wartungsvertraege._meta.json",
+  "driverVersion": "1"
+}

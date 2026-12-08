@@ -1,0 +1,123 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "is-paused",
+      "class": "is-paused"
+    },
+    {
+      "name": "is-playing",
+      "class": "is-playing"
+    },
+    {
+      "name": "headline",
+      "class": "headline",
+      "description": "headline-only stage (static template): one cell [h1], centred, no media"
+    },
+    {
+      "name": "notes-below",
+      "class": "notes-below",
+      "description": "program basic stage: footnote list under the title bar, rule below it"
+    },
+    {
+      "name": "editorial",
+      "class": "editorial",
+      "description": "editorial stage (newsletter form page): picture in the left 11/24 at full viewport height from 960 with the text column centred beside it; stacked below 960 (picture 65vh); starts under the solid bar"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "slide",
+      "selector": ".hero .hero-slide",
+      "description": "one stage slide per authored row",
+      "repeats": true
+    },
+    {
+      "part": "media",
+      "selector": ".hero .hero-media",
+      "description": "full-bleed image (1:1 mobile, 16:9 from 960) with bottom gradient"
+    },
+    {
+      "part": "text",
+      "selector": ".hero .hero-text",
+      "description": "heading + lead"
+    },
+    {
+      "part": "ctas",
+      "selector": ".hero .hero-ctas",
+      "description": "button paragraphs (bold = light, italic = ghost)"
+    },
+    {
+      "part": "nav",
+      "selector": ".hero .hero-nav",
+      "description": "pause button + bullets (carousel only)"
+    },
+    {
+      "part": "portrait-source",
+      "selector": ".hero.basic .hero-band picture source[media]",
+      "description": "second authored picture = portrait art direction (<= 9:16)"
+    },
+    {
+      "part": "notes",
+      "selector": ".hero.basic.notes-below > .hero-discl",
+      "description": "stage footnotes (n. text) under the title bar"
+    },
+    {
+      "part": "editorial-media",
+      "selector": ".hero.editorial .hero-ed-media",
+      "description": "cover picture, left 11/24 from 960, 65vh band below"
+    },
+    {
+      "part": "editorial-text",
+      "selector": ".hero.editorial .hero-ed-text",
+      "description": "h1 (light + bold word), 16/24 copy, bold underlined text link with the external glyph"
+    }
+  ],
+  "properties": [
+    {
+      "name": "slides",
+      "type": "list",
+      "part": "slide",
+      "description": "rows: [image | heading, lead, CTA paragraphs]; 2+ rows = 5 s auto-rotating stage",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "media",
+          "description": "slide image"
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "part": "text",
+          "description": "h1 on the first slide, h2 after"
+        },
+        {
+          "name": "lead",
+          "type": "richtext",
+          "part": "text",
+          "description": "optional lead"
+        },
+        {
+          "name": "ctas",
+          "type": "list",
+          "part": "ctas",
+          "description": "link paragraphs",
+          "of": [
+            {
+              "name": "cta",
+              "type": "link",
+              "part": "ctas",
+              "description": "bold = light, italic = ghost"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

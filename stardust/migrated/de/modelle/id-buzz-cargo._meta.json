@@ -1,0 +1,390 @@
+{
+  "slug": "de-modelle-id-buzz-cargo-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "tech-data",
+    "teaser",
+    "usp",
+    "single-column",
+    "columns",
+    "content-slider",
+    "newsletter",
+    "accordion",
+    "feature-app",
+    "default-content",
+    "focus-teaser",
+    "cards",
+    "action-bar",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "36c06429cb0b",
+    "footer": "203076f2a95d",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der ID. Buzz Cargo: E-Transporter für Ihr Business",
+    "description": "Maximale Effizienz &amp; Nachhaltigkeit: Der ID. Buzz Cargo ist der ideale E-Transporter für Ihr Business. Jetzt entdecken!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der ID. Buzz Cargo: E-Transporter für Ihr Business",
+    "description": "Maximale Effizienz &amp; Nachhaltigkeit: Der ID. Buzz Cargo ist der ideale E-Transporter für Ihr Business. Jetzt entdecken!",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html"
+  },
+  "migratedAt": "2026-12-07T22:12:25Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "c41202be267f",
+  "sourceProposedSha": "327128027a28",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "accordion.media accordion.teasers action-bar.release cards.related cards.text-teasers.offer columns.wide-first content-slider.no-chips feature-app.band.config feature-app.saved feature-app.visualizer focus-teaser.media-left hero.basic.notes-below newsletter.modellfinder teaser.heading teaser.rich"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: pixel 35.08% > 10%; content MISSING 19 / HIDDEN 0; units off 15 hidden 0 missing 36 — 35.08%, height delta 296px, clipped 0, content MISSING 19 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel aligned 12.01% (unaligned 32.83%) > 10%; content MISSING 10 / HIDDEN 0; units off 3 hidden 0 missing 15 — aligned 12.01% (unaligned 32.83%), offsets 1654px, height delta 1224px, clipped 0, content MISSING 10 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 3 P2 (delivery-lint --path /de/modelle/id-buzz-cargo)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "mydealer contact frame (session dealer's staff list)",
+      "target": "-",
+      "reason": "session-dealer personalisation (geo/session myDealer), not page content; same class as the header dealer name (foundation request); dynamic-features"
+    }
+  ],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__ui/technische-daten/model/72005/tenant/commercial.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__layer/layers/angebote_und_finanzp/aktionen_und_angebot/f_r_gewerbekunden/id--buzz-cargo-leasing/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/angebotsanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html#herstellergarantie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Laderaum/sectiongroup/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/T%C3%BCren/sectiongroup/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Fahrerarbeitsplatz/sectiongroup/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Optionale%20ID.%20Buzz%20Box%20Cargo/sectiongroup/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Klimatisierung/sectiongroup/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Lichtdesign/sectiongroup/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Optionale%20anklappbare%20Anh%C3%A4ngevorrichtung/sectiongroup/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Lackierungen/sectiongroup/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/R%C3%A4der/sectiongroup/groupParsys/contentslidersection/9.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Digital%20Cockpit/sectiongroup_2013905807/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Radio%20und%20Navigation/sectiongroup_2013905807/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Optionaler%20Sprachassistent%20IDA/sectiongroup_2013905807/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Multifunktionslenkrad/sectiongroup_2013905807/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Car2X%20serienm%C3%A4%C3%9Fig/sectiongroup_2013905807/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Assistenzsysteme/sectiongroup_2013905807/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/kosten-und-foerderung/kostensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/haendler-kontakt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet/online-beratung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Connect%20Pro/sectiongroup_1691977438/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/myVolkswagen%20Business/sectiongroup_1691977438/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/VW%20Connect%20Dienste/sectiongroup_1691977438/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Over-the-Air%20Updates/sectiongroup_1691977438/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Volkswagen%20App/sectiongroup_1691977438/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Digitaler%20Schl%C3%BCssel/sectiongroup_1691977438/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/myvolkswagen-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/reichweitensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/ladezeitensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/kosten-und-foerderung/kostensimulator.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Laden%20mit%20der%20Wallbox/sectiongroup_1309728261/groupParsys/contentslidersection_783360590/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Unterwegs%20laden/sectiongroup_1309728261/groupParsys/contentslidersection_783360590/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html/__cslider/Laden%20auf%20dem%20Betriebshof/sectiongroup_1309728261/groupParsys/contentslidersection_783360590/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/bidirektionales-laden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/reichweite-und-ladeloesungen/bidirektionales-laden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-id-buzz-cargo/vwn-id-buzz-cargo-loop-v04-0x360-730k-1.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/crafter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-cargo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz-cargo.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQIJ",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet/online-beratung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/id-buzz/people.app?category-app=commercial&carlineId-app=72006&exteriorId-app=F14+9192&options-app=GYCRYCR&interiorId-app=F56+++++IF&modelId-app=EBBR1N%24MRELV0F%24GWF2WF2%24GYV1YV1&modelVersion-app=0&modelYear-app=2023&salesGroupId-app=74303&trimName-app=Pro&buildabilityStatus-app=buildable&---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272006-74303-Pro%2522%252C%2522configurationStep%2522%253A%2522engine%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/id-buzz-cargo.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/id-buzz-cargo._meta.json",
+  "driverVersion": "1"
+}

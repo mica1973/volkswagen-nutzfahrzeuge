@@ -1,0 +1,135 @@
+{
+  "slug": "de-haendlersuche-html",
+  "type": "unique",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "dealer-search"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "bc",
+    "hs-app"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "31a352c56c49",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Die Händlersuche: Finden Sie Ihren Partner vor Ort",
+    "description": "Nutzen Sie unsere Händlersuche: Finden Sie einen Händler in Ihrer Nähe und profitieren Sie von Top-Serviceangeboten.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Die Händlersuche: Finden Sie Ihren Partner vor Ort",
+    "description": "Nutzen Sie unsere Händlersuche: Finden Sie einen Händler in Ihrer Nähe und profitieren Sie von Top-Serviceangeboten.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html"
+  },
+  "migratedAt": "2026-12-07T15:00:03Z",
+  "designSha": "db1e1a490ff5",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "b42d0d96911b",
+  "sourceProposedSha": "8198aeb9a16a",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "pixel-gate-360",
+    "content-count"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 3 / HIDDEN 0 (+1 control state) — 3.75%, height delta 0px, clipped 0, content MISSING 3 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "0.81%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "content-count": "content-diff: 4 (0 structural 🔴) (de-haendlersuche-html-cd1440-f.log)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/haendlersuche)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/konfigurator.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/unternehmen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/haendlersuche.html",
+  "outputPathDefault": null,
+  "sidecar": "de/haendlersuche._meta.json",
+  "driverVersion": "1"
+}

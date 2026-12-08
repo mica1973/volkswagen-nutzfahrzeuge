@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T11:46:20.351Z",
+  "tol": 4,
+  "n": 6,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter-modelle.html",
+  "at": "2026-12-08T11:45:55.264Z",
+  "docH": 10192
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/modelle/transporter-modelle",
+  "at": "2026-12-08T11:46:20.263Z",
+  "docH": 9573
+ },
+ "results": [
+  {
+   "sel": "main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

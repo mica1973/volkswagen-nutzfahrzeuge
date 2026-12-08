@@ -1,0 +1,151 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-07T14:01:09.128Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html",
+      "http://localhost:8791/de-rechtliches-impressum-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html",
+    "http://localhost:8791/de-rechtliches-impressum-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div.sc-kIRgvC.kVXnFW > div.sc-ggpjZQ.QA-DAE > div.sc-fQgSAe.fgbhiG > main.sc-gTRfyF.jqlEsS",
+      "isBody": false,
+      "leaves": 27,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "other",
+        "selector": "div.deainB > div.bSbwve.headingElement > h1.sc-aXZVg.diyAWQ > span.sc-eyvILC.hFZBUU",
+        "tier": 17,
+        "share": 0.04,
+        "section": 1,
+        "w1": 503,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "main.sc-gTRfyF.jqlEsS > div.bSbwve.pagemain > div.hGAeBI > nav.sc-hsPFbj.gsvBHn",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "main.sc-gTRfyF.jqlEsS > div.bSbwve.pagemain > div.hGAeBI > div.bfEgYz",
+        "px": 548,
+        "capSelector": "div.deainB > div.bSbwve.headingElement > h1.sc-aXZVg.diyAWQ > span.sc-eyvILC.hFZBUU"
+      },
+      {
+        "index": 2,
+        "selector": "main.sc-gTRfyF.jqlEsS > div.bSbwve.pagemain > div.hGAeBI > div.sc-cDCexA.jMXbVH",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 548,
+    "contentFrom": "module",
+    "maxCap": 548,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 124
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.vwn > main.page-main.lg",
+      "isBody": false,
+      "leaves": 27,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "other",
+        "selector": "#stage > div.hstage__in > h1.t-h1.rt > span",
+        "tier": 4,
+        "share": 0.04,
+        "section": 1,
+        "w1": 503,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.vwn > main.page-main.lg > nav.bc",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#stage",
+        "px": 548,
+        "capSelector": "#stage > div.hstage__in > h1.t-h1.rt > span"
+      },
+      {
+        "index": 2,
+        "selector": "body.vwn > main.page-main.lg > div.lg__sections",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 548,
+    "contentFrom": "module",
+    "maxCap": 548,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 51
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 548px = build 548px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "548px = 548px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/de-rechtliches-impressum-html-2560/cap-iter.json"
+}

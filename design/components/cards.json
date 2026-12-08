@@ -1,0 +1,125 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cards",
+  "title": "Cards",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "text-only"
+    },
+    {
+      "name": "compact"
+    },
+    {
+      "name": "grid",
+      "class": "grid"
+    },
+    {
+      "name": "text-teasers",
+      "class": "text-teasers",
+      "description": "text-only teaser cards, 1 / 2 columns, no slider"
+    },
+    {
+      "name": "blank-head",
+      "class": "blank-head",
+      "description": "keeps the source empty t-h2 head line above text-teasers"
+    },
+    {
+      "name": "related",
+      "class": "related",
+      "description": "article editorial teasers: t-h2 section head, kicker + Mehr-zu link"
+    },
+    {
+      "name": "offer",
+      "class": "offer",
+      "description": "program text-only teaser: one wide white card, offer badge on its top edge, text links"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".cards .cards-list",
+      "description": "3 columns from 960, swipe slider below"
+    },
+    {
+      "part": "card",
+      "selector": ".cards .cards-card",
+      "description": "editorial teaser",
+      "repeats": true
+    },
+    {
+      "part": "image",
+      "selector": ".cards .cards-img",
+      "description": "linked image, hover zoom, refs + disclaimer"
+    },
+    {
+      "part": "kicker",
+      "selector": ".cards .cards-kicker",
+      "description": "bold category link"
+    },
+    {
+      "part": "title",
+      "selector": ".cards .cards-title",
+      "description": "linked heading"
+    },
+    {
+      "part": "dots",
+      "selector": ".cards .cards-lentils",
+      "description": "below 960"
+    },
+    {
+      "part": "grid-list",
+      "selector": ".cards.grid .cards-list",
+      "description": "grid: wrapping 1/2/3-column card grid, no slider"
+    },
+    {
+      "part": "text-card",
+      "selector": ".cards.text-teasers .cards-title",
+      "description": "white card: h3 + copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "cards",
+      "type": "list",
+      "part": "card",
+      "description": "rows [picture (+ <sup> refs, disclaimers) | kicker link, heading link]",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "image",
+          "description": "picture"
+        },
+        {
+          "name": "kicker",
+          "type": "link",
+          "part": "kicker",
+          "description": "link paragraph"
+        },
+        {
+          "name": "title",
+          "type": "link",
+          "part": "title",
+          "description": "heading with link"
+        }
+      ]
+    },
+    {
+      "name": "grid",
+      "type": "list",
+      "part": "grid-list",
+      "description": "`grid` look: same rows as default; every card shown, 16:9 images, title link paragraph under the image",
+      "of": [
+        {
+          "name": "card",
+          "type": "richtext",
+          "part": "grid-list",
+          "description": "one row per card: [picture | title link paragraph, text]"
+        }
+      ]
+    }
+  ]
+}

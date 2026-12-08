@@ -1,0 +1,162 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:32:26.601Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 1,
+   "hiddenHeadings": 0,
+   "extraHeadings": 2,
+   "missingLinks": 2,
+   "hiddenLinks": 0,
+   "movedLinks": 1,
+   "extraLinks": 6,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 1,
+   "countDeltas": 0,
+   "findings": 14,
+   "structural": 3,
+   "missing": 3,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 26,
+   "offPage": 109,
+   "textNodes": 147,
+   "controls": 198,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 6,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 6,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "thermobecher california rugged nature upe 24,90 €",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 6,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#thermobecher-california-rugged-nature-upe-2490- > strong",
+    "text": "thermobecher california rugged nature",
+    "cutMin": 138,
+    "cutMax": 271
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "ratgeber",
+    "cutMin": 19,
+    "cutMax": 229
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "ratgeber",
+    "cutMin": 19,
+    "cutMax": 229
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.mood-gallery-media.media",
+    "path": "div.mood-gallery-discl > ol > li > p",
+    "text": "1. die fahrzeugabbildung zeigt sonderausstattungen.",
+    "cutMin": 176,
+    "cutMax": 176
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.mood-gallery-media.media",
+    "path": "ul.mood-gallery-list > li.mood-gallery-item > div.mood-gallery-media.media > button.mood-gallery-zoom",
+    "text": "ein mann trägt das offizielle t-shirt california atmospheric",
+    "cutMin": 273,
+    "cutMax": 273
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.lentils-row",
+    "path": "div.content-slider-lentils.lentils > div.lentils-pill > div.lentils-row > button.lentil",
+    "text": "carousel slide 16",
+    "cutMin": 12,
+    "cutMax": 12
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 30,
+   "offPage": 147,
+   "textNodes": 355,
+   "controls": 332,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 3,
+   "within": 9,
+   "off": 0,
+   "hidden": 0,
+   "missing": 3,
+   "errors": 0,
+   "requiredOff": 3
+  },
+  "required": true,
+  "errors": []
+ }
+}

@@ -1,0 +1,235 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7171,
+    "mode": "overlap"
+  },
+  "heightDelta": 590,
+  "differingPixels": 4243757,
+  "pct": 23.12,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 15.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 27.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 20.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 44.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 18.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 35.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 20.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 65.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 66.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7171,
+      "pct": 1.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 22.57,
+    "differingPixels": 4484118,
+    "compared": {
+      "width": 2560,
+      "height": 7761,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2264,
+        "shift": -112,
+        "cumulative": -112
+      },
+      {
+        "y": 3684,
+        "shift": -288,
+        "cumulative": -400
+      },
+      {
+        "y": 7571,
+        "shift": -190,
+        "cumulative": -590
+      }
+    ],
+    "maxOffset": 590,
+    "totalShift": 590,
+    "insertedRows": 0,
+    "deletedRows": 590,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.2,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 27.7,
+        "unaligned": 27.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.3,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 20.4,
+        "unaligned": 20.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 59.5,
+        "unaligned": 44.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.3,
+        "unaligned": 18.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 18.8,
+        "unaligned": 35.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 59,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.4,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 7,
+        "unaligned": 20.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 26.7,
+        "unaligned": 65.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 65.6,
+        "unaligned": 66.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 2.4,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.4,
+        "unaligned": null
+      },
+      {
+        "y0": 7500,
+        "y1": 7761,
+        "pct": 73.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 78,
+    "totalShift": 590,
+    "pass": false
+  },
+  "reason": "pixel aligned 22.57% (unaligned 23.12%) > 10%"
+}

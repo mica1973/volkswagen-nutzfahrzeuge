@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta property="og:title" content="{{ogtitle}}">
+<meta property="og:image" content="{{ogimage}}">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&amp;display=swap">
+<link rel="stylesheet" href="canon.css">
+<link rel="stylesheet" href="de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.css">
+</head>
+<body class="vwn">
+{{header}}
+
+<main class="page-main dl">
+ <div class="dl-stagewrap">
+ <!-- DEALER STAGE (mydealer stage feature app, settled) -->
+ <section class="dl-stage" id="uebersicht">
+  <div class="dl-stage__bg"></div>
+  <div class="dl-stage__grid">
+   <div class="dl-stage__head">
+    <div class="dl-stage__kicker">Service</div>
+    <h1 class="dl-stage__h1"><span>ABB Autohaus Görlitz</span></h1>
+    <div class="dl-rate">
+     <div class="dl-rate__stars">{{star5}}</div>
+     <span class="dl-rate__txt">4.7 | <a href="#mydealer-reviews"><span>7 Bewertungen</span></a></span>
+     <button class="dl-rate__info" aria-label="Mehr Informationen zu den Bewertungen" type="button">{{i:u_Info-default}}</button>
+    </div>
+   </div>
+   <div class="dl-stage__media">{{img:stage-service-only-1|Ein Bild vom Standort des Händlers}}</div>
+   <div class="dl-resp dl-resp--desk">Verantwortlich für die Inhalte auf dieser Seite ist die ABB Autohaus Görlitz GmbH <span class="dl-resp__imp">(<a href="/de/haendler-werkstatt/abb-autohaus-goerlitz/impressum.html"><span>Impressum &amp; Rechtliches</span></a>)</span></div>
+  </div>
+  <div class="dl-card">
+   <div class="dl-card__logo">{{img:logo-service-only-1|}}</div>
+   <div class="dl-resp dl-resp--mob">Verantwortlich für die Inhalte auf dieser Seite ist die ABB Autohaus Görlitz GmbH <span class="dl-resp__imp">(<a href="/de/haendler-werkstatt/abb-autohaus-goerlitz/impressum.html"><span>Impressum &amp; Rechtliches</span></a>)</span></div>
+   <div class="dl-card__contact">
+    <label class="dl-select" title="Unsere Abteilungen"><span class="dl-select__lab">Unsere Abteilungen</span>
+     <select><option>Zentrale</option><option>Service</option><option>Gebrauchtwagenverkauf</option><option>Teile und Zubehör</option><option>Werkstatt</option><option>Karosserie</option></select>
+     <span class="dl-select__chev">{{i:chevDown}}</span></label>
+    <a class="dl-ilink dl-ilink--addr" href="https://www.google.com/maps/search/?api=1&amp;query=Nieskyer%20Stra%C3%9Fe%20913%2C%2002828%20G%C3%B6rlitz" aria-label="Die Adresse der aktuellen Abteilung: Nieskyer Straße 913, 02828 Görlitz"><span class="dl-ilink__i">{{i:u_Pin-default}}</span><span class="dl-ilink__t">Nieskyer Straße 913, 02828 Görlitz</span></a>
+    <a class="dl-ilink dl-ilink--tel" href="tel: +49358138240" aria-label="Die Telefonnummer der aktuellen Abteilung: +49358138240"><span class="dl-ilink__i">{{i:u_Phone-default}}</span><span class="dl-ilink__t">+49 3581 38240</span></a>
+   </div>
+   <div class="dl-hours">
+    <div class="dl-hours__now"><div>Jetzt geöffnet</div><div>- 18:00 Uhr</div></div>
+    <div class="dl-hours__tab">
+     <div>Montag - Freitag</div><div>07:00 - 18:00 Uhr</div>
+     <div>Samstag</div><div>08:00 - 12:00 Uhr</div>
+    </div>
+   </div>
+   <div class="dl-card__ctas">
+    <a class="dl-pill" href="#mydealer-ansprechpartner"><span>Ansprechpartner</span></a>
+    <a class="dl-pill" href="https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"><span>Termin vereinbaren</span></a>
+   </div>
+  </div>
+ </section>
+ </div>
+ <div class="dl-body">
+
+ <!-- SERVICES OVERVIEW -->
+ <section class="dl-over" id="featureappsection">
+  <h3 class="dl-h"><strong>Unsere Leistungen</strong> im Überblick</h3>
+  <div class="dl-over__list"><div class="dl-over__item">{{raw:u_Checkmark-default}}<span>Service</span></div></div>
+ </section>
+
+ <!-- SERVICE OFFERS SLIDER -->
+ <section class="dl-offers" id="service-teile-zubehoer">
+  <h2 class="dl-offers__h"><span>Unsere&nbsp;<b>Service Leistungen</b></span></h2>
+  <section class="dl-slider" aria-label="Angebotsgalerie" role="region" id="teaser-slider">
+   <ul class="dl-slider__track">
+{{offers}}
+   </ul>
+   <button class="dl-slider__next" aria-label="Weiter" type="button">{{i:chevRightSm}}</button>
+   <div class="dl-dots dl-dots--4"><button type="button" role="radio" aria-checked="true" aria-label="carousel slide  1" class="is-on"></button><button type="button" role="radio" aria-checked="false" tabindex="-1" aria-label="carousel slide  2"></button><button type="button" role="radio" aria-checked="false" tabindex="-1" aria-label="carousel slide  3"></button><button type="button" role="radio" aria-checked="false" tabindex="-1" aria-label="carousel slide  4"></button></div>
+  </section>
+ </section>
+
+ <!-- SERVICE APPOINTMENT TEASER -->
+ <section class="dl-tease" id="servicetermin">
+  <a class="dl-tease__media" href="https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315">{{pic:tbo-key-visual-4|Eine Frau sitzt entspannt auf einem Sofa und arbeitet an einem Laptop}}</a>
+  <div class="dl-tease__copy">
+   <a class="dl-kicker" href="https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"><span>Reparatur und Service</span></a>
+   <h3 class="dl-tease__h"><span><p><strong>Servicetermin bequem online anfragen</strong><br></p></span></h3>
+   <p class="dl-tease__p">Sie brauchen einen Service- oder Wartungstermin? Nutzen Sie das Onlineformular, um schnell und unkompliziert einen Servicetermin bei uns zu vereinbaren.</p>
+   <a class="dl-tease__cta" href="https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html?myDealerId=20315"><span>Servicetermin anfragen<span class="dl-ext">{{extT}}</span></span></a>
+  </div>
+ </section>
+
+ <!-- FURTHER SERVICES -->
+ <section class="dl-more" id="finanzdienstleistungen">
+  <h3 class="dl-h" id="unsere-weiteren-leistungen-fur-sie">Unsere weiteren <strong>Leistungen für Sie</strong></h3>
+  <section class="dl-more__track" id="text-only-teaser-gallery" role="region" aria-roledescription="carousel" aria-label="Text Only Teaser Gallery"><ul>
+   <li class="dl-more__card" id="text-only-teaser-gallery__slide-0" role="group" aria-roledescription="slide" aria-label="Original Zubehör®"><div class="dl-badge">Original Zubehör®</div><div class="dl-more__t">100% Volkswagen Nutzfahrzeuge</div><div class="dl-more__p">Mit unserem großen Sortiment an Original Zubehör statten Sie Ihr Volkswagen Nutzfahrzeug für fast jede Situation aus.</div><a class="dl-more__a" href="/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte.html" aria-label="Mehr erfahren"><span>Mehr erfahren</span></a></li>
+   <li class="dl-more__card" id="text-only-teaser-gallery__slide-1" role="group" aria-roledescription="slide" aria-label="Original Teile®"><div class="dl-badge">Original Teile®</div><div class="dl-more__t">Lang lebe Ihr Fahrzeug</div><div class="dl-more__p">Für Ihr Volkswagen Nutzfahrzeug ist das ganz normaler Alltag. Und der verlangt ihm einiges ab. Verlassen Sie sich darum bei jeder Reparatur und Wartung auf unsere Volkswagen Original Teile®.</div><a class="dl-more__a" href="/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html" aria-label="Mehr erfahren"><span>Mehr erfahren</span></a></li>
+   <li class="dl-more__card" id="text-only-teaser-gallery__slide-2" role="group" aria-roledescription="slide" aria-label="Digitale Dienste und Apps"><div class="dl-badge">Digitale Dienste und Apps</div><div class="dl-more__t">Hallo, digitale Zukunft</div><div class="dl-more__p">Mehr Komfort, Entertainment und Echtzeitinformationen: Mit unseren Digitalen Diensten erleichtern wir Ihnen in Ihrem Volkswagen Nutzfahrzeug den Alltag.</div><a class="dl-more__a" href="/de/besitzer-und-service/software-konnektivitaet-und-apps.html" aria-label="Mehr erfahren"><span>Mehr erfahren</span></a></li>
+  </ul></section>
+  <div class="dl-dots dl-dots--3"><button type="button" role="radio" aria-checked="true" aria-label="carousel slide  1" class="is-on"></button><button type="button" role="radio" aria-checked="false" tabindex="-1" aria-label="carousel slide  2"></button><button type="button" role="radio" aria-checked="false" tabindex="-1" aria-label="carousel slide  3"></button></div>
+ </section>
+
+ <!-- CONTACT PERSONS -->
+ <section class="dl-people" id="mydealer-ansprechpartner">
+  <h3 class="dl-h">Ihre <strong>Ansprechpartner</strong></h3>
+  <a class="dl-ilink dl-people__tel" href="tel:+49 3581    38240" aria-label="Die Telefonnummer des Kontakts"><span class="dl-ilink__i">{{i:u_Phone-default}}</span><span class="dl-ilink__t">+49 3581 38240</span></a>
+  <div class="dl-tabs">
+   <div class="dl-tabs__list" role="tablist">
+    <button role="tab" id="departments-tab-0" aria-selected="true" type="button"><span>Service</span></button>
+    <button role="tab" id="departments-tab-1" aria-selected="false" type="button"><span>Gebrauchtwagenverkauf</span></button>
+    <button role="tab" id="departments-tab-2" aria-selected="false" type="button"><span>Teile und Zubehör</span></button>
+    <button role="tab" id="departments-tab-3" aria-selected="false" type="button"><span>Werkstatt</span></button>
+    <button role="tab" id="departments-tab-4" aria-selected="false" type="button"><span>Karosserie</span></button>
+   </div>
+   <button class="dl-tabs__more" type="button" aria-label="Scroll forward">{{i:chevRightSm}}</button>
+  </div>
+{{people}}
+ </section>
+
+ <!-- DEALER MAP (Google map feature app: settled map shipped as a static image, list panel as content) -->
+ <section class="dl-map" id="featureappsection_33">
+  <div class="dl-map__switch" role="group"><button class="is-on" type="button" aria-label="List">List</button><button type="button" aria-label="Map">Map</button></div>
+  <div class="dl-map__canvas" aria-label="Karte" role="region">
+{{tiles}}
+   <div class="dl-map__pin" aria-label="ABB Autohaus Görlitz GmbH" title="ABB Autohaus Görlitz GmbH" role="button"><span class="dl-map__mk">{{i:marker}}</span><span class="dl-map__dot">{{i:dot}}</span><span class="dl-map__lab" data-label="ABB Autohaus Görlitz GmbH"></span></div>
+   <a class="dl-map__glogo" href="{{glogoHref}}" title="Dieses Gebiet in Google Maps öffnen (in neuem Fenster)" aria-label="Dieses Gebiet in Google Maps öffnen (in neuem Fenster)"><img alt="Google" src="{{glogoSrc}}"></a>
+   <div class="dl-map__zoom"><button type="button" aria-label="einzoomen">{{i:u_MagnifierPlus-default}}</button><button type="button" aria-label="auszoomen">{{i:u_MagnifierMinus-default}}</button></div>
+   <div class="dl-map__attr"><div><button type="button" aria-label="Kurzbefehle" title="Kurzbefehle">Kurzbefehle</button></div><div><span>Kartendaten ©2026 GeoBasis-DE/BKG (©2009), Google</span></div><div><a href="https://www.google.com/intl/de-DE_DE/help/terms_maps.html" aria-label="Nutzungsbedingungen (wird in neuem Tab geöffnet)">Nutzungsbedingungen</a></div><div><a href="https://www.google.com/maps/@51.1730498,14.9675095,18z/data=!10m1!1e1!12b1?source=apiv3&amp;rapsrc=apiv3" aria-label="Fehler bei Google Maps melden (wird in neuem Tab geöffnet)">Fehler bei Google Maps melden</a></div></div>
+  </div>
+  <div class="dl-map__panel" aria-label="Händlerliste">
+   <div class="dl-dcard" role="group" aria-label="ABB Autohaus Görlitz GmbH, selected">
+    <div class="dl-dcard__name" aria-label="ABB Autohaus Görlitz GmbH, selected">ABB Autohaus Görlitz GmbH<span class="dl-dcard__clip"><span class="dl-dcard__sel">{{i:badgeCheck}}</span></span></div>
+    <div class="dl-dcard__tag"><span>Service</span></div>
+    <div class="dl-dcard__addr"><p>Nieskyer Straße 913 
+02828 Görlitz</p><a href="https://google.de/maps/dir//Nieskyer%20Stra%C3%9Fe%20913%20%0A02828%20G%C3%B6rlitz/@51.17305,14.96751,18z?hl=de"><span>Routenplanung</span></a><button class="dl-dcard__bm" type="button" aria-label="bookmark">{{bookmark}}</button></div>
+    <div class="dl-dcard__links"><a href="tel:+49 3581    38240" aria-label="Anrufen an: +49 3581    38240">{{i:u_Phone-default}}<span>+49 3581 38240</span></a><button type="button" title="https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html" aria-label="Webseite besuchen: https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html">{{i:u_Internet-default}}<span>Webseite</span></button><button class="dl-sr" type="button" tabindex="-1">Back to dealer list</button></div>
+   </div>
+  <button class="dl-map__fold" type="button" aria-label="List Tools">{{i:u_ChevronLeft-default}}</button>
+  </div>
+ </section>
+
+ <!-- CUSTOMER REVIEWS (car.advisor feature app, settled) -->
+ <section class="dl-rev" id="mydealer-reviews">
+  <h2 class="dl-rev__h">VERKAUF ABB AUTOHAUS GÖRLITZ GMBH KUNDENBEWERTUNGEN</h2>
+  <div class="dl-rev__score"><p>4.7</p><span class="dl-rev__star">{{i:u_StarFilled-default}}</span></div>
+  <div class="dl-rev__count"><p>7 Bewertungen</p><button type="button" aria-label="">{{i:u_Info-default}}</button></div>
+  <div class="dl-rev__cat"><div>Service</div><span><b>4.7</b>{{i:u_StarFilled-small}}</span></div>
+  <div class="dl-bars">
+   <div class="dl-bar"><span>5 Sterne</span><span>85.7%</span><div class="dl-bar__t"><div style="width:85.7%"></div></div></div>
+   <div class="dl-bar"><span>4 Sterne</span><span>0.0%</span><div class="dl-bar__t"><div style="width:0%"></div></div></div>
+   <div class="dl-bar"><span>3 Sterne</span><span>14.3%</span><div class="dl-bar__t"><div style="width:14.3%"></div></div></div>
+   <div class="dl-bar"><span>2 Sterne</span><span>0.0%</span><div class="dl-bar__t"><div style="width:0%"></div></div></div>
+   <div class="dl-bar"><span>1 Stern</span><span>0.0%</span><div class="dl-bar__t"><div style="width:0%"></div></div></div>
+  </div>
+  <div class="dl-rev__pow"><span>Powered by</span>{{img:caradvisor_logo_1024px|image-car-advisor}}</div>
+  <div class="dl-radio"><label><input type="radio" name="dl-cat" checked><span class="dl-radio__i">{{radioOn}}</span><span>Alle Kategorien </span></label></div>
+  <div class="dl-radio"><label><input type="radio" name="dl-cat"><span class="dl-radio__i">{{radioOff}}</span><span>Service </span></label></div>
+  <label class="dl-select dl-select--rev"><select><option>Alle Sterne</option><option>1 Stern</option><option>2 Sterne</option><option>3 Sterne</option><option>4 Sterne</option><option>5 Sterne</option></select><span class="dl-select__chev">{{i:chevDown}}</span></label>
+  <div class="dl-review" aria-label="Rating" role="note"><div class="dl-review__top"><span class="dl-review__stars">{{star5r}}</span><time>2026-03-14</time><div class="dl-review__tag"><span>SERVICE</span></div></div><p>Freundlich. Verbindlich. Zuverlässig.</p></div>
+  <div class="dl-review" aria-label="Rating" role="note"><div class="dl-review__top"><span class="dl-review__stars">{{star5r}}</span><time>2025-12-09</time><div class="dl-review__tag"><span>SERVICE</span></div></div><p>Sehr guter, netter und zuverlässiger Service.</p></div>
+ </section>
+
+ <!-- PASSENGER-CAR CROSS LINK -->
+ <section class="dl-cross" id="pkw-cross">
+  <a class="dl-cross__media" href="https://www.volkswagen.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html" aria-label="Zu unserem Volkswagen Standort">{{img:PKW-Pylon|Volkswagen Pylon}}</a>
+  <div class="dl-cross__copy">
+   <h3 class="dl-cross__h">Volkswagen Highlights</h3>
+   <div class="dl-cross__p">Lust, auch die Leistungen, Modelle und Angebote an unserem Volkswagen Standort kennenzulernen? Ein Klick genügt.</div>
+   <a class="dl-cross__a" href="https://www.volkswagen.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html" aria-label="Zu unserem Volkswagen Standort"><span>Zu unserem Volkswagen Standort</span></a>
+  </div>
+ </section>
+
+ <!-- EDITORIAL TEASERS -->
+ <!-- desktop grid instance and mobile carousel instance, as on live (one shown per breakpoint) -->
+ <section class="dl-ed dl-ed--desk" id="featureappsection_45">
+  <h2 class="dl-ed__h"><span>Das könnte Sie auch <strong>interessieren</strong></span></h2>
+  <div class="dl-ed__track">
+{{editorial}}
+  </div>
+ </section>
+ <section class="dl-ed dl-ed--mob">
+  <h2 class="dl-ed__h"><span>Das könnte Sie auch <strong>interessieren</strong></span></h2>
+  <div class="dl-ed__car" role="group" aria-label="Karussell-Galerie Label" aria-roledescription="carousel">
+   <div class="dl-dots dl-dots--3 dl-ed__dots"><button type="button" role="radio" aria-checked="true" aria-label="Label für Galerie-Folien 1" class="is-on"></button><button type="button" role="radio" aria-checked="false" tabindex="-1" aria-label="Label für Galerie-Folien 2"></button><button type="button" role="radio" aria-checked="false" tabindex="-1" aria-label="Label für Galerie-Folien 3"></button></div>
+   <div class="dl-ed__track">
+{{editorial}}
+   </div>
+  </div>
+ </section>
+ </div>
+</main>
+
+{{footer}}
+<script>
+/* Minimal prototype JS (logged): topbar scroll-state morph + in-page anchor row with scroll-spy (fixed chrome,
+   recreation-procedure § Fixed and sticky chrome). Observed on live 2026-12-07 (stardust/replica/motion/<slug>-live.json):
+   top state (64px, transparent) until the dealer stage has scrolled away (restore observed between y 800 and 1200, the stage
+   ends at 1022 @1440); scrolling down: white bar slid -64px keeping the 53px anchor row; scrolling up: full 117px header;
+   transform 0.3s (source). No other behaviour. */
+(function(){
+  var tb=document.getElementById('topbar'), st=document.getElementById('uebersicht'), last=window.scrollY;
+  var links=[].slice.call(document.querySelectorAll('.topbar__anchors a')), cur=document.querySelector('.topbar__anchors-cur');
+  function th(){return st?st.offsetTop+st.offsetHeight:800;}
+  function spy(){var y=window.scrollY+120, on=null;links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t&&t.getBoundingClientRect().top+window.scrollY<=y)on=a;});
+    links.forEach(function(a){a.setAttribute('aria-current',a===on?'true':'false');});if(on&&cur)cur.textContent=on.textContent;}
+  function onScroll(){var y=window.scrollY;
+    if(y<=th()){tb.classList.remove('topbar--scrolled','topbar--hidden');}
+    else{tb.classList.add('topbar--scrolled');if(y>last)tb.classList.add('topbar--hidden');else if(y<last)tb.classList.remove('topbar--hidden');spy();}
+    last=y;}
+  window.addEventListener('scroll',onScroll,{passive:true});
+})();
+</script>
+</body>
+</html>

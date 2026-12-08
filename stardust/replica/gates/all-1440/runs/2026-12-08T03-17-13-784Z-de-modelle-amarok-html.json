@@ -1,0 +1,804 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T03:17:13.783Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://cluster-program--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://cluster-program--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-modelle-amarok-html",
+      "de-modelle-id-buzz-html",
+      "de-modelle-id-buzz-cargo-html",
+      "de-modelle-grand-california-html",
+      "de-modelle-crafter-html"
+    ]
+  },
+  "totals": {
+    "pages": 5,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 4,
+    "error": 1,
+    "probeErrors": 0,
+    "failPixel": 3,
+    "failHeight": 0,
+    "failClip": 1,
+    "failContent": 5,
+    "failUnits": 5,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 1,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-modelle-amarok-html",
+      "path": "/de/modelle/amarok",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 29.99,
+      "textPct": 27.95,
+      "heightDelta": -105,
+      "originH": 18288,
+      "edsH": 18393,
+      "alignedPct": 12.04,
+      "alignedUsed": true,
+      "totalShift": 663,
+      "steps": [
+        {
+          "y": 764,
+          "shift": 92,
+          "cumulative": 92
+        },
+        {
+          "y": 1257,
+          "shift": 19,
+          "cumulative": 111
+        },
+        {
+          "y": 1698,
+          "shift": 3,
+          "cumulative": 114
+        },
+        {
+          "y": 2281,
+          "shift": 1,
+          "cumulative": 115
+        },
+        {
+          "y": 2392,
+          "shift": -24,
+          "cumulative": 91
+        },
+        {
+          "y": 5634,
+          "shift": -91,
+          "cumulative": 0
+        },
+        {
+          "y": 6288,
+          "shift": 91,
+          "cumulative": 91
+        },
+        {
+          "y": 7790,
+          "shift": -10,
+          "cumulative": 81
+        },
+        {
+          "y": 8951,
+          "shift": -1,
+          "cumulative": 80
+        },
+        {
+          "y": 9496,
+          "shift": 21,
+          "cumulative": 101
+        },
+        {
+          "y": 10916,
+          "shift": 26,
+          "cumulative": 127
+        },
+        {
+          "y": 11712,
+          "shift": -10,
+          "cumulative": 117
+        }
+      ],
+      "offsetBound": 183,
+      "offsetTolerance": 914,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 12.04% (unaligned 29.99%) > 10%",
+        "content MISSING 23 / HIDDEN 0",
+        "units off 30 hidden 0 missing 27"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 23,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 37,
+        "hiddenButtons": 0,
+        "findings": 75,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 17,
+        "within": 87,
+        "off": 30,
+        "hidden": 0,
+        "missing": 27,
+        "errors": 0,
+        "requiredOff": 57
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 1008,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.36%)",
+      "reference": "stardust/replica/gates/all-1440/de-modelle-amarok-html",
+      "noiseFloor": 0.36,
+      "variableRows": 1008,
+      "hint": null,
+      "hotBands": [
+        "500-1000:19.6%",
+        "1500-2000:41.6%",
+        "2000-2500:22.3%",
+        "2500-3000:25.7%",
+        "3000-3500:54.8%",
+        "4000-4500:17.1%",
+        "4500-5000:48.7%",
+        "5000-5500:37.9%",
+        "5500-6000:32%",
+        "6000-6500:23.6%",
+        "6500-7000:42.1%",
+        "7000-7500:37.4%",
+        "7500-8000:58%",
+        "8000-8500:39.2%",
+        "9000-9500:32.4%",
+        "9500-10000:25%",
+        "10000-10500:22.8%",
+        "12000-12500:51.4%",
+        "12500-13000:59.9%",
+        "14500-15000:66.6%",
+        "15000-15500:75%",
+        "15500-16000:57.1%",
+        "16000-16500:61.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-crafter-html",
+      "path": "/de/modelle/crafter",
+      "template": "program",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 18522 vs 18556 after priming; not frozen (stardust/replica/gates/all-1440/de-modelle-crafter-html/reference-unstable.json)",
+        "content MISSING 10 / HIDDEN 0",
+        "units off 16 hidden 0 missing 30"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 10,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 22,
+        "hiddenButtons": 2,
+        "findings": 59,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 21,
+        "within": 142,
+        "off": 16,
+        "hidden": 0,
+        "missing": 30,
+        "errors": 0,
+        "requiredOff": 46
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 18522 vs 18556 after priming; not frozen (stardust/replica/gates/all-1440/de-modelle-crafter-html/reference-unstable.json)"
+    },
+    {
+      "slug": "de-modelle-grand-california-html",
+      "path": "/de/modelle/grand-california",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 29.39,
+      "textPct": 21.8,
+      "heightDelta": 81,
+      "originH": 20552,
+      "edsH": 20471,
+      "alignedPct": 8.41,
+      "alignedUsed": true,
+      "totalShift": 431,
+      "steps": [
+        {
+          "y": 822,
+          "shift": 37,
+          "cumulative": 37
+        },
+        {
+          "y": 4775,
+          "shift": -145,
+          "cumulative": -108
+        },
+        {
+          "y": 5215,
+          "shift": -4,
+          "cumulative": -112
+        },
+        {
+          "y": 6511,
+          "shift": -1,
+          "cumulative": -113
+        },
+        {
+          "y": 6829,
+          "shift": -5,
+          "cumulative": -118
+        },
+        {
+          "y": 11182,
+          "shift": 26,
+          "cumulative": -92
+        },
+        {
+          "y": 11727,
+          "shift": 3,
+          "cumulative": -89
+        },
+        {
+          "y": 12884,
+          "shift": 89,
+          "cumulative": 0
+        },
+        {
+          "y": 16063,
+          "shift": -101,
+          "cumulative": -101
+        },
+        {
+          "y": 18989,
+          "shift": 20,
+          "cumulative": -81
+        }
+      ],
+      "offsetBound": 206,
+      "offsetTolerance": 1027,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 18 / HIDDEN 0",
+        "units off 3 hidden 0 missing 16 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 431px total, largest step 145px (strict bound 206px, tolerance 1027px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 18,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 26,
+        "hiddenButtons": 0,
+        "findings": 59,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 15,
+        "within": 93,
+        "off": 3,
+        "hidden": 0,
+        "missing": 16,
+        "errors": 1,
+        "requiredOff": 19
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 8.68 %, Δh 105, clip 0; the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum & Rechtliches) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche band).",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 92,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/all-1440/de-modelle-grand-california-html",
+      "noiseFloor": 0.01,
+      "variableRows": 92,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:19.6%",
+        "1500-2000:27.8%",
+        "2000-2500:24%",
+        "2500-3000:26.7%",
+        "3000-3500:29.7%",
+        "5000-5500:27.6%",
+        "5500-6000:36.8%",
+        "6000-6500:44.9%",
+        "6500-7000:66.3%",
+        "7000-7500:63.5%",
+        "7500-8000:44.9%",
+        "8000-8500:24.6%",
+        "8500-9000:42.2%",
+        "9000-9500:36.9%",
+        "9500-10000:15.2%",
+        "10000-10500:46%",
+        "10500-11000:28.5%",
+        "11500-12000:38.5%",
+        "12000-12500:23.2%",
+        "12500-13000:28.3%",
+        "14500-15000:15.2%",
+        "15000-15500:36.6%",
+        "15500-16000:81.1%",
+        "16000-16500:55.8%",
+        "16500-17000:43.6%",
+        "17000-17500:40%",
+        "17500-18000:59.3%",
+        "18000-18500:37%",
+        "18500-19000:55.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-id-buzz-cargo-html",
+      "path": "/de/modelle/id-buzz-cargo",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 39.28,
+      "textPct": 30.91,
+      "heightDelta": 454,
+      "originH": 24794,
+      "edsH": 24340,
+      "alignedPct": 39.28,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 39.28% > 10%",
+        "content MISSING 26 / HIDDEN 0",
+        "units off 15 hidden 0 missing 36"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 26,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 25,
+        "hiddenButtons": 2,
+        "findings": 79,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 22,
+        "within": 156,
+        "off": 15,
+        "hidden": 0,
+        "missing": 36,
+        "errors": 0,
+        "requiredOff": 51
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 552,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.24%)",
+      "reference": "stardust/replica/gates/all-1440/de-modelle-id-buzz-cargo-html",
+      "noiseFloor": 0.24,
+      "variableRows": 552,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:27.8%",
+        "2000-2500:18%",
+        "2500-3000:26.3%",
+        "3000-3500:41.3%",
+        "3500-4000:24.6%",
+        "4000-4500:27.4%",
+        "4500-5000:39.3%",
+        "5000-5500:48%",
+        "5500-6000:31.2%",
+        "6000-6500:65.7%",
+        "6500-7000:36.7%",
+        "7000-7500:72.2%",
+        "7500-8000:52.6%",
+        "8000-8500:25.1%",
+        "8500-9000:60.9%",
+        "9000-9500:57.5%",
+        "9500-10000:29%",
+        "11000-11500:67.9%",
+        "11500-12000:66.1%",
+        "12000-12500:64.9%",
+        "12500-13000:65.9%",
+        "13000-13500:55.7%",
+        "14500-15000:59.2%",
+        "15000-15500:52.1%",
+        "15500-16000:69.8%",
+        "16000-16500:38.9%",
+        "16500-17000:68%",
+        "17000-17500:70.3%",
+        "17500-18000:49.8%",
+        "18000-18500:24.9%",
+        "18500-19000:37.6%",
+        "19000-19500:43.8%",
+        "19500-20000:58.3%",
+        "20000-20500:56.4%",
+        "20500-21000:75.4%",
+        "21000-21500:39.2%",
+        "21500-22000:59.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-id-buzz-html",
+      "path": "/de/modelle/id-buzz",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 26.96,
+      "textPct": 23.25,
+      "heightDelta": -613,
+      "originH": 24348,
+      "edsH": 24961,
+      "alignedPct": 19.56,
+      "alignedUsed": true,
+      "totalShift": 1167,
+      "steps": [
+        {
+          "y": 1368,
+          "shift": -28,
+          "cumulative": -28
+        },
+        {
+          "y": 1820,
+          "shift": -8,
+          "cumulative": -36
+        },
+        {
+          "y": 3616,
+          "shift": -1,
+          "cumulative": -37
+        },
+        {
+          "y": 3745,
+          "shift": -4,
+          "cumulative": -41
+        },
+        {
+          "y": 3814,
+          "shift": -4,
+          "cumulative": -45
+        },
+        {
+          "y": 4182,
+          "shift": -1,
+          "cumulative": -46
+        },
+        {
+          "y": 4387,
+          "shift": 1,
+          "cumulative": -45
+        },
+        {
+          "y": 4827,
+          "shift": -4,
+          "cumulative": -49
+        },
+        {
+          "y": 4880,
+          "shift": -4,
+          "cumulative": -53
+        },
+        {
+          "y": 6920,
+          "shift": 148,
+          "cumulative": 95
+        },
+        {
+          "y": 8300,
+          "shift": -64,
+          "cumulative": 31
+        },
+        {
+          "y": 12848,
+          "shift": 13,
+          "cumulative": 44
+        }
+      ],
+      "offsetBound": 243,
+      "offsetTolerance": 1217,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 3,
+      "clipPass": false,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "clip",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "clip",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 19.56% (unaligned 26.96%) > 10%",
+        "clipped 3 (text 3, controls 0)",
+        "content MISSING 11 / HIDDEN 0",
+        "units off 30 hidden 0 missing 66"
+      ],
+      "notes": [],
+      "clipGroups": [
+        {
+          "kind": "TEXT CLIPPED",
+          "advisory": false,
+          "n": 3,
+          "clipper": "div.accordion-media.media",
+          "path": "div.discl-body > ol > li > p",
+          "text": "16. id. buzz pro mit langem radstand - energieverbrauch komb",
+          "cutMin": 5,
+          "cutMax": 5
+        }
+      ],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 11,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 54,
+        "hiddenButtons": 2,
+        "findings": 88,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 26,
+        "within": 187,
+        "off": 30,
+        "hidden": 0,
+        "missing": 66,
+        "errors": 0,
+        "requiredOff": 96
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-modelle-id-buzz-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:16.6%",
+        "3000-3500:34.2%",
+        "4000-4500:22.4%",
+        "4500-5000:20.6%",
+        "5000-5500:34.1%",
+        "5500-6000:46.1%",
+        "6000-6500:24.2%",
+        "6500-7000:49.4%",
+        "7000-7500:61.2%",
+        "7500-8000:50.1%",
+        "8000-8500:33.4%",
+        "8500-9000:30.9%",
+        "9500-10000:22.2%",
+        "10000-10500:30.2%",
+        "10500-11000:54.9%",
+        "11000-11500:31.7%",
+        "12000-12500:72.7%",
+        "12500-13000:27%",
+        "13000-13500:26.3%",
+        "14500-15000:25.4%",
+        "15500-16000:24.4%",
+        "16000-16500:33.7%",
+        "18000-18500:30.5%",
+        "18500-19000:46.5%",
+        "19000-19500:52.9%",
+        "19500-20000:50%",
+        "20000-20500:54.2%",
+        "20500-21000:52.8%",
+        "21000-21500:60.5%",
+        "21500-22000:52.2%",
+        "22000-22500:20.3%"
+      ],
+      "error": null
+    }
+  ]
+}

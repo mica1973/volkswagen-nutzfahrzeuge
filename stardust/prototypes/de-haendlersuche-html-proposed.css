@@ -1,0 +1,131 @@
+/* de-haendlersuche-html — unique archetype (app shells: dealer search map, dealer details, order portal). NEW modules only;
+   shared layers come from canon.css. Values lifted from the live layout (source-spec + measure 1440/360). The dealer-search
+   feature app ships its settled DOM as content (dynamic-features #3/#12); the map is the live raster tile grid (media-as-url). */
+
+/* ---------- header: solid state at rest (as de-modelle-html .topbar--solid — canon back-port requested there) ---------- */
+.topbar--solid .topbar__shim { display: none; }
+.topbar--solid .topbar__nav, .topbar--solid .topbar__wordmark, .topbar--solid .topbar__menu a,
+.topbar--solid .topbar__menu button, .topbar--solid .topbar__btn, .topbar--solid .topbar__logo a { color: var(--c-ink-2); }
+
+/* ---------- page shell: content starts under the 64px fixed bar ---------- */
+.page-main.hs { padding-top: 64px; }
+
+/* ---------- breadcrumb (hidden < 560; as de-modelle-html) ---------- */
+.bc { display: none; padding: 12px var(--g2) 20px; }
+.bc ol { display: flex; flex-wrap: wrap; max-width: 720px; margin: 0; padding: 0; list-style: none; }
+.bc li { display: flex; align-items: baseline; margin: 0 8px 0 0; font-family: var(--font-text); font-size: 0.88rem; line-height: 150%; letter-spacing: var(--ls); color: var(--c-ink); }
+.bc li + li::before { content: ""; align-self: center; width: 0; height: 0; margin-right: 8px; border-style: solid; border-width: 4px 0 4px 6px; border-color: transparent transparent transparent var(--c-ink); }
+.bc a { position: relative; display: inline-grid; color: var(--c-ink-2); text-decoration: none; }
+.bc a span { display: block; text-decoration: underline 1px; text-underline-offset: 0.2em; }
+.bc li[aria-current] span { font-weight: 700; }
+.bc a:hover { color: var(--c-withdraw); }
+@media (min-width: 560px) { .bc { display: block; padding: 20px var(--g2) 24px; } }
+
+/* ---------- app shell: map with an overlaid list panel ≥ 960; list view (map hidden) below ---------- */
+.hs-app { position: relative; min-height: 900px; font-family: var(--font-text); color: var(--c-ink); }
+:where(.hs-app) button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; }
+/* < 960 the live feature app renders no map and no list toggle at all; the static map stays in the DOM, laid out at
+   0 × 0 and invisible (not display:none) so it reads as absent, as on live */
+@media (max-width: 959px) {
+  .hs-map, .hs-hide { position: absolute; width: 0; height: 0; overflow: hidden; visibility: hidden; }
+  .hs-map svg, .hs-hide svg { width: 0; height: 0; }
+}
+/* map-library and feature-app nodes that live keeps in the DOM but never draws (a11y helpers, collapsed controls) */
+.hs-map__kbdbtn, .hs-map__kbd, .hs-map__aria, .hs-map__full, .hs-clear, .hs-map__cc .hs-map__hidden { display: none !important; }
+.hs-map__region { position: absolute; inset: 0; }
+.hs-map__kbd { font-family: "Google Sans Text", Roboto, Arial, sans-serif; } .hs-map__kbd kbd { font-family: inherit; } .hs-map__kbd thead { font-family: var(--font-text); }
+.hs-sr { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* panel */
+.hs-panel { display: flex; flex-direction: column; }
+.hs-head { padding: 12px 24px 0; }
+.hs-title { display: flex; height: 24px; }
+.hs-title strong { font-size: 1rem; line-height: 24px; font-weight: 700; }
+.hs-search { position: relative; margin-top: 16px; padding: 2px; }
+.hs-field { position: relative; display: flex; flex-direction: column; height: 50px; padding: 4px 16px 8px; border-radius: 8px;
+  box-shadow: var(--c-muted) 0 0 0 1px; }
+.hs-field span { display: block; font-size: 12px; line-height: 13.8px; }
+.hs-field input { display: block; width: 100%; height: 24px; margin: 0; padding: 2px 34px 2px 0; border: 0; outline: 0; background: none;
+  font: 400 16px/18.4px var(--font-text); color: var(--c-ink); }
+.hs-suggest { position: absolute; z-index: 2; left: 2px; right: 2px; top: 100%; display: flex; flex-direction: column; margin: 0; padding: 12px;
+  min-height: 51.39px; list-style: none; background: var(--c-bg);
+  box-shadow: rgba(27, 34, 54, 0.1) 0 8px 16px 0, rgba(27, 34, 54, 0.05) 0 8px 16px 0; }
+.hs-suggest li { display: flex; }
+.hs-link { position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--c-ink-2); font-size: 1rem; line-height: 18.4px;
+  text-decoration: none; }
+.hs-link span { text-decoration: underline 1px; text-underline-offset: 0.2em; }
+.hs-link svg { flex: none; }
+.hs-filters { margin-top: 16px; padding: 2px; display: flex; }
+.hs-filter { display: flex; align-items: center; gap: 8px; height: 32px; padding: 8px 12px; background: var(--c-white) !important;
+  border: 1px solid var(--c-muted) !important; border-radius: 8px; font-size: 0.88rem !important; line-height: 16.9px !important; letter-spacing: var(--ls); }
+.hs-views { display: flex; height: 38px; margin: 18px 2px 0; outline: 1px solid rgb(217, 205, 189); outline-offset: -1px; border-radius: 4px; }
+.hs-views button { flex: 1 1 0; font-size: 0.88rem !important; line-height: 16.9px !important; letter-spacing: var(--ls); color: var(--c-ink-3) !important; }
+.hs-views button.is-active { border-radius: 4px 0 0 4px; background: rgb(217, 205, 189); color: var(--c-ink) !important; }
+.hs-list { padding: 10px 22px 0; }
+.hs-cardwrap { padding: 4px; }
+
+/* dealer card */
+.hs-card { display: grid; row-gap: 12px; overflow: hidden; padding: 12px; background: var(--c-white); border-radius: 12px;
+  box-shadow: rgb(153, 127, 103) 0 0 0 2px inset; }
+.hs-card__row { display: flex; align-items: center; justify-content: space-between; }
+.hs-card__name { font-family: var(--font-head); font-weight: 700; font-size: 0.88rem; line-height: 120%; letter-spacing: 0.5px; }
+.hs-card__check { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin-top: 4px; box-sizing: border-box;
+  background: var(--c-hover); color: var(--c-white); border: 1px solid rgb(153, 127, 103); border-radius: 50%; }
+.hs-card__tags { display: flex; margin-top: 4px; }
+.hs-tag { display: flex; align-items: center; height: 24px; padding: 0 8px; background: var(--c-line-2); border-radius: 100px; }
+.hs-tag div { font-size: 0.88rem; line-height: 21.12px; letter-spacing: var(--ls); }
+.hs-card__sec { display: flex; flex-direction: column; align-items: flex-start; padding-top: 8px; border-top: 1px solid var(--c-muted); }
+.hs-card__addr p { margin: 0 0 8px; white-space: pre-wrap; font-size: 1rem; line-height: 19.2px; }
+.hs-card__addr .hs-link { height: 24px; line-height: 24px; color: var(--c-ink); }
+.hs-card__open { display: flex; width: 100%; margin-top: 4px; line-height: 18.4px; }
+.hs-dot { flex: none; width: 10px; height: 10px; margin: 5px 15px 0 0; background: rgb(2, 125, 53); border-radius: 5px; }
+.hs-card__rating { display: flex; align-items: center; justify-content: space-between; width: 100%; height: 24px; margin-top: 4px; }
+.hs-stars { display: flex; align-items: center; gap: 5px; }
+.hs-stars__row { display: flex; gap: 4px; color: rgb(255, 209, 0); }
+.hs-stars__row span { display: flex; align-items: center; height: 18.4px; }
+.hs-score, .hs-reviews p { margin: 0; line-height: 19.2px; }
+.hs-reviews { display: flex; align-items: center; gap: 5px; }
+.hs-info { display: flex; width: 24px; height: 24px; color: var(--c-ink-2) !important; }
+.hs-card__cta { display: flex; align-items: flex-start; width: 100%; min-height: 27.39px; margin-top: 4px; }
+.hs-favwrap { display: flex; }
+.hs-fav { display: flex; width: 28px; height: 24px; color: var(--c-ink-2) !important; }
+.hs-card__cta .hs-link { margin-top: 5px; }
+
+@media (min-width: 960px) {
+  .hs-app { height: 721px; min-height: 0; }
+  .hs-map { display: block; position: absolute; left: 0; right: 0; top: 1px; height: 720px; overflow: hidden; background: rgb(229, 227, 223); }
+  .hs-map__tiles img { position: absolute; width: 256px; height: 256px; max-width: none; }
+  .hs-panel { position: absolute; z-index: 1; left: 24px; top: 25px; width: 390px; height: 672px; box-sizing: border-box; padding: 24px;
+    background: var(--c-bg); border-radius: 10px; }
+  .hs-head { padding: 0; }
+  .hs-views { display: none; }
+  .hs-list { padding: 8px 0 0; }
+  .hs-hide { position: absolute; z-index: 1; left: 429px; top: 25px; display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; border-radius: 100px; background: var(--c-ink-2) !important; color: var(--c-white) !important; }
+  /* selected dealer pin (32×44 pin drawn at 40×55) with its name label */
+  .hs-pin { position: absolute; left: 720px; top: 360px; width: 0; height: 0; }
+  .hs-pin__body { position: absolute; left: -20px; top: -61px; width: 40px; height: 55px; fill: rgb(39, 64, 105); }
+  .hs-pin__dot { position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; fill: rgb(39, 64, 105); }
+  .hs-pin__label { position: absolute; left: -118px; top: -106px; display: flex; align-items: center; height: 36px; background: var(--c-bg);
+    border-radius: 50px; white-space: nowrap; }
+  .hs-pin__label div { padding: 0 20px; font-weight: 700; font-size: 1rem; line-height: 24px; color: var(--c-ink); }
+  .hs-zoom { position: absolute; right: 16px; bottom: 24px; display: grid; padding: 4px; background: rgba(246, 245, 242, 0.88); }
+  .hs-zoom__btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: var(--c-ink-2) !important; }
+  .hs-map__logo { position: absolute; left: 5px; bottom: 0; display: block; width: 66px; height: 26px; }
+  .hs-map__logo img { display: block; width: 66px; height: 26px; }
+  .hs-map__cc { position: absolute; right: 0; bottom: 0; display: flex; height: 14px; background: rgba(245, 245, 245, 0.7);
+    font: 400 10px/14px Roboto, Arial, sans-serif; color: #000; white-space: nowrap; }
+  .hs-map__cc > div { padding: 0 6px; line-height: 14px; }
+  .hs-map__cc button { display: inline-block !important; height: 14px; }
+  .hs-map__cc .hs-map__data { display: block; align-self: center; height: 11px; margin: 0 6px; font: 400 10px/14px Roboto, Arial, sans-serif; }
+  .hs-map__cc > div > * { display: inline; font: 400 10px/14px Roboto, Arial, sans-serif !important; color: #000 !important; text-decoration: none; }
+}
+
+
+/* ---------- footer disclaimer (as the article: hyphenated copy, underlined inner span) — canon back-port requested ---------- */
+.footer__discl li > div { hyphens: auto; word-break: break-word; }
+.footer__discl li a:has(> span) { text-decoration: none; }
+.footer__discl li a > span { position: relative; text-decoration: underline 1px; text-underline-offset: 0.2em; }
+
+/* < 560 the list header starts one pixel under the 64px bar (live: 65) */
+@media (max-width: 559px) { .hs-app { margin-top: 1px; } }

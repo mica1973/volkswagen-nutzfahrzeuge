@@ -1,0 +1,928 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-08T14:14:33.722Z",
+ "source": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+ "build": "https://main--0c262195--aemcoder.aem.live/de",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-2",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 43,
+  "warn": 40,
+  "decided": 0,
+  "classed": 42
+ },
+ "findings": [
+  {
+   "key": "panel-content@390 Ausschließlich Service [click]",
+   "width": 390,
+   "path": "Ausschließlich Service",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "headings missing: Ihr ausgewählter Händler",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+   }
+  },
+  {
+   "key": "motion@390 Ausschließlich Service [click]",
+   "width": 390,
+   "path": "Ausschließlich Service",
+   "action": "click",
+   "id": "motion",
+   "severity": "error",
+   "detail": "the source animates opacity 300ms, transform 300ms; the build opens without motion",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+   }
+  },
+  {
+   "key": "close-path@390 Ausschließlich Service",
+   "width": 390,
+   "path": "Ausschließlich Service",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+   }
+  },
+  {
+   "key": "motion@390 Suche [click]",
+   "width": 390,
+   "path": "Suche",
+   "action": "click",
+   "id": "motion",
+   "severity": "error",
+   "detail": "the source animates eLxdOb 2000ms, bKULgu 2000ms, opacity 300ms; the build opens without motion",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row header-search: the source search layer is the VW search.feature-app.io overlay (2000 ms keyframe intro, full-height suggestions); the build's header search is rebuilt index-backed (/query-index.json, submit → /search?q=) as a compact full-width sheet that covers the trigger (closes by Schließen/Escape, not toggle). Note /widgets/search/search.{js,css} still answer a CDN-cached 404 on aem.live at the time of this record (200 on aem.page)."
+   }
+  },
+  {
+   "key": "close-path@390 Suche",
+   "width": 390,
+   "path": "Suche",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "clicking the trigger again closes it on the source, not on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row header-search: the source search layer is the VW search.feature-app.io overlay (2000 ms keyframe intro, full-height suggestions); the build's header search is rebuilt index-backed (/query-index.json, submit → /search?q=) as a compact full-width sheet that covers the trigger (closes by Schließen/Escape, not toggle). Note /widgets/search/search.{js,css} still answer a CDN-cached 404 on aem.live at the time of this record (200 on aem.page)."
+   }
+  },
+  {
+   "key": "link-href@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "6 link(s) point elsewhere: Meine Konfigurationen: /de/uds-my-configurations-list?myDealerId=20315 → /de/uds-my-configurations-list; Hilfe & Kontakt: /de/kontakt/hilfe-und-dialogcenter?myDealerId=20315 → /de/kontakt/hilfe-und-dialogcenter; Meine Fahrzeuge & Produkte: /de/besitzer-und-service/myvolkswagen/login?myDealerId=20315 → /de/besitzer-und-service/myvolkswagen/login; Meine Verträge: /de/besitzer-und-service/myvolkswagen/login?---=%7B%22besitzer-und-service_software-konnektivitaet-und-apps_myvolkswagen_login_featureAppSection%22%3A%22%2Fcontractcenter%22%7D&myDealerId=20315 → /de/besitzer-und-service/myvolkswagen/login"
+  },
+  {
+   "key": "motion@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates opacity; the build does not"
+  },
+  {
+   "key": "motion@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-top-color; the build does not"
+  },
+  {
+   "key": "motion@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates background-color; the build does not"
+  },
+  {
+   "key": "motion@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-bottom-color; the build does not"
+  },
+  {
+   "key": "motion@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-left-color; the build does not"
+  },
+  {
+   "key": "motion@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates color; the build does not"
+  },
+  {
+   "key": "motion@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-right-color; the build does not"
+  },
+  {
+   "key": "close-path@390 Anmelden",
+   "width": 390,
+   "path": "Anmelden",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row account-commerce: the source \"Anmelden\" layer is the VW ID account panel (vwid.vwgroup.io, dealer-parameterised links); the build ships a static stand-in sheet (full-width below 560px, covers the trigger, so no outside/toggle close; Schließen + Escape close it) pending the owner's auth/commerce statement."
+   }
+  },
+  {
+   "key": "close-path@390 Anmelden",
+   "width": 390,
+   "path": "Anmelden",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "clicking the trigger again closes it on the source, not on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row account-commerce: the source \"Anmelden\" layer is the VW ID account panel (vwid.vwgroup.io, dealer-parameterised links); the build ships a static stand-in sheet (full-width below 560px, covers the trigger, so no outside/toggle close; Schließen + Escape close it) pending the owner's auth/commerce statement."
+   }
+  },
+  {
+   "key": "link-href@390 Menü [click]",
+   "width": 390,
+   "path": "Menü",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "14 link(s) point elsewhere: Marke: /de/marke?myDealerId=20315 → /de/marke; Nutzungsbedingungen: /de/rechtliches/nutzungsbedingungen?myDealerId=20315 → /de/rechtliches/nutzungsbedingungen; Datenschutzerklärungen: /de/rechtliches/datenschutzerklaerungen?myDealerId=20315 → /de/rechtliches/datenschutzerklaerungen; Cookie-Richtlinie: /de/rechtliches/cookie?myDealerId=20315 → /de/rechtliches/cookie"
+  },
+  {
+   "key": "motion@390 Menü [click]",
+   "width": 390,
+   "path": "Menü",
+   "action": "click",
+   "id": "motion",
+   "severity": "error",
+   "detail": "the source animates transform 300ms, border-top-color 100ms, background-color 100ms, border-bottom-color 100ms, border-left-color 100ms, color 100ms, border-right-color 100ms, fHQnhc 200ms; the build opens without motion",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+   }
+  },
+  {
+   "key": "panel-content@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "3 of 8 links missing (Modelle entdecken, Modelle entdecken, Schnell verfügbare Fahrzeuge); headings missing: Modelle & Konfigurator, Modelle & Konfigurator",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+   }
+  },
+  {
+   "key": "link-href@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "4 link(s) point elsewhere: Nutzfahrzeugkategorien entdecken: /de/modelle/nutzfahrzeugkategorien?myDealerId=20315 → /de/modelle/nutzfahrzeugkategorien; Konfiguration laden: /de/modelle/konfiguration-laden?myDealerId=20315 → /de/modelle/konfiguration-laden; Modelle vergleichen: /de/modelle/vergleichen?myDealerId=20315 → /de/modelle/vergleichen; Modelle konfigurieren: /de/konfigurator?myDealerId=20315 → /de/konfigurator"
+  },
+  {
+   "key": "panel-content@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 2 image(s), the build none"
+  },
+  {
+   "key": "motion@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-top-color; the build does not"
+  },
+  {
+   "key": "motion@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates background-color; the build does not"
+  },
+  {
+   "key": "motion@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-bottom-color; the build does not"
+  },
+  {
+   "key": "motion@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-left-color; the build does not"
+  },
+  {
+   "key": "motion@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates color; the build does not"
+  },
+  {
+   "key": "motion@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-right-color; the build does not"
+  },
+  {
+   "key": "motion@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fHQnhc; the build does not"
+  },
+  {
+   "key": "control-missing@390 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "id": "control-missing",
+   "severity": "error",
+   "detail": "the source menu control opens on click; the build has no control named \"Vorgängermodelle und Oldtimer\"",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build record never acted on this control: at 390 the record stopped after 10 states with truncated:null — \"Connect Pro Dienste\" is listed with no click/key action recorded and \"Modelle & Konfigurator\" with no children explored — so the comparer reports missing states from absent evidence, not from an observed failure. The same nav document drives 1440, where the build record opened both (Connect Pro Dienste click/key opened; Vorgängermodelle und Oldtimer click/key opened)."
+   }
+  },
+  {
+   "key": "state-missing@390 Menü > Connect Pro Dienste [click]",
+   "width": 390,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "state-missing",
+   "severity": "error",
+   "detail": "opens on click on the source (6 links); nothing opens on the build",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build record never acted on this control: at 390 the record stopped after 10 states with truncated:null — \"Connect Pro Dienste\" is listed with no click/key action recorded and \"Modelle & Konfigurator\" with no children explored — so the comparer reports missing states from absent evidence, not from an observed failure. The same nav document drives 1440, where the build record opened both (Connect Pro Dienste click/key opened; Vorgängermodelle und Oldtimer click/key opened)."
+   }
+  },
+  {
+   "key": "keyboard@390 Menü > Connect Pro Dienste [key]",
+   "width": 390,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "key",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "opens on Enter on the source (6 links); nothing opens on the build",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build record never acted on this control: at 390 the record stopped after 10 states with truncated:null — \"Connect Pro Dienste\" is listed with no click/key action recorded and \"Modelle & Konfigurator\" with no children explored — so the comparer reports missing states from absent evidence, not from an observed failure. The same nav document drives 1440, where the build record opened both (Connect Pro Dienste click/key opened; Vorgängermodelle und Oldtimer click/key opened)."
+   }
+  },
+  {
+   "key": "scroll-state@390 (header) [top]",
+   "width": 390,
+   "path": "(header)",
+   "action": "top",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled top: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "scroll-state@390 (header) [down]",
+   "width": 390,
+   "path": "(header)",
+   "action": "down",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled down: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "scroll-state@390 (header) [up]",
+   "width": 390,
+   "path": "(header)",
+   "action": "up",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled up: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "scroll-state@390 (header) [back]",
+   "width": 390,
+   "path": "(header)",
+   "action": "back",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled back: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "budget-truncated@390 (source)",
+   "width": 390,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "link-href@1440 Menü [click]",
+   "width": 1440,
+   "path": "Menü",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "14 link(s) point elsewhere: Marke: /de/marke?myDealerId=20315 → /de/marke; Nutzungsbedingungen: /de/rechtliches/nutzungsbedingungen?myDealerId=20315 → /de/rechtliches/nutzungsbedingungen; Datenschutzerklärungen: /de/rechtliches/datenschutzerklaerungen?myDealerId=20315 → /de/rechtliches/datenschutzerklaerungen; Cookie-Richtlinie: /de/rechtliches/cookie?myDealerId=20315 → /de/rechtliches/cookie"
+  },
+  {
+   "key": "motion@1440 Menü [click]",
+   "width": 1440,
+   "path": "Menü",
+   "action": "click",
+   "id": "motion",
+   "severity": "error",
+   "detail": "the source animates border-top-color 100ms, background-color 100ms, border-bottom-color 100ms, border-left-color 100ms, color 100ms, border-right-color 100ms, fHQnhc 200ms, transform 300ms; the build opens without motion",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+   }
+  },
+  {
+   "key": "keyboard@1440 Menü [key]",
+   "width": 1440,
+   "path": "Menü",
+   "action": "key",
+   "id": "keyboard",
+   "severity": "error",
+   "detail": "Tab moves into the panel on the source, not on the build"
+  },
+  {
+   "key": "close-path@1440 Menü",
+   "width": 1440,
+   "path": "Menü",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop."
+   }
+  },
+  {
+   "key": "state-missing@1440 Menü > Menü schließen [click]",
+   "width": 1440,
+   "path": "Menü > Menü schließen",
+   "action": "click",
+   "id": "state-missing",
+   "severity": "error",
+   "detail": "opens on click on the source (2 links); nothing opens on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "third party: the source \"Menü schließen\" opens a feedback survey layer (\"Wir bitten um Ihr Feedback\", Abbrechen + Impressum link) injected by the source tag stack — dynamics row martech-tag-stack (scaffolded-awaiting-owner); the build closes the drawer, the survey is the owner's tag decision."
+   }
+  },
+  {
+   "key": "panel-content@1440 Menü > Modelle & Konfigurator [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "3 of 8 links missing (Modelle entdecken, Modelle entdecken, Schnell verfügbare Fahrzeuge); headings missing: Modelle & Konfigurator, Modelle & Konfigurator",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+   }
+  },
+  {
+   "key": "link-href@1440 Menü > Modelle & Konfigurator [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "4 link(s) point elsewhere: Nutzfahrzeugkategorien entdecken: /de/modelle/nutzfahrzeugkategorien?myDealerId=20315 → /de/modelle/nutzfahrzeugkategorien; Konfiguration laden: /de/modelle/konfiguration-laden?myDealerId=20315 → /de/modelle/konfiguration-laden; Modelle vergleichen: /de/modelle/vergleichen?myDealerId=20315 → /de/modelle/vergleichen; Modelle konfigurieren: /de/konfigurator?myDealerId=20315 → /de/konfigurator"
+  },
+  {
+   "key": "panel-content@1440 Menü > Modelle & Konfigurator [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 2 image(s), the build none"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "motion",
+   "severity": "error",
+   "detail": "the source animates border-top-color 100ms, background-color 100ms, border-bottom-color 100ms, border-left-color 100ms, color 100ms, border-right-color 100ms, fHQnhc 200ms; the build opens without motion",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+   }
+  },
+  {
+   "key": "close-path@1440 Menü > Modelle & Konfigurator",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop."
+   }
+  },
+  {
+   "key": "panel-content@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "3 of 3 links missing (Vorgängermodelle Bewährte Modelle und ihre Details entdecken., Oldtimer Historische Bullis für Ausflüge und Anlässe mieten., Bulli Historie Bulli Geschichte, Daten und Modelle kompakt erklärt.); headings missing: Vorgängermodelle und Oldtimer, Vorgängermodelle und Oldtimer",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+   }
+  },
+  {
+   "key": "panel-content@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 3 image(s), the build none"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "error",
+   "detail": "transform: 200ms on the source, 300ms on the build",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+   }
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates opacity; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-top-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates background-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-bottom-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-left-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-right-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fHQnhc; the build does not"
+  },
+  {
+   "key": "close-path@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop."
+   }
+  },
+  {
+   "key": "panel-content@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "6 of 6 links missing (Übersicht Connect Pro Dienste Digitale Lösungen für effiziente Flottenverwaltung, Connect Pro Die digitale Flottenlösung, Proactive Service Wartungsbedarfe frühzeitig erkennen, Fleet Interface Data Die markenübergreifende Datenschnittstelle, myVolkswagen Business Ihr Geschäftskundenportal, Multistop Pathfinder Effizienter Ausliefern); headings missing: Connect Pro Dienste",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "drawer sub-levels are rebuilt from the authored nav document as plain text-link lists: the source's teaser cards (image, heading, description appended to the link text, \"Übersicht …\"/\"Modelle entdecken\" overview entries, myDealerId query) are not rebuilt; the targets are the same pages without .html (the comparer pairs by exact address, so /x.html vs /x reads as missing). Entry points \"Modelle\", \"Konfigurieren\", \"Schnell verfügbare Fahrzeuge\" sit in the desktop topbar quicklinks."
+   }
+  },
+  {
+   "key": "panel-content@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 6 image(s), the build none"
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-top-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates background-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-bottom-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-left-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates border-right-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "error",
+   "detail": "transform: 1000ms on the source, 300ms on the build",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open/close motion of the rebuilt drawer levels is not reproduced: the build opens instantly (or uses its 300 ms topbar transform), the source runs styled-components keyframes (fHQnhc, hashed names no rebuild can carry) plus 100 ms colour transitions; the foundation is frozen (at-rest pixel table 100/100 at 1440/360) and the motion is decorative, not a function gap."
+   }
+  },
+  {
+   "key": "motion@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates fHQnhc; the build does not"
+  },
+  {
+   "key": "close-path@1440 Menü > Connect Pro Dienste",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "a click outside closes it on the source, not on the build",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop. The second finding on this key (toggle): at a deep drawer level the build replaces the level list (title + Zurück), so the level trigger is no longer on screen to click again; the level closes with Zurück, Menü schließen, Escape or the backdrop."
+   }
+  },
+  {
+   "key": "close-path@1440 Menü > Connect Pro Dienste",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "id": "close-path",
+   "severity": "error",
+   "detail": "clicking the trigger again closes it on the source, not on the build",
+   "classed": {
+    "class": "instrument",
+    "reason": "the build records outside:null (not tested) — the open drawer sits over a full-viewport .nav-backdrop (fixed, inset 0, z-index 30) that the recorder counts as part of the revealed surface, so it found no point outside. Direct probe (stardust/.work/chrome/probe/outside.mjs) on the live build at 1440: a click at (1300,500) and at (1435,5) lands on .nav-backdrop and closes the drawer (hidden=true, backdrop hidden); the deep levels share the same backdrop. The second finding on this key (toggle): at a deep drawer level the build replaces the level list (title + Zurück), so the level trigger is no longer on screen to click again; the level closes with Zurück, Menü schließen, Escape or the backdrop."
+   }
+  },
+  {
+   "key": "scroll-state@1440 (header) [top]",
+   "width": 1440,
+   "path": "(header)",
+   "action": "top",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled top: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "scroll-state@1440 (header) [down]",
+   "width": 1440,
+   "path": "(header)",
+   "action": "down",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled down: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "scroll-state@1440 (header) [up]",
+   "width": 1440,
+   "path": "(header)",
+   "action": "up",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled up: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "scroll-state@1440 (header) [back]",
+   "width": 1440,
+   "path": "(header)",
+   "action": "back",
+   "id": "scroll-state",
+   "severity": "error",
+   "detail": "scrolled back: the source header is static and in view, the build's static and out of view",
+   "classed": {
+    "class": "instrument",
+    "reason": "chrome-explore wrote empty scroll samples for the build ({\"at\":\"top\"} with no top/height/position/inView) at both widths, and the comparer read them as \"out of view\". Direct probe of the live build (stardust/.work/chrome/probe/scroll.mjs, body>header>div at y 0/1000/700/0): top 0 at every position, height 64→117→64 at 1440 (source 64→117→64) and 64→112→64 at 390 (source 64→111→64) — in view throughout, as the source."
+   }
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "panel-visual@390 Ausschließlich Service [click]",
+   "width": 390,
+   "path": "Ausschließlich Service",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 84.3% (bar 2%; source 390×844, build 350×165; texture 65% thick)",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row vw-feature-services: the source \"Ausschließlich Service\" layer is the VW dealer-selection service (selected dealer myDealerId=20315, \"Ihr ausgewählter Händler\", animated feature-app layer that leaves the header clickable); the build ships a static dealer panel (full-width sheet below 560px, no outside, instant open) pending access to the dealer service on the new host."
+   }
+  },
+  {
+   "key": "panel-visual@390 Suche [click]",
+   "width": 390,
+   "path": "Suche",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 86.9% (bar 2%; source 390×736, build 358×112; texture 52% thick)",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row header-search: the source search layer is the VW search.feature-app.io overlay (2000 ms keyframe intro, full-height suggestions); the build's header search is rebuilt index-backed (/query-index.json, submit → /search?q=) as a compact full-width sheet that covers the trigger (closes by Schließen/Escape, not toggle). Note /widgets/search/search.{js,css} still answer a CDN-cached 404 on aem.live at the time of this record (200 on aem.page)."
+   }
+  },
+  {
+   "key": "panel-visual@390 Anmelden [click]",
+   "width": 390,
+   "path": "Anmelden",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 66.3% (bar 2%; source 390×768, build 350×393; texture 85% thick)",
+   "classed": {
+    "class": "owner",
+    "reason": "dynamics row account-commerce: the source \"Anmelden\" layer is the VW ID account panel (vwid.vwgroup.io, dealer-parameterised links); the build ships a static stand-in sheet (full-width below 560px, covers the trigger, so no outside/toggle close; Schließen + Escape close it) pending the owner's auth/commerce statement."
+   }
+  },
+  {
+   "key": "panel-visual@390 Menü [click]",
+   "width": 390,
+   "path": "Menü",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 12.9% (bar 2%; source 343×804, build 358×827; texture 39% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+   }
+  },
+  {
+   "key": "panel-visual@390 Menü > Modelle & Konfigurator [click]",
+   "width": 390,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 65.3% (bar 2%; source 390×824, build 358×363; texture 74% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Menü [click]",
+   "width": 1440,
+   "path": "Menü",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 31.2% (bar 2%; source 405×860, build 525×900; texture 45% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Menü > Modelle & Konfigurator [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 38.0% (bar 2%; source 1440×880, build 960×900; texture 83% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer [click]",
+   "width": 1440,
+   "path": "Menü > Modelle & Konfigurator > Vorgängermodelle und Oldtimer",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 74.6% (bar 2%; source 1440×341, build 960×828; texture 77% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Menü > Connect Pro Dienste [click]",
+   "width": 1440,
+   "path": "Menü > Connect Pro Dienste",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 71.9% (bar 2%; source 1440×424, build 960×900; texture 85% thick)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "open-state crops differ in geometry: the build's drawer (525 px, 960 px at deep levels) and panels (full-width sheets below 560 px) are the rebuilt layout without the source's teaser images and layer chrome; the at-rest header passes the published pixel table 100/100 and the foundation is frozen."
+   }
+  }
+ ]
+}

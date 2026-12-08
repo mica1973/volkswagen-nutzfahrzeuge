@@ -1,0 +1,2825 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-08T09:38:43.725Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/angebotsanfrage.html",
+  "at": "2026-12-08T09:38:43.558Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3494,
+  "root": "main.sc-gTRfyF.jqlEsS",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.sc-bBeLUv.iFzeAy > span.TopBar__StyledLogoWrapper-sc-f00757e4-2.jzwAvr > a.CmsPlainLink__StyledPlainLink-sc-26ade311-0.iqQWlI",
+    "x": 15,
+    "y": 17,
+    "w": 30,
+    "h": 30,
+    "text": "volkswagen nutzfahrzeuge",
+    "href": "/de.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.sc-bBeLUv.iFzeAy > div.sc-ihgnxF.bjmCDa > span.sc-aXZVg.jrdyiy",
+    "x": 53,
+    "y": 24,
+    "w": 102,
+    "h": 16,
+    "text": "Nutzfahrzeuge"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > div.sc-bSoiow.DbSqE > button.sc-iMWBiJ.iFLIug",
+    "x": 193,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "ausschließlich service"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li > button.sc-iMWBiJ.dFMJzK",
+    "x": 233,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "suche"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li > button.sc-iMWBiJ.dFMJzK",
+    "x": 273,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "anmelden"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li.sc-hwdzOV.cBFZsb > button.sc-iMWBiJ.dFMJzK",
+    "x": 313,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "menü"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.sc-krNlru.cSYuBa > li.sc-hwdzOV.cBFZsb > button.sc-iMWBiJ.dFMJzK",
+    "x": 313,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "label": "menü",
+    "value": "menü",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.simple-stage__StyledHeading-sc-d07c4df3-1.deainB > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.bSbwve > h1.sc-aXZVg.diyAWQ",
+    "x": 15,
+    "y": 120,
+    "w": 330,
+    "h": 48,
+    "level": 1,
+    "text": "angebotsanfrage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.bSbwve > h1.sc-aXZVg.diyAWQ > span.sc-eyvILC.hFZBUU",
+    "x": 37,
+    "y": 119,
+    "w": 287,
+    "h": 49,
+    "text": "Angebotsanfrage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sc-aXZVg.jCMAxv > span.sc-eyvILC.jpEKPq > p",
+    "x": 15,
+    "y": 188,
+    "w": 330,
+    "h": 54,
+    "text": "Bitte konkretisieren Sie hier Ihren Fahrzeugwunsch."
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sc-POYre.iupwbK > ol.sc-gVKvlh.iHXGyJ > li#navbar-tab-0",
+    "x": 19,
+    "y": 346,
+    "w": 170,
+    "h": 48,
+    "label": "tab selected",
+    "value": "1. fahrzeugauswahl",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sc-fAYRhC.iaJEaf > div.sc-POYre.iupwbK > button.sc-hUVTwQ.dYrfgQ",
+    "x": 317,
+    "y": 358,
+    "w": 24,
+    "h": 24,
+    "text": "scroll forward"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sc-gHJCvS.xtSAK > div.sc-fPsXlm.jPSel > h2.sc-cgizqU.dHFbGw",
+    "x": 17,
+    "y": 440,
+    "w": 326,
+    "h": 17,
+    "level": 2,
+    "text": "wählen sie ein modell*"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.sc-jLytKq.hHqCIE > div.sc-hevQXF.bNQEaV > select.sc-ipiWPc.bGNoSt",
+    "x": 33,
+    "y": 481,
+    "w": 294,
+    "h": 19,
+    "label": "wählen sie ein modell*wählen sie ein modell*der neue caddyder id. buzzder neue multivander id. california cruiseder neue caddy californiader neue californiader grand californiader caravelleder e-caravelleder transporter kombider e-transporter kombider neue caddy cargo / caddy flexibleder id. buzz cargoder transporter kastender e-transporter kastender crafterder amarokder transporter pritsche dokader e-transporter pritsche dokataxi / funkmietwagenwählen sie ein modell*",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.sc-jLytKq.hHqCIE > div.sc-hevQXF.bNQEaV > span.sc-dYkizD.cspjFt",
+    "x": 33,
+    "y": 474,
+    "w": 158,
+    "h": 26,
+    "text": "Wählen Sie ein Modell*"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.sc-jLytKq.kEjwRU > div.sc-hevQXF.bNQEaV > select.sc-ipiWPc.jVzmcW",
+    "x": 33,
+    "y": 539,
+    "w": 294,
+    "h": 19,
+    "label": "wählen sie die gewünschte ausstattungsvariantewählen sie die gewünschte ausstattungsvariantewählen sie die gewünschte ausstattungsvariante",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.sc-jLytKq.kEjwRU > div.sc-hevQXF.bNQEaV > span.sc-dYkizD.cspjFt",
+    "x": 33,
+    "y": 532,
+    "w": 262,
+    "h": 26,
+    "text": "Wählen Sie die gewünschte Ausstattungsvariante"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.sc-cVrUCI.kTeuCh > div > button.sc-hWoUKk.dwzSQi",
+    "x": 157,
+    "y": 840,
+    "w": 172,
+    "h": 44,
+    "text": "zu schritt 2/3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledMainNavWrap-sc-2e7c1bdb-2.gjNnTx > nav.sc-kWtpeL.dZabIg > h2.sc-aXZVg.kkRyhg",
+    "x": 45,
+    "y": 1354,
+    "w": 120,
+    "h": 17,
+    "level": 2,
+    "text": "über volkswagen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1391,
+    "w": 34,
+    "h": 29,
+    "text": "news",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1420,
+    "w": 84,
+    "h": 29,
+    "text": "unternehmen",
+    "href": "/de/unternehmen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1449,
+    "w": 48,
+    "h": 29,
+    "text": "karriere",
+    "href": "/de.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1479,
+    "w": 74,
+    "h": 29,
+    "text": "großkunden",
+    "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1508,
+    "w": 176,
+    "h": 29,
+    "text": "erklärung zur barrierefreiheit",
+    "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledMainNavWrap-sc-2e7c1bdb-2.gjNnTx > nav.sc-kWtpeL.dZabIg > h2.sc-aXZVg.kkRyhg",
+    "x": 45,
+    "y": 1577,
+    "w": 56,
+    "h": 17,
+    "level": 2,
+    "text": "konzern"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1614,
+    "w": 125,
+    "h": 29,
+    "text": "volkswagen konzern",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1643,
+    "w": 109,
+    "h": 29,
+    "text": "investor relations",
+    "href": "/de/investoren-15766"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1672,
+    "w": 142,
+    "h": 29,
+    "text": "compliance im konzern",
+    "href": "/de/integritaet-und-compliance-15705"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1701,
+    "w": 138,
+    "h": 29,
+    "text": "kontakt cyber security",
+    "href": "/de/rechtliches/kontakt-cyber-security.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1730,
+    "w": 105,
+    "h": 29,
+    "text": "volkswagen pkw",
+    "href": "/de.sso.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledMainNavWrap-sc-2e7c1bdb-2.gjNnTx > nav.sc-kWtpeL.dZabIg > h2.sc-aXZVg.kkRyhg",
+    "x": 45,
+    "y": 1799,
+    "w": 86,
+    "h": 17,
+    "level": 2,
+    "text": "social media"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1836,
+    "w": 58,
+    "h": 29,
+    "text": "facebook",
+    "href": "/VolkswagenNutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1865,
+    "w": 62,
+    "h": 29,
+    "text": "instagram",
+    "href": "/volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1894,
+    "w": 50,
+    "h": 29,
+    "text": "youtube",
+    "href": "/c/vwnutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1924,
+    "w": 38,
+    "h": 29,
+    "text": "tiktok",
+    "href": "/@volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 1953,
+    "w": 51,
+    "h": 29,
+    "text": "linkedin",
+    "href": "/company/volkswagen-commercial-vehicles-/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2006,
+    "w": 67,
+    "h": 21,
+    "text": "impressum",
+    "href": "/de/rechtliches/impressum.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 137,
+    "y": 2006,
+    "w": 137,
+    "h": 21,
+    "text": "nutzungsbedingungen",
+    "href": "/de/rechtliches/nutzungsbedingungen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2042,
+    "w": 148,
+    "h": 21,
+    "text": "datenschutzerklärungen",
+    "href": "/de/rechtliches/datenschutzerklaerungen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2078,
+    "w": 104,
+    "h": 21,
+    "text": "cookie-richtlinie",
+    "href": "/de/rechtliches/cookie.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2114,
+    "w": 135,
+    "h": 21,
+    "text": "lizenzhinweise dritter",
+    "href": "/de/rechtliches/lizenzhinweise-dritter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2150,
+    "w": 232,
+    "h": 21,
+    "text": "angaben zum digital service act (dsa)",
+    "href": "/de/rechtliches/digital-service-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2186,
+    "w": 72,
+    "h": 21,
+    "text": "eu data act",
+    "href": "/de/rechtliches/eu-data-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2222,
+    "w": 200,
+    "h": 21,
+    "text": "produktsicherheitsinformationen",
+    "href": "/de/rechtliches/produktsicherheitsinformationen.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2258,
+    "w": 54,
+    "h": 21,
+    "text": "rückrufe",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 124,
+    "y": 2258,
+    "w": 74,
+    "h": 21,
+    "text": "vorschriften",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 224,
+    "y": 2258,
+    "w": 47,
+    "h": 21,
+    "text": "kontakt",
+    "href": "/de/kontakt/hilfe-und-dialogcenter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2294,
+    "w": 83,
+    "h": 21,
+    "text": "händlersuche",
+    "href": "/de/haendlersuche.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 153,
+    "y": 2294,
+    "w": 67,
+    "h": 21,
+    "text": "newsletter",
+    "href": "/de/kontakt/newsletter.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.bottom-nav__StyledBottomNavChild-sc-64b48924-5.dVUXOC > span.sc-aXZVg.bzjUGM > a.sc-kAyceB.iuJgPi",
+    "x": 45,
+    "y": 2330,
+    "w": 148,
+    "h": 21,
+    "text": "vertrag widerrufen",
+    "href": "/de/formulare/withdrawal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.bottom-nav__StyledCopyrightWrapper-sc-64b48924-3.bnhXVi > div.bottom-nav__StyledBottomNavCopyright-sc-64b48924-1.kJOqJM > div.sc-aXZVg.bzjUGM",
+    "x": 45,
+    "y": 2399,
+    "w": 150,
+    "h": 21,
+    "text": "© Volkswagen 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer__StyledFooterDisclaimers-sc-2e7c1bdb-3.SJJfQ > section.sc-dlWCHZ.cgBMLZ > h2.sc-hHOBiw.gOgCda",
+    "x": 30,
+    "y": 2498,
+    "w": 300,
+    "h": 18,
+    "level": 2,
+    "text": "disclaimer von volkswagen ag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li.sc-EgOXT.bdWrOc > div.sc-aXZVg.fSnCTA > div.DisclaimersWithSafewords__StyledWrap-sc-ad59163-1.iBpGwM",
+    "x": 66,
+    "y": 2529,
+    "w": 264,
+    "h": 845,
+    "text": "Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzel"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.sc-aXZVg.fSnCTA > div.DisclaimersWithSafewords__StyledWrap-sc-ad59163-1.iBpGwM > a.sc-kAyceB.kIWqBA",
+    "x": 133,
+    "y": 3352,
+    "w": 101,
+    "h": 21,
+    "text": "www.dat.de/co2",
+    "href": "/co2"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 3,
+    "offPage": 2,
+    "textNodes": 182,
+    "controls": 172,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.sc-gVKvlh.iHXGyJ",
+     "path": "div.sc-fAYRhC.iaJEaf > div.sc-POYre.iupwbK > ol.sc-gVKvlh.iHXGyJ > li#navbar-tab-1",
+     "text": "2. händlerauswahl",
+     "cutMin": 63,
+     "cutMax": 63
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.sc-gVKvlh.iHXGyJ",
+     "path": "li#navbar-tab-1 > span.sc-grWwFn.eywjPY > span.sc-ghmHFB.gBNUwV > span.sc-jUhhhy.bFVbnC",
+     "text": "2. händlerauswahl",
+     "cutMin": 47,
+     "cutMax": 47
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "span.sc-dYkizD.cspjFt",
+     "path": "div.sc-fPsXlm.jPSel > label.sc-jLytKq.kEjwRU > div.sc-hevQXF.bNQEaV > span.sc-dYkizD.cspjFt",
+     "text": "wählen sie die gewünschte ausstattungsvariante",
+     "cutMin": 76,
+     "cutMax": 76
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/formulare/angebotsanfrage",
+  "at": "2026-12-08T09:38:42.996Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3494,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.topbar-brand > p.topbar-logo > a",
+    "x": 15,
+    "y": 17,
+    "w": 30,
+    "h": 30,
+    "text": "volkswagen nutzfahrzeuge",
+    "href": "/de"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.topbar-brand > p.topbar-wordmark > span",
+    "x": 53,
+    "y": 24,
+    "w": 102,
+    "h": 16,
+    "text": "Nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-dealer > a.topbar-trigger.topbar-dealer",
+    "x": 193,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "ausschließlich service",
+    "href": "/de/formulare/angebotsanfrage"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-search > a.topbar-trigger.topbar-search",
+    "x": 233,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "suche",
+    "href": "/de/formulare/angebotsanfrage"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-account > a.topbar-trigger.topbar-account",
+    "x": 273,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "anmelden",
+    "href": "/de/formulare/angebotsanfrage"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.topbar-tool-menu > a.topbar-trigger.topbar-menu",
+    "x": 313,
+    "y": 16,
+    "w": 32,
+    "h": 32,
+    "text": "menü",
+    "href": "/de/formulare/angebotsanfrage"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero.headline > div.hero-headline > h1#angebotsanfrage",
+    "x": 15,
+    "y": 120,
+    "w": 330,
+    "h": 48,
+    "level": 1,
+    "text": "angebotsanfrage"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero.headline > div.hero-headline > p",
+    "x": 15,
+    "y": 188,
+    "w": 330,
+    "h": 54,
+    "text": "Bitte konkretisieren Sie hier Ihren Fahrzeugwunsch."
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-steps-in > ol.form-tabs > li#form-step-tab-0",
+    "x": 19,
+    "y": 346,
+    "w": 170,
+    "h": 48,
+    "label": "current",
+    "value": "1. fahrzeugauswahl",
+    "via": "aria-current"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-steps-bar > div.form-steps-in > button.form-scroll",
+    "x": 317,
+    "y": 330,
+    "w": 24,
+    "h": 80,
+    "text": "scroll forward"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-cols > div.form-fields > h2#wählen-sie-ein-modell",
+    "x": 17,
+    "y": 440,
+    "w": 326,
+    "h": 17,
+    "level": 2,
+    "text": "wählen sie ein modell*"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.form-select > div.form-select-in > select",
+    "x": 33,
+    "y": 481,
+    "w": 294,
+    "h": 19,
+    "label": "wählen sie ein modell*der neue caddyder id. buzzder neue multivander id. california cruiseder neue caddy californiader neue californiader grand californiader caravelleder e-caravelleder transporter kombider e-transporter kombider neue caddy cargo / caddy flexibleder id. buzz cargoder transporter kastender e-transporter kastender crafterder amarokder transporter pritsche dokader e-transporter pritsche dokataxi / funkmietwagenwählen sie ein modell*",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-select-in > div.form-ph > p",
+    "x": 33,
+    "y": 478,
+    "w": 158,
+    "h": 18,
+    "text": "Wählen Sie ein Modell*"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "label.form-select.is-disabled > div.form-select-in > select",
+    "x": 33,
+    "y": 539,
+    "w": 294,
+    "h": 19,
+    "label": "wählen sie die gewünschte ausstattungsvariantewählen sie die gewünschte ausstattungsvariante",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-select-in > div.form-ph > p",
+    "x": 33,
+    "y": 536,
+    "w": 262,
+    "h": 18,
+    "text": "Wählen Sie die gewünschte Ausstattungsvariante"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-bar-in > div.form-next-slot > div.form-next",
+    "x": 157,
+    "y": 840,
+    "w": 172,
+    "h": 44,
+    "text": "zu schritt 2/3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > nav.footer-col > h2#über-volkswagen",
+    "x": 45,
+    "y": 1354,
+    "w": 120,
+    "h": 17,
+    "level": 2,
+    "text": "über volkswagen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1391,
+    "w": 34,
+    "h": 29,
+    "text": "news",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1420,
+    "w": 84,
+    "h": 29,
+    "text": "unternehmen",
+    "href": "/de/unternehmen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1449,
+    "w": 48,
+    "h": 29,
+    "text": "karriere",
+    "href": "/de.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1479,
+    "w": 74,
+    "h": 29,
+    "text": "großkunden",
+    "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1508,
+    "w": 176,
+    "h": 29,
+    "text": "erklärung zur barrierefreiheit",
+    "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > nav.footer-col > h2#konzern",
+    "x": 45,
+    "y": 1577,
+    "w": 56,
+    "h": 17,
+    "level": 2,
+    "text": "konzern"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1614,
+    "w": 125,
+    "h": 29,
+    "text": "volkswagen konzern",
+    "href": "/de"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1643,
+    "w": 109,
+    "h": 29,
+    "text": "investor relations",
+    "href": "/de/investoren-15766"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1672,
+    "w": 142,
+    "h": 29,
+    "text": "compliance im konzern",
+    "href": "/de/integritaet-und-compliance-15705"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1701,
+    "w": 138,
+    "h": 29,
+    "text": "kontakt cyber security",
+    "href": "/de/rechtliches/kontakt-cyber-security"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1730,
+    "w": 105,
+    "h": 29,
+    "text": "volkswagen pkw",
+    "href": "/de.sso.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-main > nav.footer-col > h2#social-media",
+    "x": 45,
+    "y": 1799,
+    "w": 86,
+    "h": 17,
+    "level": 2,
+    "text": "social media"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1836,
+    "w": 58,
+    "h": 29,
+    "text": "facebook",
+    "href": "/VolkswagenNutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1865,
+    "w": 62,
+    "h": 29,
+    "text": "instagram",
+    "href": "/volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1894,
+    "w": 50,
+    "h": 29,
+    "text": "youtube",
+    "href": "/c/vwnutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1924,
+    "w": 38,
+    "h": 29,
+    "text": "tiktok",
+    "href": "/@volkswagen_nutzfahrzeuge"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 1953,
+    "w": 51,
+    "h": 29,
+    "text": "linkedin",
+    "href": "/company/volkswagen-commercial-vehicles-/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2006,
+    "w": 67,
+    "h": 21,
+    "text": "impressum",
+    "href": "/de/rechtliches/impressum"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 137,
+    "y": 2006,
+    "w": 137,
+    "h": 21,
+    "text": "nutzungsbedingungen",
+    "href": "/de/rechtliches/nutzungsbedingungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2042,
+    "w": 148,
+    "h": 21,
+    "text": "datenschutzerklärungen",
+    "href": "/de/rechtliches/datenschutzerklaerungen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2078,
+    "w": 104,
+    "h": 21,
+    "text": "cookie-richtlinie",
+    "href": "/de/rechtliches/cookie"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2114,
+    "w": 135,
+    "h": 21,
+    "text": "lizenzhinweise dritter",
+    "href": "/de/rechtliches/lizenzhinweise-dritter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2150,
+    "w": 232,
+    "h": 21,
+    "text": "angaben zum digital service act (dsa)",
+    "href": "/de/rechtliches/digital-service-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2186,
+    "w": 72,
+    "h": 21,
+    "text": "eu data act",
+    "href": "/de/rechtliches/eu-data-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2222,
+    "w": 200,
+    "h": 21,
+    "text": "produktsicherheitsinformationen",
+    "href": "/de/rechtliches/produktsicherheitsinformationen"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2258,
+    "w": 54,
+    "h": 21,
+    "text": "rückrufe",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 124,
+    "y": 2258,
+    "w": 74,
+    "h": 21,
+    "text": "vorschriften",
+    "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 224,
+    "y": 2258,
+    "w": 47,
+    "h": 21,
+    "text": "kontakt",
+    "href": "/de/kontakt/hilfe-und-dialogcenter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 45,
+    "y": 2294,
+    "w": 83,
+    "h": 21,
+    "text": "händlersuche",
+    "href": "/de/haendlersuche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 153,
+    "y": 2294,
+    "w": 67,
+    "h": 21,
+    "text": "newsletter",
+    "href": "/de/kontakt/newsletter"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.is-withdraw > a",
+    "x": 45,
+    "y": 2330,
+    "w": 148,
+    "h": 21,
+    "text": "vertrag widerrufen",
+    "href": "/de/formulare/withdrawal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-copy > div > p",
+    "x": 45,
+    "y": 2399,
+    "w": 150,
+    "h": 21,
+    "text": "© Volkswagen 2026"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-discl > section > h2#disclaimer-von-volkswagen-ag",
+    "x": 30,
+    "y": 2498,
+    "w": 300,
+    "h": 18,
+    "level": 2,
+    "text": "disclaimer von volkswagen ag"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-discl-generic > div > p",
+    "x": 66,
+    "y": 2529,
+    "w": 264,
+    "h": 845,
+    "text": "Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzel"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 133,
+    "y": 3352,
+    "w": 101,
+    "h": 21,
+    "text": "www.dat.de/co2",
+    "href": "/co2"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 3,
+    "offPage": 2,
+    "textNodes": 52,
+    "controls": 42,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.form-tabs",
+     "path": "div.form-steps-bar > div.form-steps-in > ol.form-tabs > li#form-step-tab-1",
+     "text": "2. händlerauswahl",
+     "cutMin": 63,
+     "cutMax": 63
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ol.form-tabs",
+     "path": "ol.form-tabs > li#form-step-tab-1 > span.form-tab > span.form-pill",
+     "text": "2. händlerauswahl",
+     "cutMin": 47,
+     "cutMax": 47
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "p",
+     "path": "label.form-select.is-disabled > div.form-select-in > div.form-ph > p",
+     "text": "wählen sie die gewünschte ausstattungsvariante",
+     "cutMin": 76,
+     "cutMax": 76
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 63,
+     "path": "div.form-steps-bar > div.form-steps-in > ol.form-tabs > li#form-step-tab-1",
+     "text": "2. händlerauswahl",
+     "clipper": "ol.form-tabs",
+     "rect": {
+      "l": 221,
+      "t": 346,
+      "r": 380,
+      "b": 394,
+      "w": 159,
+      "h": 48
+     },
+     "clip": {
+      "l": 15,
+      "t": 346,
+      "r": 317,
+      "b": 394,
+      "w": 302,
+      "h": 48
+     }
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 47,
+     "path": "ol.form-tabs > li#form-step-tab-1 > span.form-tab > span.form-pill",
+     "text": "2. händlerauswahl",
+     "clipper": "ol.form-tabs",
+     "rect": {
+      "l": 237,
+      "t": 359,
+      "r": 364,
+      "b": 379,
+      "w": 127,
+      "h": 20
+     },
+     "clip": {
+      "l": 15,
+      "t": 346,
+      "r": 317,
+      "b": 394,
+      "w": 302,
+      "h": 48
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 76,
+     "path": "label.form-select.is-disabled > div.form-select-in > div.form-ph > p",
+     "text": "wählen sie die gewünschte ausstattungsvariante",
+     "clipper": "p",
+     "rect": {
+      "l": 33,
+      "t": 535,
+      "r": 371,
+      "b": 555,
+      "w": 338,
+      "h": 20
+     },
+     "clip": {
+      "l": 33,
+      "t": 536,
+      "r": 295,
+      "b": 554,
+      "w": 262,
+      "h": 18
+     },
+     "lines": 2
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "angebotsanfrage",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "wählen sie ein modell*",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING",
+    "CONTROL MISSING"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "tab selected = \"1. fahrzeugauswahl\" (band \"angebotsanfrage\") has no served counterpart",
+   "band": 1,
+   "label": "tab selected",
+   "value": "1. fahrzeugauswahl"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "wählen sie ein modell*wählen sie ein modell*der neue caddyder id. buzzder neue multivander id. california cruiseder neue caddy californiader neue californiader grand californiader caravelleder e-caravelleder transporter kombider e-transporter kombider neue caddy cargo / caddy flexibleder id. buzz cargoder transporter kastender e-transporter kastender crafterder amarokder transporter pritsche dokader e-transporter pritsche dokataxi / funkmietwagenwählen sie ein modell* = \"\" (band \"wählen sie ein modell*\") has no served counterpart",
+   "band": 2,
+   "label": "wählen sie ein modell*wählen sie ein modell*der neue caddyder id. buzzder neue multivander id. california cruiseder neue caddy californiader neue californiader grand californiader caravelleder e-caravelleder transporter kombider e-transporter kombider neue caddy cargo / caddy flexibleder id. buzz cargoder transporter kastender e-transporter kastender crafterder amarokder transporter pritsche dokader e-transporter pritsche dokataxi / funkmietwagenwählen sie ein modell*",
+   "value": ""
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "wählen sie die gewünschte ausstattungsvariantewählen sie die gewünschte ausstattungsvariantewählen sie die gewünschte ausstattungsvariante = \"\" (band \"wählen sie ein modell*\") has no served counterpart",
+   "band": 2,
+   "label": "wählen sie die gewünschte ausstattungsvariantewählen sie die gewünschte ausstattungsvariantewählen sie die gewünschte ausstattungsvariante",
+   "value": ""
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 3,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 53,
+    "y": 22,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 119,
+    "w": 287,
+    "h": 49
+   },
+   {
+    "x": 52,
+    "y": 190,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 113,
+    "y": 217,
+    "w": 134,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 359,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 359,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 17,
+    "y": 439,
+    "w": 159,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 477,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 535,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 535,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 189,
+    "y": 851,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1353,
+    "w": 120,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1397,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1426,
+    "w": 84,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1455,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1485,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1514,
+    "w": 176,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1576,
+    "w": 56,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1620,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1649,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1678,
+    "w": 142,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1707,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1736,
+    "w": 105,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1798,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1842,
+    "w": 58,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1871,
+    "w": 62,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1900,
+    "w": 50,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1930,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1959,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2008,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 137,
+    "y": 2008,
+    "w": 137,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2044,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2080,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2116,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2152,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2188,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2224,
+    "w": 200,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2260,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 124,
+    "y": 2260,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 224,
+    "y": 2260,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2296,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 2296,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2332,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2401,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2497,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 66,
+    "y": 2531,
+    "w": 211,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2552,
+    "w": 244,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2573,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2594,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2615,
+    "w": 239,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2636,
+    "w": 171,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2657,
+    "w": 195,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2678,
+    "w": 256,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2700,
+    "w": 248,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2742,
+    "w": 209,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2763,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2784,
+    "w": 205,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2805,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2826,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2847,
+    "w": 185,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2869,
+    "w": 207,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2890,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2911,
+    "w": 207,
+    "h": 17
+   },
+   {
+    "x": 276,
+    "y": 2911,
+    "w": 25,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2932,
+    "w": 257,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2953,
+    "w": 233,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2974,
+    "w": 201,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2995,
+    "w": 191,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3016,
+    "w": 253,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3038,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3059,
+    "w": 217,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3080,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3122,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3143,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3164,
+    "w": 213,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3185,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3207,
+    "w": 247,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3228,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3249,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3270,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3291,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3312,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3333,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3354,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 3354,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 234,
+    "y": 3354,
+    "w": 82,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 53,
+    "y": 22,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 37,
+    "y": 119,
+    "w": 287,
+    "h": 49
+   },
+   {
+    "x": 52,
+    "y": 190,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 113,
+    "y": 217,
+    "w": 134,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 359,
+    "w": 138,
+    "h": 20
+   },
+   {
+    "x": 237,
+    "y": 359,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 17,
+    "y": 439,
+    "w": 159,
+    "h": 17
+   },
+   {
+    "x": 33,
+    "y": 477,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 535,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 33,
+    "y": 535,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 189,
+    "y": 851,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 45,
+    "y": 1353,
+    "w": 120,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1397,
+    "w": 34,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1426,
+    "w": 84,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1455,
+    "w": 48,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1485,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1514,
+    "w": 176,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1576,
+    "w": 56,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1620,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1649,
+    "w": 109,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1678,
+    "w": 142,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1707,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1736,
+    "w": 105,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1798,
+    "w": 86,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1842,
+    "w": 58,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1871,
+    "w": 62,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1900,
+    "w": 50,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1930,
+    "w": 38,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 1959,
+    "w": 51,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2008,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 137,
+    "y": 2008,
+    "w": 137,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2044,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2080,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2116,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2152,
+    "w": 232,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2188,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2224,
+    "w": 200,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2260,
+    "w": 54,
+    "h": 17
+   },
+   {
+    "x": 124,
+    "y": 2260,
+    "w": 74,
+    "h": 17
+   },
+   {
+    "x": 224,
+    "y": 2260,
+    "w": 47,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2296,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 2296,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2332,
+    "w": 148,
+    "h": 17
+   },
+   {
+    "x": 45,
+    "y": 2401,
+    "w": 122,
+    "h": 17
+   },
+   {
+    "x": 30,
+    "y": 2497,
+    "w": 211,
+    "h": 20
+   },
+   {
+    "x": 66,
+    "y": 2531,
+    "w": 211,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2552,
+    "w": 244,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2573,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2594,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2615,
+    "w": 239,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2636,
+    "w": 171,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2657,
+    "w": 195,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2678,
+    "w": 256,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2700,
+    "w": 248,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2742,
+    "w": 209,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2763,
+    "w": 260,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2784,
+    "w": 205,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2805,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2826,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2847,
+    "w": 185,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2869,
+    "w": 207,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2890,
+    "w": 240,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2911,
+    "w": 210,
+    "h": 17
+   },
+   {
+    "x": 276,
+    "y": 2911,
+    "w": 25,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2932,
+    "w": 257,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2953,
+    "w": 233,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2974,
+    "w": 201,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 2995,
+    "w": 191,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3016,
+    "w": 253,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3038,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3059,
+    "w": 217,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3080,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3122,
+    "w": 231,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3143,
+    "w": 236,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3164,
+    "w": 213,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3185,
+    "w": 204,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3207,
+    "w": 247,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3228,
+    "w": 172,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3249,
+    "w": 135,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3270,
+    "w": 262,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3291,
+    "w": 238,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3312,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3333,
+    "w": 255,
+    "h": 17
+   },
+   {
+    "x": 66,
+    "y": 3354,
+    "w": 67,
+    "h": 17
+   },
+   {
+    "x": 133,
+    "y": 3354,
+    "w": 101,
+    "h": 17
+   },
+   {
+    "x": 234,
+    "y": 3354,
+    "w": 82,
+    "h": 17
+   }
+  ]
+ }
+}

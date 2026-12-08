@@ -1,0 +1,409 @@
+{
+  "a": "stardust/replica/gates/all-360/de-unternehmen-75-jahre-bulli-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-unternehmen-75-jahre-bulli-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9438,
+    "mode": "overlap"
+  },
+  "heightDelta": -138,
+  "differingPixels": 978032,
+  "pct": 28.79,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-unternehmen-75-jahre-bulli-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.41,
+  "textBoxes": 216,
+  "textPixels": 897907,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 59.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 10.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 13.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 14.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 29.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 33.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 62.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 54.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 31.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 34.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 47.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 18.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 22.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 63.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 22.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 2.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 4.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 9.4
+    },
+    {
+      "y0": 9000,
+      "y1": 9438,
+      "pct": 8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 9.12,
+    "differingPixels": 315170,
+    "compared": {
+      "width": 360,
+      "height": 9600,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 620,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 2507,
+        "shift": 9,
+        "cumulative": -15
+      },
+      {
+        "y": 2750,
+        "shift": 22,
+        "cumulative": 7
+      },
+      {
+        "y": 2999,
+        "shift": 44,
+        "cumulative": 51
+      },
+      {
+        "y": 3269,
+        "shift": 21,
+        "cumulative": 72
+      },
+      {
+        "y": 3517,
+        "shift": 10,
+        "cumulative": 82
+      },
+      {
+        "y": 7274,
+        "shift": 56,
+        "cumulative": 138
+      }
+    ],
+    "maxOffset": 138,
+    "totalShift": 186,
+    "insertedRows": 162,
+    "deletedRows": 24,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 59.2,
+        "unaligned": 59.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.5,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 13.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 14.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 25.1,
+        "unaligned": 29.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 15,
+        "unaligned": 33.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.9,
+        "unaligned": 62.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.5,
+        "unaligned": 54.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 8.3,
+        "unaligned": 31.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 34.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.1,
+        "unaligned": 47.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 18.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.3,
+        "unaligned": 22.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 29.3,
+        "unaligned": 63.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 14.4,
+        "unaligned": 22.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.3,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.3,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.8,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 9000,
+        "y1": 9438,
+        "pct": 0.3,
+        "unaligned": 8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-unternehmen-75-jahre-bulli-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 94,
+    "totalShift": 186,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 186px total — −24px at y=620, +9px at y=2507, +22px at y=2750, +44px at y=2999, +21px at y=3269, +10px at y=3517, … 1 more (bound 94px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/75-jahre-bulli",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/75-jahre-bulli",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "cc130031845a4e7c",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "ae93f4122b43b793",
+      "instruments": "d6218edebfcf3990",
+      "page content": "c2bc613579982dee",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block cards": "8c6f18deba59530f",
+      "block focus-teaser": "1744c536574c9d5f",
+      "block hero": "588ba99ffeb7b3d6",
+      "block newsletter": "61f7bd3eb89f13f8",
+      "block single-column": "3c70fecf8290ea0f",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 6,
+          "extraLinks": 4,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 12,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 7,
+          "textNodes": 92,
+          "controls": 78,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+            "text": "oldtimer zum präsentieren und ausstellen ab hannover",
+            "cutMin": 157,
+            "cutMax": 255
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+            "text": "oldtimer zum präsentieren und ausstellen ab hannover",
+            "cutMin": 10,
+            "cutMax": 246
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cards-img.media",
+            "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+            "text": "",
+            "cutMin": 255,
+            "cutMax": 255
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 17,
+          "textNodes": 247,
+          "controls": 208,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T10:16:48.117Z"
+  }
+}

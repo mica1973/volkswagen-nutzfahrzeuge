@@ -1,0 +1,212 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-unternehmen-nachhaltigkeit-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-unternehmen-nachhaltigkeit-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6027,
+    "mode": "overlap"
+  },
+  "heightDelta": -40,
+  "differingPixels": 1706300,
+  "pct": 19.66,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-unternehmen-nachhaltigkeit-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.49,
+  "textBoxes": 202,
+  "textPixels": 1153302,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 23.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 27.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 39.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 35.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 31.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 12.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 19.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 37.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6027,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.04,
+    "differingPixels": 355487,
+    "compared": {
+      "width": 1440,
+      "height": 6108,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1073,
+        "shift": -38,
+        "cumulative": -38
+      },
+      {
+        "y": 1232,
+        "shift": -2,
+        "cumulative": -40
+      },
+      {
+        "y": 4521,
+        "shift": -1,
+        "cumulative": -41
+      },
+      {
+        "y": 5057,
+        "shift": 81,
+        "cumulative": 40
+      }
+    ],
+    "maxOffset": 41,
+    "totalShift": 122,
+    "insertedRows": 81,
+    "deletedRows": 41,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 9.4,
+        "unaligned": 23.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 27.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7.5,
+        "unaligned": 39.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8.4,
+        "unaligned": 35.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.9,
+        "unaligned": 31.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 19.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2,
+        "unaligned": 37.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 14,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6027,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-unternehmen-nachhaltigkeit-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 60,
+    "totalShift": 122,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 122px total — −38px at y=1073, −2px at y=1232, −1px at y=4521, +81px at y=5057 (bound 60px)"
+}

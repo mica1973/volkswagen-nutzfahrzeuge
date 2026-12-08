@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T01-23-30-392Z",
+          "at": "2026-12-08T02:51:33.239Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T03-06-50-549Z",
+          "at": "2026-12-08T03:53:41.332Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T04-39-59-864Z",
+          "at": "2026-12-08T05:24:04.672Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.307Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "round 3: aligned 14.8% (unaligned 24.32%), Δh -328 (3.8%), content and units pass — hot bands 1000-2000 and 3500-7500 diagnosed after the cap: this capture nests the section layout under anchorModel, which the encoder did not read, so the SMALL_SMALL two-columns and MEDIUM/SMALL single-column widths fell back to wide-first / default (media 840 px served vs 540 px origin); encoder fixed and redeployed after the cap, measured at 360 only",
+          "at": "2026-12-08T06:31:51.003Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

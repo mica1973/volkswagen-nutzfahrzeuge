@@ -1,0 +1,365 @@
+{
+  "a": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-amann-hersbruck-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-amann-hersbruck-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 10023,
+    "mode": "overlap"
+  },
+  "heightDelta": 6,
+  "differingPixels": 416567,
+  "pct": 11.54,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-amann-hersbruck-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.75,
+  "textBoxes": 223,
+  "textPixels": 636641,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 24.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 20
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 11.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 21.2
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 10.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 26.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 55.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 2.9
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 2.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.7
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 8.7
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 6.7
+    },
+    {
+      "y0": 10000,
+      "y1": 10023,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.03,
+    "differingPixels": 182883,
+    "compared": {
+      "width": 360,
+      "height": 10107,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 997,
+        "shift": 12,
+        "cumulative": 12
+      },
+      {
+        "y": 1824,
+        "shift": -23,
+        "cumulative": -11
+      },
+      {
+        "y": 2094,
+        "shift": -12,
+        "cumulative": -23
+      },
+      {
+        "y": 2483,
+        "shift": -1,
+        "cumulative": -24
+      },
+      {
+        "y": 2807,
+        "shift": 13,
+        "cumulative": -11
+      },
+      {
+        "y": 3832,
+        "shift": -44,
+        "cumulative": -55
+      },
+      {
+        "y": 5525,
+        "shift": 1,
+        "cumulative": -54
+      },
+      {
+        "y": 5591,
+        "shift": -1,
+        "cumulative": -55
+      },
+      {
+        "y": 5803,
+        "shift": 1,
+        "cumulative": -54
+      },
+      {
+        "y": 7687,
+        "shift": 21,
+        "cumulative": -33
+      },
+      {
+        "y": 7865,
+        "shift": 27,
+        "cumulative": -6
+      },
+      {
+        "y": 8498,
+        "shift": 1,
+        "cumulative": -5
+      },
+      {
+        "y": 8974,
+        "shift": -1,
+        "cumulative": -6
+      },
+      {
+        "y": 9091,
+        "shift": 1,
+        "cumulative": -5
+      },
+      {
+        "y": 9132,
+        "shift": -1,
+        "cumulative": -6
+      },
+      {
+        "y": 9429,
+        "shift": 1,
+        "cumulative": -5
+      },
+      {
+        "y": 9470,
+        "shift": -1,
+        "cumulative": -6
+      }
+    ],
+    "maxOffset": 55,
+    "totalShift": 162,
+    "insertedRows": 78,
+    "deletedRows": 84,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.2,
+        "unaligned": 3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.5,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 18.4,
+        "unaligned": 24.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.7,
+        "unaligned": 20
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.8,
+        "unaligned": 8.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 12.3,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.7,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.6,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.9,
+        "unaligned": 21.2
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.4,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 8.9,
+        "unaligned": 26.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 28.7,
+        "unaligned": 55.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 10.3,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.2,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 1,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.6,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 10000,
+        "y1": 10029,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-amann-hersbruck-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 100,
+    "totalShift": 162,
+    "pass": false
+  },
+  "reason": "offsets: 17 step(s), 162px total — +12px at y=997, −23px at y=1824, −12px at y=2094, −1px at y=2483, +13px at y=2807, −44px at y=3832, … 11 more (bound 100px)"
+}

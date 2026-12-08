@@ -1,0 +1,902 @@
+/* form — request form feature app (source: forms dcc feature app; submission not wired) */
+
+/* ---------- page rhythm on form pages (scoped: only pages carrying a test-drive form) ---------- */
+
+/* the form is the last visible section: the emptied metadata section follows it */
+main > .section:has(.form.test-drive) {
+  margin-bottom: 0;
+}
+
+/* ---------- test-drive wizard ---------- */
+.form.test-drive {
+  color: var(--c-ink);
+}
+
+.form.test-drive .form-wiz {
+  padding: 0 var(--g1);
+}
+
+/* step navigation (sticky under the page top) */
+.form.test-drive .form-steps {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form.test-drive .form-steps-bar {
+  position: sticky;
+  top: 32px;
+  height: 80px;
+  background: var(--c-bg);
+}
+
+.form.test-drive .form-steps-in {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  max-width: calc(100% - 4px);
+  height: 80px;
+  min-height: 68px;
+  overflow: hidden;
+}
+
+.form.test-drive .form-tabs {
+  position: relative;
+  z-index: -1;
+  display: flex;
+  column-gap: 32px;
+  max-width: calc(100% - 24px);
+  margin: 16px 0;
+  padding: 0 4px;
+  list-style: none;
+  overflow: auto hidden;
+  scrollbar-width: none;
+}
+
+.form.test-drive .form-tabs li {
+  position: relative;
+  padding: 4px 0;
+  color: rgb(126 131 143);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.form.test-drive .form-tabs li.is-done {
+  color: var(--c-ink-2);
+  cursor: pointer;
+}
+
+.form.test-drive .form-scroll {
+  position: absolute;
+  inset: 0 0 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-ink-2);
+  cursor: pointer;
+}
+
+.form.test-drive .form-scroll svg {
+  display: block;
+}
+
+.form.test-drive .form-tab {
+  display: inline-block;
+  padding: 8px 0;
+}
+
+.form.test-drive .form-pill {
+  position: relative;
+  top: -1px;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.form.test-drive .form-tabs li[aria-current] {
+  color: var(--c-ink-2);
+  font-weight: 700;
+}
+
+.form.test-drive .form-tabs li[aria-current] .form-pill {
+  background: rgb(235 229 220);
+}
+
+/* step body */
+.form.test-drive .form-panel {
+  padding-top: 16px;
+  background: var(--c-bg);
+}
+
+.form.test-drive .form-form {
+  box-sizing: border-box;
+  max-width: 900px;
+  min-height: calc(100vh - 162px);
+  margin: 0 auto;
+  padding: 2px;
+}
+
+.form.test-drive .form-cols {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.form.test-drive .form-cols[hidden] {
+  display: none;
+}
+
+.form.test-drive .form-fields {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  margin-top: 12px;
+  padding-bottom: 24px;
+}
+
+.form.test-drive .form-fields :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--c-ink);
+  font-family: var(--font-head);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0.5px;
+}
+
+/* select and input fields */
+.form.test-drive :is(.form-select, .form-input) {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  height: 50px;
+  padding: 0 16px;
+  border-radius: 8px;
+  box-shadow: var(--c-muted) 0 0 0 1px;
+  color: var(--c-ink);
+  cursor: pointer;
+}
+
+.form.test-drive .form-select.is-disabled {
+  color: rgb(96 101 116);
+  cursor: default;
+}
+
+.form.test-drive :is(.form-select, .form-input).is-invalid {
+  box-shadow: rgb(232 0 0) 0 0 0 2px;
+}
+
+.form.test-drive .form-float {
+  display: block;
+  max-width: calc(100% - 32px);
+  height: 0;
+  overflow: hidden;
+  color: transparent;
+  font-size: 0.75rem;
+  line-height: 115%;
+  white-space: nowrap;
+}
+
+.form.test-drive .form-select-in {
+  position: relative;
+}
+
+.form.test-drive .form-select select,
+.form.test-drive .form-input input {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 1px 32px 0 0;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: none;
+  appearance: none;
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 18.4px;
+  white-space: nowrap;
+  cursor: inherit;
+}
+
+.form.test-drive .form-select select option {
+  color: var(--c-ink);
+}
+
+.form.test-drive .form-ph {
+  position: absolute;
+  top: -7px;
+  left: 0;
+  max-width: calc(100% - 32px);
+  padding: 4px 0;
+  overflow: hidden;
+  font-size: 1rem;
+  line-height: 18.4px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+.form.test-drive .form-ph p {
+  overflow: hidden;
+  font-size: inherit;
+  line-height: inherit;
+  text-overflow: ellipsis;
+}
+
+.form.test-drive .form-input .form-ph {
+  top: 9px;
+  left: 16px;
+}
+
+/* a chosen value: the placeholder floats up as the field label */
+.form.test-drive .form-select.has-value .form-ph {
+  top: -17px;
+  font-size: 0.75rem;
+  line-height: 115%;
+}
+
+.form.test-drive .form-select.has-value select {
+  padding-top: 10px;
+}
+
+.form.test-drive .form-input:is(.has-value, :focus-within) .form-ph {
+  top: 2px;
+  font-size: 0.75rem;
+  line-height: 115%;
+}
+
+.form.test-drive .form-input input {
+  padding-top: 12px;
+}
+
+.form.test-drive .form-chev {
+  position: absolute;
+  inset: 13px 16px 13px 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  pointer-events: none;
+}
+
+.form.test-drive .form-chev svg {
+  display: block;
+}
+
+.form.test-drive .form-visual {
+  display: none;
+}
+
+.form.test-drive .form-car {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.form.test-drive .form-car::before {
+  content: "";
+  display: block;
+  aspect-ratio: 960 / 540;
+  background: url("car.svg") center / 100% 100% no-repeat;
+}
+
+.form.test-drive .form-status:not(:empty) {
+  margin: 8px 0 16px;
+  color: var(--c-withdraw);
+}
+
+/* sticky action bar */
+.form.test-drive .form-bar {
+  position: sticky;
+  bottom: 0;
+  background: var(--c-bg);
+}
+
+.form.test-drive .form-bar-rule {
+  border-top: 1px solid var(--c-muted);
+}
+
+.form.test-drive .form-bar-in {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.form.test-drive :is(.form-next, .form-back) {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 32px;
+  border-radius: 100px;
+  background: var(--c-ink-2);
+  color: var(--c-white);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 120%;
+  cursor: pointer;
+  transition: background-color 0.1s ease-in-out, color 0.1s ease-in-out;
+}
+
+.form.test-drive .form-back {
+  background: none;
+  box-shadow: var(--c-ink-2) 0 0 0 1px inset;
+  color: var(--c-ink-2);
+}
+
+.form.test-drive .form-back[hidden] {
+  display: none;
+}
+
+.form.test-drive .form-next p {
+  display: block;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.form.test-drive .form-next-i {
+  display: block;
+  width: 12px;
+  height: 12px;
+  line-height: 0;
+}
+
+/* interaction parity (motion-observe, live 1440) */
+.form.test-drive :is(.form-select select, .form-ph, .form-chev) {
+  transition: color 0.3s;
+}
+
+.form.test-drive .form-select:not(.is-disabled):hover {
+  box-shadow: rgb(153 127 103) 0 0 0 1px;
+  color: var(--c-withdraw);
+}
+
+.form.test-drive :is(.form-next, .form-back):hover {
+  background: var(--c-hover);
+  color: var(--c-ink);
+}
+
+@media (width >= 560px) {
+  .form.test-drive .form-fields {
+    padding-bottom: 32px;
+  }
+}
+
+@media (width >= 768px) {
+  .form.test-drive .form-wiz {
+    padding: 0;
+  }
+
+  .form.test-drive .form-steps-in {
+    margin-left: max(0px, calc((100% - 900px) / 2));
+  }
+
+  .form.test-drive .form-tabs {
+    max-width: none;
+  }
+
+  .form.test-drive .form-visual {
+    display: flex;
+    flex: 1 1 0;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+  }
+
+  .form.test-drive .form-car {
+    padding: 44px 100px 0;
+  }
+
+  .form.test-drive .form-scroll {
+    display: none;
+  }
+
+  .form.test-drive .form-bar-in {
+    padding: 12px 24px;
+  }
+}
+
+/* ---------- stage above a test-drive form (source simple stage) ---------- */
+
+/* stage above the form: 32 px below the lead, g1 inline padding up to 768 (source simple stage) */
+main:has(.form.test-drive) .hero.headline .hero-headline {
+  padding: var(--s270) var(--g1) 32px;
+}
+
+main:has(.form.test-drive) .hero.headline h1 {
+  hyphens: manual;
+}
+
+main:has(.form.test-drive) .hero.headline .hero-headline p {
+  margin: var(--s100) 0 0;
+  font-size: var(--fs-lead);
+  line-height: 150%;
+}
+
+@media (width >= 768px) {
+  main:has(.form.test-drive) .hero.headline .hero-headline {
+    padding: var(--s270) var(--g4) 32px;
+  }
+}
+
+/* ---------- accordion: quote request as numbered collapsible steps ---------- */
+main > .section:has(.form.accordion) {
+  margin-bottom: 0;
+}
+
+.form.accordion {
+  padding: 0 var(--g1);
+  color: var(--c-ink);
+}
+
+.form.accordion .form-acc-top {
+  height: 56px;
+}
+
+.form.accordion .form-panel {
+  padding-top: 16px;
+  background: var(--c-bg);
+}
+
+.form.accordion .form-form {
+  box-sizing: border-box;
+  max-width: 900px;
+  min-height: calc(100vh - 162px);
+  margin: 0 auto;
+  padding: 2px;
+}
+
+.form.accordion .form-acc-item {
+  border-bottom: 1px solid var(--c-line);
+}
+
+.form.accordion .form-acc-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0;
+  cursor: pointer;
+}
+
+.form.accordion .form-acc-item.is-disabled .form-acc-head {
+  cursor: default;
+}
+
+.form.accordion .form-acc-num {
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--c-ink-2);
+  border-radius: 50%;
+  color: var(--c-ink-2);
+  font-size: 1rem;
+  line-height: 18.4px;
+}
+
+.form.accordion .form-acc-item.is-disabled .form-acc-num {
+  border-color: var(--c-line);
+  background: var(--c-line);
+  color: var(--c-white);
+}
+
+.form.accordion .form-acc-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.form.accordion .form-acc-title :is(h5, h6) {
+  margin: 0;
+  color: var(--c-ink);
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.form.accordion .form-acc-item.is-disabled .form-acc-title :is(h5, h6) {
+  color: var(--c-ink-3);
+}
+
+.form.accordion .form-acc-chev {
+  display: flex;
+  color: var(--c-ink-2);
+  line-height: 0;
+}
+
+.form.accordion .form-acc-item.is-disabled .form-acc-chev {
+  color: var(--c-muted);
+}
+
+.form.accordion .form-acc-item.is-open .form-acc-chev svg {
+  transform: rotate(180deg);
+}
+
+.form.accordion .form-acc-region[hidden] {
+  display: none;
+}
+
+.form.accordion .form-cols {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.form.accordion .form-fields {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  margin-top: 12px;
+  padding-bottom: 32px;
+}
+
+.form.accordion .form-fields :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--c-ink);
+  font-family: var(--font-head);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0.5px;
+}
+
+.form.accordion .form-note p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 150%;
+}
+
+.form.accordion :is(.form-select, .form-input) {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  height: 50px;
+  padding: 0 16px;
+  border-radius: 8px;
+  box-shadow: var(--c-muted) 0 0 0 1px;
+  color: var(--c-ink);
+  cursor: pointer;
+}
+
+.form.accordion .form-select.is-disabled {
+  color: rgb(96 101 116);
+  cursor: default;
+}
+
+.form.accordion :is(.form-select, .form-input).is-invalid {
+  box-shadow: rgb(232 0 0) 0 0 0 2px;
+}
+
+.form.accordion .form-float {
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+
+.form.accordion .form-select-in {
+  position: relative;
+}
+
+.form.accordion .form-select select,
+.form.accordion .form-input input {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 1px 32px 0 0;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: none;
+  appearance: none;
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 18.4px;
+  white-space: nowrap;
+  cursor: inherit;
+}
+
+.form.accordion .form-select select option {
+  color: var(--c-ink);
+}
+
+.form.accordion .form-ph {
+  position: absolute;
+  top: -7px;
+  left: 0;
+  max-width: calc(100% - 32px);
+  padding: 4px 0;
+  overflow: hidden;
+  font-size: 1rem;
+  line-height: 18.4px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+.form.accordion .form-ph p {
+  overflow: hidden;
+  font-size: inherit;
+  line-height: inherit;
+  text-overflow: ellipsis;
+}
+
+.form.accordion .form-select.has-value .form-ph {
+  top: -17px;
+  font-size: 0.75rem;
+  line-height: 115%;
+}
+
+.form.accordion .form-select.has-value select {
+  padding-top: 10px;
+}
+
+.form.accordion .form-input .form-ph {
+  top: 9px;
+  left: 16px;
+}
+
+.form.accordion .form-input input {
+  padding-top: 12px;
+}
+
+.form.accordion .form-input:is(.has-value, .has-placeholder, :focus-within) .form-ph {
+  top: 2px;
+  font-size: 0.75rem;
+  line-height: 115%;
+}
+
+.form.accordion .form-chev {
+  position: absolute;
+  inset: 13px 16px 13px 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  pointer-events: none;
+}
+
+.form.accordion .form-chev svg {
+  display: block;
+}
+
+.form.accordion .form-visual {
+  display: none;
+}
+
+.form.accordion .form-car {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.form.accordion .form-car::before {
+  content: "";
+  display: block;
+  aspect-ratio: 960 / 540;
+  background: url("car.svg") center / 100% 100% no-repeat;
+}
+
+.form.accordion .form-acc-actions {
+  padding-bottom: 24px;
+}
+
+.form.accordion .form-next {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 44px;
+  padding: 0 32px;
+  border-radius: 100px;
+  background: var(--c-ink-2);
+  color: var(--c-white);
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 120%;
+  cursor: pointer;
+  transition: background-color 0.1s ease-in-out, color 0.1s ease-in-out;
+}
+
+.form.accordion .form-next p {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.form.accordion .form-next[aria-disabled="true"] {
+  background: var(--c-line);
+  color: rgb(96 101 116);
+  cursor: default;
+}
+
+.form.accordion .form-next:not([aria-disabled="true"]):hover {
+  background: var(--c-hover);
+  color: var(--c-ink);
+}
+
+.form.accordion .form-select:not(.is-disabled):hover {
+  box-shadow: var(--c-hover-line) 0 0 0 1px;
+  color: var(--c-withdraw);
+}
+
+.form.accordion .form-status:not(:empty) {
+  margin: 8px 0 16px;
+  color: var(--c-withdraw);
+}
+
+@media (width >= 768px) {
+  .form.accordion {
+    padding: 0;
+  }
+
+  .form.accordion .form-acc-top {
+    height: 80px;
+  }
+
+  .form.accordion .form-visual {
+    display: flex;
+    flex: 1 1 0;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+  }
+
+  .form.accordion .form-car {
+    padding: 44px 100px 0;
+  }
+
+  .form.accordion .form-next {
+    display: inline-flex;
+  }
+}
+
+/* stage above an accordion form: same simple stage as above the wizard */
+main:has(.form.accordion) .hero.headline .hero-headline {
+  padding: var(--s270) var(--g1) 32px;
+}
+
+main:has(.form.accordion) .hero.headline h1 {
+  hyphens: manual;
+}
+
+main:has(.form.accordion) .hero.headline .hero-headline p {
+  margin: var(--s100) 0 0;
+  font-size: var(--fs-lead);
+  line-height: 150%;
+}
+
+@media (width >= 768px) {
+  main:has(.form.accordion) .hero.headline .hero-headline {
+    padding: var(--s270) var(--g4) 32px;
+  }
+}
+
+/* accordion: dealer selector controls (source dealer selector app, service not wired) */
+.form.accordion .form-dealer-search {
+  position: relative;
+}
+
+.form.accordion .form-dealer-search .form-input {
+  padding-right: 56px;
+}
+
+.form.accordion .form-icon-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--c-ink-2);
+  cursor: pointer;
+}
+
+.form.accordion .form-locate {
+  position: absolute;
+  top: 3px;
+  right: 4px;
+}
+
+.form.accordion .form-suggest {
+  position: absolute;
+  z-index: 2;
+  inset: calc(100% + 4px) 0 auto;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: var(--c-muted) 0 0 0 1px;
+}
+
+.form.accordion .form-suggest[hidden] {
+  display: none;
+}
+
+.form.accordion .form-suggest-opt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 16px;
+  border: 0;
+  background: none;
+  color: var(--c-ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.form.accordion .form-suggest-icon {
+  display: flex;
+}
+
+.form.accordion .form-dealer-modes {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.form.accordion .form-mode {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--c-ink-2);
+  font: inherit;
+  cursor: pointer;
+}
+
+.form.accordion .form-mode.is-active {
+  background: rgb(235 229 220);
+  font-weight: 700;
+}
+
+.form.accordion .form-dealer-map {
+  position: relative;
+  height: 320px;
+  margin-top: 8px;
+  border-radius: 8px;
+  background: var(--c-line-2);
+}
+
+.form.accordion .form-zoom {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form.accordion .form-zoom .form-icon-btn {
+  background: var(--c-white);
+}

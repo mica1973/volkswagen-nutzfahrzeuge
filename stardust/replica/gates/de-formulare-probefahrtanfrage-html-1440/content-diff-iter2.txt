@@ -1,0 +1,22 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 36 text nodes — 1 headings, 0 eyebrows, 2 CTAs, 33 body; 0 img
+  build: 36 text nodes — 1 headings, 0 eyebrows, 2 CTAs, 33 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 5
+  attributes (placeholder/aria-label/title): source 3 / build 4; icons: source 4 / build 5
+root "header"
+  source: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  build: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 5 / build 5
+root "footer"
+  source: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  build: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+
+Findings: 2 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="Scroll forward" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [main]: build inline svg 0 0 12 12 / 1 shape(s) (0×0) at "scroll forward" has no source source. Build-only icon — confirm it is intended.

@@ -1,0 +1,227 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-ascari-roettingen-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-ascari-roettingen-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6034,
+    "mode": "overlap"
+  },
+  "heightDelta": 65,
+  "differingPixels": 736434,
+  "pct": 8.48,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-ascari-roettingen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.47,
+  "textBoxes": 210,
+  "textPixels": 816176,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 16
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 41.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6034,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.57,
+    "differingPixels": 402810,
+    "compared": {
+      "width": 1440,
+      "height": 6121,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1094,
+        "shift": -12,
+        "cumulative": -12
+      },
+      {
+        "y": 1202,
+        "shift": 1,
+        "cumulative": -11
+      },
+      {
+        "y": 2913,
+        "shift": 9,
+        "cumulative": -2
+      },
+      {
+        "y": 3101,
+        "shift": 6,
+        "cumulative": 4
+      },
+      {
+        "y": 3469,
+        "shift": 6,
+        "cumulative": 10
+      },
+      {
+        "y": 4312,
+        "shift": -74,
+        "cumulative": -64
+      },
+      {
+        "y": 5181,
+        "shift": -1,
+        "cumulative": -65
+      }
+    ],
+    "maxOffset": 65,
+    "totalShift": 109,
+    "insertedRows": 22,
+    "deletedRows": 87,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.4,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.1,
+        "unaligned": 16
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.5,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.9,
+        "unaligned": 8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 16.4,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 20.1,
+        "unaligned": 41.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.3,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6099,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-ascari-roettingen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 61,
+    "totalShift": 109,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 109px total — −12px at y=1094, +1px at y=1202, +9px at y=2913, +6px at y=3101, +6px at y=3469, −74px at y=4312, … 1 more (bound 61px)"
+}

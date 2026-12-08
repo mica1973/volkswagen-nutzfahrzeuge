@@ -1,0 +1,179 @@
+{
+  "slug": "de-california-welt-california-club-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "cards",
+    "content-slider",
+    "single-column",
+    "focus-teaser",
+    "accordion",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der California Club: Angebote &amp; Vorteile genießen",
+    "description": "Exklusiv für California-Fans: Werde Teil des California Clubs und profitiere von besonderen Vorteilen. Jetzt mitmachen!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Der California Club: Angebote &amp; Vorteile genießen",
+    "description": "Exklusiv für California-Fans: Werde Teil des California Clubs und profitiere von besonderen Vorteilen. Jetzt mitmachen!",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html"
+  },
+  "migratedAt": "2026-12-08T00:50:17Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "148b0fe71e68",
+  "sourceProposedSha": "de7b630fc460",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/california-welt/california-club.html: strings 69, missing 15 | h 30→28 li 13→7 a 47→23; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-california-welt-california-club-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: pixel aligned 12.24% (unaligned 34.91%) > 10%; content MISSING 2 / HIDDEN 0; units off 0 hidden 0 missing 8 — aligned 12.24% (unaligned 34.91%), offsets 303px, height delta -299px, clipped 0, content MISSING 2 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 30.66% > 10%; Δh -1368px > 5% of 8577; units off 0 hidden 0 missing 8 — 30.66%, height delta -1368px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 7 P2 (delivery-lint --path /de/california-welt/california-club)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "club voucher app states 2-4 (e-mail form, confirmation, error) and its login buttons",
+      "target": "-",
+      "reason": "app states not visible on load; the visible first step (heading + 5 voucher cards) is authored; dynamic-features"
+    },
+    {
+      "kind": "drop",
+      "source": "vorteile section (club cookie fallback: how-to list, 'Der California Club wird nicht angezeigt?')",
+      "target": "-",
+      "reason": "shown only when the club app does not load (cookies declined); hidden on the consented live page"
+    }
+  ],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rechtliches/datenschutz?open=true",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html/__cslider/n/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html/__cslider/n/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html/__cslider/n/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html/__cslider/n/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html/__cslider/n/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/california-app.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/california-app.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/rechtliches/datenschutz?open=true",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/california-lifestyle-produkte.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen/wohnmobil-touren-durch-norwegen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen/campingplaetze-auf-sardinien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/california-welt/california-club.html",
+  "outputPathDefault": null,
+  "sidecar": "de/california-welt/california-club._meta.json",
+  "driverVersion": "1"
+}

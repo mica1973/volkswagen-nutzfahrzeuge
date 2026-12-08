@@ -1,0 +1,238 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6655,
+    "mode": "overlap"
+  },
+  "heightDelta": -11,
+  "differingPixels": 885682,
+  "pct": 9.24,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.45,
+  "textBoxes": 220,
+  "textPixels": 867382,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 3.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 18
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 10.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 15.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 4.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 29.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 4.8
+    },
+    {
+      "y0": 6500,
+      "y1": 6655,
+      "pct": 2.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.87,
+    "differingPixels": 469153,
+    "compared": {
+      "width": 1440,
+      "height": 6689,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 989,
+        "shift": 15,
+        "cumulative": 15
+      },
+      {
+        "y": 1174,
+        "shift": 2,
+        "cumulative": 17
+      },
+      {
+        "y": 2885,
+        "shift": 16,
+        "cumulative": 33
+      },
+      {
+        "y": 3852,
+        "shift": -3,
+        "cumulative": 30
+      },
+      {
+        "y": 5866,
+        "shift": -19,
+        "cumulative": 11
+      },
+      {
+        "y": 6393,
+        "shift": 1,
+        "cumulative": 12
+      },
+      {
+        "y": 6434,
+        "shift": -1,
+        "cumulative": 11
+      }
+    ],
+    "maxOffset": 33,
+    "totalShift": 57,
+    "insertedRows": 34,
+    "deletedRows": 23,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.1,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3,
+        "unaligned": 18
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.6,
+        "unaligned": 12.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.5,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.1,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.9,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.2,
+        "unaligned": 15.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.9,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 32.1,
+        "unaligned": 29.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 4.7,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.4,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 6500,
+        "y1": 6655,
+        "pct": 0,
+        "unaligned": 2.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 67,
+    "totalShift": 57,
+    "pass": true
+  },
+  "reason": null
+}

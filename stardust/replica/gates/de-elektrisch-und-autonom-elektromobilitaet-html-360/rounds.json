@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T06-36-35-792Z",
+          "at": "2026-12-08T07:45:15.404Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T08-06-12-618Z",
+          "at": "2026-12-08T08:16:27.275Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-21-17-187Z",
+          "at": "2026-12-08T08:24:32.190Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.681Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "3 of 3 rounds (r1 22.08% Δh -922; fix rounds: columns dash lists, text-teaser eyebrow pill → 22.71%, Δh -1014; clip 0; units off 26 → 9). Instrument: the stitched served capture is 17935 px while the live probe measures the served page at 17276 px (content.json eds.docH) against an origin of 16921 — 659 px of the Δh is stitch growth on the served side, and the aligner rejects the map; content MISSING 7: the content-slider slides are whole-card links on the origin (served as h3 links: EXTRA/MISSING pair of the same text), model-card safe-word splits ('der') and footnote-badge links — probe/transport classes of the 1440 residual",
+          "at": "2026-12-08T08:27:05.868Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

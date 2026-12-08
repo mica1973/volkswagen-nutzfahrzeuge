@@ -1,0 +1,231 @@
+{
+  "slug": "de-california-welt-california-magazin-html",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "de-modelle-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "teaser",
+    "focus-teaser",
+    "cards",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "45954cd65b0a",
+    "footer": "b1ebc4e1a155",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Das California Magazin: Ratgeber rund ums Vanlife",
+    "description": "Das California Magazin: Inspirierende Artikel, spannende Tipps &amp; alles, was du für deine nächsten Reisen wissen müssen.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Das California Magazin: Ratgeber rund ums Vanlife",
+    "description": "Das California Magazin: Inspirierende Artikel, spannende Tipps &amp; alles, was du für deine nächsten Reisen wissen müssen.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin.html"
+  },
+  "migratedAt": "2026-12-07T17:23:32Z",
+  "designSha": "b4b54c4404ce",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "d6a032bda0f7",
+  "sourceProposedSha": "19fb4225f619",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-modelle-html",
+  "archetypeSha": "dc2b69a8bebc",
+  "variants": [
+    "hero basic teaser heading cards grid"
+  ],
+  "gatesPassed": [
+    "delivery-lint",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: pixel aligned 38.63% (unaligned 39.61%) > 10%; Δh 499px > 5% of 5760; content MISSING 5 / HIDDEN 0; units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 38.63% (unaligned 39.61%), offsets 641px, height delta 499px, clipped 0, content MISSING 5 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel aligned 26.25% (unaligned 31.2%) > 10%; content MISSING 5 / HIDDEN 0; units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 26.25% (unaligned 31.20%), offsets 449px, height delta 189px, clipped 0, content MISSING 5 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 12 P2 (delivery-lint --path /de/california-welt/california-magazin)",
+    "content-fidelity": "C-deliver cluster-listing: 8/10 captured body strings matched verbatim (the 2 are the category link and the h1 inside strong); pagination residual (row 10)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/media/de-california-magazin/vw-california-magazin-header-6591250-307997-6107798-artlist-cr002096mo.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-magazin",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/ratgeber.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/california-fruehlings-check.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/california-fruehlings-check.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/winter-roadtrips.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/ideale-ausstattung-fuers-kochen-unterwegs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/ratgeber/camping-im-gruenen-bereich.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen/sommerurlaub-mit-dem-california-teil-2.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen/sommerurlaub-mit-dem-california-teil-1.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/ratgeber/auf-radtour-mit-dem-california.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen/top-5-sommer-events.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/routen-und-reisen/tolle-ziele-fuer-den-fruehsommer.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/kaffee-auf-reisen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/starter-kit.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/ratgeber/silvester-mit-hund.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-california-magazin/ca200440movde-15s-16x9-0x720-3000k-1.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-club",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/california-welt/california-magazin.html",
+  "outputPathDefault": null,
+  "sidecar": "de/california-welt/california-magazin._meta.json",
+  "driverVersion": "1"
+}

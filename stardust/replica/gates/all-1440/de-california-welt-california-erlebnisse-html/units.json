@@ -1,0 +1,390 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T08:40:31.262Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-erlebnisse.html",
+  "at": "2026-12-08T05:07:35.670Z",
+  "docH": 9563
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/california-welt/california-erlebnisse",
+  "at": "2026-12-08T08:40:31.164Z",
+  "docH": 9580
+ },
+ "results": [
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:ich besitze zum ersten mal einen califor",
+       "role": "button",
+       "text": "ich besitze zum ersten mal einen california . gibt’s da eine",
+       "edsText": "ich besitze zum ersten mal einen california. gibt’s da eine ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:ich besitze zum ersten mal einen califor",
+       "role": "heading",
+       "text": "ich besitze zum ersten mal einen california . gibt’s da eine",
+       "edsText": "ich besitze zum ersten mal einen california. gibt’s da eine ",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#ich-besitze-zum-ersten-mal-einen-california-gibts-da-eine-einweisung",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "ich besitze zum ersten mal einen . gibt’s da eine einweisung",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 578,
+       "h": 22,
+       "absY": 7822,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:ich besitze zum ersten mal einen . gibt’"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 275,
+       "y": 15,
+       "w": 79,
+       "h": 22,
+       "absY": 7822,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 7807,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 7824,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:mit wieviel leuten kann ich maximal an c",
+       "role": "button",
+       "text": "mit wieviel leuten kann ich maximal an california tours teil",
+       "edsText": "mit wieviel leuten kann ich maximal an california tours teil",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:mit wieviel leuten kann ich maximal an c",
+       "role": "heading",
+       "text": "mit wieviel leuten kann ich maximal an california tours teil",
+       "edsText": "mit wieviel leuten kann ich maximal an california tours teil",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#mit-wieviel-leuten-kann-ich-maximal-an-california-tours-teilnehmen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "mit wieviel leuten kann ich maximal an tours teilnehmen?",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 563,
+       "h": 22,
+       "absY": 7879,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:mit wieviel leuten kann ich maximal an t"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 332,
+       "y": 15,
+       "w": 79,
+       "h": 22,
+       "absY": 7879,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 7864,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 7881,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 17,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 6,
+  "off": 0,
+  "hidden": 0,
+  "missing": 4,
+  "errors": 0,
+  "requiredOff": 4
+ }
+}

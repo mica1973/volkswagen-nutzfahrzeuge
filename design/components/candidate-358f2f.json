@@ -1,0 +1,25 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-358f2f",
+  "title": "two-columns",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "left",
+      "type": "richtext",
+      "required": true
+    },
+    {
+      "name": "right",
+      "type": "richtext",
+      "required": true
+    },
+    {
+      "name": "media",
+      "type": "image"
+    }
+  ]
+}

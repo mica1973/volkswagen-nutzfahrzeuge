@@ -1,0 +1,555 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T18:37:24.159Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-california-welt-html",
+      "de-marke-html",
+      "de-unternehmen-html"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 0,
+    "pixelOnlyPass": 2,
+    "overridePass": 2,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 3,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "de-california-welt-html",
+      "path": "/de/california-welt",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.62,
+      "textPct": 16.01,
+      "heightDelta": -111,
+      "originH": 15482,
+      "edsH": 15593,
+      "alignedPct": 5.9,
+      "alignedUsed": true,
+      "totalShift": 305,
+      "steps": [
+        {
+          "y": 2997,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 3324,
+          "shift": 5,
+          "cumulative": 11
+        },
+        {
+          "y": 3668,
+          "shift": 44,
+          "cumulative": 55
+        },
+        {
+          "y": 3753,
+          "shift": -1,
+          "cumulative": 54
+        },
+        {
+          "y": 3809,
+          "shift": 1,
+          "cumulative": 55
+        },
+        {
+          "y": 4004,
+          "shift": -16,
+          "cumulative": 39
+        },
+        {
+          "y": 4738,
+          "shift": -5,
+          "cumulative": 34
+        },
+        {
+          "y": 5192,
+          "shift": 1,
+          "cumulative": 35
+        },
+        {
+          "y": 5862,
+          "shift": -1,
+          "cumulative": 34
+        },
+        {
+          "y": 6919,
+          "shift": -4,
+          "cumulative": 30
+        },
+        {
+          "y": 6980,
+          "shift": 1,
+          "cumulative": 31
+        },
+        {
+          "y": 7210,
+          "shift": -20,
+          "cumulative": 11
+        }
+      ],
+      "offsetBound": 155,
+      "offsetTolerance": 774,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 9 hidden 0 missing 33 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 305px total, largest step 80px (strict bound 155px, tolerance 774px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 10,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 25,
+        "off": 9,
+        "hidden": 0,
+        "missing": 33,
+        "errors": 2,
+        "requiredOff": 42
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units only (pixel, height, clip and content pass): the landing roster families cartile and lifestyle gallery have no origin match on this sibling (selector errors, not deltas); the expand-collapse rows that differ are origin text runs split by .nb no-break / safeword spans and inline icons the DA pipeline does not carry (same class as the de-html override), and the origin renders the model-card group as expand-collapse items while the served page uses the cards block, so index pairing shifts after unit 1.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 296,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.76%)",
+      "reference": "stardust/replica/gates/all-360/de-california-welt-html",
+      "noiseFloor": 0.76,
+      "variableRows": 296,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:18.6%",
+        "4000-4500:19.5%",
+        "4500-5000:27.7%",
+        "5000-5500:36.6%",
+        "5500-6000:37.7%",
+        "6500-7000:48.8%",
+        "7500-8000:29.2%",
+        "8000-8500:29%",
+        "8500-9000:24.2%",
+        "10500-11000:15.1%",
+        "11000-11500:40.5%",
+        "11500-12000:50.4%",
+        "12000-12500:34.2%",
+        "12500-13000:16.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-marke-html",
+      "path": "/de/marke",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 33.07,
+      "textPct": 26.21,
+      "heightDelta": -384,
+      "originH": 18733,
+      "edsH": 19117,
+      "alignedPct": 17.03,
+      "alignedUsed": true,
+      "totalShift": 792,
+      "steps": [
+        {
+          "y": 3279,
+          "shift": 64,
+          "cumulative": 64
+        },
+        {
+          "y": 3821,
+          "shift": 11,
+          "cumulative": 75
+        },
+        {
+          "y": 4417,
+          "shift": 1,
+          "cumulative": 76
+        },
+        {
+          "y": 4755,
+          "shift": 4,
+          "cumulative": 80
+        },
+        {
+          "y": 5092,
+          "shift": -80,
+          "cumulative": 0
+        },
+        {
+          "y": 8184,
+          "shift": 161,
+          "cumulative": 161
+        },
+        {
+          "y": 11323,
+          "shift": 9,
+          "cumulative": 170
+        },
+        {
+          "y": 12047,
+          "shift": 43,
+          "cumulative": 213
+        },
+        {
+          "y": 12130,
+          "shift": -2,
+          "cumulative": 211
+        },
+        {
+          "y": 14127,
+          "shift": 156,
+          "cumulative": 367
+        },
+        {
+          "y": 14271,
+          "shift": -68,
+          "cumulative": 299
+        },
+        {
+          "y": 14695,
+          "shift": -47,
+          "cumulative": 252
+        }
+      ],
+      "offsetBound": 187,
+      "offsetTolerance": 936,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "units"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 17.03% (unaligned 33.07%) > 10%",
+        "units off 1 hidden 0 missing 2 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 32,
+        "hiddenButtons": 0,
+        "findings": 54,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 8,
+        "off": 1,
+        "hidden": 0,
+        "missing": 2,
+        "errors": 2,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units: the vehicle-finder (lifestyle filter) result-count buttons read the live inventory count (\"2 Treffer anzeigen\" on the frozen reference, \"0\" on another capture of the same reference); the served page authors the static result-count label as on /de (search not wired, dynamic-features). The other roster families (cartile, expand-collapse) have no origin match on this page.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 1660,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.96%)",
+      "reference": "stardust/replica/gates/all-360/de-marke-html",
+      "noiseFloor": 1.96,
+      "variableRows": 1660,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:36.2%",
+        "2500-3000:25.2%",
+        "3500-4000:21.8%",
+        "4000-4500:45.4%",
+        "4500-5000:46.6%",
+        "5000-5500:23.8%",
+        "6500-7000:23%",
+        "7000-7500:72%",
+        "7500-8000:18.4%",
+        "8000-8500:20.6%",
+        "8500-9000:36.1%",
+        "9000-9500:57.8%",
+        "9500-10000:33.9%",
+        "10000-10500:59.6%",
+        "11000-11500:60.1%",
+        "11500-12000:51%",
+        "12500-13000:76.8%",
+        "13000-13500:38.3%",
+        "13500-14000:30.8%",
+        "14500-15000:43.5%",
+        "15000-15500:50.5%",
+        "15500-16000:79.6%",
+        "16000-16500:73.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-unternehmen-html",
+      "path": "/de/unternehmen",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.02,
+      "textPct": 13.61,
+      "heightDelta": -80,
+      "originH": 18170,
+      "edsH": 18250,
+      "alignedPct": 7.94,
+      "alignedUsed": true,
+      "totalShift": 484,
+      "steps": [
+        {
+          "y": 338,
+          "shift": -5,
+          "cumulative": -5
+        },
+        {
+          "y": 612,
+          "shift": 5,
+          "cumulative": 0
+        },
+        {
+          "y": 2811,
+          "shift": -48,
+          "cumulative": -48
+        },
+        {
+          "y": 6361,
+          "shift": 6,
+          "cumulative": -42
+        },
+        {
+          "y": 7408,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 7640,
+          "shift": -1,
+          "cumulative": -42
+        },
+        {
+          "y": 7750,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 7866,
+          "shift": -1,
+          "cumulative": -42
+        },
+        {
+          "y": 8251,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 9672,
+          "shift": -1,
+          "cumulative": -42
+        },
+        {
+          "y": 10918,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 11755,
+          "shift": -116,
+          "cumulative": -157
+        }
+      ],
+      "offsetBound": 182,
+      "offsetTolerance": 908,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 6 hidden 0 missing 15 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 484px total, largest step 156px (strict bound 182px, tolerance 908px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 53,
+        "off": 6,
+        "hidden": 0,
+        "missing": 15,
+        "errors": 2,
+        "requiredOff": 21
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "units only (pixel, height, clip and content pass): the landing roster families do not all exist on this sibling (cartile, lifestyle gallery: 0 origin matches — selector errors, not deltas), and the expand-collapse rows that differ are origin text runs split by .nb no-break spans / safeword spans and inline external-link icons that the DA pipeline does not carry (same class as the de-html override); the source model-card group is an expand-collapse list on the origin and a cards block here, so index pairing shifts.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-unternehmen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:17.6%",
+        "3000-3500:16.1%",
+        "3500-4000:37.2%",
+        "4000-4500:42.8%",
+        "6000-6500:29.3%",
+        "6500-7000:52.9%",
+        "9000-9500:44.2%",
+        "10500-11000:39.2%",
+        "11000-11500:16.5%",
+        "11500-12000:38.6%",
+        "12500-13000:58.2%",
+        "13000-13500:68.2%",
+        "15000-15500:39.3%",
+        "15500-16000:38.1%"
+      ],
+      "error": null
+    }
+  ]
+}

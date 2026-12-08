@@ -1,0 +1,85 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "accordion",
+  "title": "Accordion",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "has-media",
+      "class": "has-media"
+    },
+    {
+      "name": "teasers",
+      "class": "teasers",
+      "description": "one row per item [picture (+ disclaimer paragraphs) | heading | body] — the"
+    },
+    {
+      "name": "flat",
+      "class": "flat",
+      "description": "article FAQ rows sized by the head padding, turning chevron"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".accordion .accordion-item",
+      "description": "one item per row",
+      "repeats": true
+    },
+    {
+      "part": "head",
+      "selector": ".accordion .accordion-head",
+      "description": "title (role=button in list looks)"
+    },
+    {
+      "part": "media",
+      "selector": ".accordion .accordion-media, .accordion .accordion-sticky",
+      "description": "image + refs + disclaimer overlay"
+    },
+    {
+      "part": "area",
+      "selector": ".accordion.teasers .accordion-area",
+      "description": "teasers: 100px preview under a fade + round expand button"
+    },
+    {
+      "part": "body",
+      "selector": ".accordion .accordion-body",
+      "description": "list looks: region shown for the open item"
+    },
+    {
+      "part": "copy",
+      "selector": ".accordion .accordion-copy",
+      "description": "rich text, text links, buttons"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "part": "item",
+      "description": "default/media: [title | picture | body]; teasers: [picture | heading | body]",
+      "of": [
+        {
+          "name": "title",
+          "type": "richtext",
+          "part": "head",
+          "description": "title cell"
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "part": "media",
+          "description": "optional picture (+ <sup> refs, disclaimer paragraphs)"
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "part": "copy",
+          "description": "heading, paragraphs, lists, link / button paragraphs"
+        }
+      ]
+    }
+  ]
+}

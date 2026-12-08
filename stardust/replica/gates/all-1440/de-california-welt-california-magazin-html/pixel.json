@@ -1,0 +1,203 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-california-welt-california-magazin-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-california-welt-california-magazin-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5261,
+    "mode": "overlap"
+  },
+  "heightDelta": 499,
+  "differingPixels": 2688313,
+  "pct": 39.61,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-california-welt-california-magazin-html/diff.png",
+  "masks": [
+    {
+      "yA": 0,
+      "h": 548,
+      "yB": 0
+    }
+  ],
+  "maskedRows": 548,
+  "textPct": 29.28,
+  "textBoxes": 126,
+  "textPixels": 519796,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 19.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 31.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 65
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 58.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 35.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 73
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 84.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5261,
+      "pct": 3.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 38.63,
+    "differingPixels": 2938477,
+    "compared": {
+      "width": 1440,
+      "height": 5283,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 896,
+        "shift": 71,
+        "cumulative": 71
+      },
+      {
+        "y": 3288,
+        "shift": -71,
+        "cumulative": 0
+      },
+      {
+        "y": 4520,
+        "shift": -397,
+        "cumulative": -397
+      },
+      {
+        "y": 5658,
+        "shift": -102,
+        "cumulative": -499
+      }
+    ],
+    "maxOffset": 499,
+    "totalShift": 641,
+    "insertedRows": 71,
+    "deletedRows": 570,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 14.8,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 19.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.3,
+        "unaligned": 31.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 48.2,
+        "unaligned": 65
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 39.3,
+        "unaligned": 58.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 36.6,
+        "unaligned": 35.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 73,
+        "unaligned": 73
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 84.1,
+        "unaligned": 84.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 79.7,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4.2,
+        "unaligned": null
+      },
+      {
+        "y0": 5500,
+        "y1": 5760,
+        "pct": 42.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-california-welt-california-magazin-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 58,
+    "totalShift": 641,
+    "pass": false
+  },
+  "reason": "pixel aligned 38.63% (unaligned 39.61%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.92%)"
+}

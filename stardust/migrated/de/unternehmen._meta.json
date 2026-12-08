@@ -1,0 +1,268 @@
+{
+  "slug": "de-unternehmen-html",
+  "type": "landing",
+  "renderBranch": "A'",
+  "template": "de-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "accordion",
+    "focus-teaser",
+    "teaser",
+    "newsletter",
+    "cards",
+    "default-content"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "45954cd65b0a",
+    "footer": "b1ebc4e1a155",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Unternehmen: Lesen Sie mehr über unsere Geschichte",
+    "description": "Eine Reise durch die Welt der Volkswagen Nutzfahrzeuge. Erfahren Sie alles über unsere Geschichte, Werte und Visionen.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Unternehmen: Lesen Sie mehr über unsere Geschichte",
+    "description": "Eine Reise durch die Welt der Volkswagen Nutzfahrzeuge. Erfahren Sie alles über unsere Geschichte, Werte und Visionen.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen.html"
+  },
+  "migratedAt": "2026-12-07T17:02:57Z",
+  "designSha": "a220b72efee3",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "c0579e44e2f3",
+  "sourceProposedSha": "6d18c2012018",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-html",
+  "archetypeSha": "3abf171c2286",
+  "variants": [
+    "accordion.faq accordion.media accordion.teasers focus-teaser.media-left hero.basic teaser.heading"
+  ],
+  "gatesPassed": [
+    "delivery-lint",
+    "variance-probe",
+    "media-reconcile",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: units off 9 hidden 0 missing 15 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 9.33% (unaligned 13.00%), offsets 255px, height delta -253px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: units off 6 hidden 0 missing 15 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 7.94% (unaligned 19.02%), offsets 484px, height delta -80px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 4 P2 (delivery-lint --path /de/unternehmen)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-landing/variance.json): hero/card/h2 deltas budgeted as variants (hero basic, single-column sizes, mood-gallery counts)",
+    "media-reconcile": "media-reconcile: all content.da.live images hosted in stardust/deploy/media-ledger.json, 0 omit/unresolved",
+    "content-fidelity": "content-presence on the published preview: MISSING 0 / HIDDEN 0 links+headings at 1440 and 360 (gate-all rows stardust/replica/gates/all-1440/runs/2026-12-07T18-42-20-160Z-de-connect-pro-dienste-connect-pro-html.json, stardust/replica/gates/all-360/runs/2026-12-07T18-37-24-160Z-de-california-welt-html.json)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/konfigurator.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/nachhaltigkeit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Code-of-Conduct-VW-Nutzfahrzeuge-DE.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Code-of-Conduct-VW-Commercial-Vehicles-EN.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Code-of-Conduct-VW-Nutzfahrzeuge-DE.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Code-of-Conduct-VW-Commercial-Vehicles-EN.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Leitfaden-Anti-Korruption.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Guideline-Anti-Corruption.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Slavery-and-Human-Trafficking-Statement-de.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/unternehmen/Slavery-and-Human-Trafficking-Statement-en.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere/autohaus/stellenangebote.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/fahrzeugabholung",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/nachhaltigkeit/gesellschaft.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/autonomes-fahren",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/konfigurator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/unternehmen.html",
+  "outputPathDefault": null,
+  "sidecar": "de/unternehmen._meta.json",
+  "driverVersion": "1"
+}

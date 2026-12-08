@@ -1,0 +1,434 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T18:01:29.405Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-html",
+      "de-california-welt-html",
+      "de-marke-html"
+    ]
+  },
+  "totals": {
+    "pages": 3,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 2,
+    "failUnits": 3,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-california-welt-html",
+      "path": "/de/california-welt",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.62,
+      "textPct": 16.01,
+      "heightDelta": -111,
+      "originH": 15482,
+      "edsH": 15593,
+      "alignedPct": 5.9,
+      "alignedUsed": true,
+      "totalShift": 305,
+      "steps": [
+        {
+          "y": 2997,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 3324,
+          "shift": 5,
+          "cumulative": 11
+        },
+        {
+          "y": 3668,
+          "shift": 44,
+          "cumulative": 55
+        },
+        {
+          "y": 3753,
+          "shift": -1,
+          "cumulative": 54
+        },
+        {
+          "y": 3809,
+          "shift": 1,
+          "cumulative": 55
+        },
+        {
+          "y": 4004,
+          "shift": -16,
+          "cumulative": 39
+        },
+        {
+          "y": 4738,
+          "shift": -5,
+          "cumulative": 34
+        },
+        {
+          "y": 5192,
+          "shift": 1,
+          "cumulative": 35
+        },
+        {
+          "y": 5862,
+          "shift": -1,
+          "cumulative": 34
+        },
+        {
+          "y": 6919,
+          "shift": -4,
+          "cumulative": 30
+        },
+        {
+          "y": 6980,
+          "shift": 1,
+          "cumulative": 31
+        },
+        {
+          "y": 7210,
+          "shift": -20,
+          "cumulative": 11
+        }
+      ],
+      "offsetBound": 155,
+      "offsetTolerance": 774,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 9 hidden 0 missing 33 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 305px total, largest step 80px (strict bound 155px, tolerance 774px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 12,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 25,
+        "off": 9,
+        "hidden": 0,
+        "missing": 33,
+        "errors": 2,
+        "requiredOff": 42
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 296,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.76%)",
+      "reference": "stardust/replica/gates/all-360/de-california-welt-html",
+      "noiseFloor": 0.76,
+      "variableRows": 296,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:18.6%",
+        "4000-4500:19.4%",
+        "4500-5000:27.7%",
+        "5000-5500:36.6%",
+        "5500-6000:37.7%",
+        "6500-7000:48.8%",
+        "7500-8000:29.2%",
+        "8000-8500:29%",
+        "8500-9000:24.2%",
+        "10500-11000:15.1%",
+        "11000-11500:40.5%",
+        "11500-12000:50.4%",
+        "12000-12500:34.2%",
+        "12500-13000:16.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-html",
+      "path": "/de",
+      "template": "de-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 18.38,
+      "textPct": 17.16,
+      "heightDelta": -27,
+      "originH": 21150,
+      "edsH": 21177,
+      "alignedPct": 18.38,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 18.38% > 10%",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 14 hidden 0 missing 31"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 40,
+        "variable": [
+          "[data-testid=\"stage-slide-wrapper\"]=.hero"
+        ]
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 10,
+        "within": 90,
+        "off": 14,
+        "hidden": 0,
+        "missing": 31,
+        "errors": 0,
+        "requiredOff": 45
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "session state on the live origin, not a delivery defect: (1) stage carousel — the frozen origin holds another slide than the served page (live start slide varies per session; served auto-rotates every 5 s, captureState restoreAtDelivery), its h1 is the only content miss at 1440; (2) model recommendations — personalised order/models per session (360 origin shows \"Der ID. Buzz\" first; captureState feature apps). Units: origin text runs split by .nb no-break spans and footnote <button>s that the DA pipeline does not carry (spans unwrapped, footnotes authored as <sup>), plus the ID. Buzz electric badge icon (no /icons entry; foundation request).",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 216,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.48%)",
+      "reference": "stardust/replica/gates/de-html-360",
+      "noiseFloor": 0.48,
+      "variableRows": 216,
+      "hint": null,
+      "hotBands": [
+        "0-500:42.4%",
+        "3500-4000:34.1%",
+        "4000-4500:42.7%",
+        "4500-5000:36%",
+        "5000-5500:24.5%",
+        "5500-6000:40%",
+        "6000-6500:22.6%",
+        "7000-7500:18.4%",
+        "7500-8000:30.7%",
+        "8000-8500:30.5%",
+        "8500-9000:21.7%",
+        "9000-9500:31.9%",
+        "9500-10000:27.2%",
+        "10500-11000:40.7%",
+        "11000-11500:20%",
+        "12500-13000:19.5%",
+        "13000-13500:42.3%",
+        "14500-15000:26.7%",
+        "15000-15500:15.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-marke-html",
+      "path": "/de/marke",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 28.52,
+      "textPct": 21.53,
+      "heightDelta": 258,
+      "originH": 18733,
+      "edsH": 18475,
+      "alignedPct": 28.52,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 28.52% > 10%",
+        "content MISSING 2 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 3 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 39,
+        "hiddenButtons": 0,
+        "findings": 52,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 3,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 1660,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.96%)",
+      "reference": "stardust/replica/gates/all-360/de-marke-html",
+      "noiseFloor": 1.96,
+      "variableRows": 1660,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:36.2%",
+        "2500-3000:25.2%",
+        "4000-4500:21.9%",
+        "4500-5000:23.3%",
+        "7000-7500:66.4%",
+        "8500-9000:37.2%",
+        "9000-9500:46.1%",
+        "9500-10000:31.3%",
+        "10000-10500:41.6%",
+        "11000-11500:48.8%",
+        "11500-12000:42.5%",
+        "12500-13000:69.3%",
+        "13000-13500:34.1%",
+        "13500-14000:37.2%",
+        "14500-15000:75.2%",
+        "15000-15500:76.7%",
+        "15500-16000:85.7%",
+        "16000-16500:16.1%"
+      ],
+      "error": null
+    }
+  ]
+}

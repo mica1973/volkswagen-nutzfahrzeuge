@@ -1,0 +1,1135 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T11:19:05.033Z",
+  "tol": 4,
+  "n": 6,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html",
+  "at": "2026-12-08T11:18:15.987Z",
+  "docH": 27399
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/marke",
+  "at": "2026-12-08T11:19:04.938Z",
+  "docH": 27535
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"cartile\"]=.model-tiles .model-tile",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": "#lifestylecategoryfilter-gallery li=.carousel .carousel-item",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-enhgma.crIukv > li#lifestylecategoryfilter-gallery__slide-0"
+     },
+     "eds": {
+      "path": "div.carousel.block > ul.carousel-list > li.carousel-item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle freiheitsliebenden alltag? kann",
+       "role": "link",
+       "text": "für alle freiheitsliebenden alltag? kann warten: erleben sie",
+       "edsText": "für alle freiheitsliebenden alltag? kann warten: erleben sie",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 476
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 521,
+        "h": 550,
+        "sel": "a.carousel-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 179,
+       "dh": 74,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-kmlqsW.cYzrep#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 342
+       },
+       "eds": {
+        "x": 41,
+        "y": 4,
+        "w": 440,
+        "h": 440,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 41,
+       "dy": 0,
+       "dw": 98,
+       "dh": 98,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle freiheitsliebenden",
+       "role": "text",
+       "text": "für alle freiheitsliebenden",
+       "edsText": "für alle freiheitsliebenden",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 342,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 460,
+        "w": 521,
+        "h": 22,
+        "sel": "h3#für-alle-freiheitsliebenden",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 98,
+       "dw": 179,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:alltag? kann warten: erleben sie fahrzeu",
+       "role": "text",
+       "text": "alltag? kann warten: erleben sie fahrzeuge für abenteuer, en",
+       "edsText": "alltag? kann warten: erleben sie fahrzeuge für abenteuer, en",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 384,
+        "w": 342,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 521,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 98,
+       "dw": 179,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 518,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 570,
+        "w": 193,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 52,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 4,
+       "w": 440,
+       "h": 440,
+       "absY": 24321,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 213,
+       "y": 24349,
+       "w": 342,
+       "h": 566
+      },
+      "eds": {
+       "x": 213,
+       "y": 24317,
+       "w": 521,
+       "h": 618
+      },
+      "dx": 0,
+      "dy": -32,
+      "dw": 179,
+      "dh": 52
+     },
+     "summary": {
+      "elements": 5,
+      "within": 0,
+      "off": 5,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-enhgma.crIukv > li#lifestylecategoryfilter-gallery__slide-1"
+     },
+     "eds": {
+      "path": "div.carousel.block > ul.carousel-list > li.carousel-item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle sportbegeisterte mit viel gepäc",
+       "role": "link",
+       "text": "für alle sportbegeisterte mit viel gepäck ob training oder t",
+       "edsText": "für alle sportbegeisterte mit viel gepäck ob training oder t",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 476
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 521,
+        "h": 550,
+        "sel": "a.carousel-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 179,
+       "dh": 74,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-kmlqsW.cYzrep#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 342
+       },
+       "eds": {
+        "x": 41,
+        "y": 4,
+        "w": 440,
+        "h": 440,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 41,
+       "dy": 0,
+       "dw": 98,
+       "dh": 98,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle sportbegeisterte mit viel gepäc",
+       "role": "text",
+       "text": "für alle sportbegeisterte mit viel gepäck",
+       "edsText": "für alle sportbegeisterte mit viel gepäck",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 342,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 460,
+        "w": 521,
+        "h": 22,
+        "sel": "h3#für-alle-sportbegeisterte-mit-viel-gepäck",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 98,
+       "dw": 179,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:ob training oder tour: entdecken sie tea",
+       "role": "text",
+       "text": "ob training oder tour: entdecken sie teamplayer, die sich im",
+       "edsText": "ob training oder tour: entdecken sie teamplayer, die sich im",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 384,
+        "w": 342,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 521,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 98,
+       "dw": 179,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 518,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 570,
+        "w": 193,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 52,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 4,
+       "w": 440,
+       "h": 440,
+       "absY": 24321,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 571,
+       "y": 24349,
+       "w": 342,
+       "h": 566
+      },
+      "eds": {
+       "x": 751,
+       "y": 24317,
+       "w": 521,
+       "h": 618
+      },
+      "dx": 180,
+      "dy": -32,
+      "dw": 179,
+      "dh": 52
+     },
+     "summary": {
+      "elements": 5,
+      "within": 0,
+      "off": 5,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-enhgma.crIukv > li#lifestylecategoryfilter-gallery__slide-2"
+     },
+     "eds": {
+      "path": "div.carousel.block > ul.carousel-list > li.carousel-item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle, die nachhaltig längere strecke",
+       "role": "link",
+       "text": "für alle, die nachhaltig längere strecken zurücklegen wollen",
+       "edsText": "für alle, die nachhaltig längere strecken zurücklegen wollen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 498
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 521,
+        "h": 550,
+        "sel": "a.carousel-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 179,
+       "dh": 52,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-kmlqsW.cYzrep#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 342
+       },
+       "eds": {
+        "x": 41,
+        "y": 4,
+        "w": 440,
+        "h": 440,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 41,
+       "dy": 0,
+       "dw": 98,
+       "dh": 98,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:komfort trifft klimabewusstsein: genieße",
+       "role": "text",
+       "text": "komfort trifft klimabewusstsein: genießen sie ruhe, reichwei",
+       "edsText": "komfort trifft klimabewusstsein: genießen sie ruhe, reichwei",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 406,
+        "w": 342,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 521,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 76,
+       "dw": 179,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 518,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 570,
+        "w": 193,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 52,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 4,
+       "w": 440,
+       "h": 440,
+       "absY": 24321,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#für-alle-die-nachhaltig-längere-strecken-zurücklegen-wollen",
+       "text": "für alle, die nachhaltig längere strecken zurücklegen wollen",
+       "boxed": false,
+       "x": 0,
+       "y": 460,
+       "w": 521,
+       "h": 22,
+       "absY": 24777,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:für alle, die nachhaltig längere strecke"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 930,
+       "y": 24349,
+       "w": 342,
+       "h": 566
+      },
+      "eds": {
+       "x": 1288,
+       "y": 24317,
+       "w": 521,
+       "h": 618
+      },
+      "dx": 358,
+      "dy": -32,
+      "dw": 179,
+      "dh": 52
+     },
+     "summary": {
+      "elements": 4,
+      "within": 0,
+      "off": 3,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-enhgma.crIukv > li#lifestylecategoryfilter-gallery__slide-3"
+     },
+     "eds": {
+      "path": "div.carousel.block > ul.carousel-list > li.carousel-item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle, die unendliche möglichkeiten s",
+       "role": "link",
+       "text": "für alle, die unendliche möglichkeiten schätzen wenn flexibi",
+       "edsText": "für alle, die unendliche möglichkeiten schätzen wenn flexibi",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 498
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 521,
+        "h": 550,
+        "sel": "a.carousel-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 179,
+       "dh": 52,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-kmlqsW.cYzrep#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 342
+       },
+       "eds": {
+        "x": 41,
+        "y": 4,
+        "w": 440,
+        "h": 440,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 41,
+       "dy": 0,
+       "dw": 98,
+       "dh": 98,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle, die unendliche möglichkeiten s",
+       "role": "text",
+       "text": "für alle, die unendliche möglichkeiten schätzen",
+       "edsText": "für alle, die unendliche möglichkeiten schätzen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 342,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 460,
+        "w": 521,
+        "h": 22,
+        "sel": "h3#für-alle-die-unendliche-möglichkeiten-schätzen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 98,
+       "dw": 179,
+       "dh": -21,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:wenn flexibilität zählt, öffnen ihnen di",
+       "role": "text",
+       "text": "wenn flexibilität zählt, öffnen ihnen diese multitalente neu",
+       "edsText": "wenn flexibilität zählt, öffnen ihnen diese multitalente neu",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 406,
+        "w": 342,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 521,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 76,
+       "dw": 179,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 518,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 570,
+        "w": 193,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 52,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 4,
+       "w": 440,
+       "h": 440,
+       "absY": 24321,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1288,
+       "y": 24349,
+       "w": 342,
+       "h": 566
+      },
+      "eds": {
+       "x": 1825,
+       "y": 24317,
+       "w": 521,
+       "h": 618
+      },
+      "dx": 537,
+      "dy": -32,
+      "dw": 179,
+      "dh": 52
+     },
+     "summary": {
+      "elements": 5,
+      "within": 0,
+      "off": 4,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-enhgma.crIukv > li#lifestylecategoryfilter-gallery__slide-4"
+     },
+     "eds": {
+      "path": "div.carousel.block > ul.carousel-list > li.carousel-item.is-off"
+     },
+     "rows": [
+      {
+       "key": "link:für alle, die in schwierigerem gelände u",
+       "role": "link",
+       "text": "für alle, die in schwierigerem gelände unterwegs sind fahrze",
+       "edsText": "für alle, die in schwierigerem gelände unterwegs sind fahrze",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 498
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 521,
+        "h": 550,
+        "sel": "a.carousel-link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 179,
+       "dh": 52,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-kmlqsW.cYzrep#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 342,
+        "h": 342
+       },
+       "eds": {
+        "x": 41,
+        "y": 4,
+        "w": 440,
+        "h": 440,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 41,
+       "dy": 0,
+       "dw": 98,
+       "dh": 98,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle, die in schwierigerem gelände u",
+       "role": "text",
+       "text": "für alle, die in schwierigerem gelände unterwegs sind",
+       "edsText": "für alle, die in schwierigerem gelände unterwegs sind",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 362,
+        "w": 342,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 460,
+        "w": 521,
+        "h": 22,
+        "sel": "h3#für-alle-die-in-schwierigerem-gelände-unterwegs-sind",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 98,
+       "dw": 179,
+       "dh": -21,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:fahrzeuge, die sie stabil auf kurs halte",
+       "role": "text",
+       "text": "fahrzeuge, die sie stabil auf kurs halten – auch abseits der",
+       "edsText": "fahrzeuge, die sie stabil auf kurs halten – auch abseits der",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 406,
+        "w": 342,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 521,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 76,
+       "dw": 179,
+       "dh": -24,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 518,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 570,
+        "w": 193,
+        "h": 44,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 52,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "",
+       "boxed": false,
+       "x": 41,
+       "y": 4,
+       "w": 440,
+       "h": 440,
+       "absY": 24321,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:img#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1646,
+       "y": 24349,
+       "w": 342,
+       "h": 566
+      },
+      "eds": {
+       "x": 2363,
+       "y": 24317,
+       "w": 521,
+       "h": 618
+      },
+      "dx": 717,
+      "dy": -32,
+      "dw": 179,
+      "dh": 52
+     },
+     "summary": {
+      "elements": 5,
+      "within": 0,
+      "off": 4,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 5,
+  "within": 0,
+  "off": 21,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 2,
+  "requiredOff": 21
+ }
+}

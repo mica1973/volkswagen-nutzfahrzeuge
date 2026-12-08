@@ -1,0 +1,71 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "columns",
+      "selector": ".footer .footer-main",
+      "description": "three link columns (heading + list each)"
+    },
+    {
+      "part": "column",
+      "selector": ".footer .footer-col",
+      "repeats": true,
+      "description": "one heading and the nodes that follow it"
+    },
+    {
+      "part": "legal",
+      "selector": ".footer .footer-bottom",
+      "description": "legal link row with 1px separators; the withdrawal link bold brown"
+    },
+    {
+      "part": "copyright",
+      "selector": ".footer .footer-copy",
+      "description": "copyright line above a 1px rule"
+    },
+    {
+      "part": "disclaimer",
+      "selector": ".footer .footer-discl",
+      "description": "disclaimer heading; page `footnotes` blocks moved in first, then the generic text"
+    }
+  ],
+  "properties": [
+    {
+      "name": "links",
+      "type": "richtext",
+      "required": true,
+      "part": "columns",
+      "description": "/footer section style `links`: h2 + list per column"
+    },
+    {
+      "name": "legal",
+      "type": "list",
+      "part": "legal",
+      "description": "/footer section style `legal`: one list of links",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "copyright",
+      "type": "text",
+      "part": "copyright",
+      "description": "/footer section style `copyright`: one paragraph"
+    },
+    {
+      "name": "disclaimer",
+      "type": "richtext",
+      "part": "disclaimer",
+      "description": "/footer section style `disclaimer`: h2 + generic disclaimer paragraphs"
+    }
+  ]
+}

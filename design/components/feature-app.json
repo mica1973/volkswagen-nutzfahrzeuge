@@ -1,0 +1,132 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "feature-app",
+  "title": "Feature app",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "quicksearch",
+      "class": "quicksearch"
+    },
+    {
+      "name": "trade-in",
+      "class": "trade-in"
+    },
+    {
+      "name": "conversions",
+      "class": "conversions"
+    },
+    {
+      "name": "advisor",
+      "class": "advisor",
+      "description": "program e-vehicle advisor teaser band: bold heading, white button"
+    },
+    {
+      "name": "config",
+      "class": "config",
+      "description": "program configurator-from-vehicle teaser band (24-col geometry)"
+    },
+    {
+      "name": "solutions",
+      "class": "solutions",
+      "description": "program custom-solutions teaser: head, 3/2/1 conversion cards, all-solutions button"
+    },
+    {
+      "name": "visualizer",
+      "class": "visualizer",
+      "description": "program 360° visualizer settled first frame, option rows, model select"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "grid",
+      "selector": ".feature-app .fa-grid",
+      "description": "quicksearch: ink band"
+    },
+    {
+      "part": "filters",
+      "selector": ".feature-app .fa-filters",
+      "description": "quicksearch controls (rendered)"
+    },
+    {
+      "part": "head",
+      "selector": ".feature-app .ti-head",
+      "description": "trade-in title + subtitle"
+    },
+    {
+      "part": "garage",
+      "selector": ".feature-app .ti-garage",
+      "description": "trade-in account column"
+    },
+    {
+      "part": "cards",
+      "selector": ".feature-app .ti-cards",
+      "description": "trade-in FIN / manual cards on a blue gradient"
+    },
+    {
+      "part": "results",
+      "selector": ".feature-app.conversions .cv-results",
+      "description": "conversions: result cards (settled zero state)"
+    },
+    {
+      "part": "conversion-filters",
+      "selector": ".feature-app.conversions .cv-filters",
+      "description": "conversions: filter groups (rendered, not wired)"
+    },
+    {
+      "part": "conversion-card",
+      "selector": ".feature-app.solutions .ct-card",
+      "description": "checked-vehicle bar, image, bases, title, price, specs, partner, CTA",
+      "repeats": true
+    },
+    {
+      "part": "visualizer-stage",
+      "selector": ".feature-app.visualizer .vz-stage",
+      "description": "first frame under the drag hint scrim"
+    },
+    {
+      "part": "visualizer-options",
+      "selector": ".feature-app.visualizer .vz-grp",
+      "description": "option row (authored option pictures) + label",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "quicksearch",
+      "type": "richtext",
+      "part": "grid",
+      "description": "`quicksearch` look: one cell [heading]"
+    },
+    {
+      "name": "trade-in",
+      "type": "list",
+      "part": "cards",
+      "description": "`trade-in` look: rows [title, subtitle] [account heading, benefit list, login label] [card heading, text, duration] x2",
+      "of": [
+        {
+          "name": "row",
+          "type": "richtext",
+          "part": "cards",
+          "description": "one row"
+        }
+      ]
+    },
+    {
+      "name": "conversions",
+      "type": "list",
+      "part": "results",
+      "description": "`conversions` look: rows [intro h1 + lead] [tab labels] [hit count h2, note, toggle label] [filter label | option list]… [image | card copy]… classified by content",
+      "of": [
+        {
+          "name": "row",
+          "type": "richtext",
+          "part": "results",
+          "description": "one row"
+        }
+      ]
+    }
+  ]
+}

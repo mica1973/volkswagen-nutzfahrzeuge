@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T01-23-30-392Z",
+          "at": "2026-12-08T02:51:33.239Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T03-06-50-549Z",
+          "at": "2026-12-08T03:53:41.330Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T04-39-59-864Z",
+          "at": "2026-12-08T05:24:04.671Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.306Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "round 3: aligned 12.24% (unaligned 34.91%), Δh -299, content MISSING 2, units missing 8 — the club benefits feature app renders a purple panel with a scrolling offer list on the origin; it is encoded as its visible first step (heading + cards grid), no club-panel variant exists; no clip",
+          "at": "2026-12-08T06:31:50.919Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

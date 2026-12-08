@@ -1,0 +1,166 @@
+{
+  "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "single-column",
+    "mood-gallery",
+    "cards",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Autonomes Fahren: Zukunft der Mobilität erleben",
+    "description": "Autonomes Fahren hautnah erleben: Innovativ, sicher und zukunftsfähig. Entdecken Sie jetzt die Mobilität von morgen.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Autonomes Fahren: Zukunft der Mobilität erleben",
+    "description": "Autonomes Fahren hautnah erleben: Innovativ, sicher und zukunftsfähig. Entdecken Sie jetzt die Mobilität von morgen.",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomes-fahren.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "b15e548aaf13",
+  "sourceProposedSha": "36dce4278f67",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/elektrisch-und-autonom/autonomes-fahren.html: strings 52, missing 0 | h 19→15 li 9→3 a 29→21; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-elektrisch-und-autonom-autonomes-fahren-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "aligned 7.11% (unaligned 19.27%), offsets 311px, height delta -125px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 7.89% (unaligned 19.84%), offsets 150px, height delta 82px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 6 P2 (delivery-lint --path /de/elektrisch-und-autonom/autonomes-fahren)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/autonomous-driving",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-elektrisch-und-autonom-autonomes-fahren/251014-moia-vwn-ridepooling-in-context-of-hh-videoforwebsite-v02-0x360.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-elektrisch-und-autonom-autonomes-fahren/260821-vw-x-moia-90sec-1920x1080-online-v12-0x360-730k-1.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-elektrisch-und-autonom-autonomes-fahren/ib00469movclean-15s-16x9-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz/datenschutz-erprobungsfahrten-info.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz/videoueberwachung-hub-standorte.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz/datenverarbeitung-allgemeine-kommunikation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz/datenverarbeitung-personenbezogene-daten-bei-verkehrsunfall.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/elektrisch-und-autonom/autonomes-fahren.html",
+  "outputPathDefault": null,
+  "sidecar": "de/elektrisch-und-autonom/autonomes-fahren._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,2451 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-07T13:44:02.995Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html",
+  "at": "2026-12-07T13:43:44.902Z",
+  "docH": 7263
+ },
+ "eds": {
+  "url": "http://localhost:8791/de-connect-pro-dienste-connect-pro-html-proposed.html",
+  "at": "2026-12-07T13:44:02.916Z",
+  "docH": 7263
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"teaser-item-container\"] > *=.tot__item",
+   "family": "text-only-teaser",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.tot > div.tot__items > div.tot__item"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223,
+        "sel": "div.tot__card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:flotte zentral im blick",
+       "role": "heading",
+       "text": "flotte zentral im blick",
+       "edsText": "flotte zentral im blick",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:behalten sie wichtige fahrzeugdaten zent",
+       "role": "text",
+       "text": "behalten sie wichtige fahrzeugdaten zentral im blick – darun",
+       "edsText": "behalten sie wichtige fahrzeugdaten zentral im blick – darun",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96
+       },
+       "eds": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 130,
+       "y": 2231,
+       "w": 580,
+       "h": 223
+      },
+      "eds": {
+       "x": 130,
+       "y": 2231,
+       "w": 580,
+       "h": 223
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.tot > div.tot__items > div.tot__item"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223,
+        "sel": "div.tot__card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:fahrzeugstatus prüfen",
+       "role": "heading",
+       "text": "fahrzeugstatus prüfen",
+       "edsText": "fahrzeugstatus prüfen",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:erkennen sie wartungsbedarfe frühzeitig,",
+       "role": "text",
+       "text": "erkennen sie wartungsbedarfe frühzeitig, lesen sie warn- und",
+       "edsText": "erkennen sie wartungsbedarfe frühzeitig, lesen sie warn- und",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96
+       },
+       "eds": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2231,
+       "w": 580,
+       "h": 223
+      },
+      "eds": {
+       "x": 730,
+       "y": 2231,
+       "w": 580,
+       "h": 223
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.tot > div.tot__items > div.tot__item"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223,
+        "sel": "div.tot__card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:fahrzeuge lokalisieren",
+       "role": "heading",
+       "text": "fahrzeuge lokalisieren",
+       "edsText": "fahrzeuge lokalisieren",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:sehen sie fahrzeugstandorte nahezu in ec",
+       "role": "text",
+       "text": "sehen sie fahrzeugstandorte nahezu in echtzeit, prüfen sie z",
+       "edsText": "sehen sie fahrzeugstandorte nahezu in echtzeit, prüfen sie z",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96
+       },
+       "eds": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 130,
+       "y": 2474,
+       "w": 580,
+       "h": 223
+      },
+      "eds": {
+       "x": 130,
+       "y": 2474,
+       "w": 580,
+       "h": 223
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.eoZkIx > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.tot > div.tot__items > div.tot__item"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 580,
+        "h": 223,
+        "sel": "div.tot__card",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:fahrzeugfunktionen zentral steuern",
+       "role": "heading",
+       "text": "fahrzeugfunktionen zentral steuern",
+       "edsText": "fahrzeugfunktionen zentral steuern",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 532,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:aktivieren sie ausgewählte vw connect di",
+       "role": "text",
+       "text": "aktivieren sie ausgewählte vw connect dienste zentral, steue",
+       "edsText": "aktivieren sie ausgewählte vw connect dienste zentral, steue",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96
+       },
+       "eds": {
+        "x": 24,
+        "y": 75,
+        "w": 532,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 730,
+       "y": 2474,
+       "w": 580,
+       "h": 223
+      },
+      "eds": {
+       "x": 730,
+       "y": 2474,
+       "w": 580,
+       "h": 223
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.acc__item",
+   "family": "accordion-item",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.acc > ul.acc__list > li.acc__item"
+     },
+     "rows": [
+      {
+       "key": "button:was ist connect pro von volkswagen nutzf",
+       "role": "button",
+       "text": "was ist connect pro von volkswagen nutzfahrzeuge ?",
+       "edsText": "was ist connect pro von volkswagen nutzfahrzeuge ?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "button.acc__head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:was ist connect pro von ?",
+       "role": "text",
+       "text": "was ist connect pro von ?",
+       "edsText": "was ist connect pro von ?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 15,
+        "w": 442,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 15,
+        "w": 442,
+        "h": 22,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:volkswagen",
+       "role": "text",
+       "text": "volkswagen",
+       "edsText": "volkswagen",
+       "byPosition": false,
+       "origin": {
+        "x": 206,
+        "y": 15,
+        "w": 100,
+        "h": 22
+       },
+       "eds": {
+        "x": 206,
+        "y": 15,
+        "w": 100,
+        "h": 22,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:nutzfahrzeuge",
+       "role": "text",
+       "text": "nutzfahrzeuge",
+       "edsText": "nutzfahrzeuge",
+       "byPosition": false,
+       "origin": {
+        "x": 311,
+        "y": 15,
+        "w": 122,
+        "h": 22
+       },
+       "eds": {
+        "x": 311,
+        "y": 15,
+        "w": 122,
+        "h": 22,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "heading:was ist connect pro von volkswagen nutzf",
+       "role": "heading",
+       "text": "was ist connect pro von volkswagen nutzfahrzeuge ?",
+       "edsText": "was ist connect pro von volkswagen nutzfahrzeuge ?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 24,
+        "sel": "h3.t-h4.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4530,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 4530,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.acc > ul.acc__list > li.acc__item"
+     },
+     "rows": [
+      {
+       "key": "button:für wen eignet sich connect pro?",
+       "role": "button",
+       "text": "für wen eignet sich connect pro?",
+       "edsText": "für wen eignet sich connect pro?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "button.acc__head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "heading:für wen eignet sich connect pro?",
+       "role": "heading",
+       "text": "für wen eignet sich connect pro?",
+       "edsText": "für wen eignet sich connect pro?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 24,
+        "sel": "h3.t-h4.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4587,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 4587,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.acc > ul.acc__list > li.acc__item"
+     },
+     "rows": [
+      {
+       "key": "button:welche fahrzeugdaten kann ich in connect",
+       "role": "button",
+       "text": "welche fahrzeugdaten kann ich in connect pro sehen?",
+       "edsText": "welche fahrzeugdaten kann ich in connect pro sehen?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "button.acc__head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "heading:welche fahrzeugdaten kann ich in connect",
+       "role": "heading",
+       "text": "welche fahrzeugdaten kann ich in connect pro sehen?",
+       "edsText": "welche fahrzeugdaten kann ich in connect pro sehen?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 24,
+        "sel": "h3.t-h4.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4644,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 4644,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.acc > ul.acc__list > li.acc__item"
+     },
+     "rows": [
+      {
+       "key": "button:kann ich fahrzeuge in connect pro orten?",
+       "role": "button",
+       "text": "kann ich fahrzeuge in connect pro orten?",
+       "edsText": "kann ich fahrzeuge in connect pro orten?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "button.acc__head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "heading:kann ich fahrzeuge in connect pro orten?",
+       "role": "heading",
+       "text": "kann ich fahrzeuge in connect pro orten?",
+       "edsText": "kann ich fahrzeuge in connect pro orten?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 24,
+        "sel": "h3.t-h4.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4701,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 4701,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div[class*=\"editorial-teaser__StyledColumn\"]=.et__col",
+   "family": "editorial-teaser-column",
+   "required": false,
+   "originMatches": 4,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.EditorialTeaserSection__StyledTabletWrapper-sc-e33ea83b-1.hASCKj > div.editorial-teaser__StyledEditorialTeaserWrapper-sc-99c18932-0.gfBjzI > div.editorial-teaser__StyledColumnsWrapper-sc-99c18932-2.hyVFyo"
+     },
+     "eds": {
+      "path": "div.et__desk > div.et__cols > div.et__col"
+     },
+     "rows": [
+      {
+       "key": "link:a.image-link__StyledImageLink-sc-88b37d12-0.eYJZPz#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "a.et__img",
+        "role": "link"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:vw connect boxenstopp team tauscht reife",
+       "role": "image",
+       "text": "vw connect boxenstopp team tauscht reifen eines caddy cargo.",
+       "edsText": "vw connect boxenstopp team tauscht reifen eines caddy cargo.",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:connect pro dienste",
+       "role": "link",
+       "text": "connect pro dienste",
+       "edsText": "connect pro dienste",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 310,
+        "w": 140,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 310,
+        "w": 140,
+        "h": 24,
+        "sel": "a.tlink.tlink--plain",
+        "role": "link"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "heading:proactive service ⁠ 1 ⁠ 2",
+       "role": "heading",
+       "text": "proactive service ⁠ 1 ⁠ 2",
+       "edsText": "proactive service ⁠ 1 ⁠ 2",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 334,
+        "w": 387,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 334,
+        "w": 387,
+        "h": 32,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:proactive service",
+       "role": "text",
+       "text": "proactive service",
+       "edsText": "proactive service",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 334,
+        "w": 247,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 334,
+        "w": 247,
+        "h": 32,
+        "sel": "b",
+        "role": "text"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 319,
+        "y": 334,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 199,
+        "y": 334,
+        "w": 24,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "button:2",
+       "role": "button",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 343,
+        "y": 334,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 223,
+        "y": 334,
+        "w": 24,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:⁠",
+       "role": "text",
+       "text": "⁠",
+       "edsText": "⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 319,
+        "y": 337,
+        "w": 24,
+        "h": 16
+       },
+       "eds": {
+        "x": 199,
+        "y": 337,
+        "w": 24,
+        "h": 16,
+        "sel": "sup.fn-sup",
+        "role": "text"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "13/0/700",
+        "eds": "13/0/400"
+       }
+      },
+      {
+       "key": "link:mehr zu proactive service",
+       "role": "link",
+       "text": "mehr zu proactive service",
+       "edsText": "mehr zu proactive service",
+       "byPosition": false,
+       "origin": {
+        "x": 120,
+        "y": 374,
+        "w": 177,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 374,
+        "w": 177,
+        "h": 24,
+        "sel": "a.tlink",
+        "role": "link"
+       },
+       "dx": -120,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.image-link__StyledImageLink-sc-88b37d12-0.eYJZPz",
+       "text": "",
+       "boxed": false,
+       "x": 527,
+       "y": 0,
+       "w": 387,
+       "h": 290,
+       "absY": 5642,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 0, 238)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a.image-link__StyledImageLink-sc-88b37d12-0.eYJZPz#2"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 527,
+       "y": 0,
+       "w": 387,
+       "h": 290,
+       "absY": 5642,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 0, 238)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#2"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.sc-gvZAcH.gqKLqX",
+       "text": "servicekräfte mit tablet und monitoren neben einem volkswage",
+       "boxed": false,
+       "x": 527,
+       "y": 0,
+       "w": 387,
+       "h": 290,
+       "absY": 5642,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 0, 238)",
+       "bg": null,
+       "position": "static",
+       "key": "image:servicekräfte mit tablet und monitoren n"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.duieTu",
+       "text": "connect pro dienste",
+       "boxed": false,
+       "x": 527,
+       "y": 310,
+       "w": 140,
+       "h": 24,
+       "absY": 5952,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:connect pro dienste #2"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3.sc-aXZVg.hbIDeo",
+       "text": "fleet interface data",
+       "boxed": false,
+       "x": 527,
+       "y": 334,
+       "w": 387,
+       "h": 31,
+       "absY": 5976,
+       "hidden": false,
+       "fs": 26,
+       "lh": 31,
+       "fw": "200",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:fleet interface data"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "mehr zu fleet interface data",
+       "boxed": false,
+       "x": 527,
+       "y": 373,
+       "w": 196,
+       "h": 24,
+       "absY": 6015,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr zu fleet interface data"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.image-link__StyledImageLink-sc-88b37d12-0.eYJZPz",
+       "text": "",
+       "boxed": false,
+       "x": 933,
+       "y": 0,
+       "w": 387,
+       "h": 290,
+       "absY": 5642,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 0, 238)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a.image-link__StyledImageLink-sc-88b37d12-0.eYJZPz#3"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 933,
+       "y": 0,
+       "w": 387,
+       "h": 290,
+       "absY": 5642,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 0, 238)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#3"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.sc-gvZAcH.gqKLqX",
+       "text": "vw connect pro boxenstopp-team arbeitet an einem vw transpor",
+       "boxed": false,
+       "x": 933,
+       "y": 0,
+       "w": 387,
+       "h": 290,
+       "absY": 5642,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 0, 238)",
+       "bg": null,
+       "position": "static",
+       "key": "image:vw connect pro boxenstopp-team arbeitet "
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.duieTu",
+       "text": "connect pro dienste",
+       "boxed": false,
+       "x": 933,
+       "y": 310,
+       "w": 140,
+       "h": 24,
+       "absY": 5952,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:connect pro dienste #3"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3.sc-aXZVg.hbIDeo",
+       "text": "myvolkswagen business",
+       "boxed": false,
+       "x": 933,
+       "y": 334,
+       "w": 387,
+       "h": 31,
+       "absY": 5976,
+       "hidden": false,
+       "fs": 26,
+       "lh": 31,
+       "fw": "200",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:myvolkswagen business"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "myvolkswagen",
+       "boxed": false,
+       "x": 933,
+       "y": 333,
+       "w": 179,
+       "h": 32,
+       "absY": 5975,
+       "hidden": false,
+       "fs": 26,
+       "lh": 31,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:myvolkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "business",
+       "boxed": false,
+       "x": 1118,
+       "y": 333,
+       "w": 102,
+       "h": 32,
+       "absY": 5975,
+       "hidden": false,
+       "fs": 26,
+       "lh": 31,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:business"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "mehr zu myvolkswagen business",
+       "boxed": false,
+       "x": 933,
+       "y": 373,
+       "w": 227,
+       "h": 24,
+       "absY": 6015,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr zu myvolkswagen business"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 5642,
+       "w": 1440,
+       "h": 398
+      },
+      "eds": {
+       "x": 120,
+       "y": 5642,
+       "w": 387,
+       "h": 398
+      },
+      "dx": 120,
+      "dy": 0,
+      "dw": -1053,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 24,
+      "within": 0,
+      "off": 10,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 14,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.editorial-teaser__StyledEditorialTeaserWrapper-sc-99c18932-0.gfBjzI > div.editorial-teaser__StyledColumnsWrapper-sc-99c18932-2.hyVFyo > div.editorial-teaser__StyledColumn-sc-99c18932-3.kRMHdq"
+     },
+     "eds": {
+      "path": "div.et__desk > div.et__cols > div.et__col"
+     },
+     "rows": [
+      {
+       "key": "link:a.image-link__StyledImageLink-sc-88b37d12-0.eYJZPz#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "a.et__img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:vw connect boxenstopp team tauscht reife",
+       "role": "image",
+       "text": "vw connect boxenstopp team tauscht reifen eines caddy cargo.",
+       "edsText": "servicekräfte mit tablet und monitoren neben einem volkswage",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:connect pro dienste",
+       "role": "link",
+       "text": "connect pro dienste",
+       "edsText": "connect pro dienste",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 310,
+        "w": 140,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 310,
+        "w": 140,
+        "h": 24,
+        "sel": "a.tlink.tlink--plain",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "heading:proactive service ⁠ 1 ⁠ 2",
+       "role": "heading",
+       "text": "proactive service ⁠ 1 ⁠ 2",
+       "edsText": "fleet interface data",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 334,
+        "w": 387,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 334,
+        "w": 387,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -1,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "b",
+       "sel": "b",
+       "text": "proactive service",
+       "boxed": false,
+       "x": 0,
+       "y": 334,
+       "w": 247,
+       "h": 32,
+       "absY": 5975,
+       "hidden": false,
+       "fs": 26,
+       "lh": 31,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:proactive service"
+      },
+      {
+       "role": "text",
+       "tag": "sup",
+       "sel": "sup.Richtext__StyledSup-sc-876e0f66-0.bXKBwy",
+       "text": "⁠",
+       "boxed": false,
+       "x": 199,
+       "y": 337,
+       "w": 24,
+       "h": 16,
+       "absY": 5979,
+       "hidden": false,
+       "fs": 13,
+       "lh": 0,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:⁠"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.sc-kYxDKI.gzKdkM",
+       "text": "1",
+       "boxed": false,
+       "x": 199,
+       "y": 334,
+       "w": 24,
+       "h": 24,
+       "absY": 5976,
+       "hidden": false,
+       "fs": 12,
+       "lh": 12,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.sc-kYxDKI.gzKdkM",
+       "text": "2",
+       "boxed": false,
+       "x": 223,
+       "y": 334,
+       "w": 24,
+       "h": 24,
+       "absY": 5976,
+       "hidden": false,
+       "fs": 12,
+       "lh": 12,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:2"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "mehr zu proactive service",
+       "boxed": false,
+       "x": 0,
+       "y": 374,
+       "w": 177,
+       "h": 24,
+       "absY": 6015,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr zu proactive service"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.tlink",
+       "text": "mehr zu fleet interface data",
+       "boxed": false,
+       "x": 0,
+       "y": 373,
+       "w": 196,
+       "h": 24,
+       "absY": 6015,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr zu fleet interface data"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 120,
+       "y": 5642,
+       "w": 387,
+       "h": 398
+      },
+      "eds": {
+       "x": 527,
+       "y": 5642,
+       "w": 387,
+       "h": 398
+      },
+      "dx": 407,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 5,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.editorial-teaser__StyledEditorialTeaserWrapper-sc-99c18932-0.gfBjzI > div.editorial-teaser__StyledColumnsWrapper-sc-99c18932-2.hyVFyo > div.editorial-teaser__StyledColumn-sc-99c18932-3.kRMHdq"
+     },
+     "eds": {
+      "path": "div.et__desk > div.et__cols > div.et__col"
+     },
+     "rows": [
+      {
+       "key": "link:a.image-link__StyledImageLink-sc-88b37d12-0.eYJZPz#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "a.et__img",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:servicekräfte mit tablet und monitoren n",
+       "role": "image",
+       "text": "servicekräfte mit tablet und monitoren neben einem volkswage",
+       "edsText": "vw connect pro boxenstopp-team arbeitet an einem vw transpor",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 387,
+        "h": 290,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:connect pro dienste",
+       "role": "link",
+       "text": "connect pro dienste",
+       "edsText": "connect pro dienste",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 310,
+        "w": 140,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 310,
+        "w": 140,
+        "h": 24,
+        "sel": "a.tlink.tlink--plain",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "heading:fleet interface data",
+       "role": "heading",
+       "text": "fleet interface data",
+       "edsText": "myvolkswagen business",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 334,
+        "w": 387,
+        "h": 31
+       },
+       "eds": {
+        "x": 0,
+        "y": 334,
+        "w": 387,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "mehr zu fleet interface data",
+       "boxed": false,
+       "x": 0,
+       "y": 373,
+       "w": 196,
+       "h": 24,
+       "absY": 6015,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr zu fleet interface data"
+      }
+     ],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.nb",
+       "text": "myvolkswagen",
+       "boxed": false,
+       "x": 0,
+       "y": 333,
+       "w": 179,
+       "h": 32,
+       "absY": 5975,
+       "hidden": false,
+       "fs": 26,
+       "lh": 31,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:myvolkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.nb",
+       "text": "business",
+       "boxed": false,
+       "x": 184,
+       "y": 333,
+       "w": 102,
+       "h": 32,
+       "absY": 5975,
+       "hidden": false,
+       "fs": 26,
+       "lh": 31,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:business"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.tlink",
+       "text": "mehr zu myvolkswagen business",
+       "boxed": false,
+       "x": 0,
+       "y": 373,
+       "w": 227,
+       "h": 24,
+       "absY": 6015,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr zu myvolkswagen business"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 527,
+       "y": 5642,
+       "w": 387,
+       "h": 398
+      },
+      "eds": {
+       "x": 933,
+       "y": 5642,
+       "w": 387,
+       "h": 398
+      },
+      "dx": 406,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 1,
+      "extra": 3,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 37,
+  "off": 10,
+  "hidden": 0,
+  "missing": 20,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

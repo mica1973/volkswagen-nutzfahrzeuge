@@ -1,0 +1,1867 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T11:32:29.319Z",
+  "tol": 4,
+  "n": 6,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html",
+  "at": "2026-12-08T11:32:08.856Z",
+  "docH": 3690
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/modelle",
+  "at": "2026-12-08T11:32:29.233Z",
+  "docH": 4478
+ },
+ "results": [
+  {
+   "sel": "main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile",
+   "family": null,
+   "required": true,
+   "originMatches": 21,
+   "edsMatches": 21,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-iFYZyL.lmXDTI > div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA"
+     },
+     "eds": {
+      "path": "ul.model-tiles-list > li.model-tiles-slide > div.model-tile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-cVrUCI.gzKMkZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24,
+        "sel": "div.tag.tag-new",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:neu",
+       "role": "text",
+       "text": "neu",
+       "edsText": "neu",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 24,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 23,
+        "w": 24,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der neue caddy",
+       "role": "image",
+       "text": "der neue caddy",
+       "edsText": "der neue caddy",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 350,
+        "h": 175
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 511,
+        "h": 255,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 161,
+       "dh": 80,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der neue caddy",
+       "role": "heading",
+       "text": "der neue caddy",
+       "edsText": "der neue caddy",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 231,
+        "w": 374,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 311,
+        "w": 535,
+        "h": 22,
+        "sel": "h3#der-neue-caddy",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 161,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 258,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 189,
+        "y": 341,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 34.200,60 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 34.200,60 € inkl. mwst.",
+       "edsText": "ab 34.200,60 € inkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 261,
+        "w": 192,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 341,
+        "w": 195,
+        "h": 24,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "button:2",
+       "role": "button",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 282,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 190,
+        "y": 365,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 28.740,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 28.740,00 € exkl. mwst.",
+       "edsText": "ab 28.740,00 € exkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 285,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 365,
+        "w": 196,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 32,
+       "y": 48,
+       "w": 511,
+       "h": 255,
+       "absY": 285,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 213,
+       "y": 257,
+       "w": 414,
+       "h": 329
+      },
+      "eds": {
+       "x": 106,
+       "y": 237,
+       "w": 575,
+       "h": 409
+      },
+      "dx": -107,
+      "dy": -20,
+      "dw": 161,
+      "dh": 80
+     },
+     "summary": {
+      "elements": 8,
+      "within": 2,
+      "off": 2,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-iFYZyL.lmXDTI > div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA"
+     },
+     "eds": {
+      "path": "ul.model-tiles-list > li.model-tiles-slide > div.model-tile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-cVrUCI.frVWlH#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 112,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 180,
+        "h": 24,
+        "sel": "div.tag",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 68,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 370,
+        "y": 20,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 531,
+        "y": 20,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 161,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:aktionsangebot",
+       "role": "text",
+       "text": "aktionsangebot",
+       "edsText": "aktionsangebot",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 96,
+        "h": 21
+       },
+       "eds": {
+        "x": 212,
+        "y": 23,
+        "w": 96,
+        "h": 17,
+        "sel": "em",
+        "role": "text"
+       },
+       "dx": 184,
+       "dy": 2,
+       "dw": 0,
+       "dh": -4,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der id. buzz",
+       "role": "image",
+       "text": "der id. buzz",
+       "edsText": "der id. buzz",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 350,
+        "h": 175
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 511,
+        "h": 255,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 161,
+       "dh": 80,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der id. buzz",
+       "role": "heading",
+       "text": "der id. buzz",
+       "edsText": "der id. buzz",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 231,
+        "w": 374,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 311,
+        "w": 535,
+        "h": 22,
+        "sel": "h3#der-id-buzz",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 161,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 258,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 189,
+        "y": 341,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 52.270,75 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 52.270,75 € inkl. mwst.",
+       "edsText": "ab 52.270,75 € inkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 261,
+        "w": 192,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 341,
+        "w": 195,
+        "h": 24,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "button:2",
+       "role": "button",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 282,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 190,
+        "y": 365,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 43.925,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 43.925,00 € exkl. mwst.",
+       "edsText": "ab 43.925,00 € exkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 285,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 365,
+        "w": 196,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "mit auf- und umbaulösung",
+       "boxed": false,
+       "x": 28,
+       "y": 21,
+       "w": 164,
+       "h": 21,
+       "absY": 258,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:mit auf- und umbaulösung"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.tag.tag-promo",
+       "text": "",
+       "boxed": true,
+       "x": 204,
+       "y": 20,
+       "w": 112,
+       "h": 24,
+       "absY": 257,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgb(255, 209, 0)",
+       "position": "static",
+       "key": "box:div.tag.tag-promo#1"
+      },
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 32,
+       "y": 48,
+       "w": 511,
+       "h": 255,
+       "absY": 285,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 643,
+       "y": 257,
+       "w": 414,
+       "h": 329
+      },
+      "eds": {
+       "x": 697,
+       "y": 237,
+       "w": 575,
+       "h": 409
+      },
+      "dx": 54,
+      "dy": -20,
+      "dw": 161,
+      "dh": 80
+     },
+     "summary": {
+      "elements": 9,
+      "within": 0,
+      "off": 5,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 3,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-iFYZyL.lmXDTI > div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA"
+     },
+     "eds": {
+      "path": "ul.model-tiles-list > li.model-tiles-slide > div.model-tile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-cVrUCI.gzKMkZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24,
+        "sel": "div.tag.tag-new",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:neu",
+       "role": "text",
+       "text": "neu",
+       "edsText": "neu",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 24,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 23,
+        "w": 24,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der neue multivan",
+       "role": "image",
+       "text": "der neue multivan",
+       "edsText": "der neue multivan",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 350,
+        "h": 175
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 511,
+        "h": 255,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 161,
+       "dh": 80,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der neue multivan",
+       "role": "heading",
+       "text": "der neue multivan",
+       "edsText": "der neue multivan",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 231,
+        "w": 374,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 311,
+        "w": 535,
+        "h": 22,
+        "sel": "h3#der-neue-multivan",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 161,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 258,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 189,
+        "y": 341,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 57.465,10 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 57.465,10 € inkl. mwst.",
+       "edsText": "ab 57.465,10 € inkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 261,
+        "w": 192,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 341,
+        "w": 195,
+        "h": 24,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "button:2",
+       "role": "button",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 282,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 190,
+        "y": 365,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 48.290,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 48.290,00 € exkl. mwst.",
+       "edsText": "ab 48.290,00 € exkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 285,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 365,
+        "w": 196,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 32,
+       "y": 48,
+       "w": 511,
+       "h": 255,
+       "absY": 285,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1073,
+       "y": 257,
+       "w": 414,
+       "h": 329
+      },
+      "eds": {
+       "x": 1879,
+       "y": 237,
+       "w": 575,
+       "h": 409
+      },
+      "dx": 806,
+      "dy": -20,
+      "dw": 161,
+      "dh": 80
+     },
+     "summary": {
+      "elements": 8,
+      "within": 2,
+      "off": 2,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-iFYZyL.lmXDTI > div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA"
+     },
+     "eds": {
+      "path": "ul.model-tiles-list > li.model-tiles-slide > div.model-tile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-cVrUCI.gzKMkZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24,
+        "sel": "div.tag.tag-new",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:neu",
+       "role": "text",
+       "text": "neu",
+       "edsText": "neu",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 24,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 23,
+        "w": 24,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der id. california cruise",
+       "role": "image",
+       "text": "der id. california cruise",
+       "edsText": "der id. california cruise",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 350,
+        "h": 175
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 511,
+        "h": 255,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 161,
+       "dh": 80,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der id. california cruise",
+       "role": "heading",
+       "text": "der id. california cruise",
+       "edsText": "der id. california cruise",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 231,
+        "w": 374,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 311,
+        "w": 535,
+        "h": 22,
+        "sel": "h3#der-id-california-cruise",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 161,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 32,
+       "y": 48,
+       "w": 511,
+       "h": 255,
+       "absY": 710,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1503,
+       "y": 257,
+       "w": 414,
+       "h": 329
+      },
+      "eds": {
+       "x": 106,
+       "y": 662,
+       "w": 575,
+       "h": 409
+      },
+      "dx": -1397,
+      "dy": 405,
+      "dw": 161,
+      "dh": 80
+     },
+     "summary": {
+      "elements": 4,
+      "within": 2,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.sc-iFYZyL.lmXDTI > div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA"
+     },
+     "eds": {
+      "path": "ul.model-tiles-list > li.model-tiles-slide > div.model-tile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-cVrUCI.gzKMkZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24,
+        "sel": "div.tag.tag-new",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:neu",
+       "role": "text",
+       "text": "neu",
+       "edsText": "neu",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 24,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 23,
+        "w": 24,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der neue caddy california",
+       "role": "image",
+       "text": "der neue caddy california",
+       "edsText": "der neue caddy california",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 350,
+        "h": 175
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 511,
+        "h": 255,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 161,
+       "dh": 80,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der neue caddy california",
+       "role": "heading",
+       "text": "der neue caddy california",
+       "edsText": "der neue caddy california",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 231,
+        "w": 374,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 311,
+        "w": 535,
+        "h": 22,
+        "sel": "h3#der-neue-caddy-california",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 161,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 258,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 189,
+        "y": 341,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 41.174,00 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 41.174,00 € inkl. mwst.",
+       "edsText": "ab 41.174,00 € inkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 261,
+        "w": 192,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 341,
+        "w": 195,
+        "h": 24,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "button:2",
+       "role": "button",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 282,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 190,
+        "y": 365,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 34.600,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 34.600,00 € exkl. mwst.",
+       "edsText": "ab 34.600,00 € exkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 285,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 365,
+        "w": 196,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 32,
+       "y": 48,
+       "w": 511,
+       "h": 255,
+       "absY": 710,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 213,
+       "y": 601,
+       "w": 414,
+       "h": 329
+      },
+      "eds": {
+       "x": 697,
+       "y": 662,
+       "w": 575,
+       "h": 409
+      },
+      "dx": 484,
+      "dy": 61,
+      "dw": 161,
+      "dh": 80
+     },
+     "summary": {
+      "elements": 8,
+      "within": 2,
+      "off": 2,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.sc-iFYZyL.lmXDTI > div.sc-ghmHFB.bJiMva > div.sc-cPenmI.iNGQgA"
+     },
+     "eds": {
+      "path": "ul.model-tiles-list > li.model-tiles-slide > div.model-tile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-cVrUCI.gzKMkZ#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24,
+        "sel": "div.tag.tag-new",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:neu",
+       "role": "text",
+       "text": "neu",
+       "edsText": "neu",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 24,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 23,
+        "w": 24,
+        "h": 17,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der neue california",
+       "role": "image",
+       "text": "der neue california",
+       "edsText": "der neue california",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 350,
+        "h": 175
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 511,
+        "h": 255,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 161,
+       "dh": 80,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der neue california",
+       "role": "heading",
+       "text": "der neue california",
+       "edsText": "der neue california",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 231,
+        "w": 374,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 311,
+        "w": 535,
+        "h": 22,
+        "sel": "h3#der-neue-california",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 161,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:1",
+       "role": "button",
+       "text": "1",
+       "edsText": "1",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 258,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 189,
+        "y": 341,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 66.086,65 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 66.086,65 € inkl. mwst.",
+       "edsText": "ab 66.086,65 € inkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 261,
+        "w": 192,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 341,
+        "w": 195,
+        "h": 24,
+        "sel": "strong",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       },
+       "displaced": true
+      },
+      {
+       "key": "button:2",
+       "role": "button",
+       "text": "2",
+       "edsText": "2",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 282,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 190,
+        "y": 365,
+        "w": 24,
+        "h": 24,
+        "sel": "sup",
+        "role": "text"
+       },
+       "dx": 3,
+       "dy": 83,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       },
+       "displaced": true
+      },
+      {
+       "key": "text:ab 55.535,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 55.535,00 € exkl. mwst.",
+       "edsText": "ab 55.535,00 € exkl. mwst. ⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 285,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 365,
+        "w": 196,
+        "h": 24,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 80,
+       "dw": 3,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 32,
+       "y": 48,
+       "w": 511,
+       "h": 255,
+       "absY": 710,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 643,
+       "y": 601,
+       "w": 414,
+       "h": 329
+      },
+      "eds": {
+       "x": 1879,
+       "y": 662,
+       "w": 575,
+       "h": 409
+      },
+      "dx": 1236,
+      "dy": 61,
+      "dw": 161,
+      "dh": 80
+     },
+     "summary": {
+      "elements": 8,
+      "within": 2,
+      "off": 2,
+      "displaced": 4,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 10,
+  "off": 15,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 15
+ }
+}

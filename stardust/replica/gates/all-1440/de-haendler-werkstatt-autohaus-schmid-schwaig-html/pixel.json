@@ -1,0 +1,275 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-schmid-schwaig-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-schmid-schwaig-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7842,
+    "mode": "overlap"
+  },
+  "heightDelta": -42,
+  "differingPixels": 1298550,
+  "pct": 11.5,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-schmid-schwaig-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.26,
+  "textBoxes": 234,
+  "textPixels": 968568,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 19.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 29
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 10.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 13.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 21.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3.4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 27.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 16.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 2.5
+    },
+    {
+      "y0": 7500,
+      "y1": 7842,
+      "pct": 5.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.63,
+    "differingPixels": 413457,
+    "compared": {
+      "width": 1440,
+      "height": 7909,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 968,
+        "shift": 24,
+        "cumulative": 24
+      },
+      {
+        "y": 1201,
+        "shift": 2,
+        "cumulative": 26
+      },
+      {
+        "y": 1435,
+        "shift": 5,
+        "cumulative": 31
+      },
+      {
+        "y": 1897,
+        "shift": -2,
+        "cumulative": 29
+      },
+      {
+        "y": 3503,
+        "shift": 9,
+        "cumulative": 38
+      },
+      {
+        "y": 4140,
+        "shift": 26,
+        "cumulative": 64
+      },
+      {
+        "y": 5037,
+        "shift": -4,
+        "cumulative": 60
+      },
+      {
+        "y": 5882,
+        "shift": -18,
+        "cumulative": 42
+      },
+      {
+        "y": 6925,
+        "shift": -1,
+        "cumulative": 41
+      },
+      {
+        "y": 7131,
+        "shift": 1,
+        "cumulative": 42
+      }
+    ],
+    "maxOffset": 64,
+    "totalShift": 92,
+    "insertedRows": 67,
+    "deletedRows": 25,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.1,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.4,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.6,
+        "unaligned": 19.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.6,
+        "unaligned": 29
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.9,
+        "unaligned": 11.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.4,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 6.8,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 21.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 4.2,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 15.5,
+        "unaligned": 27.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 6.8,
+        "unaligned": 16.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 7500,
+        "y1": 7842,
+        "pct": 0.5,
+        "unaligned": 5.5
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-schmid-schwaig-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 78,
+    "totalShift": 92,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 92px total — +24px at y=968, +2px at y=1201, +5px at y=1435, −2px at y=1897, +9px at y=3503, +26px at y=4140, … 4 more (bound 78px)"
+}

@@ -1,0 +1,172 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:04:51.939Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 4,
+   "hiddenHeadings": 0,
+   "extraHeadings": 7,
+   "missingLinks": 2,
+   "hiddenLinks": 0,
+   "movedLinks": 6,
+   "extraLinks": 6,
+   "missingButtons": 22,
+   "hiddenButtons": 2,
+   "controlState": 0,
+   "countDeltas": 3,
+   "findings": 51,
+   "structural": 6,
+   "missing": 6,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 19,
+   "offPage": 181,
+   "textNodes": 493,
+   "controls": 211,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zu anhängervorrichtungen und trittstufen",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#details-zu-anhängervorrichtungen-und-trittstufen > strong",
+    "text": "anhängervorrichtungen und trittstufen",
+    "cutMin": 117,
+    "cutMax": 232
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > ul > li",
+    "text": "pritschenboden, aluminiumbordwände (abklappbar), verzurrösen",
+    "cutMin": 47,
+    "cutMax": 246
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.tech-data-list",
+    "path": "ul.tech-data-list > li > div.tech-data-value > p",
+    "text": "43.920,00 € exkl. mwst.",
+    "cutMin": 45,
+    "cutMax": 45
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": 7,
+    "cutMax": 7
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > h3#pritschenwagen-einzelkabine",
+    "text": "pritschenwagen einzelkabine",
+    "cutMin": 140,
+    "cutMax": 140
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > div.ft-cta",
+    "text": "serienausstattung anzeigen",
+    "cutMin": 252,
+    "cutMax": 252
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > div.ft-cta > p",
+    "text": "serienausstattung anzeigen",
+    "cutMin": 90,
+    "cutMax": 90
+   }
+  ],
+  "origin": {
+   "textClipped": 5,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 24,
+   "scrollHidden": 0,
+   "horizontal": 17,
+   "offPage": 211,
+   "textNodes": 792,
+   "controls": 393,
+   "total": 5
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 21,
+   "within": 142,
+   "off": 16,
+   "hidden": 0,
+   "missing": 30,
+   "errors": 0,
+   "requiredOff": 46
+  },
+  "required": true,
+  "errors": []
+ }
+}

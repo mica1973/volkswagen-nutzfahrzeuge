@@ -1,0 +1,516 @@
+{
+  "a": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-schmid-schwaig-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-schmid-schwaig-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9811,
+    "mode": "overlap"
+  },
+  "heightDelta": 67,
+  "differingPixels": 456592,
+  "pct": 12.93,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-schmid-schwaig-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 17.99,
+  "textBoxes": 221,
+  "textPixels": 628693,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 24.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 19.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 12
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 28.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 12.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 30.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 60.9
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 2.1
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 3.2
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 6.2
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 9.6
+    },
+    {
+      "y0": 9500,
+      "y1": 9811,
+      "pct": 7.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.93,
+    "differingPixels": 175993,
+    "compared": {
+      "width": 360,
+      "height": 9912,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1015,
+        "shift": 12,
+        "cumulative": 12
+      },
+      {
+        "y": 1842,
+        "shift": -23,
+        "cumulative": -11
+      },
+      {
+        "y": 2112,
+        "shift": -12,
+        "cumulative": -23
+      },
+      {
+        "y": 2501,
+        "shift": -1,
+        "cumulative": -24
+      },
+      {
+        "y": 2825,
+        "shift": 13,
+        "cumulative": -11
+      },
+      {
+        "y": 3850,
+        "shift": -44,
+        "cumulative": -55
+      },
+      {
+        "y": 4094,
+        "shift": -11,
+        "cumulative": -66
+      },
+      {
+        "y": 4446,
+        "shift": -6,
+        "cumulative": -72
+      },
+      {
+        "y": 5585,
+        "shift": -1,
+        "cumulative": -73
+      },
+      {
+        "y": 5797,
+        "shift": 1,
+        "cumulative": -72
+      },
+      {
+        "y": 8347,
+        "shift": 6,
+        "cumulative": -66
+      },
+      {
+        "y": 8823,
+        "shift": -1,
+        "cumulative": -67
+      },
+      {
+        "y": 8940,
+        "shift": 1,
+        "cumulative": -66
+      },
+      {
+        "y": 8981,
+        "shift": -1,
+        "cumulative": -67
+      },
+      {
+        "y": 9278,
+        "shift": 1,
+        "cumulative": -66
+      },
+      {
+        "y": 9319,
+        "shift": -1,
+        "cumulative": -67
+      }
+    ],
+    "maxOffset": 73,
+    "totalShift": 135,
+    "insertedRows": 34,
+    "deletedRows": 101,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.8,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 18.5,
+        "unaligned": 24.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.5,
+        "unaligned": 19.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3,
+        "unaligned": 8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 12
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 12.2,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.4,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.7,
+        "unaligned": 28.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.6,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 8.9,
+        "unaligned": 30.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 28.5,
+        "unaligned": 60.9
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.7,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 2.9,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.6,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 1,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 9500,
+        "y1": 9878,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-haendler-werkstatt-autohaus-schmid-schwaig-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 99,
+    "totalShift": 135,
+    "pass": false
+  },
+  "reason": "offsets: 16 step(s), 135px total — +12px at y=1015, −23px at y=1842, −12px at y=2112, −1px at y=2501, +13px at y=2825, −44px at y=3850, … 10 more (bound 99px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-schmid-schwaig",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/autohaus-schmid-schwaig",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-schmid-schwaig.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "a6b7b2cca24a59c7",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "73112f398be7a171",
+      "instruments": "d6218edebfcf3990",
+      "page content": "b111491014816172",
+      "shared code": "f5cdeaeeeb66526e",
+      "block cards": "8c6f18deba59530f",
+      "block carousel": "39b5399be1477025",
+      "block dealer-contacts": "d556b7639aa9e5ff",
+      "block dealer-profile": "619186e86c8fb9f2",
+      "block dealer-reviews": "f66f8bbd8ff5a935",
+      "block dealer-search": "d3a0fa4a07f961e4",
+      "block dealer-services": "d00655e8dd6690d4",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 2,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 1,
+          "extraLinks": 6,
+          "missingButtons": 12,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 17,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 13,
+          "offPage": 32,
+          "textNodes": 163,
+          "controls": 95,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-title > p > a",
+            "text": "mehr erfahren",
+            "cutMin": 77,
+            "cutMax": 258
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-title > p > a",
+            "text": "mehr erfahren",
+            "cutMin": 77,
+            "cutMax": 208
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "ul.cards-list > li.cards-card > div.cards-kicker.tlink-wrap > p",
+            "text": "original teile®",
+            "cutMin": 91,
+            "cutMax": 237
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "ul.cards-list > li.cards-card > div.cards-title > h3#lang-lebe-ihr-fahrzeug",
+            "text": "lang lebe ihr fahrzeug",
+            "cutMin": 206,
+            "cutMax": 206
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.dealer-contacts-tablist",
+            "path": "div.dealer-contacts.block > div.dealer-contacts-tabs > div.dealer-contacts-tablist > div#dc-ksds3w-tab-2",
+            "text": "teile und zubehör",
+            "cutMin": 61,
+            "cutMax": 61
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.dealer-contacts-tablist",
+            "path": "div.dealer-contacts-tabs > div.dealer-contacts-tablist > div#dc-ksds3w-tab-2 > p",
+            "text": "teile und zubehör",
+            "cutMin": 58,
+            "cutMax": 58
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cards-img.media",
+            "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+            "text": "",
+            "cutMin": 258,
+            "cutMax": 258
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "div.cards-title > h3#entspannt-in-die-werkstatt-mit-dem-passenden-wartungsvertrag > a > strong",
+            "text": "mit dem passenden wartungsvertrag",
+            "cutMin": 131,
+            "cutMax": 131
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 9,
+          "offPage": 38,
+          "textNodes": 304,
+          "controls": 233,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:49:35.914Z"
+  }
+}

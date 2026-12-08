@@ -1,0 +1,226 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T04:06:32.115Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://cluster-program--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://cluster-program--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-modelle-grand-california-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 1,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-modelle-grand-california-html",
+      "path": "/de/modelle/grand-california",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 29.39,
+      "textPct": 21.8,
+      "heightDelta": 81,
+      "originH": 20552,
+      "edsH": 20471,
+      "alignedPct": 8.41,
+      "alignedUsed": true,
+      "totalShift": 431,
+      "steps": [
+        {
+          "y": 822,
+          "shift": 37,
+          "cumulative": 37
+        },
+        {
+          "y": 4775,
+          "shift": -145,
+          "cumulative": -108
+        },
+        {
+          "y": 5215,
+          "shift": -4,
+          "cumulative": -112
+        },
+        {
+          "y": 6511,
+          "shift": -1,
+          "cumulative": -113
+        },
+        {
+          "y": 6829,
+          "shift": -5,
+          "cumulative": -118
+        },
+        {
+          "y": 11182,
+          "shift": 26,
+          "cumulative": -92
+        },
+        {
+          "y": 11727,
+          "shift": 3,
+          "cumulative": -89
+        },
+        {
+          "y": 12884,
+          "shift": 89,
+          "cumulative": 0
+        },
+        {
+          "y": 16063,
+          "shift": -101,
+          "cumulative": -101
+        },
+        {
+          "y": 18989,
+          "shift": 20,
+          "cumulative": -81
+        }
+      ],
+      "offsetBound": 206,
+      "offsetTolerance": 1027,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 18 / HIDDEN 0",
+        "units off 3 hidden 0 missing 16 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 431px total, largest step 145px (strict bound 206px, tolerance 1027px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 18,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 26,
+        "hiddenButtons": 0,
+        "findings": 59,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 15,
+        "within": 93,
+        "off": 3,
+        "hidden": 0,
+        "missing": 16,
+        "errors": 1,
+        "requiredOff": 19
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 8.41 %, Δh 81, clip 0; the session-picked dealer's contact frame (Ihre Ansprechpartner im Autohaus Amann, e-mail, phone, Impressum & Rechtliches) is personalisation and stays out — the served page shows the no-dealer state (Händlersuche band).",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 92,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/all-1440/de-modelle-grand-california-html",
+      "noiseFloor": 0.01,
+      "variableRows": 92,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:19.6%",
+        "1500-2000:27.8%",
+        "2000-2500:24%",
+        "2500-3000:26.7%",
+        "3000-3500:29.7%",
+        "5000-5500:27.6%",
+        "5500-6000:36.8%",
+        "6000-6500:44.9%",
+        "6500-7000:66.3%",
+        "7000-7500:63.5%",
+        "7500-8000:44.9%",
+        "8000-8500:24.6%",
+        "8500-9000:42.2%",
+        "9000-9500:36.9%",
+        "9500-10000:15.2%",
+        "10000-10500:46%",
+        "10500-11000:28.5%",
+        "11500-12000:38.5%",
+        "12000-12500:23.2%",
+        "12500-13000:28.3%",
+        "14500-15000:15.2%",
+        "15000-15500:36.6%",
+        "15500-16000:81.1%",
+        "16000-16500:55.8%",
+        "16500-17000:43.6%",
+        "17000-17500:40%",
+        "17500-18000:59.3%",
+        "18000-18500:37%",
+        "18500-19000:55.6%"
+      ],
+      "error": null
+    }
+  ]
+}

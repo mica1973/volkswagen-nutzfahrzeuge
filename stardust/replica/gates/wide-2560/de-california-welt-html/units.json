@@ -1,0 +1,2689 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T10:56:23.799Z",
+  "tol": 4,
+  "n": 6,
+  "width": 2560,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt.html",
+  "at": "2026-12-08T10:55:40.648Z",
+  "docH": 17090
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/california-welt",
+  "at": "2026-12-08T10:56:23.705Z",
+  "docH": 17425
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"cartile\"]=.model-tiles .model-tile",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 11,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.eQTmAM"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:california mit aufgestelltem dachzelt. d",
+       "role": "image",
+       "text": "california mit aufgestelltem dachzelt. daneben ein paar, das",
+       "edsText": "california mit aufgestelltem dachzelt. daneben ein paar, das",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der california club",
+       "role": "heading",
+       "text": "der california club",
+       "edsText": "der california club",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#der-california-club",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 458,
+        "w": 687,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 458,
+        "w": 687,
+        "h": 100,
+        "sel": "div.accordion-fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:als mitglied im club profitierst du von ",
+       "role": "text",
+       "text": "als mitglied im club profitierst du von exklusiven vorteilen",
+       "edsText": "als mitglied im california club profitierst du von exklusive",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 72
+       },
+       "eds": {
+        "x": 0,
+        "y": 482,
+        "w": 687,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 534,
+        "w": 687,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 534,
+        "w": 687,
+        "h": 44,
+        "sel": "button.accordion-btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 322,
+        "y": 534,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 322,
+        "y": 534,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 332,
+        "y": 544,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 332,
+        "y": 544,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 557,
+        "w": 687,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 557,
+        "w": 687,
+        "h": 1,
+        "sel": "div.accordion-line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:zum california club",
+       "role": "link",
+       "text": "zum california club",
+       "edsText": "zum california club",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 586,
+        "w": 136,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 586,
+        "w": 136,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.jcXeHy",
+       "text": "der club",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 234,
+       "h": 34,
+       "absY": 1788,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:der club"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 50,
+       "y": 439,
+       "w": 121,
+       "h": 34,
+       "absY": 1788,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.dwHNpX",
+       "text": "zum club",
+       "boxed": false,
+       "x": 0,
+       "y": 588,
+       "w": 136,
+       "h": 20,
+       "absY": 1936,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "text:zum club"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 229,
+       "y": 1348,
+       "w": 687,
+       "h": 616
+      },
+      "eds": {
+       "x": 229,
+       "y": 1348,
+       "w": 687,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.dwVqdt"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:zweig mit weißen frühlingsblüten, überla",
+       "role": "image",
+       "text": "zweig mit weißen frühlingsblüten, überlagert mit dem text 'r",
+       "edsText": "zweig mit weißen frühlingsblüten, überlagert mit dem text 'r",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:volkswagen california frühlings-check: s",
+       "role": "heading",
+       "text": "volkswagen california frühlings-check: so macht ihr euren ca",
+       "edsText": "volkswagen california frühlings-check: so macht ihr euren ca",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 67
+       },
+       "eds": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 67,
+        "sel": "h3#volkswagen-california-frühlings-check-so-macht-ihr-euren-camper-fit-für-die-saison",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 492,
+        "w": 687,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 492,
+        "w": 687,
+        "h": 100,
+        "sel": "div.accordion-fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:die ersten sonnenstrahlen scheinen durch",
+       "role": "text",
+       "text": "die ersten sonnenstrahlen scheinen durchs fenster, die tage ",
+       "edsText": "die ersten sonnenstrahlen scheinen durchs fenster, die tage ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 516,
+        "w": 687,
+        "h": 96
+       },
+       "eds": {
+        "x": 0,
+        "y": 516,
+        "w": 687,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 568,
+        "w": 687,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 568,
+        "w": 687,
+        "h": 44,
+        "sel": "button.accordion-btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 322,
+        "y": 568,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 322,
+        "y": 568,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 332,
+        "y": 578,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 332,
+        "y": 578,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 591,
+        "w": 687,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 591,
+        "w": 687,
+        "h": 1,
+        "sel": "div.accordion-line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:zum artikel",
+       "role": "link",
+       "text": "zum artikel",
+       "edsText": "zum artikel",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 644,
+        "w": 80,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 644,
+        "w": 80,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "b",
+       "sel": "b",
+       "text": "frühlings-check: so macht ihr euren camper fit für die saiso",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 664,
+       "h": 68,
+       "absY": 1788,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:frühlings-check: so macht ihr euren camp"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 154,
+       "h": 34,
+       "absY": 1788,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 160,
+       "y": 439,
+       "w": 121,
+       "h": 34,
+       "absY": 1788,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 936,
+       "y": 1348,
+       "w": 687,
+       "h": 616
+      },
+      "eds": {
+       "x": 936,
+       "y": 1348,
+       "w": 687,
+       "h": 616
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 13,
+      "within": 10,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.eQTmAM"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:vw california in der frontansicht.",
+       "role": "image",
+       "text": "vw california in der frontansicht.",
+       "edsText": "eine frau fährt in einem autosimulator.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:der california",
+       "role": "heading",
+       "text": "der california",
+       "edsText": "12 % rabatt auf die autostadt tageskarte",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#rabatt-auf-die-autostadt-tageskarte",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 127,
+        "y": 489,
+        "w": 14,
+        "h": 11
+       },
+       "eds": {
+        "x": 647,
+        "y": 375,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 520,
+       "dy": -114,
+       "dw": 10,
+       "dh": 13,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "b",
+       "sel": "b",
+       "text": "der",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 171,
+       "h": 34,
+       "absY": 3869,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:der"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 50,
+       "y": 439,
+       "w": 121,
+       "h": 34,
+       "absY": 3869,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "zum konfigurator",
+       "boxed": false,
+       "x": 0,
+       "y": 482,
+       "w": 141,
+       "h": 24,
+       "absY": 3912,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:zum konfigurator"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "zum showroom",
+       "boxed": false,
+       "x": 0,
+       "y": 506,
+       "w": 109,
+       "h": 24,
+       "absY": 3936,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:zum showroom"
+      }
+     ],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "sup",
+       "sel": "sup",
+       "text": "2",
+       "boxed": false,
+       "x": 16,
+       "y": 379,
+       "w": 8,
+       "h": 14,
+       "absY": 10158,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:2"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.discl",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 359,
+       "w": 687,
+       "h": 53,
+       "absY": 10138,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgba(17, 25, 46, 0.6)",
+       "position": "absolute",
+       "key": "box:div.discl#1"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "2. © autostadt gmbh // zintel, urban",
+       "boxed": false,
+       "x": 16,
+       "y": 375,
+       "w": 225,
+       "h": 21,
+       "absY": 10154,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(208, 209, 213)",
+       "bg": null,
+       "position": "static",
+       "key": "text:2. © autostadt gmbh // zintel, urban"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.discl-close",
+       "text": "",
+       "boxed": false,
+       "x": 647,
+       "y": 375,
+       "w": 24,
+       "h": 24,
+       "absY": 10154,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.discl-close#1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-fade",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 458,
+       "w": 687,
+       "h": 100,
+       "absY": 10237,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "absolute",
+       "key": "box:div.accordion-fade#1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-line",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 557,
+       "w": 687,
+       "h": 1,
+       "absY": 10336,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgb(208, 209, 213)",
+       "position": "absolute",
+       "key": "box:div.accordion-line#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.accordion-btn",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 534,
+       "w": 687,
+       "h": 44,
+       "absY": 10313,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:button.accordion-btn#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span",
+       "text": "",
+       "boxed": true,
+       "x": 322,
+       "y": 534,
+       "w": 44,
+       "h": 44,
+       "absY": 10313,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": "rgb(246, 245, 242)",
+       "position": "relative",
+       "key": "box:span#1"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 332,
+       "y": 544,
+       "w": 24,
+       "h": 24,
+       "absY": 10323,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#2"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "du willst dir atemberaubend schöne design-ikonen und interes",
+       "boxed": false,
+       "x": 0,
+       "y": 482,
+       "w": 687,
+       "h": 48,
+       "absY": 10261,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:du willst dir atemberaubend schöne desig"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "dann besuch die autostadt. die markenübergreifende sammlung ",
+       "boxed": false,
+       "x": 0,
+       "y": 558,
+       "w": 687,
+       "h": 120,
+       "absY": 10337,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:dann besuch die autostadt. die markenübe"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "mehr erfahren",
+       "boxed": false,
+       "x": 0,
+       "y": 710,
+       "w": 98,
+       "h": 24,
+       "absY": 10489,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr erfahren"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 229,
+       "y": 3430,
+       "w": 687,
+       "h": 530
+      },
+      "eds": {
+       "x": 229,
+       "y": 9779,
+       "w": 687,
+       "h": 582
+      },
+      "dx": 0,
+      "dy": 6349,
+      "dw": 0,
+      "dh": 52
+     },
+     "summary": {
+      "elements": 8,
+      "within": 3,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 12,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.dwVqdt"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:vw grand california in der frontansicht.",
+       "role": "image",
+       "text": "vw grand california in der frontansicht.",
+       "edsText": "ein vw california parkt mit aufgebauter markise in einem wal",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:der grand california",
+       "role": "heading",
+       "text": "der grand california",
+       "edsText": "rabatt auf stellplatzbuchung",
+       "byPosition": true,
+       "origin": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34
+       },
+       "eds": {
+        "x": 0,
+        "y": 440,
+        "w": 687,
+        "h": 34,
+        "sel": "h3#rabatt-auf-stellplatzbuchung",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "28/34/700",
+        "eds": "28/34/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 127,
+        "y": 489,
+        "w": 14,
+        "h": 11
+       },
+       "eds": {
+        "x": 647,
+        "y": 375,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 520,
+       "dy": -114,
+       "dw": 10,
+       "dh": 13,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "b",
+       "sel": "b",
+       "text": "der grand",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 254,
+       "h": 34,
+       "absY": 3869,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:der grand"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 133,
+       "y": 439,
+       "w": 121,
+       "h": 34,
+       "absY": 3869,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "zum konfigurator",
+       "boxed": false,
+       "x": 0,
+       "y": 482,
+       "w": 141,
+       "h": 24,
+       "absY": 3912,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:zum konfigurator"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "zum showroom",
+       "boxed": false,
+       "x": 0,
+       "y": 506,
+       "w": 109,
+       "h": 24,
+       "absY": 3936,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:zum showroom"
+      }
+     ],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "sup",
+       "sel": "sup",
+       "text": "1",
+       "boxed": false,
+       "x": 16,
+       "y": 379,
+       "w": 8,
+       "h": 14,
+       "absY": 10158,
+       "hidden": false,
+       "fs": 14,
+       "lh": 14,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.discl",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 359,
+       "w": 687,
+       "h": 53,
+       "absY": 10138,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgba(17, 25, 46, 0.6)",
+       "position": "absolute",
+       "key": "box:div.discl#1"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "1. die fahrzeugabbildung zeigt sonderausstattungen.",
+       "boxed": false,
+       "x": 16,
+       "y": 375,
+       "w": 324,
+       "h": 21,
+       "absY": 10154,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(208, 209, 213)",
+       "bg": null,
+       "position": "static",
+       "key": "text:1. die fahrzeugabbildung zeigt sonderaus"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.discl-close",
+       "text": "",
+       "boxed": false,
+       "x": 647,
+       "y": 375,
+       "w": 24,
+       "h": 24,
+       "absY": 10154,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "absolute",
+       "key": "button:button.discl-close#1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-fade",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 458,
+       "w": 687,
+       "h": 100,
+       "absY": 10237,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "absolute",
+       "key": "box:div.accordion-fade#1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-line",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 557,
+       "w": 687,
+       "h": 1,
+       "absY": 10336,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgb(208, 209, 213)",
+       "position": "absolute",
+       "key": "box:div.accordion-line#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.accordion-btn",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 534,
+       "w": 687,
+       "h": 44,
+       "absY": 10313,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:button.accordion-btn#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span",
+       "text": "",
+       "boxed": true,
+       "x": 322,
+       "y": 534,
+       "w": 44,
+       "h": 44,
+       "absY": 10313,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": "rgb(246, 245, 242)",
+       "position": "relative",
+       "key": "box:span#1"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 332,
+       "y": 544,
+       "w": 24,
+       "h": 24,
+       "absY": 10323,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#2"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "hol dir rabatt bei jeder stellplatzbuchung mit hinterland.",
+       "boxed": false,
+       "x": 0,
+       "y": 482,
+       "w": 687,
+       "h": 24,
+       "absY": 10261,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:hol dir rabatt bei jeder stellplatzbuchu"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "den rabatt gibt es auf exklusive stellplätze – immer in trau",
+       "boxed": false,
+       "x": 0,
+       "y": 534,
+       "w": 687,
+       "h": 96,
+       "absY": 10313,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:den rabatt gibt es auf exklusive stellpl"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "mehr erfahren",
+       "boxed": false,
+       "x": 0,
+       "y": 662,
+       "w": 98,
+       "h": 24,
+       "absY": 10441,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr erfahren"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 936,
+       "y": 3430,
+       "w": 687,
+       "h": 530
+      },
+      "eds": {
+       "x": 936,
+       "y": 9779,
+       "w": 687,
+       "h": 582
+      },
+      "dx": 0,
+      "dy": 6349,
+      "dw": 0,
+      "dh": 52
+     },
+     "summary": {
+      "elements": 8,
+      "within": 3,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 4,
+      "extra": 12,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.ihxuNa"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 687,
+        "h": 412
+       },
+       "eds": {
+        "x": 334,
+        "y": 104,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 334,
+       "dy": 104,
+       "dw": -663,
+       "dh": -388,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.sc-gvZAcH.gqKLqX",
+       "text": "vw caddy california in der frontansicht.",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 687,
+       "h": 412,
+       "absY": 3430,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:vw caddy california in der frontansicht."
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3.sc-aXZVg.ihUlZn",
+       "text": "der caddy california",
+       "boxed": false,
+       "x": 0,
+       "y": 440,
+       "w": 687,
+       "h": 34,
+       "absY": 3870,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:der caddy california"
+      },
+      {
+       "role": "text",
+       "tag": "b",
+       "sel": "b",
+       "text": "der",
+       "boxed": false,
+       "x": 0,
+       "y": 439,
+       "w": 256,
+       "h": 34,
+       "absY": 3869,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:der"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "caddy",
+       "boxed": false,
+       "x": 50,
+       "y": 439,
+       "w": 78,
+       "h": 34,
+       "absY": 3869,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:caddy"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 134,
+       "y": 439,
+       "w": 121,
+       "h": 34,
+       "absY": 3869,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "zum konfigurator",
+       "boxed": false,
+       "x": 0,
+       "y": 482,
+       "w": 141,
+       "h": 24,
+       "absY": 3912,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:zum konfigurator"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 127,
+       "y": 489,
+       "w": 14,
+       "h": 11,
+       "absY": 3919,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "zum showroom",
+       "boxed": false,
+       "x": 0,
+       "y": 506,
+       "w": 109,
+       "h": 24,
+       "absY": 3936,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:zum showroom"
+      }
+     ],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#alles-für-dein-vanlife-in-einer-app",
+       "text": "alles für dein vanlife in einer app",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 693,
+       "h": 34,
+       "absY": 11467,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:alles für dein vanlife in einer app"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-fade",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 18,
+       "w": 693,
+       "h": 100,
+       "absY": 11485,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "absolute",
+       "key": "box:div.accordion-fade#1"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.accordion-line",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 117,
+       "w": 693,
+       "h": 1,
+       "absY": 11584,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgb(208, 209, 213)",
+       "position": "absolute",
+       "key": "box:div.accordion-line#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.accordion-btn",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 94,
+       "w": 693,
+       "h": 44,
+       "absY": 11561,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:button.accordion-btn#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span",
+       "text": "",
+       "boxed": true,
+       "x": 324,
+       "y": 94,
+       "w": 44,
+       "h": 44,
+       "absY": 11561,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": "rgb(246, 245, 242)",
+       "position": "relative",
+       "key": "box:span#1"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "ob spontaner roadtrip oder akribische reiseplanung: in der c",
+       "boxed": false,
+       "x": 0,
+       "y": 42,
+       "w": 693,
+       "h": 120,
+       "absY": 11509,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:ob spontaner roadtrip oder akribische re"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1644,
+       "y": 3430,
+       "w": 687,
+       "h": 530
+      },
+      "eds": {
+       "x": 577,
+       "y": 11467,
+       "w": 693,
+       "h": 142
+      },
+      "dx": -1067,
+      "dy": 8037,
+      "dw": 6,
+      "dh": -388
+     },
+     "summary": {
+      "elements": 9,
+      "within": 0,
+      "off": 1,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 8,
+      "extra": 6,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.dCSqMB > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.eQTmAM"
+     },
+     "eds": {
+      "path": "div.accordion.teasers > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 693,
+        "h": 416
+       },
+       "eds": {
+        "x": 334,
+        "y": 104,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 334,
+       "dy": 104,
+       "dw": -669,
+       "dh": -392,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.OverlayDisclaimerContainers__StyledOverlay-sc-2b41bd9c-2.bGeXHc#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 363,
+        "w": 693,
+        "h": 53
+       },
+       "eds": {
+        "x": 0,
+        "y": 18,
+        "w": 693,
+        "h": 100,
+        "sel": "div.accordion-fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -345,
+       "dw": 0,
+       "dh": 47,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "button:button.sc-dExYaf.joyKpJ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 653,
+        "y": 379,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 94,
+        "w": 693,
+        "h": 44,
+        "sel": "button.accordion-btn",
+        "role": "button"
+       },
+       "dx": -653,
+       "dy": -285,
+       "dw": 669,
+       "dh": 20,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 461,
+        "w": 693,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 117,
+        "w": 693,
+        "h": 1,
+        "sel": "div.accordion-line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -344,
+       "dw": 0,
+       "dh": -99,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 324,
+        "y": 537,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 324,
+        "y": 94,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": -443,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       },
+       "displaced": true
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.sc-gvZAcH.gqKLqX",
+       "text": "eine frau fährt in einem autosimulator.",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 693,
+       "h": 416,
+       "absY": 9793,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "image:eine frau fährt in einem autosimulator."
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span",
+       "text": "2",
+       "boxed": false,
+       "x": 16,
+       "y": 381,
+       "w": 8,
+       "h": 17,
+       "absY": 10173,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "text:2"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-aXZVg.iivBQD",
+       "text": "2.",
+       "boxed": false,
+       "x": 16,
+       "y": 379,
+       "w": 28,
+       "h": 21,
+       "absY": 10171,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(208, 209, 213)",
+       "bg": null,
+       "position": "static",
+       "key": "text:2."
+      },
+      {
+       "role": "text",
+       "tag": "div",
+       "sel": "div.DisclaimersWithSafewords__StyledWrap-sc-ad59163-1.iBpGwM",
+       "text": "© autostadt gmbh // zintel, urban",
+       "boxed": false,
+       "x": 52,
+       "y": 379,
+       "w": 210,
+       "h": 21,
+       "absY": 10171,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "400",
+       "color": "rgb(208, 209, 213)",
+       "bg": null,
+       "position": "static",
+       "key": "text:© autostadt gmbh // zintel, urban"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 653,
+       "y": 379,
+       "w": 24,
+       "h": 24,
+       "absY": 10171,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#1"
+      },
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3.sc-aXZVg.ihUlZn",
+       "text": "12 % rabatt auf die autostadt tageskarte",
+       "boxed": false,
+       "x": 0,
+       "y": 444,
+       "w": 693,
+       "h": 34,
+       "absY": 10236,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:12 % rabatt auf die autostadt tageskarte"
+      },
+      {
+       "role": "box",
+       "tag": "div",
+       "sel": "div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL",
+       "text": "",
+       "boxed": true,
+       "x": 0,
+       "y": 561,
+       "w": 693,
+       "h": 1,
+       "absY": 10353,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": "rgb(208, 209, 213)",
+       "position": "absolute",
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 537,
+       "w": 693,
+       "h": 44,
+       "absY": 10330,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1"
+      },
+      {
+       "role": "image",
+       "tag": "svg",
+       "sel": "svg",
+       "text": "",
+       "boxed": false,
+       "x": 334,
+       "y": 547,
+       "w": 24,
+       "h": 24,
+       "absY": 10340,
+       "hidden": false,
+       "fs": 16,
+       "lh": 18,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "image:svg#2"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "du willst dir atemberaubend schöne design-ikonen und interes",
+       "boxed": false,
+       "x": 0,
+       "y": 485,
+       "w": 693,
+       "h": 48,
+       "absY": 10278,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:du willst dir atemberaubend schöne desig"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "dann besuch die autostadt. die markenübergreifende sammlung ",
+       "boxed": false,
+       "x": 0,
+       "y": 561,
+       "w": 693,
+       "h": 120,
+       "absY": 10354,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:dann besuch die autostadt. die markenübe"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.sc-kAyceB.hUtOCI",
+       "text": "mehr erfahren",
+       "boxed": false,
+       "x": 0,
+       "y": 713,
+       "w": 98,
+       "h": 24,
+       "absY": 10506,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "700",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "relative",
+       "key": "link:mehr erfahren"
+      }
+     ],
+     "extra": [
+      {
+       "role": "heading",
+       "tag": "h3",
+       "sel": "h3#stellplatz--campingplatz-suchen-finden-planen",
+       "text": "stellplatz & campingplatz suchen, finden, planen",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 693,
+       "h": 34,
+       "absY": 11467,
+       "hidden": false,
+       "fs": 28,
+       "lh": 34,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "heading:stellplatz & campingplatz suchen, finden"
+      },
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "suche gezielt nach camping- und stellplätzen. plane und erst",
+       "boxed": false,
+       "x": 0,
+       "y": 42,
+       "w": 693,
+       "h": 48,
+       "absY": 11509,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:suche gezielt nach camping- und stellplä"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 577,
+       "y": 9793,
+       "w": 693,
+       "h": 585
+      },
+      "eds": {
+       "x": 1290,
+       "y": 11467,
+       "w": 693,
+       "h": 142
+      },
+      "dx": 713,
+      "dy": 1674,
+      "dw": 0,
+      "dh": -443
+     },
+     "summary": {
+      "elements": 17,
+      "within": 0,
+      "off": 4,
+      "displaced": 1,
+      "hidden": 0,
+      "missing": 12,
+      "extra": 2,
+      "unitOff": true
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#lifestylecategoryfilter-gallery li=.carousel .carousel-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 26,
+  "off": 7,
+  "hidden": 0,
+  "missing": 34,
+  "errors": 2,
+  "requiredOff": 41
+ }
+}

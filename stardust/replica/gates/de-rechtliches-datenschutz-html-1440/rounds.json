@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T19-21-45-233Z",
+          "at": "2026-12-07T19:57:56.563Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T20-04-57-443Z",
+          "at": "2026-12-07T20:18:08.142Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T20-19-18-488Z",
+          "at": "2026-12-07T20:32:27.789Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T21-27-36-344Z",
+          "at": "2026-12-07T21:37:14.941Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.314Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; the only failing criterion is content MISSING 1 = probe text-normalisation artifact: source h3 '<b>a. Verarb<b></b>eitung von Protokolldateien</b>' (empty <b> splits the word) reads 'a. verarb eitung …' on the origin while the served h3 is the verbatim 'a. Verarbeitung von Protokolldateien' (all-1440/de-rechtliches-datenschutz-html/content.json: MISSING + EXTRA are the same line). Pixel 4.84 %, Δh -510 (1.3 %), clipped 0. Documented in all-1440/overrides.json (waives content).",
+          "at": "2026-12-07T20:34:48.806Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/optimize",
+    "writtenAt": "2026-12-08T13:01:26.656Z",
+    "stardustVersion": "0.0.0"
+  },
+  "current": {
+    "runId": "run-3",
+    "at": "2026-12-08T13:01:26.656Z",
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "fixed": {
+      "P1": 0,
+      "P2": 100,
+      "P3": 0
+    }
+  },
+  "history": [
+    {
+      "runId": "run-1",
+      "at": "2026-12-08T12:56:07.253Z",
+      "overall": 63,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 96,
+        "content-conversion": null,
+        "ai-search": 0,
+        "cross-page": 92
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 101,
+        "P3": 3
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "autofix-2026-12-08T12:57:51.829Z",
+      "at": "2026-12-08T12:57:51.829Z",
+      "overall": 63,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 96,
+        "content-conversion": null,
+        "ai-search": 0,
+        "cross-page": 92
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 101,
+        "P3": 3
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "run-2",
+      "at": "2026-12-08T13:01:12.360Z",
+      "overall": 93,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 96,
+        "content-conversion": null,
+        "ai-search": 90,
+        "cross-page": 92
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 1,
+        "P3": 3
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 100,
+        "P3": 0
+      }
+    },
+    {
+      "runId": "run-3",
+      "at": "2026-12-08T13:01:26.656Z",
+      "overall": 100,
+      "dimensions": {
+        "brand-tensions": null,
+        "design-ux": null,
+        "accessibility": null,
+        "seo": 100,
+        "content-conversion": null,
+        "ai-search": 100,
+        "cross-page": 100
+      },
+      "severity": {
+        "P1": 0,
+        "P2": 0,
+        "P3": 0
+      },
+      "fixed": {
+        "P1": 0,
+        "P2": 100,
+        "P3": 0
+      }
+    }
+  ]
+}

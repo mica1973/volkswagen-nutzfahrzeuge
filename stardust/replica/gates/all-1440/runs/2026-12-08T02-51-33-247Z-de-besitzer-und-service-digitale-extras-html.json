@@ -1,0 +1,2988 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T02:51:33.241Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.live",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.live",
+    "only": [
+      "de-besitzer-und-service-digitale-extras-html",
+      "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+      "de-besitzer-und-service-myvolkswagen-business-html",
+      "de-besitzer-und-service-myvolkswagen-html",
+      "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+      "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+      "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+      "de-california-welt-california-club-html",
+      "de-california-welt-california-erlebnisse-html",
+      "de-california-welt-california-zubehoer-html",
+      "de-connect-pro-dienste-fleet-interface-data-html",
+      "de-connect-pro-dienste-myvolkswagen-business-html",
+      "de-connect-pro-dienste-proactive-service-html",
+      "de-elektrisch-und-autonom-autonomes-fahren-html",
+      "de-elektrisch-und-autonom-autonomous-driving-html",
+      "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+      "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+      "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+      "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "de-kontakt-hilfe-und-dialogcenter-html",
+      "de-promo-multistop-pathfinder-html",
+      "de-unternehmen-75-jahre-bulli-html",
+      "de-unternehmen-fahrzeugabholung-html",
+      "de-unternehmen-karriere-html",
+      "de-unternehmen-nachhaltigkeit-html"
+    ]
+  },
+  "totals": {
+    "pages": 26,
+    "pass": 0,
+    "pixelOnlyPass": 9,
+    "overridePass": 0,
+    "fail": 25,
+    "error": 1,
+    "probeErrors": 0,
+    "failPixel": 15,
+    "failHeight": 9,
+    "failClip": 0,
+    "failContent": 20,
+    "failUnits": 26,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 7,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 6,
+    "referenceUnstable": 1,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-besitzer-und-service-digitale-extras-html",
+      "path": "/de/besitzer-und-service/digitale-extras",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.6,
+      "textPct": 21.07,
+      "heightDelta": -575,
+      "originH": 8909,
+      "edsH": 9484,
+      "alignedPct": 20.6,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 20.6% > 10%",
+        "Δh -575px > 5% of 8909",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 9,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-besitzer-und-service-digitale-extras-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:15.8%",
+        "1500-2000:15.3%",
+        "2500-3000:15.2%",
+        "5000-5500:22.1%",
+        "5500-6000:46.2%",
+        "6000-6500:51.3%",
+        "6500-7000:56.2%",
+        "7000-7500:55.9%",
+        "7500-8000:33.3%",
+        "8000-8500:20.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+      "path": "/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 47.55,
+      "textPct": 48.64,
+      "heightDelta": -925,
+      "originH": 5733,
+      "edsH": 6658,
+      "alignedPct": 47.55,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 47.55% > 10%",
+        "Δh -925px > 5% of 5733",
+        "content MISSING 13 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 13,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:80.6%",
+        "500-1000:48.3%",
+        "1000-1500:45.5%",
+        "1500-2000:44.2%",
+        "2000-2500:55.6%",
+        "2500-3000:39.2%",
+        "3000-3500:67.8%",
+        "3500-4000:17.7%",
+        "4000-4500:62%",
+        "4500-5000:38.8%",
+        "5000-5500:44.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+      "path": "/de/besitzer-und-service/myvolkswagen-business",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 15.77,
+      "textPct": 18.61,
+      "heightDelta": 460,
+      "originH": 6121,
+      "edsH": 5661,
+      "alignedPct": 15.77,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 15.77% > 10%",
+        "Δh 460px > 5% of 6121",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 0 hidden 0 missing 2 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 2,
+        "errors": 1,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-besitzer-und-service-myvolkswagen-business-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:20.2%",
+        "2000-2500:42.2%",
+        "3500-4000:30.6%",
+        "4000-4500:47.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-html",
+      "path": "/de/besitzer-und-service/myvolkswagen",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.98,
+      "textPct": 22.04,
+      "heightDelta": 15,
+      "originH": 4896,
+      "edsH": 4881,
+      "alignedPct": 8.6,
+      "alignedUsed": true,
+      "totalShift": 289,
+      "steps": [
+        {
+          "y": 1465,
+          "shift": -36,
+          "cumulative": -36
+        },
+        {
+          "y": 1540,
+          "shift": -115,
+          "cumulative": -151
+        },
+        {
+          "y": 2366,
+          "shift": 56,
+          "cumulative": -95
+        },
+        {
+          "y": 2935,
+          "shift": -1,
+          "cumulative": -96
+        },
+        {
+          "y": 3319,
+          "shift": 1,
+          "cumulative": -95
+        },
+        {
+          "y": 3884,
+          "shift": 80,
+          "cumulative": -15
+        }
+      ],
+      "offsetBound": 49,
+      "offsetTolerance": 244,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 6 step(s), 289px total — −36px at y=1465, −115px at y=1540, +56px at y=2366, −1px at y=2935, +1px at y=3319, +80px at y=3884 (bound 49px) — over the roster tolerance 244px",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 0 hidden 0 missing 7 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 7,
+        "errors": 1,
+        "requiredOff": 7
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-besitzer-und-service-myvolkswagen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "500-1000:18.1%",
+        "1500-2000:44.1%",
+        "2000-2500:35.2%",
+        "2500-3000:24%",
+        "3000-3500:54.5%",
+        "3500-4000:16.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+      "path": "/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 24.81,
+      "textPct": 19.89,
+      "heightDelta": 8,
+      "originH": 11153,
+      "edsH": 11145,
+      "alignedPct": 4.7,
+      "alignedUsed": true,
+      "totalShift": 246,
+      "steps": [
+        {
+          "y": 0,
+          "shift": -40,
+          "cumulative": -40
+        },
+        {
+          "y": 9393,
+          "shift": -86,
+          "cumulative": -126
+        },
+        {
+          "y": 9637,
+          "shift": 1,
+          "cumulative": -125
+        },
+        {
+          "y": 10345,
+          "shift": -1,
+          "cumulative": -126
+        },
+        {
+          "y": 10720,
+          "shift": 118,
+          "cumulative": -8
+        }
+      ],
+      "offsetBound": 112,
+      "offsetTolerance": 557,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 15 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 246px total, largest step 118px (strict bound 112px, tolerance 557px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 15,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 23,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:56.2%",
+        "500-1000:25%",
+        "1000-1500:23.5%",
+        "1500-2000:31.2%",
+        "2000-2500:24.5%",
+        "3000-3500:30.6%",
+        "4000-4500:25.3%",
+        "4500-5000:23.8%",
+        "5000-5500:40.8%",
+        "5500-6000:19.8%",
+        "7000-7500:17.2%",
+        "7500-8000:23%",
+        "8000-8500:26.5%",
+        "8500-9000:37.4%",
+        "9000-9500:37.1%",
+        "9500-10000:57%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+      "path": "/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden",
+      "template": "article",
+      "origin": "none",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": null,
+      "textPct": null,
+      "heightDelta": null,
+      "originH": null,
+      "edsH": null,
+      "alignedPct": null,
+      "alignedUsed": false,
+      "totalShift": null,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "capture",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "reference-unstable: heights 23471 vs 23441 after priming; not frozen (stardust/replica/gates/all-1440/de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html/reference-unstable.json)",
+        "content MISSING 17 / HIDDEN 0",
+        "units off 0 hidden 0 missing 6 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 17,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 112,
+        "hiddenButtons": 0,
+        "findings": 142,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 6,
+        "errors": 1,
+        "requiredOff": 6
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": "reference-unstable: heights 23471 vs 23441 after priming; not frozen (stardust/replica/gates/all-1440/de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html/reference-unstable.json)"
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+      "path": "/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.35,
+      "textPct": 24.46,
+      "heightDelta": -294,
+      "originH": 8056,
+      "edsH": 8350,
+      "alignedPct": 16.8,
+      "alignedUsed": true,
+      "totalShift": 520,
+      "steps": [
+        {
+          "y": 2211,
+          "shift": 360,
+          "cumulative": 360
+        },
+        {
+          "y": 3818,
+          "shift": -26,
+          "cumulative": 334
+        },
+        {
+          "y": 4013,
+          "shift": -24,
+          "cumulative": 310
+        },
+        {
+          "y": 5597,
+          "shift": -60,
+          "cumulative": 250
+        },
+        {
+          "y": 5735,
+          "shift": 47,
+          "cumulative": 297
+        },
+        {
+          "y": 8053,
+          "shift": -3,
+          "cumulative": 294
+        }
+      ],
+      "offsetBound": 81,
+      "offsetTolerance": 402,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 16.8% (unaligned 23.35%) > 10%",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 0 hidden 0 missing 4 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 4,
+        "errors": 1,
+        "requiredOff": 4
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:36.4%",
+        "2000-2500:40.9%",
+        "2500-3000:37.7%",
+        "3000-3500:35.4%",
+        "3500-4000:42%",
+        "4000-4500:19.8%",
+        "5000-5500:42.7%",
+        "6000-6500:39.7%",
+        "6500-7000:48.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-california-welt-california-club-html",
+      "path": "/de/california-welt/california-club",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 38.12,
+      "textPct": 33.84,
+      "heightDelta": -852,
+      "originH": 6270,
+      "edsH": 7122,
+      "alignedPct": 38.12,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 38.12% > 10%",
+        "Δh -852px > 5% of 6270",
+        "content MISSING 2 / HIDDEN 0",
+        "units off 0 hidden 0 missing 8 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 8,
+        "errors": 1,
+        "requiredOff": 8
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-california-welt-california-club-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:37.4%",
+        "1500-2000:56.2%",
+        "2000-2500:59.5%",
+        "2500-3000:54.4%",
+        "3000-3500:62%",
+        "3500-4000:68.9%",
+        "4000-4500:28.6%",
+        "4500-5000:57.4%",
+        "5500-6000:46.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-california-welt-california-erlebnisse-html",
+      "path": "/de/california-welt/california-erlebnisse",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.56,
+      "textPct": 13.09,
+      "heightDelta": -17,
+      "originH": 9563,
+      "edsH": 9580,
+      "alignedPct": 2.09,
+      "alignedUsed": true,
+      "totalShift": 25,
+      "steps": [
+        {
+          "y": 2897,
+          "shift": -3,
+          "cumulative": -3
+        },
+        {
+          "y": 6459,
+          "shift": 20,
+          "cumulative": 17
+        },
+        {
+          "y": 6916,
+          "shift": 1,
+          "cumulative": 18
+        },
+        {
+          "y": 7333,
+          "shift": -1,
+          "cumulative": 17
+        }
+      ],
+      "offsetBound": 96,
+      "offsetTolerance": 478,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0",
+        "units off 0 hidden 0 missing 4 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 16,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 4,
+        "errors": 1,
+        "requiredOff": 4
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-california-welt-california-erlebnisse-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:21.6%",
+        "4000-4500:23.1%",
+        "4500-5000:18.7%",
+        "6500-7000:17.4%",
+        "8000-8500:20.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-california-welt-california-zubehoer-html",
+      "path": "/de/california-welt/california-zubehoer",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 44.52,
+      "textPct": 40.74,
+      "heightDelta": -585,
+      "originH": 9877,
+      "edsH": 10462,
+      "alignedPct": 43.81,
+      "alignedUsed": true,
+      "totalShift": 995,
+      "steps": [
+        {
+          "y": 2930,
+          "shift": -65,
+          "cumulative": -65
+        },
+        {
+          "y": 4426,
+          "shift": -65,
+          "cumulative": -130
+        },
+        {
+          "y": 5845,
+          "shift": -49,
+          "cumulative": -179
+        },
+        {
+          "y": 7989,
+          "shift": 530,
+          "cumulative": 351
+        },
+        {
+          "y": 8952,
+          "shift": -26,
+          "cumulative": 325
+        },
+        {
+          "y": 9877,
+          "shift": 260,
+          "cumulative": 585
+        }
+      ],
+      "offsetBound": 99,
+      "offsetTolerance": 493,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 43.81% (unaligned 44.52%) > 10%",
+        "Δh -585px > 5% of 9877",
+        "content MISSING 1 / HIDDEN 0 (+1 control state)",
+        "units off 0 hidden 0 missing 3 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 23,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 3,
+        "within": 9,
+        "off": 0,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 1,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-california-welt-california-zubehoer-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:75.6%",
+        "1500-2000:76.5%",
+        "2000-2500:84.9%",
+        "2500-3000:38.2%",
+        "3000-3500:62.8%",
+        "3500-4000:23.7%",
+        "4000-4500:26.9%",
+        "4500-5000:60.4%",
+        "5000-5500:38.8%",
+        "5500-6000:39.4%",
+        "6000-6500:51.1%",
+        "6500-7000:39.4%",
+        "7000-7500:56.9%",
+        "7500-8000:63.7%",
+        "8000-8500:47.2%",
+        "8500-9000:35%",
+        "9000-9500:44.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+      "path": "/de/connect-pro-dienste/fleet-interface-data",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.65,
+      "textPct": 17.12,
+      "heightDelta": -38,
+      "originH": 7407,
+      "edsH": 7445,
+      "alignedPct": 5.6,
+      "alignedUsed": true,
+      "totalShift": 40,
+      "steps": [
+        {
+          "y": 3492,
+          "shift": 21,
+          "cumulative": 21
+        },
+        {
+          "y": 4039,
+          "shift": 17,
+          "cumulative": 38
+        },
+        {
+          "y": 6210,
+          "shift": -1,
+          "cumulative": 37
+        },
+        {
+          "y": 6550,
+          "shift": 1,
+          "cumulative": 38
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 370,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 2 / HIDDEN 0",
+        "units off 12 hidden 0 missing 2"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 13,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 12,
+        "off": 12,
+        "hidden": 0,
+        "missing": 2,
+        "errors": 0,
+        "requiredOff": 14
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-connect-pro-dienste-fleet-interface-data-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:41.1%",
+        "5500-6000:27%",
+        "6000-6500:22.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+      "path": "/de/connect-pro-dienste/myvolkswagen-business",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.15,
+      "textPct": 13.66,
+      "heightDelta": -53,
+      "originH": 6082,
+      "edsH": 6135,
+      "alignedPct": 1.75,
+      "alignedUsed": true,
+      "totalShift": 65,
+      "steps": [
+        {
+          "y": 2102,
+          "shift": 37,
+          "cumulative": 37
+        },
+        {
+          "y": 3237,
+          "shift": 18,
+          "cumulative": 55
+        },
+        {
+          "y": 3481,
+          "shift": -1,
+          "cumulative": 54
+        },
+        {
+          "y": 3994,
+          "shift": 1,
+          "cumulative": 55
+        },
+        {
+          "y": 4332,
+          "shift": -1,
+          "cumulative": 54
+        },
+        {
+          "y": 4746,
+          "shift": -1,
+          "cumulative": 53
+        },
+        {
+          "y": 5488,
+          "shift": 1,
+          "cumulative": 54
+        },
+        {
+          "y": 5529,
+          "shift": -1,
+          "cumulative": 53
+        },
+        {
+          "y": 5627,
+          "shift": 1,
+          "cumulative": 54
+        },
+        {
+          "y": 5734,
+          "shift": -1,
+          "cumulative": 53
+        },
+        {
+          "y": 5820,
+          "shift": 1,
+          "cumulative": 54
+        },
+        {
+          "y": 5903,
+          "shift": -1,
+          "cumulative": 53
+        }
+      ],
+      "offsetBound": 61,
+      "offsetTolerance": 304,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 2 / HIDDEN 0",
+        "units off 12 hidden 0 missing 13"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 65px total, largest step 37px (strict bound 61px, tolerance 304px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 12,
+        "off": 12,
+        "hidden": 0,
+        "missing": 13,
+        "errors": 0,
+        "requiredOff": 25
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-connect-pro-dienste-myvolkswagen-business-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:21%",
+        "2500-3000:21%",
+        "3500-4000:17.8%",
+        "4500-5000:30.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-connect-pro-dienste-proactive-service-html",
+      "path": "/de/connect-pro-dienste/proactive-service",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.6,
+      "textPct": 15.02,
+      "heightDelta": 82,
+      "originH": 8497,
+      "edsH": 8415,
+      "alignedPct": 4.15,
+      "alignedUsed": true,
+      "totalShift": 118,
+      "steps": [
+        {
+          "y": 4225,
+          "shift": -90,
+          "cumulative": -90
+        },
+        {
+          "y": 5628,
+          "shift": 17,
+          "cumulative": -73
+        },
+        {
+          "y": 6394,
+          "shift": -8,
+          "cumulative": -81
+        },
+        {
+          "y": 7144,
+          "shift": -1,
+          "cumulative": -82
+        },
+        {
+          "y": 7912,
+          "shift": 1,
+          "cumulative": -81
+        },
+        {
+          "y": 7953,
+          "shift": -1,
+          "cumulative": -82
+        }
+      ],
+      "offsetBound": 85,
+      "offsetTolerance": 424,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 9 / HIDDEN 0 (+3 control state)",
+        "units off 3 hidden 0 missing 11"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 118px total, largest step 90px (strict bound 85px, tolerance 424px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 9,
+        "hidden": 0,
+        "controlState": 3,
+        "missingButtons": 22,
+        "hiddenButtons": 0,
+        "findings": 43,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 24,
+        "off": 3,
+        "hidden": 0,
+        "missing": 11,
+        "errors": 0,
+        "requiredOff": 14
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 152,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.03%)",
+      "reference": "stardust/replica/gates/all-1440/de-connect-pro-dienste-proactive-service-html",
+      "noiseFloor": 0.03,
+      "variableRows": 152,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:26.9%",
+        "4500-5000:47.8%",
+        "5500-6000:20.9%",
+        "6000-6500:18.8%",
+        "6500-7000:40.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+      "path": "/de/elektrisch-und-autonom/autonomes-fahren",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.47,
+      "textPct": 20.44,
+      "heightDelta": -124,
+      "originH": 9660,
+      "edsH": 9784,
+      "alignedPct": 9.79,
+      "alignedUsed": true,
+      "totalShift": 308,
+      "steps": [
+        {
+          "y": 898,
+          "shift": 20,
+          "cumulative": 20
+        },
+        {
+          "y": 4538,
+          "shift": 116,
+          "cumulative": 136
+        },
+        {
+          "y": 4689,
+          "shift": -1,
+          "cumulative": 135
+        },
+        {
+          "y": 5427,
+          "shift": -19,
+          "cumulative": 116
+        },
+        {
+          "y": 6107,
+          "shift": -1,
+          "cumulative": 115
+        },
+        {
+          "y": 6353,
+          "shift": -40,
+          "cumulative": 75
+        },
+        {
+          "y": 6487,
+          "shift": -19,
+          "cumulative": 56
+        },
+        {
+          "y": 7173,
+          "shift": -1,
+          "cumulative": 55
+        },
+        {
+          "y": 7551,
+          "shift": -10,
+          "cumulative": 45
+        },
+        {
+          "y": 7897,
+          "shift": -1,
+          "cumulative": 44
+        },
+        {
+          "y": 8711,
+          "shift": 80,
+          "cumulative": 124
+        }
+      ],
+      "offsetBound": 97,
+      "offsetTolerance": 483,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 308px total, largest step 116px (strict bound 97px, tolerance 483px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 11,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 312,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.04%)",
+      "reference": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-autonomes-fahren-html",
+      "noiseFloor": 0.04,
+      "variableRows": 312,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:20.7%",
+        "3000-3500:30.7%",
+        "3500-4000:24.8%",
+        "4000-4500:44.9%",
+        "4500-5000:32.5%",
+        "5000-5500:23.2%",
+        "5500-6000:44.5%",
+        "6000-6500:46.2%",
+        "6500-7000:25.4%",
+        "8000-8500:39.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+      "path": "/de/elektrisch-und-autonom/autonomous-driving",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.86,
+      "textPct": 21.86,
+      "heightDelta": -66,
+      "originH": 8626,
+      "edsH": 8692,
+      "alignedPct": 18.34,
+      "alignedUsed": true,
+      "totalShift": 330,
+      "steps": [
+        {
+          "y": 1728,
+          "shift": -132,
+          "cumulative": -132
+        },
+        {
+          "y": 4253,
+          "shift": 116,
+          "cumulative": -16
+        },
+        {
+          "y": 6786,
+          "shift": 2,
+          "cumulative": -14
+        },
+        {
+          "y": 7677,
+          "shift": 80,
+          "cumulative": 66
+        }
+      ],
+      "offsetBound": 86,
+      "offsetTolerance": 431,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 18.34% (unaligned 23.86%) > 10%",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 10,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 212,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.03%)",
+      "reference": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-autonomous-driving-html",
+      "noiseFloor": 0.03,
+      "variableRows": 212,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:28.4%",
+        "2000-2500:33.6%",
+        "2500-3000:38.9%",
+        "3000-3500:36.6%",
+        "3500-4000:75.4%",
+        "4000-4500:26.7%",
+        "5000-5500:40.1%",
+        "5500-6000:52.8%",
+        "7000-7500:27.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "path": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.06,
+      "textPct": 30.93,
+      "heightDelta": 343,
+      "originH": 11671,
+      "edsH": 11328,
+      "alignedPct": 18.46,
+      "alignedUsed": true,
+      "totalShift": 691,
+      "steps": [
+        {
+          "y": 1652,
+          "shift": -22,
+          "cumulative": -22
+        },
+        {
+          "y": 2369,
+          "shift": 147,
+          "cumulative": 125
+        },
+        {
+          "y": 3628,
+          "shift": -125,
+          "cumulative": 0
+        },
+        {
+          "y": 7483,
+          "shift": 26,
+          "cumulative": 26
+        },
+        {
+          "y": 9467,
+          "shift": -321,
+          "cumulative": -295
+        },
+        {
+          "y": 9826,
+          "shift": -49,
+          "cumulative": -344
+        },
+        {
+          "y": 10625,
+          "shift": 1,
+          "cumulative": -343
+        }
+      ],
+      "offsetBound": 117,
+      "offsetTolerance": 583,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 18.46% (unaligned 23.06%) > 10%",
+        "content MISSING 13 / HIDDEN 0",
+        "units off 26 hidden 0 missing 3 — 1 selector error(s): div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 13,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 16,
+        "hiddenButtons": 0,
+        "findings": 59,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 0,
+        "off": 26,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 1,
+        "requiredOff": 29
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-elektromobilitaet-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:27.5%",
+        "2000-2500:37.9%",
+        "2500-3000:60.5%",
+        "3000-3500:23.8%",
+        "4000-4500:38%",
+        "5000-5500:25.4%",
+        "5500-6000:22.6%",
+        "7500-8000:38.4%",
+        "8000-8500:17%",
+        "8500-9000:23.9%",
+        "9000-9500:56.1%",
+        "9500-10000:65.2%",
+        "10000-10500:45%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+      "path": "/de/elektrisch-und-autonom/reichweite-und-ladeloesungen",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 36.56,
+      "textPct": 30.87,
+      "heightDelta": -134,
+      "originH": 4776,
+      "edsH": 4910,
+      "alignedPct": 36.56,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 36.56% > 10%",
+        "content MISSING 2 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:18.5%",
+        "500-1000:58.6%",
+        "1000-1500:28.6%",
+        "1500-2000:83.6%",
+        "2000-2500:37.5%",
+        "2500-3000:67.5%",
+        "3000-3500:31.9%",
+        "3500-4000:16%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+      "path": "/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 39.61,
+      "textPct": 33.1,
+      "heightDelta": -1889,
+      "originH": 6237,
+      "edsH": 8126,
+      "alignedPct": 39.61,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 39.61% > 10%",
+        "Δh -1889px > 5% of 6237",
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 12,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:19.5%",
+        "1000-1500:28.3%",
+        "1500-2000:50.2%",
+        "2000-2500:82.9%",
+        "2500-3000:42.2%",
+        "3000-3500:38.6%",
+        "3500-4000:58%",
+        "4000-4500:37.6%",
+        "4500-5000:41.3%",
+        "5000-5500:50.4%",
+        "5500-6000:34.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+      "path": "/de/kauf-und-finanzierung/online-fahrzeugbewertung",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.05,
+      "textPct": 16.98,
+      "heightDelta": 1020,
+      "originH": 4725,
+      "edsH": 3705,
+      "alignedPct": 13.05,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 13.05% > 10%",
+        "Δh 1020px > 5% of 4725",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the served side (5 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 1,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 9,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:56.7%",
+        "3000-3500:31.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "path": "/de/kauf-und-finanzierung/wartungsvertraege",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.13,
+      "textPct": 12.09,
+      "heightDelta": -3192,
+      "originH": 8782,
+      "edsH": 11974,
+      "alignedPct": 6.13,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "Δh -3192px > 5% of 8782",
+        "content MISSING 17 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 17,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 17,
+        "hiddenButtons": 0,
+        "findings": 42,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 1,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-kauf-und-finanzierung-wartungsvertraege-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "7000-7500:39.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+      "path": "/de/kontakt/hilfe-und-dialogcenter",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.27,
+      "textPct": 23.56,
+      "heightDelta": -532,
+      "originH": 5442,
+      "edsH": 5974,
+      "alignedPct": 16.27,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 16.27% > 10%",
+        "Δh -532px > 5% of 5442",
+        "content MISSING 2 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-kontakt-hilfe-und-dialogcenter-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:26.8%",
+        "3000-3500:36.7%",
+        "3500-4000:24.2%",
+        "4000-4500:39.1%",
+        "4500-5000:42.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-promo-multistop-pathfinder-html",
+      "path": "/de/promo/multistop-pathfinder",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.17,
+      "textPct": 13.87,
+      "heightDelta": -7,
+      "originH": 7350,
+      "edsH": 7357,
+      "alignedPct": 3.22,
+      "alignedUsed": true,
+      "totalShift": 175,
+      "steps": [
+        {
+          "y": 1239,
+          "shift": 6,
+          "cumulative": 6
+        },
+        {
+          "y": 3195,
+          "shift": -82,
+          "cumulative": -76
+        },
+        {
+          "y": 4216,
+          "shift": 1,
+          "cumulative": -75
+        },
+        {
+          "y": 4519,
+          "shift": -1,
+          "cumulative": -76
+        },
+        {
+          "y": 5035,
+          "shift": 1,
+          "cumulative": -75
+        },
+        {
+          "y": 6021,
+          "shift": 1,
+          "cumulative": -74
+        },
+        {
+          "y": 6297,
+          "shift": 81,
+          "cumulative": 7
+        },
+        {
+          "y": 6703,
+          "shift": 1,
+          "cumulative": 8
+        },
+        {
+          "y": 6858,
+          "shift": -1,
+          "cumulative": 7
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 367,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 3 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 175px total, largest step 82px (strict bound 74px, tolerance 367px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 1,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-promo-multistop-pathfinder-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:29.9%",
+        "4500-5000:32.3%",
+        "5000-5500:26.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-unternehmen-75-jahre-bulli-html",
+      "path": "/de/unternehmen/75-jahre-bulli",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 42.77,
+      "textPct": 26.47,
+      "heightDelta": 168,
+      "originH": 6671,
+      "edsH": 6503,
+      "alignedPct": 19.18,
+      "alignedUsed": true,
+      "totalShift": 328,
+      "steps": [
+        {
+          "y": 2469,
+          "shift": -248,
+          "cumulative": -248
+        },
+        {
+          "y": 5755,
+          "shift": 80,
+          "cumulative": -168
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 333,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 19.18% (unaligned 42.77%) > 10%",
+        "content MISSING 6 / HIDDEN 0",
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 6,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 20,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-unternehmen-75-jahre-bulli-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:82.9%",
+        "500-1000:49.1%",
+        "2000-2500:32.7%",
+        "2500-3000:45.5%",
+        "3000-3500:65.7%",
+        "3500-4000:64.6%",
+        "4000-4500:51.2%",
+        "4500-5000:65.3%",
+        "5000-5500:74.4%",
+        "6500-6503:21.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-unternehmen-fahrzeugabholung-html",
+      "path": "/de/unternehmen/fahrzeugabholung",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 26.3,
+      "textPct": 23.38,
+      "heightDelta": 328,
+      "originH": 8781,
+      "edsH": 8453,
+      "alignedPct": 13.36,
+      "alignedUsed": true,
+      "totalShift": 472,
+      "steps": [
+        {
+          "y": 2335,
+          "shift": -61,
+          "cumulative": -61
+        },
+        {
+          "y": 2994,
+          "shift": -224,
+          "cumulative": -285
+        },
+        {
+          "y": 5817,
+          "shift": -80,
+          "cumulative": -365
+        },
+        {
+          "y": 6922,
+          "shift": -35,
+          "cumulative": -400
+        },
+        {
+          "y": 7626,
+          "shift": 72,
+          "cumulative": -328
+        }
+      ],
+      "offsetBound": 88,
+      "offsetTolerance": 439,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 13.36% (unaligned 26.3%) > 10%",
+        "content MISSING 1 / HIDDEN 0",
+        "units off 23 hidden 0 missing 14"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 5,
+        "hiddenButtons": 0,
+        "findings": 10,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 18,
+        "off": 23,
+        "hidden": 0,
+        "missing": 14,
+        "errors": 0,
+        "requiredOff": 37
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-unternehmen-fahrzeugabholung-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:57.3%",
+        "3000-3500:26.6%",
+        "3500-4000:46.2%",
+        "4000-4500:51.7%",
+        "4500-5000:60.2%",
+        "6000-6500:60.9%",
+        "6500-7000:54.4%",
+        "7000-7500:50.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-unternehmen-karriere-html",
+      "path": "/de/unternehmen/karriere",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.02,
+      "textPct": 5.28,
+      "heightDelta": -80,
+      "originH": 3797,
+      "edsH": 3877,
+      "alignedPct": 1.02,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 0 — 2 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches); div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 0,
+        "within": 0,
+        "off": 0,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 2,
+        "requiredOff": 0
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-unternehmen-karriere-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "de-unternehmen-nachhaltigkeit-html",
+      "path": "/de/unternehmen/nachhaltigkeit",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 19.66,
+      "textPct": 17.49,
+      "heightDelta": -40,
+      "originH": 6027,
+      "edsH": 6067,
+      "alignedPct": 4.04,
+      "alignedUsed": true,
+      "totalShift": 122,
+      "steps": [
+        {
+          "y": 1073,
+          "shift": -38,
+          "cumulative": -38
+        },
+        {
+          "y": 1232,
+          "shift": -2,
+          "cumulative": -40
+        },
+        {
+          "y": 4521,
+          "shift": -1,
+          "cumulative": -41
+        },
+        {
+          "y": 5057,
+          "shift": 81,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 60,
+      "offsetTolerance": 301,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 1 / HIDDEN 0",
+        "units off 0 hidden 0 missing 8 — 1 selector error(s): [data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 122px total, largest step 81px (strict bound 60px, tolerance 301px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 8,
+        "errors": 1,
+        "requiredOff": 8
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-unternehmen-nachhaltigkeit-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:23.2%",
+        "1500-2000:27.5%",
+        "2000-2500:39.2%",
+        "2500-3000:35.7%",
+        "3000-3500:31.5%",
+        "4000-4500:19.1%",
+        "4500-5000:37.1%"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,882 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-07T10:55:25.437Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.json (100)",
+      "stardust/current/pages/de-html.html",
+      "stardust/replica/sizing.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.10.0",
+    "notes": [
+      "palette/type/motifs aggregated across all 100 pages at 1440 and 360 (style-census)",
+      "home-only radius mode equals cross-page mode (12px)",
+      "heading levels computed from census per-page headings at 1440 excluding footer/disclaimer headings"
+    ]
+  },
+  "site": {
+    "name": "Volkswagen Nutzfahrzeuge",
+    "tagline": "Die offizielle Website von Volkswagen Nutzfahrzeuge. Informationen zu aktuellen Modellen, Angebote & Aktionen, Kundenportal, Service und Zubehör.",
+    "originUrl": "https://www.volkswagen-nutzfahrzeuge.de",
+    "locale": "de-DE",
+    "platform": "AEM (VW ngw18 frontend, React feature apps, styled-components)"
+  },
+  "origins": [
+    {
+      "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+      "role": "primary",
+      "pages": 100,
+      "contributes": [
+        "logo",
+        "palette",
+        "type",
+        "motifs",
+        "voice",
+        "systemComponents"
+      ]
+    }
+  ],
+  "logo": {
+    "kind": "inline-svg",
+    "path": "stardust/current/assets/logo.svg",
+    "sourceUrl": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+    "selector": "header a[href=\"/de.html\"] svg",
+    "alt": "Volkswagen Nutzfahrzeuge",
+    "fill": "currentColor",
+    "size": "24x24 viewBox",
+    "wordmark": "text \"Nutzfahrzeuge\" set beside the roundel in the top bar",
+    "notes": "census logo chain found none (inline SVG in nav link); located in rendered DOM"
+  },
+  "favicon": {
+    "path": "stardust/current/assets/favicon.png",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/favicons/favicon-32x32.png"
+  },
+  "palette": [
+    {
+      "value": "#f6f5f2",
+      "role": "background",
+      "name": "light-beige",
+      "customProperty": "--sd-vw-light-beige_sdColor",
+      "weight": 1269,
+      "usage": {
+        "background": 1197,
+        "border": 24,
+        "link": 24,
+        "text": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+          "selector": "#reactmount > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz.html",
+          "selector": "#reactmount > div > div",
+          "prop": "background"
+        }
+      ],
+      "notes": "page canvas"
+    },
+    {
+      "value": "#ffffff",
+      "role": "surface",
+      "name": "white",
+      "customProperty": "--sd-vw-white_sdColor",
+      "weight": 4326,
+      "usage": {
+        "background": 1707,
+        "text": 1949,
+        "button-background": 57,
+        "button-text": 227,
+        "link": 91,
+        "border": 37,
+        "button-border": 37,
+        "heading": 221
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html?---=%7B%22haendler-werkstatt_autohaus-albertsmeyer-nordhausen_featureappsection_33%22%3A%22%2F%22%7D",
+          "selector": "header",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen.html?---=%7B%22haendler-werkstatt_autohaus-albertsmeyer-nordhausen_featureappsection_33%22%3A%22%2F%22%7D",
+          "selector": "div > div > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div",
+          "prop": "background"
+        }
+      ],
+      "notes": "cards, header, panels"
+    },
+    {
+      "value": "#1b2236",
+      "role": "text",
+      "name": "dark-blue",
+      "customProperty": "--sd-vw-dark-blue_sdColor",
+      "weight": 25845,
+      "usage": {
+        "text": 20086,
+        "link": 1050,
+        "button-text": 68,
+        "background": 130,
+        "heading": 4511
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz.html",
+          "selector": "nav > ol > li:nth-of-type(2) > div > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz.html",
+          "selector": "div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > h1 > span > b",
+          "prop": "text"
+        }
+      ],
+      "notes": "body and heading text"
+    },
+    {
+      "value": "#293043",
+      "role": "primary",
+      "name": "midnight",
+      "customProperty": "--sd-vw-midnight_sdColor",
+      "weight": 15291,
+      "usage": {
+        "text": 10237,
+        "link": 2654,
+        "border": 760,
+        "background": 284,
+        "button-background": 190,
+        "button-border": 582,
+        "button-text": 584
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+          "selector": "nav > div:nth-of-type(1) > a > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz.html",
+          "selector": "nav > div:nth-of-type(1) > a > span",
+          "prop": "text"
+        }
+      ],
+      "notes": "primary buttons, links, outlines"
+    },
+    {
+      "value": "#484e5f",
+      "role": "text-secondary",
+      "name": "slate-gray",
+      "customProperty": "--sd-vw-slate-gray_sdColor",
+      "weight": 2285,
+      "usage": {
+        "text": 2074,
+        "button-text": 11,
+        "heading": 200
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz.html",
+          "selector": "div:nth-of-type(2) > div:nth-of-type(3) > div > section > div > ol > li:nth-of-type(1) > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html",
+          "selector": "div:nth-of-type(2) > div:nth-of-type(3) > div > section > div > ol > li > span",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#d0d1d5",
+      "role": "border",
+      "name": "border-gray",
+      "customProperty": "--sd-vw-border-gray_sdColor",
+      "weight": 3524,
+      "usage": {
+        "border": 2515,
+        "text": 673,
+        "background": 333,
+        "button-background": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/cookie.html",
+          "selector": "header",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/wartungsvertraege.html",
+          "selector": "main > div > div > div:nth-of-type(1) > div > div",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#e5e6e8",
+      "role": "surface-muted",
+      "name": "light-gray",
+      "customProperty": "--sd-vw-light-gray_sdColor",
+      "weight": 785,
+      "usage": {
+        "background": 773,
+        "border": 10,
+        "button-background": 2
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/elektromobilitaet.html",
+          "selector": "div > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/california.html",
+          "selector": "div > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+          "prop": "background"
+        }
+      ],
+      "notes": "skeleton/placeholder and muted panels (#e7e8ea declared)"
+    },
+    {
+      "value": "#ccbdab",
+      "role": "accent",
+      "name": "warm-beige",
+      "customProperty": "--sd-vw-warm-beige_sdColor",
+      "weight": 2,
+      "usage": {
+        "background": 2
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html",
+          "selector": "div > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+          "prop": "background"
+        }
+      ],
+      "notes": "hover background of buttons and links on dark"
+    },
+    {
+      "value": "#733e01",
+      "role": "accent-hover",
+      "name": "orange-brown",
+      "customProperty": "--sd-vw-orange-brown_sdColor",
+      "weight": 200,
+      "usage": {
+        "text": 200
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+          "selector": "nav > ul > li:nth-of-type(14) > span > a > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html",
+          "selector": "nav > ul > li:nth-of-type(14) > span > a > span",
+          "prop": "text"
+        }
+      ],
+      "notes": "link hover text"
+    },
+    {
+      "value": "#ffd100",
+      "role": "highlight",
+      "name": "yellow",
+      "customProperty": null,
+      "weight": 130,
+      "usage": {
+        "background": 130
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/asa-autohaus-halle.html",
+          "selector": "div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/aswautomobile-weinsberg.html",
+          "selector": "div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+          "prop": "background"
+        }
+      ],
+      "notes": "badges / Störer (130 nodes)"
+    },
+    {
+      "value": "#000000",
+      "role": "black",
+      "name": "black",
+      "customProperty": "--sd-vw-black_sdColor",
+      "weight": 371,
+      "usage": {
+        "text": 156,
+        "border": 34,
+        "background": 173,
+        "button-text": 6,
+        "link": 2
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+          "selector": "#item_0-carousel-tab-0 > div > div:nth-of-type(2) > span",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+          "selector": "#item_0-carousel-tab-0",
+          "prop": "border"
+        }
+      ],
+      "notes": "stage media backgrounds"
+    },
+    {
+      "value": "#a1a4ac",
+      "role": "border-strong",
+      "name": "muted-gray",
+      "customProperty": "--sd-vw-muted-gray_sdColor",
+      "weight": 117,
+      "usage": {
+        "border": 113,
+        "button-border": 2,
+        "button-text": 1,
+        "text": 1
+      },
+      "sources": [
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html",
+          "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(3) > div > div > div > button",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html",
+          "selector": "div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div > div > button",
+          "prop": "border"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "vw-head",
+      "stack": "\"vw-head\", sans-serif",
+      "weights": [
+        200,
+        400,
+        700
+      ],
+      "sizes": [
+        "47.712px",
+        "34.496px",
+        "25.856px",
+        "18.08px",
+        "14.08px"
+      ],
+      "lineHeights": [
+        1.2
+      ],
+      "letterSpacing": [
+        "-0.63424px",
+        "-0.36992px",
+        "-0.19712px",
+        "-0.0416px",
+        "0.5px"
+      ],
+      "sourceSelectors": [
+        "h1",
+        "h2",
+        "h3",
+        "h4"
+      ],
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": "47.712px",
+          "fontWeight": 200,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.63424px",
+          "mobile": {
+            "fontSize": "40px",
+            "lineHeight": 1.2,
+            "letterSpacing": "-0.48px"
+          }
+        },
+        "h2": {
+          "fontSize": "34.496px",
+          "fontWeight": 200,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.36992px",
+          "mobile": {
+            "fontSize": "28px"
+          },
+          "notes": "section titles; 47.712px/200 when used as stage headline; 14.08px/700 uppercase-style eyebrow variant (0.5px tracking) on 304 nodes"
+        },
+        "h3": {
+          "fontSize": "25.856px",
+          "fontWeight": 200,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.19712px",
+          "mobile": {
+            "fontSize": "22.08px"
+          },
+          "notes": "teaser titles also 18.08px 200/700"
+        },
+        "h4": {
+          "fontSize": "25.856px",
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.19712px",
+          "mobile": {
+            "fontSize": "22.08px"
+          }
+        },
+        "h5": {
+          "fontSize": "16px",
+          "fontWeight": 700,
+          "lineHeight": 1.2
+        },
+        "h6": {
+          "fontSize": "18px",
+          "fontWeight": 700,
+          "lineHeight": 1.15
+        }
+      }
+    },
+    "bodyFamily": {
+      "name": "vw-text",
+      "stack": "\"vw-text\", sans-serif",
+      "weights": [
+        400,
+        700
+      ],
+      "sizes": [
+        "16px",
+        "20.496px",
+        "18.08px"
+      ],
+      "lineHeights": [
+        1.5,
+        1.15
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "p",
+        "li",
+        "a",
+        "button"
+      ],
+      "notes": "lead copy 20.496px/30.744px at 1440, 18.08px/27.12px at 360"
+    },
+    "monoFamily": null,
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.383,
+        1.334,
+        1.43,
+        1.284
+      ],
+      "matchedScale": null,
+      "notes": "47.712/34.496/25.856/18.08/14.08 — near 1.33–1.43 steps, fluid between 360 and 1440 (40/28/22.08 at 360)"
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-light.woff2",
+        "family": "vw-head",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/vwhead-light.woff2",
+        "sourceCssRule": "@font-face { font-family: 'vw-head'; font-weight: 200; font-display: swap; src: url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-light.woff2') format('woff2'), url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-light.woff') format('woff'); }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-regular.woff2",
+        "family": "vw-head",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/vwhead-regular.woff2",
+        "sourceCssRule": "@font-face { font-family: 'vw-head'; font-weight: 400; font-display: swap; src: url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-regular.woff2') format('woff2'), url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-regular.woff') format('woff'); }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-bold.woff2",
+        "family": "vw-head",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/vwhead-bold.woff2",
+        "sourceCssRule": "@font-face { font-family: 'vw-head'; font-weight: 700; font-display: swap; src: url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-bold.woff2') format('woff2'), url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwhead-bold.woff') format('woff'); }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwtext-regular.woff2",
+        "family": "vw-text",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/vwtext-regular.woff2",
+        "sourceCssRule": "@font-face { font-family: 'vw-text'; font-weight: 400; font-display: swap; src: url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwtext-regular.woff2') format('woff2'), url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwtext-regular.woff') format('woff'); }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwtext-bold.woff2",
+        "family": "vw-text",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/vwtext-bold.woff2",
+        "sourceCssRule": "@font-face { font-family: 'vw-text'; font-weight: 700; font-display: swap; src: url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwtext-bold.woff2') format('woff2'), url('/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/fonts/vwtext-bold.woff') format('woff'); }",
+        "licensingFlag": "private"
+      }
+    ],
+    "unusedFaces": [
+      "beiruti (vw-text-ar)",
+      "roboto-vietnamese-latin-ext (roboto-vi)",
+      "embeddedserviceiconfont (chat widget)"
+    ]
+  },
+  "spacing": {
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      64
+    ],
+    "containerMaxWidth": "1163px",
+    "notes": "scale inferred from observed paddings (button 0 32px / 0 20px, header 64px); content caps in stardust/replica/sizing.json"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "12px",
+      "secondary": "8px",
+      "pill": "100px",
+      "mode": "12px",
+      "values": [
+        {
+          "value": "12px",
+          "count": 2480
+        },
+        {
+          "value": "100px",
+          "count": 1802
+        },
+        {
+          "value": "50%",
+          "count": 1543
+        },
+        {
+          "value": "8px",
+          "count": 878
+        },
+        {
+          "value": "20px",
+          "count": 595
+        },
+        {
+          "value": "32px",
+          "count": 342
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "value": "rgba(49, 25, 2, 0.06) 0px 2px 4px 0px",
+        "uses": "card",
+        "count": 516,
+        "sources": [
+          {
+            "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+            "selector": "#cspfa_-content-0 > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1)"
+          },
+          {
+            "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+            "selector": "#cspfa_-content-0 > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "value": "rgb(161, 164, 172) 0px 0px 0px 1px",
+        "uses": "outline",
+        "count": 86,
+        "sources": [
+          {
+            "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/Angebotsanfrage_Accordion.html?---=%7B%22formulare_Angebotsanfrage_Accordion_featureappsection%40%24dealer-selector%22%3A%22%2F%22%7D",
+            "selector": "div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div > label:nth-of-type(1)"
+          },
+          {
+            "url": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/Angebotsanfrage_Accordion.html?---=%7B%22formulare_Angebotsanfrage_Accordion_featureappsection%40%24dealer-selector%22%3A%22%2F%22%7D",
+            "selector": "div > div:nth-of-type(2) > div > div > div > div:nth-of-type(1) > div > label:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.12) 0px 2px 8px 0px",
+        "uses": "raised",
+        "count": 8,
+        "sources": [
+          {
+            "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy-california.html",
+            "selector": "#Visualizer_Feature_app > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > button"
+          },
+          {
+            "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy-california.html",
+            "selector": "#Visualizer_Feature_app > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(3) > button"
+          }
+        ]
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(90deg, rgb(231, 232, 234) 0px, rgb(255, 255, 255) 60px, rgb(231, 232, 234) 120px)",
+        "count": 320,
+        "notes": "skeleton shimmer while feature apps load"
+      },
+      {
+        "value": "linear-gradient(rgba(246, 245, 242, 0) 0%, rgb(246, 245, 242) 70%, rgb(246, 245, 242) 100%)",
+        "count": 134,
+        "notes": null
+      },
+      {
+        "value": "linear-gradient(rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.7) 45%, rgba(0, 0, 0, 0))",
+        "count": 98,
+        "notes": null
+      },
+      {
+        "value": "linear-gradient(rgb(34, 41, 61) 0%, rgb(17, 25, 46) 100%)",
+        "count": 50,
+        "notes": null
+      }
+    ],
+    "patterns": [
+      "pill buttons (100px radius, 1px outline or solid midnight)",
+      "rounded 12px image/teaser cards",
+      "full-bleed media stage with headline + pill CTAs",
+      "light-weight (200) large headlines with bold (700) emphasis span",
+      "beige canvas (#f6f5f2) with white cards"
+    ],
+    "hover": [
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgb(41, 48, 67)"
+        },
+        "to": {
+          "color": "rgb(115, 62, 1)"
+        },
+        "count": 227
+      },
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgb(255, 255, 255)"
+        },
+        "to": {
+          "color": "rgb(204, 189, 171)"
+        },
+        "count": 48
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgb(41, 48, 67)",
+          "color": "rgb(255, 255, 255)",
+          "borderColor": "rgb(255, 255, 255)"
+        },
+        "to": {
+          "backgroundColor": "rgb(204, 189, 171)",
+          "color": "rgb(27, 34, 54)",
+          "borderColor": "rgb(27, 34, 54)"
+        },
+        "count": 45
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgb(255, 255, 255)"
+        },
+        "to": {
+          "backgroundColor": "rgb(204, 189, 171)"
+        },
+        "count": 24
+      },
+      {
+        "kind": "button",
+        "from": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "borderColor": "rgb(255, 255, 255)"
+        },
+        "to": {
+          "backgroundColor": "rgb(204, 189, 171)",
+          "color": "rgb(27, 34, 54)",
+          "borderColor": "rgb(204, 189, 171)"
+        },
+        "count": 16
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#293043",
+        "color": "#ffffff",
+        "borderRadius": "100px",
+        "padding": "0px 32px",
+        "border": "none",
+        "hover": {
+          "background": "#ccbdab",
+          "color": "#1b2236"
+        }
+      },
+      "secondary": {
+        "background": "transparent",
+        "color": "#293043",
+        "borderRadius": "100px",
+        "padding": "0px 32px",
+        "border": "1px solid #293043"
+      },
+      "compact": {
+        "background": "#293043",
+        "color": "#ffffff",
+        "borderRadius": "32px",
+        "padding": "0px 20px",
+        "border": "2px solid transparent"
+      }
+    },
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "12px",
+      "shadow": "rgba(49, 25, 2, 0.06) 0px 2px 4px 0px"
+    },
+    "inputs": {
+      "background": "#ffffff",
+      "color": "#1b2236",
+      "borderRadius": "8px",
+      "border": "1px solid #a1a4ac"
+    }
+  },
+  "systemComponents": [
+    {
+      "id": "site-header",
+      "instances": 100,
+      "selector": "header",
+      "signals": [
+        "system"
+      ]
+    },
+    {
+      "id": "site-footer",
+      "instances": 100,
+      "selector": "footer",
+      "signals": [
+        "system"
+      ]
+    },
+    {
+      "id": "breadcrumb",
+      "instances": 73,
+      "selector": "nav > ol",
+      "signals": [
+        "system"
+      ]
+    },
+    {
+      "id": "related-teasers",
+      "instances": 61,
+      "selector": "h2:contains(\"Das könnte Sie auch interessieren\")",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "next-best-actions",
+      "instances": 32,
+      "selector": "[class^=\"NextBestActionGroup__Styled\"]",
+      "signals": [
+        "namespace"
+      ]
+    },
+    {
+      "id": "newsletter-teaser",
+      "instances": 13,
+      "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "promo-layer",
+      "instances": 12,
+      "selector": null,
+      "signals": [
+        "vision"
+      ]
+    }
+  ],
+  "iconFont": {
+    "family": "embeddedserviceiconfont",
+    "path": null,
+    "glyphs": [
+      {
+        "class": "embeddedServiceIcon",
+        "pseudo": "::before",
+        "codepoint": "U+E900"
+      }
+    ],
+    "notes": "Salesforce embedded-service chat widget font only; site UI icons are inline SVG"
+  },
+  "voice": {
+    "heroHeadline": "Entdeckerwochen für Caddy und Multivan",
+    "firstParagraph": "Attraktive Prämien und zusätzliche Leistungen für Ihr Volkswagen Nutzfahrzeug sichern",
+    "ctaSamples": [
+      "Modelle entdecken",
+      "Angebot anfragen",
+      "Neuen Multivan konfigurieren"
+    ],
+    "linkList": [
+      "Modelle",
+      "Konfigurieren",
+      "Schnell verfügbare Fahrzeuge",
+      "Händler auswählen"
+    ],
+    "heroImage": {
+      "url": "https://assets.volkswagen.com/is/image/volkswagenag/VWN_Entdeckerwochen_Rangemotiv_16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+      "alt": "Ein olive-farbener VW Caddy und ein silbernern VW Multivan stehen auf einem Dachparkplatz bei Sonnenuntergang. ",
+      "source": "home stage slide 0"
+    },
+    "heroMedium": {
+      "kind": "carousel",
+      "notes": "home stage is an auto-rotating multi-slide carousel (5 slides, bullets #stage-slide-bullet-N); looped muted videos used elsewhere (VW_Space loop)",
+      "source": "pages/de-html.json headings h1×5 + media.videos"
+    },
+    "tone": "formal German \"Sie\", benefit-led B2B/B2C commercial-vehicle copy; legal disclaimers and consumption footnotes everywhere"
+  },
+  "voiceTable": {
+    "register": "formal",
+    "address": "Sie",
+    "person": "we (Volkswagen Nutzfahrzeuge)",
+    "sentenceLength": "short headline + medium body",
+    "disclaimers": "heavy (WLTP/CO2 footnotes, superscript references)"
+  },
+  "crossPromo": {
+    "present": true,
+    "modules": [
+      "related-teasers (\"Das könnte Sie auch interessieren\")",
+      "next-best-actions",
+      "promo-layer (Transporter 5-Jahre-Garantie flyout)"
+    ]
+  },
+  "register": "brand"
+}

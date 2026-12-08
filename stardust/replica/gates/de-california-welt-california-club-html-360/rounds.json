@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T06-36-35-792Z",
+          "at": "2026-12-08T07:45:15.404Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.679Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 round 1, decided before the cap — no fix exists in this unit: 30.66% (aligner rejected), Δh -1368 — the club benefits feature app renders on the origin as a fixed-height panel whose offer list scrolls inside it (origin heading y values run backwards: 2425 then 2316), encoded as its visible first step (heading + cards grid, every offer card in flow, so the served page is taller); units missing 8 are those panel rows; content MISSING 0, clip 0; same class as the 1440 accept-residual",
+          "at": "2026-12-08T08:07:45.379Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

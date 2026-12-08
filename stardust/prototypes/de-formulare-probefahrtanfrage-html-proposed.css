@@ -1,0 +1,94 @@
+/* de-formulare-probefahrtanfrage-html — form archetype (test-drive request wizard, step 1 settled).
+   NEW modules only; shared layers come from canon.css. Submission not wired (stardust/dynamic-features.md). */
+
+/* ---------- header: solid state at rest (same compensation as de-modelle-html; canon-requests.md) ---------- */
+.topbar--solid .topbar__shim { display: none; }
+.topbar--solid .topbar__nav, .topbar--solid .topbar__wordmark, .topbar--solid .topbar__menu a,
+.topbar--solid .topbar__menu button, .topbar--solid .topbar__btn, .topbar--solid .topbar__logo a { color: var(--c-ink-2); }
+
+/* ---------- page shell ---------- */
+.page-main.pf { padding-top: 64px; }
+
+/* ---------- breadcrumb (same module as de-modelle-html; promotion requested in canon-requests.md) ---------- */
+.bc { display: none; padding: 12px var(--g2) 20px; }
+.bc ol { display: flex; flex-wrap: wrap; max-width: 720px; margin: 0; padding: 0; list-style: none; }
+.bc li { display: flex; align-items: baseline; margin: 0 8px 0 0; font-family: var(--font-text); font-size: 0.88rem; line-height: 150%; letter-spacing: var(--ls); color: var(--c-ink); }
+.bc li + li::before { content: ""; align-self: center; width: 0; height: 0; margin-right: 8px; border-style: solid; border-width: 4px 0 4px 6px; border-color: transparent transparent transparent var(--c-ink); }
+.bc a { position: relative; display: inline-grid; color: var(--c-ink-2); text-decoration: none; }
+.bc a span { display: block; text-decoration: underline 1px; text-underline-offset: 0.2em; }
+.bc li[aria-current] span { font-weight: 700; }
+
+/* ---------- simple stage (h1 + lead, centred) ---------- */
+.pf__stage { padding: var(--s270) var(--g1) 32px; text-align: center; }
+.pf__h1 { margin: 0; font-family: var(--font-head); font-weight: 200; font-size: var(--fs-h1); line-height: 120%; letter-spacing: var(--ls); color: var(--c-ink); }
+.pf__sub { margin-top: var(--s100); }
+.pf__sub p { margin: 0; font-family: var(--font-text); font-weight: 400; font-size: var(--fs-lead); line-height: 150%; letter-spacing: var(--ls); color: var(--c-ink); }
+
+/* ---------- form feature app ---------- */
+.pf__app { padding-top: var(--s270); }
+.pf__wiz { padding: 0 var(--g1); }
+
+/* step navigation (sticky under the page top) */
+.pf__steps { position: sticky; top: 0; z-index: 1; display: flex; flex-direction: column; }
+.pf__steps-bar { position: sticky; top: 32px; height: 80px; background: var(--c-bg); }
+.pf__steps-in { position: relative; display: flex; align-items: center; width: fit-content; max-width: calc(100% - 4px); height: 80px; min-height: 68px; overflow: hidden; }
+.pf__tabs { position: relative; z-index: -1; display: flex; column-gap: 32px; max-width: calc(100% - 24px); margin: 16px 0; padding: 0 4px; list-style: none; overflow: auto hidden; scrollbar-width: none; }
+.pf__tabs li { position: relative; padding: 4px 0; white-space: nowrap; font-family: var(--font-text); font-size: 1rem; line-height: 24px; color: rgb(126, 131, 143); }
+.pf__scroll { position: absolute; top: 0; right: 0; bottom: 0; display: flex; justify-content: center; align-items: center; width: 24px; padding: 0; border: 0; background: none; color: var(--c-ink-2); cursor: pointer; }
+.pf__scroll svg { display: block; }
+.pf__tab { display: inline-block; padding: 8px 0; }
+.pf__pill { position: relative; top: -1px; padding: 8px 16px; border-radius: 8px; }
+.pf__tabs li[aria-current] { font-weight: 700; color: var(--c-ink-2); }
+.pf__tabs li[aria-current] .pf__pill { background: rgb(235, 229, 220); }
+
+/* step body */
+.pf__panel { padding-top: 16px; background: var(--c-bg); }
+.pf__form { max-width: 900px; min-height: calc(100vh - 162px); margin: 0 auto; padding: 2px; box-sizing: border-box; }
+.pf__cols { display: flex; justify-content: center; gap: 24px; }
+.pf__fields { display: flex; flex: 1 1 0; flex-direction: column; gap: 8px; min-width: 0; margin-top: 12px; padding-bottom: 24px; }
+.pf__h2 { margin: 0; font-family: var(--font-head); font-size: 0.88rem; font-weight: 700; line-height: 120%; letter-spacing: 0.5px; color: var(--c-ink); }
+.pf__select { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 2px; height: 50px; padding: 0 16px; border-radius: 8px; box-shadow: var(--c-muted) 0 0 0 1px; color: var(--c-ink); cursor: pointer; }
+.pf__select.is-disabled { color: rgb(96, 101, 116); cursor: default; }
+.pf__float { display: block; max-width: calc(100% - 32px); height: 0; overflow: hidden; white-space: nowrap; font-size: 0.75rem; line-height: 115%; color: transparent; }
+.pf__select-in { position: relative; }
+.pf__select select { display: block; width: 100%; height: auto; margin: 0; padding: 1px 32px 0 0; border: 0; border-radius: 0; background: none; appearance: none; font: inherit; font-size: 1rem; line-height: 18.4px; color: inherit; white-space: nowrap; cursor: inherit; outline: none; }
+.pf__select select option { color: var(--c-ink); }
+.pf__ph { position: absolute; top: -7px; left: 0; max-width: calc(100% - 32px); padding: 4px 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 1rem; line-height: 18.4px; pointer-events: none; }
+.pf__chev { position: absolute; top: 13px; right: 16px; bottom: 13px; left: 0; display: flex; justify-content: flex-end; align-items: center; pointer-events: none; }
+.pf__chev svg { display: block; }
+.pf__visual { display: none; }
+.pf__car { width: 100%; box-sizing: border-box; }
+.pf__car svg { display: block; width: 100%; height: auto; }
+
+/* sticky action bar */
+.pf__bar { position: sticky; bottom: 0; background: var(--c-bg); }
+.pf__bar-rule { border-top: 1px solid var(--c-muted); }
+.pf__bar-in { display: flex; justify-content: space-between; max-width: 900px; margin: 0 auto; padding: 16px; box-sizing: border-box; }
+.pf__next { display: inline-flex; justify-content: center; align-items: center; gap: 4px; min-height: 44px; height: 44px; padding: 0 32px; border: 0; border-radius: 100px; background: var(--c-ink-2); color: var(--c-white); font-family: var(--font-text); font-size: 1rem; line-height: 120%; cursor: pointer; }
+.pf__next-l { display: block; }
+.pf__next-i { display: block; width: 12px; height: 12px; line-height: 0; }
+
+/* ---------- interaction parity (motion-observe, live 1440): only what fired ---------- */
+.bc a:hover { color: var(--c-withdraw); }
+.pf__select select, .pf__ph, .pf__chev { transition: color 0.3s; }
+.pf__select:not(.is-disabled):hover { color: var(--c-withdraw); box-shadow: rgb(153, 127, 103) 0 0 0 1px; }
+.pf__next { transition: background-color 0.1s ease-in-out, color 0.1s ease-in-out; }
+.pf__next:hover { background: var(--c-hover); color: var(--c-ink); }
+
+@media (min-width: 560px) {
+  .pf__fields { padding-bottom: 32px; }
+}
+@media (min-width: 768px) {
+  .pf__stage { padding: var(--s270) var(--g4) 32px; }
+  .pf__wiz { padding: 0; }
+  .pf__steps-in { margin-left: max(0px, calc((100% - 900px) / 2)); }
+  .pf__tabs { max-width: none; }
+  .pf__panel { padding-left: 0; padding-right: 0; }
+  .pf__visual { display: flex; flex: 1 1 0; justify-content: center; align-items: center; min-width: 0; }
+  .pf__car { padding: 44px 100px 0; }
+  .pf__scroll { display: none; }
+  .pf__bar-in { padding: 12px 24px; }
+}
+@media (min-width: 960px) {
+  .bc { display: block; padding: 20px var(--g2) 24px; }
+}

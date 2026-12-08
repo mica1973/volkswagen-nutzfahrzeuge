@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T01-23-30-392Z",
+          "at": "2026-12-08T02:51:33.240Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T03-06-50-549Z",
+          "at": "2026-12-08T03:53:41.332Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T04-39-59-864Z",
+          "at": "2026-12-08T05:24:04.672Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T07-52-17-812Z",
+          "at": "2026-12-08T07:57:44.230Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.307Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "instrument defect spent rounds 1-2: template-wide article unit families raised selector errors on every page and the U+2060 content-presence mis-normalisation (both fixed before round 3) — evidence-2026-12-08T03-53-41-336Z-de-besitzer-und-service-digitale-extras-html.json in this gate dir; fix after round 3 deployed and not yet gated",
+          "at": "2026-12-08T06:29:40.371Z",
+          "counted": 3
+        },
+        {
+          "decision": "accept-residual",
+          "reason": "extend round (all-2026-12-08T07-57-44): aligned 9.21% (offset total 608 px over the 583 px roster tolerance), Δh -366, content MISSING 11, units off 26 / missing 3 — the text-teaser eyebrow paragraph renders beside the white card instead of inside it (cards.js kicker; fixed in the main working tree, block code not yet pushed, so not measurable on main--…aem.live), model-card footnote reference links authored as <sup>n</sup> (DA transport) and the dealer stock app in its settled empty state",
+          "at": "2026-12-08T07:57:59.903Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T06-36-35-792Z",
+          "at": "2026-12-08T07:45:15.405Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.686Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 round 1, decided before the cap — no fix exists in this unit: unaligned 33.95% (aligner rejected), Δh 619 (5.0%), content MISSING 1, units off 24 / missing 14 — the kc360 panorama viewer (third-party featureAppSection, no settled source, dynamic-features.md) is absent, hot bands 4500–10000 follow it; same class as the 1440 accept-residual; clip 0",
+          "at": "2026-12-08T08:07:45.304Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T14:08:37.341Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T14:12:02.419Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T14:14:40.834Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; pixel PASS (1440 0.75%, 360 0.66%); remaining residuals are capture-state: custom-solutions feature app shows a random conversion set per session (Zufallsprinzip) -> Δh 10/25px and its headings/bodies in content-diff; footnote-4 innerText whitespace (::after line breaks) in chrome-parity; floating action bar kept hidden; visualizer settled frame",
+          "at": "2026-12-07T14:15:09.424Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T20-11-05-582Z",
+          "at": "2026-12-07T20:14:33.574Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T20-25-32-168Z",
+          "at": "2026-12-07T20:28:59.896Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T20-44-32-725Z",
+          "at": "2026-12-07T20:46:39.840Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T10-28-57-028Z",
+          "at": "2026-12-08T10:31:51.258Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

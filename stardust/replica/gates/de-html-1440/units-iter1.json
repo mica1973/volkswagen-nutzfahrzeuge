@@ -1,0 +1,5957 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-07T12:39:39.804Z",
+  "tol": 4,
+  "n": 6,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+  "at": "2026-12-07T12:39:14.433Z",
+  "docH": 12440
+ },
+ "eds": {
+  "url": "http://localhost:8791/de-html-proposed.html",
+  "at": "2026-12-07T12:39:39.728Z",
+  "docH": 12437
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"cartile\"]=.cartile",
+   "family": "cartile",
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "li.sc-gVpSVi.gygdXI > div.sc-kWGwfr.bsAouj > div.sc-euUdbt.hergXL"
+     },
+     "eds": {
+      "path": "ul.mofa__list > li.mofa__slide > div.cartile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-fAYRhC.foA-dQe#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 180,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 180,
+        "h": 24,
+        "sel": "div.tag",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:mit auf- und umbaulösung",
+       "role": "text",
+       "text": "mit auf- und umbaulösung",
+       "edsText": "mit auf- und umbaulösung",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 164,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 21,
+        "w": 164,
+        "h": 21,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der transporter kasten",
+       "role": "image",
+       "text": "der transporter kasten",
+       "edsText": "der transporter kasten",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der transporter kasten",
+       "role": "heading",
+       "text": "der transporter kasten",
+       "edsText": "der transporter kasten",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22,
+        "sel": "h3.t-h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:13",
+       "role": "button",
+       "text": "13",
+       "edsText": "13",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 45.416,35 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 45.416,35 € inkl. mwst.",
+       "edsText": "ab 45.416,35 € inkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24,
+        "sel": "div.price.price--b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       }
+      },
+      {
+       "key": "button:14",
+       "role": "button",
+       "text": "14",
+       "edsText": "14",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 38.165,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 38.165,00 € exkl. mwst.",
+       "edsText": "ab 38.165,00 € exkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24,
+        "sel": "div.price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       }
+      },
+      {
+       "key": "box:div.sc-bYiLkE.dbqCjC#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45,
+        "sel": "div.cartile__ctas",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:konfigurieren",
+       "role": "link",
+       "text": "konfigurieren",
+       "edsText": "konfigurieren",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32
+       },
+       "eds": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32,
+        "sel": "a.btn.btn--primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:mehr erfahren",
+       "role": "link",
+       "text": "mehr erfahren",
+       "edsText": "mehr erfahren",
+       "byPosition": false,
+       "origin": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32
+       },
+       "eds": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32,
+        "sel": "a.btn.btn--ghost",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 120,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "eds": {
+       "x": 120,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 11,
+      "within": 11,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "li.sc-gVpSVi.gygdXI > div.sc-kWGwfr.bsAouj > div.sc-euUdbt.hergXL"
+     },
+     "eds": {
+      "path": "ul.mofa__list > li.mofa__slide > div.cartile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-fAYRhC.foA-dQe#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 180,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 180,
+        "h": 24,
+        "sel": "div.tag",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:mit auf- und umbaulösung",
+       "role": "text",
+       "text": "mit auf- und umbaulösung",
+       "edsText": "mit auf- und umbaulösung",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 164,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 21,
+        "w": 164,
+        "h": 21,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der caravelle",
+       "role": "image",
+       "text": "der caravelle",
+       "edsText": "der caravelle",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der caravelle",
+       "role": "heading",
+       "text": "der caravelle",
+       "edsText": "der caravelle",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22,
+        "sel": "h3.t-h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:13",
+       "role": "button",
+       "text": "13",
+       "edsText": "13",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 53.829,65 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 53.829,65 € inkl. mwst.",
+       "edsText": "ab 53.829,65 € inkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24,
+        "sel": "div.price.price--b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       }
+      },
+      {
+       "key": "button:14",
+       "role": "button",
+       "text": "14",
+       "edsText": "14",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 45.235,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 45.235,00 € exkl. mwst.",
+       "edsText": "ab 45.235,00 € exkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24,
+        "sel": "div.price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       }
+      },
+      {
+       "key": "box:div.sc-bYiLkE.dbqCjC#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45,
+        "sel": "div.cartile__ctas",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:konfigurieren",
+       "role": "link",
+       "text": "konfigurieren",
+       "edsText": "konfigurieren",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32
+       },
+       "eds": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32,
+        "sel": "a.btn.btn--primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:mehr erfahren",
+       "role": "link",
+       "text": "mehr erfahren",
+       "edsText": "mehr erfahren",
+       "byPosition": false,
+       "origin": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32
+       },
+       "eds": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32,
+        "sel": "a.btn.btn--ghost",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 520,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "eds": {
+       "x": 520,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 11,
+      "within": 11,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "li.sc-gVpSVi.gygdXI > div.sc-kWGwfr.bsAouj > div.sc-euUdbt.hergXL"
+     },
+     "eds": {
+      "path": "ul.mofa__list > li.mofa__slide > div.cartile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-fAYRhC.foA-dQe#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 180,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 180,
+        "h": 24,
+        "sel": "div.tag",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 348,
+        "y": 20,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 348,
+        "y": 20,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:mit auf- und umbaulösung",
+       "role": "text",
+       "text": "mit auf- und umbaulösung",
+       "edsText": "mit auf- und umbaulösung",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 164,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 21,
+        "w": 164,
+        "h": 21,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der id. buzz cargo",
+       "role": "image",
+       "text": "der id. buzz cargo",
+       "edsText": "der id. buzz cargo",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der id. buzz cargo",
+       "role": "heading",
+       "text": "der id. buzz cargo",
+       "edsText": "der id. buzz cargo",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22,
+        "sel": "h3.t-h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:13",
+       "role": "button",
+       "text": "13",
+       "edsText": "13",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 48.367,55 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 48.367,55 € inkl. mwst.",
+       "edsText": "ab 48.367,55 € inkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24,
+        "sel": "div.price.price--b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       }
+      },
+      {
+       "key": "button:14",
+       "role": "button",
+       "text": "14",
+       "edsText": "14",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 40.645,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 40.645,00 € exkl. mwst.",
+       "edsText": "ab 40.645,00 € exkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24,
+        "sel": "div.price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       }
+      },
+      {
+       "key": "box:div.sc-bYiLkE.dbqCjC#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45,
+        "sel": "div.cartile__ctas",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:konfigurieren",
+       "role": "link",
+       "text": "konfigurieren",
+       "edsText": "konfigurieren",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32
+       },
+       "eds": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32,
+        "sel": "a.btn.btn--primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:mehr erfahren",
+       "role": "link",
+       "text": "mehr erfahren",
+       "edsText": "mehr erfahren",
+       "byPosition": false,
+       "origin": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32
+       },
+       "eds": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32,
+        "sel": "a.btn.btn--ghost",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 920,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "eds": {
+       "x": 920,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 12,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "li.sc-gVpSVi.gygdXI > div.sc-kWGwfr.bsAouj > div.sc-euUdbt.hergXL"
+     },
+     "eds": {
+      "path": "ul.mofa__list > li.mofa__slide.is-off > div.cartile"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-fAYRhC.fIpvTq#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 20,
+        "w": 40,
+        "h": 24,
+        "sel": "div.tag.tag--new",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:neu",
+       "role": "text",
+       "text": "neu",
+       "edsText": "neu",
+       "byPosition": false,
+       "origin": {
+        "x": 28,
+        "y": 21,
+        "w": 24,
+        "h": 21
+       },
+       "eds": {
+        "x": 28,
+        "y": 21,
+        "w": 24,
+        "h": 21,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "image:der neue caddy cargo / caddy flexible",
+       "role": "image",
+       "text": "der neue caddy cargo / caddy flexible",
+       "edsText": "der neue caddy cargo / caddy flexible",
+       "byPosition": false,
+       "origin": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164
+       },
+       "eds": {
+        "x": 32,
+        "y": 48,
+        "w": 328,
+        "h": 164,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:der neue caddy cargo / caddy flexible",
+       "role": "heading",
+       "text": "der neue caddy cargo / caddy flexible",
+       "edsText": "der neue caddy cargo / caddy flexible",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22
+       },
+       "eds": {
+        "x": 20,
+        "y": 220,
+        "w": 352,
+        "h": 22,
+        "sel": "h3.t-h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "button:button.sc-eaoxfQ.gdtiZA#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 186,
+        "y": 247,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 31.511,20 € inkl. mwst.",
+       "role": "text",
+       "text": "ab 31.511,20 € inkl. mwst.",
+       "edsText": "ab 31.511,20 € inkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 250,
+        "w": 193,
+        "h": 24,
+        "sel": "div.price.price--b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/700",
+        "eds": "14/17/700"
+       }
+      },
+      {
+       "key": "button:button.sc-eaoxfQ.gdtiZA#2",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24
+       },
+       "eds": {
+        "x": 187,
+        "y": 271,
+        "w": 25,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:ab 26.480,00 € exkl. mwst.",
+       "role": "text",
+       "text": "ab 26.480,00 € exkl. mwst.",
+       "edsText": "ab 26.480,00 € exkl. mwst.",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24
+       },
+       "eds": {
+        "x": 20,
+        "y": 274,
+        "w": 194,
+        "h": 24,
+        "sel": "div.price",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/17/400",
+        "eds": "14/17/400"
+       }
+      },
+      {
+       "key": "box:div.sc-bYiLkE.dbqCjC#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45
+       },
+       "eds": {
+        "x": 20,
+        "y": 310,
+        "w": 352,
+        "h": 45,
+        "sel": "div.cartile__ctas",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:konfigurieren",
+       "role": "link",
+       "text": "konfigurieren",
+       "edsText": "konfigurieren",
+       "byPosition": false,
+       "origin": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32
+       },
+       "eds": {
+        "x": 20,
+        "y": 323,
+        "w": 169,
+        "h": 32,
+        "sel": "a.btn.btn--primary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      },
+      {
+       "key": "link:a.sc-AzbFF.kiiqNF#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32
+       },
+       "eds": {
+        "x": 197,
+        "y": 323,
+        "w": 175,
+        "h": 32,
+        "sel": "a.btn.btn--ghost",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-DVSzx.hZTkOA",
+       "text": "mehr erfahren",
+       "boxed": false,
+       "x": 236,
+       "y": 329,
+       "w": 97,
+       "h": 19,
+       "absY": 2693,
+       "hidden": false,
+       "fs": 16,
+       "lh": 19,
+       "fw": "400",
+       "color": "rgb(41, 48, 67)",
+       "bg": null,
+       "position": "static",
+       "key": "text:mehr erfahren"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1320,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "eds": {
+       "x": 1320,
+       "y": 2364,
+       "w": 392,
+       "h": 375
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 12,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 6,
+      "missing": 1,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.xc > li",
+   "family": "expand-collapse-item",
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.eQTmAM"
+     },
+     "eds": {
+      "path": "div.sg__mods > ul.xc > li"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-gvZAcH.gqKLqX#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:der neue",
+       "role": "text",
+       "text": "der neue",
+       "edsText": "der neue",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 252,
+        "w": 255,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 252,
+        "w": 255,
+        "h": 32,
+        "sel": "b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:caddy",
+       "role": "text",
+       "text": "caddy",
+       "edsText": "caddy",
+       "byPosition": false,
+       "origin": {
+        "x": 109,
+        "y": 252,
+        "w": 72,
+        "h": 32
+       },
+       "eds": {
+        "x": 109,
+        "y": 252,
+        "w": 72,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:cargo",
+       "role": "text",
+       "text": "cargo",
+       "edsText": "cargo",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 252,
+        "w": 68,
+        "h": 32
+       },
+       "eds": {
+        "x": 187,
+        "y": 252,
+        "w": 68,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "heading:der neue caddy cargo",
+       "role": "heading",
+       "text": "der neue caddy cargo",
+       "edsText": "der neue caddy cargo",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100,
+        "sel": "div.xc__fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:stark im job, klar im auftritt",
+       "role": "heading",
+       "text": "stark im job, klar im auftritt",
+       "edsText": "stark im job, klar im auftritt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/24/700",
+        "eds": "19/24/700"
+       }
+      },
+      {
+       "key": "text:stark im job,",
+       "role": "text",
+       "text": "stark im job,",
+       "edsText": "stark im job,",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 292,
+        "w": 105,
+        "h": 23
+       },
+       "eds": {
+        "x": 0,
+        "y": 292,
+        "w": 105,
+        "h": 23,
+        "sel": "b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/24/700",
+        "eds": "19/24/700"
+       }
+      },
+      {
+       "key": "text:wer täglich anpackt, braucht ein fahrzeu",
+       "role": "text",
+       "text": "wer täglich anpackt, braucht ein fahrzeug, auf das verlass i",
+       "edsText": "wer täglich anpackt, braucht ein fahrzeug, auf das verlass i",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 240
+       },
+       "eds": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 240,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44,
+        "sel": "button.xc__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1,
+        "sel": "div.xc__line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:neuen caddy cargo entdecken",
+       "role": "link",
+       "text": "neuen caddy cargo entdecken",
+       "edsText": "neuen caddy cargo entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 612,
+        "w": 210,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 612,
+        "w": 210,
+        "h": 24,
+        "sel": "a.tlink.t-body",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:neuen entdecken",
+       "role": "text",
+       "text": "neuen entdecken",
+       "edsText": "neuen entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 614,
+        "w": 210,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 612,
+        "w": 210,
+        "h": 24,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 127,
+       "y": 3272,
+       "w": 382,
+       "h": 392
+      },
+      "eds": {
+       "x": 127,
+       "y": 3272,
+       "w": 382,
+       "h": 392
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 16,
+      "within": 16,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.dwVqdt"
+     },
+     "eds": {
+      "path": "div.sg__mods > ul.xc > li"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:blauer caddy california parkt vor einem ",
+       "role": "image",
+       "text": "blauer caddy california parkt vor einem see.",
+       "edsText": "blauer caddy california parkt vor einem see.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:der neue",
+       "role": "text",
+       "text": "der neue",
+       "edsText": "der neue",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 252,
+        "w": 299,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 252,
+        "w": 299,
+        "h": 32,
+        "sel": "b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:caddy",
+       "role": "text",
+       "text": "caddy",
+       "edsText": "caddy",
+       "byPosition": false,
+       "origin": {
+        "x": 109,
+        "y": 252,
+        "w": 72,
+        "h": 32
+       },
+       "eds": {
+        "x": 109,
+        "y": 252,
+        "w": 72,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:california",
+       "role": "text",
+       "text": "california",
+       "edsText": "california",
+       "byPosition": false,
+       "origin": {
+        "x": 187,
+        "y": 252,
+        "w": 112,
+        "h": 32
+       },
+       "eds": {
+        "x": 187,
+        "y": 252,
+        "w": 112,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "heading:der neue caddy california",
+       "role": "heading",
+       "text": "der neue caddy california",
+       "edsText": "der neue caddy california",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100,
+        "sel": "div.xc__fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:entspannt im alltag, bereit für auszeite",
+       "role": "heading",
+       "text": "entspannt im alltag, bereit für auszeiten",
+       "edsText": "entspannt im alltag, bereit für auszeiten",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/24/700",
+        "eds": "19/24/700"
+       }
+      },
+      {
+       "key": "text:für mehr gelassenheit an vollen tagen – ",
+       "role": "text",
+       "text": "für mehr gelassenheit an vollen tagen – und mehr vorfreude a",
+       "edsText": "für mehr gelassenheit an vollen tagen – und mehr vorfreude a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 216
+       },
+       "eds": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 216,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44,
+        "sel": "button.xc__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1,
+        "sel": "div.xc__line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:neuen caddy california entdecken",
+       "role": "link",
+       "text": "neuen caddy california entdecken",
+       "edsText": "neuen caddy california entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 588,
+        "w": 237,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 588,
+        "w": 237,
+        "h": 24,
+        "sel": "a.tlink.t-body",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:neuen entdecken",
+       "role": "text",
+       "text": "neuen entdecken",
+       "edsText": "neuen entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 590,
+        "w": 237,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 588,
+        "w": 237,
+        "h": 24,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 529,
+       "y": 3272,
+       "w": 382,
+       "h": 392
+      },
+      "eds": {
+       "x": 529,
+       "y": 3272,
+       "w": 382,
+       "h": 392
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 15,
+      "within": 15,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.ihxuNa"
+     },
+     "eds": {
+      "path": "div.sg__mods > ul.xc > li"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:der neue multivan im halbprofil.",
+       "role": "image",
+       "text": "der neue multivan im halbprofil.",
+       "edsText": "der neue multivan im halbprofil.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:der neue",
+       "role": "text",
+       "text": "der neue",
+       "edsText": "der neue",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 252,
+        "w": 212,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 252,
+        "w": 212,
+        "h": 32,
+        "sel": "b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:multivan",
+       "role": "text",
+       "text": "multivan",
+       "edsText": "multivan",
+       "byPosition": false,
+       "origin": {
+        "x": 109,
+        "y": 252,
+        "w": 103,
+        "h": 32
+       },
+       "eds": {
+        "x": 109,
+        "y": 252,
+        "w": 103,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "heading:der neue multivan",
+       "role": "heading",
+       "text": "der neue multivan",
+       "edsText": "der neue multivan",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100,
+        "sel": "div.xc__fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:einsteigen, alltag meistern, eindruck hi",
+       "role": "heading",
+       "text": "einsteigen, alltag meistern, eindruck hinterlassen",
+       "edsText": "einsteigen, alltag meistern, eindruck hinterlassen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 48,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/24/700",
+        "eds": "19/24/700"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44,
+        "sel": "button.xc__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:multitalent wie immer, markant wie nie –",
+       "role": "text",
+       "text": "multitalent wie immer, markant wie nie – der neue : mit gesc",
+       "edsText": "multitalent wie immer, markant wie nie – der neue : mit gesc",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 364,
+        "w": 382,
+        "h": 168
+       },
+       "eds": {
+        "x": 0,
+        "y": 364,
+        "w": 382,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1,
+        "sel": "div.xc__line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:neuen multivan entdecken",
+       "role": "link",
+       "text": "neuen multivan entdecken",
+       "edsText": "neuen multivan entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 564,
+        "w": 185,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 564,
+        "w": 185,
+        "h": 24,
+        "sel": "a.tlink.t-body",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:neuen entdecken",
+       "role": "text",
+       "text": "neuen entdecken",
+       "edsText": "neuen entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 566,
+        "w": 185,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 564,
+        "w": 185,
+        "h": 24,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 931,
+       "y": 3272,
+       "w": 382,
+       "h": 392
+      },
+      "eds": {
+       "x": 931,
+       "y": 3272,
+       "w": 382,
+       "h": 392
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 14,
+      "within": 14,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.cYRcfj"
+     },
+     "eds": {
+      "path": "div.sg__mods > ul.xc > li"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:vw california mit ausgefahrenem aufstell",
+       "role": "image",
+       "text": "vw california mit ausgefahrenem aufstelldach steht auf einem",
+       "edsText": "vw california mit ausgefahrenem aufstelldach steht auf einem",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:der neue",
+       "role": "text",
+       "text": "der neue",
+       "edsText": "der neue",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 252,
+        "w": 221,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 252,
+        "w": 221,
+        "h": 32,
+        "sel": "b",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:california",
+       "role": "text",
+       "text": "california",
+       "edsText": "california",
+       "byPosition": false,
+       "origin": {
+        "x": 109,
+        "y": 252,
+        "w": 112,
+        "h": 32
+       },
+       "eds": {
+        "x": 109,
+        "y": 252,
+        "w": 112,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "heading:der neue california",
+       "role": "heading",
+       "text": "der neue california",
+       "edsText": "der neue california",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100,
+        "sel": "div.xc__fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:für abenteuer gemacht, auf alltag einges",
+       "role": "heading",
+       "text": "für abenteuer gemacht, auf alltag eingestellt",
+       "edsText": "für abenteuer gemacht, auf alltag eingestellt",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/24/700",
+        "eds": "19/24/700"
+       }
+      },
+      {
+       "key": "text:noch mehr freiheit – auch im alltag: der",
+       "role": "text",
+       "text": "noch mehr freiheit – auch im alltag: der neue . mit geschärf",
+       "edsText": "noch mehr freiheit – auch im alltag: der neue . mit geschärf",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 216
+       },
+       "eds": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 216,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44,
+        "sel": "button.xc__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1,
+        "sel": "div.xc__line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:neuen california entdecken",
+       "role": "link",
+       "text": "neuen california entdecken",
+       "edsText": "neuen california entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 588,
+        "w": 191,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 588,
+        "w": 191,
+        "h": 24,
+        "sel": "a.tlink.t-body",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:neuen entdecken",
+       "role": "text",
+       "text": "neuen entdecken",
+       "edsText": "neuen entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 590,
+        "w": 191,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 588,
+        "w": 191,
+        "h": 24,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 127,
+       "y": 3708,
+       "w": 382,
+       "h": 392
+      },
+      "eds": {
+       "x": 127,
+       "y": 3708,
+       "w": 382,
+       "h": 392
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 14,
+      "within": 14,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.cmStHg"
+     },
+     "eds": {
+      "path": "div.sg__mods > ul.xc > li"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:der vw e-transporter lädt an einer lades",
+       "role": "image",
+       "text": "der vw e-transporter lädt an einer ladestation.",
+       "edsText": "der vw e-transporter lädt an einer ladestation.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.OverlayDisclaimerContainers__StyledOverlay-sc-2b41bd9c-2.bGeXHc#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 155,
+        "w": 382,
+        "h": 74
+       },
+       "eds": {
+        "x": 0,
+        "y": 155,
+        "w": 382,
+        "h": 74,
+        "sel": "div.discl",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:3.",
+       "role": "text",
+       "text": "3.",
+       "edsText": "3.",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 171,
+        "w": 28,
+        "h": 42
+       },
+       "eds": {
+        "x": 16,
+        "y": 171,
+        "w": 28,
+        "h": 42,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:die fahrzeugabbildung zeigt sonderaussta",
+       "role": "text",
+       "text": "die fahrzeugabbildung zeigt sonderausstattungen.",
+       "edsText": "die fahrzeugabbildung zeigt sonderausstattungen.",
+       "byPosition": false,
+       "origin": {
+        "x": 52,
+        "y": 171,
+        "w": 282,
+        "h": 42
+       },
+       "eds": {
+        "x": 52,
+        "y": 171,
+        "w": 282,
+        "h": 42,
+        "sel": "div",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "button:button.sc-dExYaf.joyKpJ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 342,
+        "y": 171,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 342,
+        "y": 171,
+        "w": 24,
+        "h": 24,
+        "sel": "button.discl__close",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 342,
+        "y": 171,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 342,
+        "y": 171,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:3",
+       "role": "text",
+       "text": "3",
+       "edsText": "3",
+       "byPosition": false,
+       "origin": {
+        "x": 16,
+        "y": 194,
+        "w": 8,
+        "h": 17
+       },
+       "eds": {
+        "x": 16,
+        "y": 192,
+        "w": 8,
+        "h": 21,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:der",
+       "role": "text",
+       "text": "der",
+       "edsText": "der",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 252,
+        "w": 182,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 252,
+        "w": 182,
+        "h": 32,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:transporter",
+       "role": "text",
+       "text": "transporter",
+       "edsText": "transporter",
+       "byPosition": false,
+       "origin": {
+        "x": 46,
+        "y": 252,
+        "w": 136,
+        "h": 32
+       },
+       "eds": {
+        "x": 46,
+        "y": 252,
+        "w": 136,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "heading:der transporter",
+       "role": "heading",
+       "text": "der transporter",
+       "edsText": "der transporter",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100,
+        "sel": "div.xc__fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:mehr transporter power als jemals zuvor",
+       "role": "heading",
+       "text": "mehr transporter power als jemals zuvor",
+       "edsText": "mehr transporter power als jemals zuvor",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 24,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/24/700",
+        "eds": "19/24/700"
+       }
+      },
+      {
+       "key": "text:willkommen in der zukunft des nutzfahrze",
+       "role": "text",
+       "text": "willkommen in der zukunft des nutzfahrzeugs: der setzt maßst",
+       "edsText": "willkommen in der zukunft des nutzfahrzeugs: der setzt maßst",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 292
+       },
+       "eds": {
+        "x": 0,
+        "y": 340,
+        "w": 382,
+        "h": 292,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44,
+        "sel": "button.xc__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#2",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1,
+        "sel": "div.xc__line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:volkswagen",
+       "role": "text",
+       "text": "volkswagen",
+       "edsText": "volkswagen",
+       "byPosition": false,
+       "origin": {
+        "x": 295,
+        "y": 390,
+        "w": 82,
+        "h": 20
+       },
+       "eds": {
+        "x": 295,
+        "y": 390,
+        "w": 82,
+        "h": 20,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:nutzfahrzeuge",
+       "role": "text",
+       "text": "nutzfahrzeuge",
+       "edsText": "nutzfahrzeuge",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 414,
+        "w": 100,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 414,
+        "w": 100,
+        "h": 20,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:4",
+       "role": "button",
+       "text": "4",
+       "edsText": "4",
+       "byPosition": false,
+       "origin": {
+        "x": 334,
+        "y": 580,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 334,
+        "y": 580,
+        "w": 24,
+        "h": 24,
+        "sel": "button.fn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/12/400",
+        "eds": "12/12/400"
+       }
+      },
+      {
+       "key": "text:⁠",
+       "role": "text",
+       "text": "⁠",
+       "edsText": "⁠",
+       "byPosition": false,
+       "origin": {
+        "x": 334,
+        "y": 584,
+        "w": 24,
+        "h": 15
+       },
+       "eds": {
+        "x": 334,
+        "y": 584,
+        "w": 24,
+        "h": 15,
+        "sel": "sup.fn-sup",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "12/0/400",
+        "eds": "12/0/400"
+       }
+      },
+      {
+       "key": "link:transporter entdecken",
+       "role": "link",
+       "text": "transporter entdecken",
+       "edsText": "transporter entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 656,
+        "w": 156,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 656,
+        "w": 156,
+        "h": 24,
+        "sel": "a.tlink",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:entdecken",
+       "role": "text",
+       "text": "entdecken",
+       "edsText": "entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 656,
+        "w": 156,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 656,
+        "w": 156,
+        "h": 24,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "link:transporter highlights im video – jetzt ",
+       "role": "link",
+       "text": "transporter highlights im video – jetzt ansehen",
+       "edsText": "transporter highlights im video – jetzt ansehen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 712,
+        "w": 329,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 712,
+        "w": 329,
+        "h": 24,
+        "sel": "a.tlink.t-body",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:highlights im video – jetzt ansehen",
+       "role": "text",
+       "text": "highlights im video – jetzt ansehen",
+       "edsText": "highlights im video – jetzt ansehen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 714,
+        "w": 329,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 712,
+        "w": 329,
+        "h": 24,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 529,
+       "y": 3708,
+       "w": 382,
+       "h": 392
+      },
+      "eds": {
+       "x": 529,
+       "y": 3708,
+       "w": 382,
+       "h": 392
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 26,
+      "within": 26,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa > ul.expand-collapse-module__StyledList-sc-dd384e3f-1.iLOHiR > li.expand-collapse-module__StyledItemWrapper-sc-dd384e3f-0.SUxjN"
+     },
+     "eds": {
+      "path": "div.sg__mods > ul.xc > li"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:der vw e-transporter lädt an einer lades",
+       "role": "image",
+       "text": "der vw e-transporter lädt an einer ladestation.",
+       "edsText": "der vw e-transporter lädt an einer ladestation.",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 382,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:der neue",
+       "role": "text",
+       "text": "der neue",
+       "edsText": "der neue",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 252,
+        "w": 182,
+        "h": 32
+       },
+       "eds": {
+        "x": 0,
+        "y": 252,
+        "w": 182,
+        "h": 32,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "text:caddy",
+       "role": "text",
+       "text": "caddy",
+       "edsText": "caddy",
+       "byPosition": false,
+       "origin": {
+        "x": 109,
+        "y": 252,
+        "w": 73,
+        "h": 32
+       },
+       "eds": {
+        "x": 109,
+        "y": 252,
+        "w": 73,
+        "h": 32,
+        "sel": "span.nb",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "heading:der neue caddy",
+       "role": "heading",
+       "text": "der neue caddy",
+       "edsText": "der neue caddy",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31
+       },
+       "eds": {
+        "x": 0,
+        "y": 253,
+        "w": 382,
+        "h": 31,
+        "sel": "h3.t-h3.rt",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/700",
+        "eds": "26/31/700"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledOverlay-sc-cbcb9bbc-3.fdTiyu#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100
+       },
+       "eds": {
+        "x": 0,
+        "y": 268,
+        "w": 382,
+        "h": 100,
+        "sel": "div.xc__fade",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:sympathisch wie immer, noch besser unter",
+       "role": "heading",
+       "text": "sympathisch wie immer, noch besser unterwegs",
+       "edsText": "sympathisch wie immer, noch besser unterwegs",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 292,
+        "w": 382,
+        "h": 48,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/24/700",
+        "eds": "19/24/700"
+       }
+      },
+      {
+       "key": "button:button.expandable-area__StyledButton-sc-cbcb9bbc-5.ehHCPQ#1",
+       "role": "button",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 344,
+        "w": 382,
+        "h": 44,
+        "sel": "button.xc__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "box:span.expandable-area__StyledButtonInner-sc-cbcb9bbc-4.cLQSsm#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44
+       },
+       "eds": {
+        "x": 169,
+        "y": 344,
+        "w": 44,
+        "h": 44,
+        "sel": "span",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 179,
+        "y": 354,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:seit fünf generationen ist der für famil",
+       "role": "text",
+       "text": "seit fünf generationen ist der für familien und alle da, die",
+       "edsText": "seit fünf generationen ist der für familien und alle da, die",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 364,
+        "w": 382,
+        "h": 216
+       },
+       "eds": {
+        "x": 0,
+        "y": 364,
+        "w": 382,
+        "h": 216,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.expandable-area__StyledLine-sc-cbcb9bbc-2.imJigL#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1
+       },
+       "eds": {
+        "x": 0,
+        "y": 368,
+        "w": 382,
+        "h": 1,
+        "sel": "div.xc__line",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "link:neuen caddy entdecken",
+       "role": "link",
+       "text": "neuen caddy entdecken",
+       "edsText": "neuen caddy entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 612,
+        "w": 166,
+        "h": 24
+       },
+       "eds": {
+        "x": 0,
+        "y": 612,
+        "w": 166,
+        "h": 24,
+        "sel": "a.tlink.t-body",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      },
+      {
+       "key": "text:neuen entdecken",
+       "role": "text",
+       "text": "neuen entdecken",
+       "edsText": "neuen entdecken",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 614,
+        "w": 166,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 612,
+        "w": 166,
+        "h": 24,
+        "sel": "span",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 4,
+       "off": false,
+       "hidden": false,
+       "hiddenBoth": true,
+       "type": {
+        "origin": "16/24/700",
+        "eds": "16/24/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 931,
+       "y": 3708,
+       "w": 382,
+       "h": 392
+      },
+      "eds": {
+       "x": 931,
+       "y": 3708,
+       "w": 382,
+       "h": 392
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 14,
+      "within": 14,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#lifestylecategoryfilter-gallery li=.lcf__item",
+   "family": "lifestyle-category-card",
+   "required": false,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-flwzAB.iovpuv > li#lifestylecategoryfilter-gallery__slide-0"
+     },
+     "eds": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.lcf__list > li.lcf__item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle, die komfort für die ganze fami",
+       "role": "link",
+       "text": "für alle, die komfort für die ganze familie benötigen wenn i",
+       "edsText": "für alle, die komfort für die ganze familie benötigen wenn i",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-cqKgCK.exLxvs#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle, die komfort für die ganze fami",
+       "role": "text",
+       "text": "für alle, die komfort für die ganze familie benötigen",
+       "edsText": "für alle, die komfort für die ganze familie benötigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43,
+        "sel": "div.t-h4",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:wenn ihr leben fahrt aufnimmt: erleben s",
+       "role": "text",
+       "text": "wenn ihr leben fahrt aufnimmt: erleben sie modelle für allta",
+       "edsText": "wenn ihr leben fahrt aufnimmt: erleben sie modelle für allta",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120,
+        "sel": "p.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44,
+        "sel": "button.btn.lcf__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 120,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "eds": {
+       "x": 120,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-flwzAB.iovpuv > li#lifestylecategoryfilter-gallery__slide-1"
+     },
+     "eds": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.lcf__list > li.lcf__item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle outdoor-enthusiasten abenteuer,",
+       "role": "link",
+       "text": "für alle outdoor-enthusiasten abenteuer, auszeiten, aktivitä",
+       "edsText": "für alle outdoor-enthusiasten abenteuer, auszeiten, aktivitä",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 446
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 446,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-cqKgCK.exLxvs#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle outdoor-enthusiasten",
+       "role": "text",
+       "text": "für alle outdoor-enthusiasten",
+       "edsText": "für alle outdoor-enthusiasten",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 22
+       },
+       "eds": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 22,
+        "sel": "div.t-h4",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:abenteuer, auszeiten, aktivitäten: mit d",
+       "role": "text",
+       "text": "abenteuer, auszeiten, aktivitäten: mit diesen modellen setze",
+       "edsText": "abenteuer, auszeiten, aktivitäten: mit diesen modellen setze",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 330,
+        "w": 288,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 330,
+        "w": 288,
+        "h": 120,
+        "sel": "p.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44,
+        "sel": "button.btn.lcf__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 424,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "eds": {
+       "x": 424,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-flwzAB.iovpuv > li#lifestylecategoryfilter-gallery__slide-2"
+     },
+     "eds": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.lcf__list > li.lcf__item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle campingbegeisterte mit anspruch",
+       "role": "link",
+       "text": "für alle campingbegeisterte mit anspruch freiheit auf vier r",
+       "edsText": "für alle campingbegeisterte mit anspruch freiheit auf vier r",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-cqKgCK.exLxvs#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle campingbegeisterte mit anspruch",
+       "role": "text",
+       "text": "für alle campingbegeisterte mit anspruch",
+       "edsText": "für alle campingbegeisterte mit anspruch",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43,
+        "sel": "div.t-h4",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:freiheit auf vier rädern und überall zuh",
+       "role": "text",
+       "text": "freiheit auf vier rädern und überall zuhause – mit unseren r",
+       "edsText": "freiheit auf vier rädern und überall zuhause – mit unseren r",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120,
+        "sel": "p.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44,
+        "sel": "button.btn.lcf__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 728,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "eds": {
+       "x": 728,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-flwzAB.iovpuv > li#lifestylecategoryfilter-gallery__slide-3"
+     },
+     "eds": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.lcf__list > li.lcf__item"
+     },
+     "rows": [
+      {
+       "key": "link:für alle, die in schwierigerem gelände u",
+       "role": "link",
+       "text": "für alle, die in schwierigerem gelände unterwegs sind fahrze",
+       "edsText": "für alle, die in schwierigerem gelände unterwegs sind fahrze",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-cqKgCK.exLxvs#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle, die in schwierigerem gelände u",
+       "role": "text",
+       "text": "für alle, die in schwierigerem gelände unterwegs sind",
+       "edsText": "für alle, die in schwierigerem gelände unterwegs sind",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43,
+        "sel": "div.t-h4",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:fahrzeuge, die sie stabil auf kurs halte",
+       "role": "text",
+       "text": "fahrzeuge, die sie stabil auf kurs halten – auch abseits der",
+       "edsText": "fahrzeuge, die sie stabil auf kurs halten – auch abseits der",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120,
+        "sel": "p.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44,
+        "sel": "button.btn.lcf__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1032,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "eds": {
+       "x": 1032,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.sc-flwzAB.iovpuv > li#lifestylecategoryfilter-gallery__slide-4"
+     },
+     "eds": {
+      "path": "section#lifestylecategoryfilter-gallery > ul.lcf__list > li.lcf__item.is-off"
+     },
+     "rows": [
+      {
+       "key": "link:für alle, die ihre flotte erfolgreich el",
+       "role": "link",
+       "text": "für alle, die ihre flotte erfolgreich elektrisieren wollen s",
+       "edsText": "für alle, die ihre flotte erfolgreich elektrisieren wollen s",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 467,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "image:img.sc-cqKgCK.exLxvs#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288
+       },
+       "eds": {
+        "x": 0,
+        "y": 4,
+        "w": 288,
+        "h": 288,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "text:für alle, die ihre flotte erfolgreich el",
+       "role": "text",
+       "text": "für alle, die ihre flotte erfolgreich elektrisieren wollen",
+       "edsText": "für alle, die ihre flotte erfolgreich elektrisieren wollen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43
+       },
+       "eds": {
+        "x": 0,
+        "y": 308,
+        "w": 288,
+        "h": 43,
+        "sel": "div.t-h4",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "text:sie bringen ihr geschäft auf zukunftskur",
+       "role": "text",
+       "text": "sie bringen ihr geschäft auf zukunftskurs: leise, leistungss",
+       "edsText": "sie bringen ihr geschäft auf zukunftskurs: leise, leistungss",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 351,
+        "w": 288,
+        "h": 120,
+        "sel": "p.t-body",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "button:0 treffer anzeigen",
+       "role": "button",
+       "text": "0 treffer anzeigen",
+       "edsText": "0 treffer anzeigen",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44
+       },
+       "eds": {
+        "x": 0,
+        "y": 487,
+        "w": 193,
+        "h": 44,
+        "sel": "button.btn.lcf__btn",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/19/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1336,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "eds": {
+       "x": 1336,
+       "y": 4929,
+       "w": 288,
+       "h": 535
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 15,
+  "within": 163,
+  "off": 0,
+  "hidden": 6,
+  "missing": 1,
+  "errors": 0,
+  "requiredOff": 7
+ }
+}

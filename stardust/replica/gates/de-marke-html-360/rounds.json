@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T17-12-20-997Z",
+          "at": "2026-12-07T17:17:38.426Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T17-25-08-190Z",
+          "at": "2026-12-07T17:33:04.295Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-41-40-881Z",
+          "at": "2026-12-07T17:44:54.062Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-52-06-918Z",
+          "at": "2026-12-07T18:01:29.390Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-27-00-634Z",
+          "at": "2026-12-07T18:30:04.608Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-34-15-731Z",
+          "at": "2026-12-07T18:37:24.158Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.682Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T10-20-01-155Z",
+          "at": "2026-12-08T10:22:28.818Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 aligned 17.03% (Δh -384 = -2.0%, content MISSING 0, clip 0): residual is (1) 8 cinemagraph / video loops whose frames differ per capture (masked 1660 self-varying rows on the reference only partly cover them) and the source player chrome (bottom control bar: play, time, volume, fullscreen) that the served single-column/mood-gallery render as a round play control; (2) the vehicle-finder feature app now rendered by the carousel block with static result counts; (3) 360 typography of the teaser-heading lead (source copy size vs served lead size) adding wraps — a shared teaser CSS change that /de and california-welt would need to re-gate. 1440 passes at 8.9% / Δh -209.",
+          "at": "2026-12-07T18:37:35.316Z",
+          "counted": 6
+        }
+      ]
+    }
+  }
+}

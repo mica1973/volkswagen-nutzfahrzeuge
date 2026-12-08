@@ -1,0 +1,343 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-modelle-id-california-cruise-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-modelle-id-california-cruise-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 9062,
+    "mode": "overlap"
+  },
+  "heightDelta": 30,
+  "differingPixels": 3369955,
+  "pct": 25.82,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-modelle-id-california-cruise-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 23.35,
+  "textBoxes": 379,
+  "textPixels": 1868113,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 44
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 39.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 64.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 36.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 56.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 33.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 22.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 58.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 41.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 39.7
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 2.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 8.3
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 7.6
+    },
+    {
+      "y0": 9000,
+      "y1": 9062,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.18,
+    "differingPixels": 420188,
+    "compared": {
+      "width": 1440,
+      "height": 9177,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 964,
+        "shift": -88,
+        "cumulative": -88
+      },
+      {
+        "y": 1559,
+        "shift": -4,
+        "cumulative": -92
+      },
+      {
+        "y": 1987,
+        "shift": -7,
+        "cumulative": -99
+      },
+      {
+        "y": 3071,
+        "shift": -4,
+        "cumulative": -103
+      },
+      {
+        "y": 4287,
+        "shift": -4,
+        "cumulative": -107
+      },
+      {
+        "y": 5070,
+        "shift": -1,
+        "cumulative": -108
+      },
+      {
+        "y": 6431,
+        "shift": -3,
+        "cumulative": -111
+      },
+      {
+        "y": 6605,
+        "shift": 1,
+        "cumulative": -110
+      },
+      {
+        "y": 7552,
+        "shift": 80,
+        "cumulative": -30
+      },
+      {
+        "y": 8099,
+        "shift": -1,
+        "cumulative": -31
+      },
+      {
+        "y": 8143,
+        "shift": 1,
+        "cumulative": -30
+      },
+      {
+        "y": 8259,
+        "shift": -1,
+        "cumulative": -31
+      },
+      {
+        "y": 8348,
+        "shift": 1,
+        "cumulative": -30
+      },
+      {
+        "y": 8464,
+        "shift": -1,
+        "cumulative": -31
+      },
+      {
+        "y": 8541,
+        "shift": 1,
+        "cumulative": -30
+      },
+      {
+        "y": 8669,
+        "shift": -1,
+        "cumulative": -31
+      },
+      {
+        "y": 8746,
+        "shift": 1,
+        "cumulative": -30
+      }
+    ],
+    "maxOffset": 111,
+    "totalShift": 200,
+    "insertedRows": 85,
+    "deletedRows": 115,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.8,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 12,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.3,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 44
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 39.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.5,
+        "unaligned": 4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 64.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.1,
+        "unaligned": 36.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.3,
+        "unaligned": 56.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.1,
+        "unaligned": 33.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.4,
+        "unaligned": 22.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 3.8,
+        "unaligned": 58.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 2,
+        "unaligned": 41.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2.1,
+        "unaligned": 39.7
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 13.9,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 1.4,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 1,
+        "unaligned": 7.6
+      },
+      {
+        "y0": 9000,
+        "y1": 9092,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-modelle-id-california-cruise-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 91,
+    "totalShift": 200,
+    "pass": false
+  },
+  "reason": "offsets: 17 step(s), 200px total — −88px at y=964, −4px at y=1559, −7px at y=1987, −4px at y=3071, −4px at y=4287, −1px at y=5070, … 11 more (bound 91px)"
+}

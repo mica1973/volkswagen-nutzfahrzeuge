@@ -1,0 +1,189 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-formulare-dsa-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-formulare-dsa-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2322,
+    "mode": "overlap"
+  },
+  "heightDelta": 63,
+  "differingPixels": 97023,
+  "pct": 2.9,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-formulare-dsa-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.38,
+  "textBoxes": 80,
+  "textPixels": 309717,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2322,
+      "pct": 5.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.9,
+    "differingPixels": 97023,
+    "compared": {
+      "width": 1440,
+      "height": 2322,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.1,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2322,
+        "pct": 5.5,
+        "unaligned": 5.5
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 4.31,
+      "steps": 5,
+      "totalShift": 67
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/dsa",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/formulare/dsa",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/dsa.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f6b1d9f79d82e56e",
+      "reference": "19064c5604339453",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b1ddd255b5618a3d",
+      "instruments": "d6218edebfcf3990",
+      "page content": "647887f6b0fba302",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block feature-app": "205889315d78422a",
+      "block hero": "588ba99ffeb7b3d6"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 67,
+          "controls": 41,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 204,
+          "controls": 172,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T08:47:39.342Z"
+  }
+}

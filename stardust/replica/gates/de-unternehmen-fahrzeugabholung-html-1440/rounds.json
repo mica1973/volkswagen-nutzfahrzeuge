@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T01-23-30-392Z",
+          "at": "2026-12-08T02:51:33.240Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T03-06-50-549Z",
+          "at": "2026-12-08T03:53:41.333Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T04-39-59-864Z",
+          "at": "2026-12-08T05:24:04.673Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.314Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "round 3: aligned 34.31% (unaligned 35.97%), Δh +602 of 8781 (6.9%), content MISSING 1, units off 21 / missing 14 — the kc360 panorama viewer (third-party featureAppSection, ~700 px) is a live third-party app with no settled source and stays out (dynamic-features.md); text-teaser lists fixed in round 3",
+          "at": "2026-12-08T06:31:51.163Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

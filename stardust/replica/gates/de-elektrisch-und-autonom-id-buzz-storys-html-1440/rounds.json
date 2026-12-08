@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T17-24-12-134Z",
+          "at": "2026-12-07T17:33:57.042Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T17-35-52-857Z",
+          "at": "2026-12-07T17:46:26.967Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-47-02-811Z",
+          "at": "2026-12-07T17:52:14.263Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-06-57-632Z",
+          "at": "2026-12-07T18:08:53.975Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T19-02-46-258Z",
+          "at": "2026-12-07T19:05:08.028Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.308Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "stage image focal crop + footnote layer differ; cards grid heights; breadcrumb added in fix round (360 probe confirms)",
+          "at": "2026-12-07T18:23:29.305Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

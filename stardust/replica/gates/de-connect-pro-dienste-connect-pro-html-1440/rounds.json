@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T13:37:46.318Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T13:41:04.491Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T13:44:03.099Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; pixel PASS (0.33%), Δh 0, clipped 0, units PASS (text-only-teaser 4/4, accordion-item 4/4 at 0 px), chrome parity quiet, no overflow. Remaining content-diff red/yellow is live session drift, not a build defect: the video toolbar play button's aria-label alternates between sessions ('Video starten' in the spec capture, probe and iter3 vs the long form 'Video starten <video label>' in iter1/iter2), so the same play glyph anchors at a different label. Build carries the majority form.",
+          "at": "2026-12-07T13:44:59.343Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T18-40-40-808Z",
+          "at": "2026-12-07T18:42:20.158Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T18-48-03-388Z",
+          "at": "2026-12-07T18:49:37.389Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-54-39-144Z",
+          "at": "2026-12-07T18:56:13.420Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-58-25-574Z",
+          "at": "2026-12-07T18:59:58.164Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T20-39-16-456Z",
+          "at": "2026-12-07T20:40:48.859Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T23-22-14-012Z",
+          "at": "2026-12-07T23:32:42.823Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T23-47-21-649Z",
+          "at": "2026-12-07T23:50:14.180Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T00-04-40-903Z",
+          "at": "2026-12-08T00:07:40.590Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.307Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

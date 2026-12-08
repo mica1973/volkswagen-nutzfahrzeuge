@@ -1,0 +1,91 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T03:49:44.032Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html",
+  "width": 360,
+  "vh": 900,
+  "height": 19664,
+  "settle": true,
+  "chunks": 22,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 40,
+    "intervals": 4,
+    "chains": 36,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 19664,
+    "pct": 1.23,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    19664,
+    19664
+  ],
+  "noiseFloor": 0.02,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3612,
+      "h": 36,
+      "pct": 3.2
+    },
+    {
+      "y": 5812,
+      "h": 36,
+      "pct": 0.6
+    },
+    {
+      "y": 5912,
+      "h": 76,
+      "pct": 1.4
+    },
+    {
+      "y": 6072,
+      "h": 156,
+      "pct": 3.9
+    }
+  ],
+  "variableShare": 1.55,
+  "maskArg": "3612:36,5812:36,5912:76,6072:156",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-08T03:50:43.916Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

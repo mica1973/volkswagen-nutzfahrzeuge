@@ -1,0 +1,441 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-07T13:21:49.075Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html",
+  "width": 360,
+  "main": "main",
+  "locale": "de-DE"
+ },
+ "page": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html?myDealerId=20315",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 10601,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "vw-text, sans-serif",
+    "n": 69
+   },
+   {
+    "stack": "vw-head, sans-serif",
+    "n": 29
+   }
+  ],
+  "loadedFaces": [
+   "vw-head 400 normal",
+   "vw-head 700 normal",
+   "vw-head 200 normal",
+   "vw-text 400 normal",
+   "vw-text 700 normal",
+   "embeddedserviceiconfont normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14.08/21.12 400 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 21.12,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 38,
+    "roles": {
+     "div": 5,
+     "link": 31,
+     "span": 2
+    },
+    "sample": "0:29"
+   },
+   {
+    "key": "16/24 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 16,
+    "roles": {
+     "p": 10,
+     "div": 5,
+     "span": 1
+    },
+    "sample": "Mit Connect Pro steuern Sie Ihre Flotte digital an einem zentralen Ort. Aktuell…"
+   },
+   {
+    "key": "22.08/26.5 700 vw-head",
+    "fontSize": 22.08,
+    "lineHeight": 26.5,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h3": 6
+    },
+    "sample": "Flotte zentral im Blick"
+   },
+   {
+    "key": "16/24 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "Connect ProÖffnet einen externen Link"
+   },
+   {
+    "key": "40/48 700 vw-head",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h1": 1,
+     "h2": 4
+    },
+    "sample": "Connect Pro⁠1"
+   },
+   {
+    "key": "12/12 400 vw-head",
+    "fontSize": 12,
+    "lineHeight": 12,
+    "fontWeight": "400",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h1": 1,
+     "h2": 2,
+     "h3": 2
+    },
+    "sample": "1"
+   },
+   {
+    "key": "18.08/21.7 700 vw-head",
+    "fontSize": 18.08,
+    "lineHeight": 21.7,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "Was ist Connect Pro von Volkswagen Nutzfahrzeuge?"
+   },
+   {
+    "key": "16/19.2 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 19.2,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "ONE Business ID registrieren"
+   },
+   {
+    "key": "28/33.6 200 vw-head",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 2,
+     "h2": 1
+    },
+    "sample": "Kostenlose Live-Demo mit Beratung"
+   },
+   {
+    "key": "14.08/16.9 700 vw-head",
+    "fontSize": 14.08,
+    "lineHeight": 16.9,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Über Volkswagen"
+   },
+   {
+    "key": "40/48 200 vw-head",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "200",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Your UPTIME matters. Jetzt mit Connect Pro starten und Ihre Flotte digital verw…"
+   },
+   {
+    "key": "28/33.6 700 vw-head",
+    "fontSize": 28,
+    "lineHeight": 33.6,
+    "fontWeight": "700",
+    "fontFamily": "vw-head",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Die digitale Flottenlösung von Volkswagen Nutzfahrzeuge"
+   },
+   {
+    "key": "16/16 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Nutzfahrzeuge"
+   },
+   {
+    "key": "16/18.4 400 vw-text",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Mehr anzeigen (2)"
+   },
+   {
+    "key": "16/18.4 700 vw-text",
+    "fontSize": 16,
+    "lineHeight": 18.4,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Disclaimer von Volkswagen AG"
+   },
+   {
+    "key": "14.08/21.12 700 vw-text",
+    "fontSize": 14.08,
+    "lineHeight": 21.12,
+    "fontWeight": "700",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "VERTRAG WIDERRUFEN"
+   },
+   {
+    "key": "12/12 400 vw-text",
+    "fontSize": 12,
+    "lineHeight": 12,
+    "fontWeight": "400",
+    "fontFamily": "vw-text",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "1"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(27, 34, 54)",
+    "n": 47
+   },
+   {
+    "color": "rgb(41, 48, 67)",
+    "n": 39
+   },
+   {
+    "color": "rgb(72, 78, 95)",
+    "n": 6
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 5
+   },
+   {
+    "color": "rgb(115, 62, 1)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 15,
+   "right": 15,
+   "content": 330,
+   "leftCommon": {
+    "x": 30,
+    "n": 17
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":64,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.sc-jaXxmE.jpTIXo","firstText":"Nutzfahrzeuge"},
+  {"i":1,"region":"main","y":0,"h":1,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.NextBestActionGroup__StyledNextBestActionPanelWrapper-sc-21dd883e-1.jtTrJK","firstText":""},
+  {"i":2,"region":"main","y":0,"h":782,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.MainBase__StyledStageWrapper-sc-c711b1e9-1.kiEZXU","firstText":"Connect Pro⁠1"},
+  {"i":3,"region":"main","y":782,"h":6930,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.sc-NsUQg.gmlMBV","firstText":"Die digitale Flottenlösung von Volkswagen Nutzfahrzeuge"},
+  {"i":4,"region":"footer","y":7768,"h":2833,"background":"rgb(246, 245, 242)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer__StyledFooter-sc-2e7c1bdb-4.bRlrfg","firstText":"Über Volkswagen"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":15,"y":17,"w":30,"h":30,"fit":"fill","shape":{"pos":"50% 50%"},"href":"/de.html?myDealerId=20315","scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":null,"text":"Nutzfahrzeuge","x":53,"y":24,"w":102,"h":16,"fontFamily":"vw-text","fontSize":16,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":197,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":237,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":277,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":317,"y":20,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"Mitarbeiterin bedient Connect Pro an Monitoren, während ein Volkswagen Nutzfahr…","x":0,"y":0,"w":360,"h":585,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,640],"src":"https://assets.volkswagen.com/is/image/volkswagenag/Motiv_05_ConnectPro_v6_1440x2560px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9ODg5JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjgxODE="},
+  {"section":2,"region":"main","kind":"text","tag":"b","role":"h1","text":"Connect Pro⁠1","x":60,"y":600,"w":241,"h":49,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"button","role":"h1","text":"1","x":276,"y":610,"w":24,"h":24,"fontFamily":"vw-head","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"ONE Business ID registrieren","x":30,"y":665,"w":300,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(41, 48, 67)","lines":1,"href":"https://onebusinessid.com/register"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Bei Connect Pro anmelden","x":30,"y":721,"w":300,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://connect-pro.io/de-DE?country=DE&publisher=VWN&campaign=VWN_ConnectPro2026"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Die digitale Flottenlösung von Volkswagen Nutzfahrzeuge","x":30,"y":838,"w":300,"h":134,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"700","letterSpacing":-0.24,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":4},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Mit Connect Pro steuern Sie Ihre Flotte digital an einem zentralen Ort. Aktuell…","x":30,"y":992,"w":300,"h":432,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":18},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Entdecken Sie, wie Connect Pro Sie bei der digitalen Steuerung Ihrer Flotte unt…","x":30,"y":1480,"w":300,"h":48,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"video","role":null,"text":"Ein Boxenteam an der Rennstrecke betreut einen weißen VW Transporter, eine Frau…","x":36,"y":1548,"w":288,"h":162,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[640,360],"src":"https://assets.volkswagen.com/is/content/volkswagenag/260813_VWN_Uptime_Pro-Flow_ONLINE_30s_DE_16x9_V09_WEBMIX-0x360-730k"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":62,"y":1668,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"0:29","x":177,"y":1670,"w":27,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":222,"y":1668,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":274,"y":1668,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Vorteile","x":30,"y":1766,"w":300,"h":48,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Connect Pro⁠1 unterstützt Flotten jeder Art und Größe bei der zentralen Steueru…","x":30,"y":1838,"w":300,"h":172,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":7},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"1","x":114,"y":1838,"w":24,"h":24,"fontFamily":"vw-text","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Flotte zentral im Blick","x":64,"y":2136,"w":232,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Behalten Sie wichtige Fahrzeugdaten zentral im Blick – darunter Status, Kilomet…","x":64,"y":2183,"w":232,"h":192,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":8},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Fahrzeugstatus prüfen","x":64,"y":2471,"w":232,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Erkennen Sie Wartungsbedarfe frühzeitig, lesen Sie Warn- und Kontrollleuchten a…","x":64,"y":2517,"w":232,"h":240,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":10},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Fahrzeuge lokalisieren","x":64,"y":2853,"w":232,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Sehen Sie Fahrzeugstandorte nahezu in Echtzeit, prüfen Sie zurückgelegte Routen…","x":64,"y":2900,"w":232,"h":192,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":8},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Fahrzeugfunktionen zentral steuern","x":64,"y":3188,"w":232,"h":53,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Aktivieren Sie ausgewählte VW Connect Dienste zentral, steuern Sie verfügbare F…","x":64,"y":3261,"w":232,"h":216,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":9},
+  {"section":3,"region":"main","kind":"text","tag":"b","role":"h2","text":"Connect Pro⁠1 live kennenlernen","x":54,"y":3584,"w":253,"h":145,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":3},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"h2","text":"1","x":276,"y":3593,"w":24,"h":24,"fontFamily":"vw-head","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Kostenlose Live-Demo mit Beratung","x":15,"y":4107,"w":330,"h":67,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"200","letterSpacing":-0.24,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Mitarbeiterin mit Headset und Tablet vor einer Flotte von Volkswagen Nutzfahrze…","x":15,"y":3753,"w":330,"h":330,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[330,330],"src":"https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_02_Group_0040_v5_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU="},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Vereinbaren Sie einen Termin für eine kostenlose Produktvorstellung und lernen …","x":15,"y":4194,"w":330,"h":144,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":6},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Produktvorstellung buchen","x":15,"y":4358,"w":249,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://connect-pro.io/de/?openModal=requestProductPresentation"},
+  {"section":3,"region":"main","kind":"text","tag":"b","role":"h2","text":"Zugang zu Connect Pro⁠1","x":60,"y":4489,"w":241,"h":97,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"h2","text":"1","x":276,"y":4547,"w":24,"h":24,"fontFamily":"vw-head","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Mit Ihrer ONE Business ID erhalten Sie Zugang zu Connect Pro und weiteren angeb…","x":30,"y":4610,"w":300,"h":96,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":4},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"ONE Business ID erstellen Registrieren Sie Ihr Unternehmen und erstellen Sie Ih…","x":104,"y":4726,"w":226,"h":120,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":5},
+  {"section":3,"region":"main","kind":"text","tag":"span","role":null,"text":"Bei Connect Pro anmelden Melden Sie sich mit Ihrer ONE Business ID bei an.","x":104,"y":4856,"w":208,"h":92,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":4},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Connect ProÖffnet einen externen Link","x":211,"y":4902,"w":101,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://connect-pro.io/de-DE?country=DE&publisher=VWN&campaign=VWN_ConnectPro2026"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":298,"y":4909,"w":14,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"href":"https://connect-pro.io/de-DE?country=DE&publisher=VWN&campaign=VWN_ConnectPro2026"},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Connect Pro nutzen Nach erfolgreicher Einrichtung können Sie auf die für Ihre F…","x":104,"y":4958,"w":226,"h":120,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":5},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Weitere Informationen zu ONE Business ID","x":30,"y":5106,"w":295,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Your UPTIME matters. Jetzt mit Connect Pro starten und Ihre Flotte digital verw…","x":30,"y":5242,"w":300,"h":288,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"200","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":6},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Jetzt Anmelden | Registrieren","x":47,"y":5574,"w":266,"h":44,"fontFamily":"vw-text","fontSize":16,"lineHeight":19.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1,"href":"https://connect-pro.io/de-DE?country=DE&publisher=VWN&campaign=VWN_ConnectPro2026"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Häufig gestellte Fragen","x":30,"y":5730,"w":300,"h":96,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"200","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"control","tag":"div","role":"h3","text":"Was ist Connect Pro von Volkswagen Nutzfahrzeuge?","x":30,"y":5870,"w":300,"h":75,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":302,"y":5886,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"div","role":"h3","text":"Für wen eignet sich Connect Pro?","x":30,"y":5946,"w":300,"h":75,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":302,"y":5962,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"div","role":"h3","text":"Welche Fahrzeugdaten kann ich in Connect Pro sehen?","x":30,"y":6023,"w":300,"h":75,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":302,"y":6039,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"div","role":"h3","text":"Kann ich Fahrzeuge in Connect Pro orten?","x":30,"y":6099,"w":300,"h":75,"fontFamily":"vw-head","fontSize":18.08,"lineHeight":21.7,"fontWeight":"700","letterSpacing":-0.04,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":302,"y":6115,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":111,"y":6199,"w":12,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"button","text":"Mehr anzeigen (2)","x":111,"y":6196,"w":138,"h":18,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Kontakt","x":30,"y":6270,"w":300,"h":48,"fontFamily":"vw-head","fontSize":40,"lineHeight":48,"fontWeight":"700","letterSpacing":-0.48,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Wir helfen Ihnen weiter","x":15,"y":6696,"w":330,"h":34,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"200","letterSpacing":-0.24,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Mitarbeiterin mit Headset am Computer.","x":15,"y":6342,"w":330,"h":330,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[330,330],"src":"https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_06_Office_11774_v4_cc01_1920x1080px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYz…"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Sie haben Fragen zu Connect Pro oder benötigen Unterstützung? Unser Team hilft …","x":15,"y":6750,"w":330,"h":72,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":15,"y":6842,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"connectpro@volkswagen.de","x":51,"y":6842,"w":194,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":15,"y":6877,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"00800 66335338","x":51,"y":6877,"w":118,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":15,"y":6913,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Täglich von 07:00 bis 23:00 Uhr (MESZ: April bis Oktober; MEZ: November bis Mär…","x":51,"y":6913,"w":294,"h":72,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Das könnte Sie auch interessieren:","x":30,"y":7061,"w":300,"h":67,"fontFamily":"vw-head","fontSize":28,"lineHeight":33.6,"fontWeight":"200","letterSpacing":-0.24,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"VW Connect Boxenstopp Team tauscht Reifen eines Caddy Cargo.","x":15,"y":7152,"w":300,"h":400,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[360,480],"src":"https://assets.volkswagen.com/is/image/volkswagenag/Sonstige_Sideshots_0040_v6_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc=","href":"/de/connect-pro-dienste/proactive-service.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Connect Pro Dienste","x":15,"y":7572,"w":140,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/connect-pro-dienste.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"b","role":"h3","text":"Proactive Service⁠1⁠2","x":15,"y":7598,"w":219,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"h3","text":"1","x":186,"y":7596,"w":24,"h":24,"fontFamily":"vw-head","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"button","role":"h3","text":"2","x":210,"y":7596,"w":24,"h":24,"fontFamily":"vw-head","fontSize":12,"lineHeight":12,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr zu Proactive Service","x":15,"y":7634,"w":177,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/connect-pro-dienste/proactive-service.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":"link","text":"Servicekräfte mit Tablet und Monitoren neben einem Volkswagen ID. Buzz in der B…","x":333,"y":7152,"w":300,"h":400,"fit":"cover","shape":{"pos":"50% 50%","r":"12px"},"natural":[360,480],"src":"https://assets.volkswagen.com/is/image/volkswagenag/Sideshot_11_Group_0037_v5_noConnectPro_4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NjY3JmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJmFiYTc=","href":"/de/connect-pro-dienste/fleet-interface-data.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Connect Pro Dienste","x":333,"y":7572,"w":140,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/connect-pro-dienste.html?myDealerId=20315"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Fleet Interface Data","x":333,"y":7596,"w":300,"h":27,"fontFamily":"vw-head","fontSize":22.08,"lineHeight":26.5,"fontWeight":"700","letterSpacing":-0.12,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Mehr zu Fleet Interface Data","x":333,"y":7631,"w":196,"h":24,"fontFamily":"vw-text","fontSize":16,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/connect-pro-dienste/fleet-interface-data.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Über Volkswagen","x":45,"y":7825,"w":120,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"News","x":45,"y":7862,"w":34,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-newsroom.com/de"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Unternehmen","x":45,"y":7891,"w":84,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/unternehmen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Karriere","x":45,"y":7920,"w":48,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-karriere.de/de.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Großkunden","x":45,"y":7949,"w":74,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Erklärung zur Barrierefreiheit","x":45,"y":7978,"w":176,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/unternehmen/erklaerung-zur-barrierefreiheit.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Konzern","x":45,"y":8047,"w":56,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Volkswagen Konzern","x":45,"y":8084,"w":125,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investor Relations","x":45,"y":8113,"w":109,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de/investoren-15766"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Compliance im Konzern","x":45,"y":8143,"w":142,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen-group.com/de/integritaet-und-compliance-15705"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Kontakt Cyber Security","x":45,"y":8172,"w":138,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/kontakt-cyber-security.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Volkswagen PKW","x":45,"y":8201,"w":105,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.volkswagen.de/de.sso.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Social Media","x":45,"y":8270,"w":86,"h":17,"fontFamily":"vw-head","fontSize":14.08,"lineHeight":16.9,"fontWeight":"700","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Facebook","x":45,"y":8307,"w":58,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.facebook.com/VolkswagenNutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Instagram","x":45,"y":8336,"w":62,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.instagram.com/volkswagen_nutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"YouTube","x":45,"y":8365,"w":50,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"http://www.youtube.com/c/vwnutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"TikTok","x":45,"y":8394,"w":38,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.tiktok.com/@volkswagen_nutzfahrzeuge"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"LinkedIn","x":45,"y":8423,"w":51,"h":29,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.linkedin.com/company/volkswagen-commercial-vehicles-/"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Impressum","x":45,"y":8476,"w":67,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/impressum.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nutzungsbedingungen","x":137,"y":8476,"w":137,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/nutzungsbedingungen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Datenschutzerklärungen","x":45,"y":8512,"w":148,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/datenschutzerklaerungen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie-Richtlinie","x":45,"y":8548,"w":104,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/cookie.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Lizenzhinweise Dritter","x":45,"y":8584,"w":135,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/lizenzhinweise-dritter.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Angaben zum Digital Service Act (DSA)","x":45,"y":8620,"w":232,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/digital-service-act.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"EU Data Act","x":45,"y":8656,"w":72,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/eu-data-act.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Produktsicherheitsinformationen","x":45,"y":8692,"w":200,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/rechtliches/produktsicherheitsinformationen.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Rückrufe","x":45,"y":8728,"w":54,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vorschriften","x":124,"y":8728,"w":74,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Kontakt","x":224,"y":8728,"w":47,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/kontakt/hilfe-und-dialogcenter.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Händlersuche","x":45,"y":8764,"w":83,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/haendlersuche.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Newsletter","x":153,"y":8764,"w":67,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"/de/kontakt/newsletter.html?myDealerId=20315"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"VERTRAG WIDERRUFEN","x":45,"y":8800,"w":148,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"700","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(115, 62, 1)","lines":1,"href":"https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"© Volkswagen 2026","x":45,"y":8869,"w":150,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"left","color":"rgb(27, 34, 54)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Disclaimer von Volkswagen AG","x":30,"y":8969,"w":300,"h":18,"fontFamily":"vw-text","fontSize":16,"lineHeight":18.4,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"1.","x":30,"y":8999,"w":28,"h":549,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die Anmeldung und Nutzung des Connect Pro Portals ist für Sie kostenfrei. Ausge…","x":66,"y":8999,"w":264,"h":549,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":26},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fragen und Antworten","x":108,"y":9211,"w":137,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://connect-pro.io/de/?open=faq"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Rechtliches","x":134,"y":9358,"w":70,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://connect-pro.io/de/?open=legal"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":null,"text":"2.","x":30,"y":9561,"w":28,"h":63,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die Markteinführung von Proactive Service erfolgt in Deutschland sukzessive ab …","x":66,"y":9561,"w":264,"h":63,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":3},
+  {"section":4,"region":"footer","kind":"text","tag":"div","role":null,"text":"Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einze…","x":66,"y":9636,"w":264,"h":845,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(72, 78, 95)","lines":38},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.dat.de/co2","x":133,"y":10460,"w":101,"h":21,"fontFamily":"vw-text","fontSize":14.08,"lineHeight":21.12,"fontWeight":"400","letterSpacing":0.04,"textTransform":"none","textAlign":"start","color":"rgb(41, 48, 67)","lines":1,"href":"https://www.dat.de/co2"}
+ ]
+}

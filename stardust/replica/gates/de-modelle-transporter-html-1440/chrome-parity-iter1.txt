@@ -1,0 +1,16 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html (live side from cache stardust/replica/gates/de-modelle-transporter-html-1440/chrome-live.json, probed 2026-12-07T13:22:47.375Z — delete the file to re-probe)
+  build: http://localhost:8791/de-modelle-transporter-html-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 4/4 icons
+  region live:  header.sc-jaXxmE.jpTIXo[role=banner] — [role=banner] landmark, box 0,0 1440×64; selector #reactmount > div > div > div > div:nth-of-type(1) > div > div > header
+  region build: header.topbar[role=banner] — [role=banner] landmark, box 0,0 1440×64; selector #topbar > header
+
+■ footer: 2 delta(s) — 82 paired of 83/83 texts, 0/0 icons
+  region live:  footer.footer__StyledFooter-sc-2e7c1bdb-4.bRlrfg — outermost <footer>, box 0,20069 1440×1819; selector #reactmount > div > div > div > div:nth-of-type(2) > footer
+  region build: footer.footer — outermost <footer>, box 0,20049 1440×1819; selector body > footer
+  advisory     REGION OFFSET: page Δy -20px (20069→20049) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+  MISSING      "Zur Nutzung der VW Connect Leistungen be"  live <div> "Zur Nutzung der VW Connect Leistungen benötigen " has no build element with the same text
+  EXTRA        "Zur Nutzung der VW Connect Leistungen be"  build <div> "Zur Nutzung der VW Connect Leistungen benötigen " has no live source
+
+✗ 2 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

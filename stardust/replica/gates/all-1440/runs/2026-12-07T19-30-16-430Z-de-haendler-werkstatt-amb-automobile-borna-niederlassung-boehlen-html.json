@@ -1,0 +1,3033 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T19:30:16.429Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+      "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+      "de-haendler-werkstatt-andreas-witt-berlin-html",
+      "de-haendler-werkstatt-asa-autohaus-halle-html",
+      "de-haendler-werkstatt-ascari-roettingen-html",
+      "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "de-haendler-werkstatt-auto-doerge-northeim-html",
+      "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html"
+    ]
+  },
+  "totals": {
+    "pages": 24,
+    "pass": 0,
+    "pixelOnlyPass": 23,
+    "overridePass": 20,
+    "fail": 24,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 24,
+    "failUnits": 0,
+    "unitsNotDeclared": 24,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 19,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 18,
+    "referenceUnstable": 0,
+    "passWithOverrides": 20
+  },
+  "rows": [
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+      "path": "/de/haendler-werkstatt/amb-automobile-borna-niederlassung-boehlen",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.18,
+      "textPct": 19.23,
+      "heightDelta": -39,
+      "originH": 7457,
+      "edsH": 7496,
+      "alignedPct": 5.24,
+      "alignedUsed": true,
+      "totalShift": 119,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 24,
+          "cumulative": 24
+        },
+        {
+          "y": 1200,
+          "shift": 2,
+          "cumulative": 26
+        },
+        {
+          "y": 2911,
+          "shift": 8,
+          "cumulative": 34
+        },
+        {
+          "y": 3078,
+          "shift": 33,
+          "cumulative": 67
+        },
+        {
+          "y": 3580,
+          "shift": 11,
+          "cumulative": 78
+        },
+        {
+          "y": 4471,
+          "shift": -3,
+          "cumulative": 75
+        },
+        {
+          "y": 6243,
+          "shift": -36,
+          "cumulative": 39
+        },
+        {
+          "y": 6686,
+          "shift": -1,
+          "cumulative": 38
+        },
+        {
+          "y": 7129,
+          "shift": 1,
+          "cumulative": 39
+        }
+      ],
+      "offsetBound": 75,
+      "offsetTolerance": 372,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 119px total, largest step 36px (strict bound 75px, tolerance 372px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 5,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.4%",
+        "4500-5000:20.6%",
+        "5500-6000:37.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+      "path": "/de/haendler-werkstatt/amb-automobile-borna-niederlassung-pegau",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.46,
+      "textPct": 20.19,
+      "heightDelta": -63,
+      "originH": 7457,
+      "edsH": 7520,
+      "alignedPct": 4.71,
+      "alignedUsed": true,
+      "totalShift": 91,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 24,
+          "cumulative": 24
+        },
+        {
+          "y": 1200,
+          "shift": 2,
+          "cumulative": 26
+        },
+        {
+          "y": 2911,
+          "shift": 8,
+          "cumulative": 34
+        },
+        {
+          "y": 3078,
+          "shift": 33,
+          "cumulative": 67
+        },
+        {
+          "y": 4474,
+          "shift": 8,
+          "cumulative": 75
+        },
+        {
+          "y": 4655,
+          "shift": 1,
+          "cumulative": 76
+        },
+        {
+          "y": 6266,
+          "shift": -13,
+          "cumulative": 63
+        },
+        {
+          "y": 6686,
+          "shift": -1,
+          "cumulative": 62
+        },
+        {
+          "y": 7129,
+          "shift": 1,
+          "cumulative": 63
+        }
+      ],
+      "offsetBound": 75,
+      "offsetTolerance": 372,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 91px total, largest step 33px (strict bound 75px, tolerance 372px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 18,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.4%",
+        "4500-5000:20.5%",
+        "5500-6000:39.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+      "path": "/de/haendler-werkstatt/andreas-witt-berlin",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 6.54,
+      "textPct": 12.36,
+      "heightDelta": -5,
+      "originH": 7262,
+      "edsH": 7267,
+      "alignedPct": 3.99,
+      "alignedUsed": true,
+      "totalShift": 51,
+      "steps": [
+        {
+          "y": 1190,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2901,
+          "shift": 9,
+          "cumulative": 10
+        },
+        {
+          "y": 3089,
+          "shift": 6,
+          "cumulative": 16
+        },
+        {
+          "y": 3457,
+          "shift": 6,
+          "cumulative": 22
+        },
+        {
+          "y": 3565,
+          "shift": 6,
+          "cumulative": 28
+        },
+        {
+          "y": 4456,
+          "shift": -4,
+          "cumulative": 24
+        },
+        {
+          "y": 6326,
+          "shift": -19,
+          "cumulative": 5
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 363,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 18,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-andreas-witt-berlin-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4500-5000:21.7%",
+        "5500-6000:25.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+      "path": "/de/haendler-werkstatt/asa-autohaus-halle",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.89,
+      "textPct": 17.95,
+      "heightDelta": -73,
+      "originH": 7454,
+      "edsH": 7527,
+      "alignedPct": 4.72,
+      "alignedUsed": true,
+      "totalShift": 93,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 24,
+          "cumulative": 24
+        },
+        {
+          "y": 1466,
+          "shift": 5,
+          "cumulative": 29
+        },
+        {
+          "y": 2939,
+          "shift": 9,
+          "cumulative": 38
+        },
+        {
+          "y": 3151,
+          "shift": 33,
+          "cumulative": 71
+        },
+        {
+          "y": 3606,
+          "shift": 12,
+          "cumulative": 83
+        },
+        {
+          "y": 4497,
+          "shift": -4,
+          "cumulative": 79
+        },
+        {
+          "y": 6532,
+          "shift": -6,
+          "cumulative": 73
+        }
+      ],
+      "offsetBound": 75,
+      "offsetTolerance": 372,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 93px total, largest step 33px (strict bound 75px, tolerance 372px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 23,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-asa-autohaus-halle-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:25.3%",
+        "4500-5000:18.7%",
+        "5500-6000:34.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+      "path": "/de/haendler-werkstatt/ascari-roettingen",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.48,
+      "textPct": 16.48,
+      "heightDelta": 65,
+      "originH": 6099,
+      "edsH": 6034,
+      "alignedPct": 4.57,
+      "alignedUsed": true,
+      "totalShift": 109,
+      "steps": [
+        {
+          "y": 1094,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 1202,
+          "shift": 1,
+          "cumulative": -11
+        },
+        {
+          "y": 2913,
+          "shift": 9,
+          "cumulative": -2
+        },
+        {
+          "y": 3101,
+          "shift": 6,
+          "cumulative": 4
+        },
+        {
+          "y": 3469,
+          "shift": 6,
+          "cumulative": 10
+        },
+        {
+          "y": 4312,
+          "shift": -74,
+          "cumulative": -64
+        },
+        {
+          "y": 5181,
+          "shift": -1,
+          "cumulative": -65
+        }
+      ],
+      "offsetBound": 61,
+      "offsetTolerance": 304,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 109px total, largest step 74px (strict bound 61px, tolerance 304px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-ascari-roettingen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:16%",
+        "4500-5000:41.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "path": "/de/haendler-werkstatt/aswautomobile-weinsberg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.4,
+      "textPct": 15.71,
+      "heightDelta": 38,
+      "originH": 8069,
+      "edsH": 8031,
+      "alignedPct": 6.67,
+      "alignedUsed": true,
+      "totalShift": 146,
+      "steps": [
+        {
+          "y": 1779,
+          "shift": -82,
+          "cumulative": -82
+        },
+        {
+          "y": 3555,
+          "shift": 10,
+          "cumulative": -72
+        },
+        {
+          "y": 3719,
+          "shift": 32,
+          "cumulative": -40
+        },
+        {
+          "y": 4221,
+          "shift": 12,
+          "cumulative": -28
+        },
+        {
+          "y": 5112,
+          "shift": -4,
+          "cumulative": -32
+        },
+        {
+          "y": 7147,
+          "shift": -6,
+          "cumulative": -38
+        }
+      ],
+      "offsetBound": 81,
+      "offsetTolerance": 403,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 146px total, largest step 82px (strict bound 81px, tolerance 403px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 8,
+        "hiddenButtons": 0,
+        "findings": 22,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:27.8%",
+        "2000-2500:41.4%",
+        "2500-3000:21.8%",
+        "3000-3500:15.6%",
+        "5000-5500:19.3%",
+        "6000-6500:29.4%",
+        "6500-7000:20.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "path": "/de/haendler-werkstatt/auto-breitschwert-rothenburg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.84,
+      "textPct": 17.38,
+      "heightDelta": -54,
+      "originH": 7296,
+      "edsH": 7350,
+      "alignedPct": 4.51,
+      "alignedUsed": true,
+      "totalShift": 100,
+      "steps": [
+        {
+          "y": 962,
+          "shift": 22,
+          "cumulative": 22
+        },
+        {
+          "y": 1221,
+          "shift": 1,
+          "cumulative": 23
+        },
+        {
+          "y": 2932,
+          "shift": 9,
+          "cumulative": 32
+        },
+        {
+          "y": 3144,
+          "shift": 33,
+          "cumulative": 65
+        },
+        {
+          "y": 3482,
+          "shift": 6,
+          "cumulative": 71
+        },
+        {
+          "y": 3599,
+          "shift": 6,
+          "cumulative": 77
+        },
+        {
+          "y": 4490,
+          "shift": -4,
+          "cumulative": 73
+        },
+        {
+          "y": 6360,
+          "shift": -19,
+          "cumulative": 54
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 364,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 100px total, largest step 33px (strict bound 73px, tolerance 364px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 23,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.9%",
+        "4500-5000:21.9%",
+        "5500-6000:34.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "path": "/de/haendler-werkstatt/auto-denk-neureichenau",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.36,
+      "textPct": 22.2,
+      "heightDelta": -20,
+      "originH": 7210,
+      "edsH": 7230,
+      "alignedPct": 9.82,
+      "alignedUsed": true,
+      "totalShift": 66,
+      "steps": [
+        {
+          "y": 1747,
+          "shift": 26,
+          "cumulative": 26
+        },
+        {
+          "y": 3440,
+          "shift": 16,
+          "cumulative": 42
+        },
+        {
+          "y": 4407,
+          "shift": -3,
+          "cumulative": 39
+        },
+        {
+          "y": 6421,
+          "shift": -19,
+          "cumulative": 20
+        },
+        {
+          "y": 6948,
+          "shift": 1,
+          "cumulative": 21
+        },
+        {
+          "y": 6989,
+          "shift": -1,
+          "cumulative": 20
+        }
+      ],
+      "offsetBound": 72,
+      "offsetTolerance": 360,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 4 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:37.3%",
+        "1500-2000:50%",
+        "2000-2500:24.5%",
+        "5500-6000:32.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+      "path": "/de/haendler-werkstatt/auto-doerge-northeim",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.05,
+      "textPct": 16.82,
+      "heightDelta": 7,
+      "originH": 8199,
+      "edsH": 8192,
+      "alignedPct": 7.76,
+      "alignedUsed": true,
+      "totalShift": 119,
+      "steps": [
+        {
+          "y": 1899,
+          "shift": -51,
+          "cumulative": -51
+        },
+        {
+          "y": 3371,
+          "shift": 1,
+          "cumulative": -50
+        },
+        {
+          "y": 3684,
+          "shift": 9,
+          "cumulative": -41
+        },
+        {
+          "y": 3955,
+          "shift": 31,
+          "cumulative": -10
+        },
+        {
+          "y": 4142,
+          "shift": 1,
+          "cumulative": -9
+        },
+        {
+          "y": 4351,
+          "shift": 12,
+          "cumulative": 3
+        },
+        {
+          "y": 5242,
+          "shift": -4,
+          "cumulative": -1
+        },
+        {
+          "y": 7277,
+          "shift": -6,
+          "cumulative": -7
+        },
+        {
+          "y": 7487,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 7707,
+          "shift": -1,
+          "cumulative": -7
+        },
+        {
+          "y": 8021,
+          "shift": 1,
+          "cumulative": -6
+        },
+        {
+          "y": 8062,
+          "shift": -1,
+          "cumulative": -7
+        }
+      ],
+      "offsetBound": 82,
+      "offsetTolerance": 409,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 119px total, largest step 51px (strict bound 82px, tolerance 409px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 22,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-doerge-northeim-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:40.1%",
+        "2000-2500:33.3%",
+        "3000-3500:16.4%",
+        "6500-7000:29.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "path": "/de/haendler-werkstatt/auto-grammer-rottenburg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.55,
+      "textPct": 15.29,
+      "heightDelta": 30,
+      "originH": 7789,
+      "edsH": 7759,
+      "alignedPct": 7.08,
+      "alignedUsed": true,
+      "totalShift": 186,
+      "steps": [
+        {
+          "y": 1724,
+          "shift": -85,
+          "cumulative": -85
+        },
+        {
+          "y": 3503,
+          "shift": 9,
+          "cumulative": -76
+        },
+        {
+          "y": 4093,
+          "shift": 68,
+          "cumulative": -8
+        },
+        {
+          "y": 4984,
+          "shift": -4,
+          "cumulative": -12
+        },
+        {
+          "y": 5169,
+          "shift": 1,
+          "cumulative": -11
+        },
+        {
+          "y": 6853,
+          "shift": -19,
+          "cumulative": -30
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 389,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 186px total, largest step 85px (strict bound 78px, tolerance 389px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:31.7%",
+        "2000-2500:35%",
+        "2500-3000:24.1%",
+        "5000-5500:15.7%",
+        "6000-6500:34.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "path": "/de/haendler-werkstatt/auto-guenther-raschau-markersbach",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.99,
+      "textPct": 14.79,
+      "heightDelta": 34,
+      "originH": 6404,
+      "edsH": 6370,
+      "alignedPct": 8.62,
+      "alignedUsed": true,
+      "totalShift": 164,
+      "steps": [
+        {
+          "y": 865,
+          "shift": -97,
+          "cumulative": -97
+        },
+        {
+          "y": 2058,
+          "shift": 1,
+          "cumulative": -96
+        },
+        {
+          "y": 2932,
+          "shift": 9,
+          "cumulative": -87
+        },
+        {
+          "y": 3097,
+          "shift": 32,
+          "cumulative": -55
+        },
+        {
+          "y": 3599,
+          "shift": 12,
+          "cumulative": -43
+        },
+        {
+          "y": 5487,
+          "shift": 9,
+          "cumulative": -34
+        },
+        {
+          "y": 5634,
+          "shift": 1,
+          "cumulative": -33
+        },
+        {
+          "y": 6119,
+          "shift": -1,
+          "cumulative": -34
+        },
+        {
+          "y": 6184,
+          "shift": 1,
+          "cumulative": -33
+        },
+        {
+          "y": 6403,
+          "shift": -1,
+          "cumulative": -34
+        }
+      ],
+      "offsetBound": 64,
+      "offsetTolerance": 320,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 164px total, largest step 97px (strict bound 64px, tolerance 320px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:34.5%",
+        "1000-1500:19%",
+        "1500-2000:31.5%",
+        "2000-2500:29.1%",
+        "4500-5000:26.6%",
+        "5000-5500:16.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "path": "/de/haendler-werkstatt/auto-haeuser-pohlheim",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.56,
+      "textPct": 20.11,
+      "heightDelta": 161,
+      "originH": 8041,
+      "edsH": 7880,
+      "alignedPct": 9.66,
+      "alignedUsed": true,
+      "totalShift": 267,
+      "steps": [
+        {
+          "y": 892,
+          "shift": -95,
+          "cumulative": -95
+        },
+        {
+          "y": 1699,
+          "shift": -110,
+          "cumulative": -205
+        },
+        {
+          "y": 3503,
+          "shift": 9,
+          "cumulative": -196
+        },
+        {
+          "y": 4091,
+          "shift": 44,
+          "cumulative": -152
+        },
+        {
+          "y": 5087,
+          "shift": -3,
+          "cumulative": -155
+        },
+        {
+          "y": 7120,
+          "shift": -6,
+          "cumulative": -161
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 402,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 267px total, largest step 110px (strict bound 80px, tolerance 402px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 23,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:32.3%",
+        "1500-2000:48.7%",
+        "2000-2500:44.8%",
+        "2500-3000:39.2%",
+        "5000-5500:21.8%",
+        "6000-6500:49.5%",
+        "6500-7000:19.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "path": "/de/haendler-werkstatt/autocenter-burgenland-schoenburg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.49,
+      "textPct": 18.37,
+      "heightDelta": -67,
+      "originH": 7233,
+      "edsH": 7300,
+      "alignedPct": 3.57,
+      "alignedUsed": true,
+      "totalShift": 67,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 24,
+          "cumulative": 24
+        },
+        {
+          "y": 1200,
+          "shift": 2,
+          "cumulative": 26
+        },
+        {
+          "y": 2911,
+          "shift": 8,
+          "cumulative": 34
+        },
+        {
+          "y": 3123,
+          "shift": 33,
+          "cumulative": 67
+        }
+      ],
+      "offsetBound": 72,
+      "offsetTolerance": 361,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 12,
+        "hiddenButtons": 0,
+        "findings": 26,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.4%",
+        "4500-5000:21.6%",
+        "5500-6000:43.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "path": "/de/haendler-werkstatt/autohaus-achenbach-bad-laasphe",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.71,
+      "textPct": 18.53,
+      "heightDelta": -57,
+      "originH": 7275,
+      "edsH": 7332,
+      "alignedPct": 5.17,
+      "alignedUsed": true,
+      "totalShift": 103,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 24,
+          "cumulative": 24
+        },
+        {
+          "y": 1200,
+          "shift": 2,
+          "cumulative": 26
+        },
+        {
+          "y": 2911,
+          "shift": 8,
+          "cumulative": 34
+        },
+        {
+          "y": 3484,
+          "shift": 45,
+          "cumulative": 79
+        },
+        {
+          "y": 4470,
+          "shift": -4,
+          "cumulative": 75
+        },
+        {
+          "y": 6340,
+          "shift": -18,
+          "cumulative": 57
+        },
+        {
+          "y": 6504,
+          "shift": -1,
+          "cumulative": 56
+        },
+        {
+          "y": 6947,
+          "shift": 1,
+          "cumulative": 57
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 363,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 103px total, largest step 45px (strict bound 73px, tolerance 363px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 10,
+        "hiddenButtons": 0,
+        "findings": 25,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.4%",
+        "4500-5000:20.5%",
+        "5500-6000:37.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "path": "/de/haendler-werkstatt/autohaus-albertsmeyer-nordhausen",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 31.87,
+      "textPct": 31.07,
+      "heightDelta": 1331,
+      "originH": 10532,
+      "edsH": 9201,
+      "alignedPct": 31.87,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 31.87% > 10%",
+        "Δh 1331px > 5% of 10532",
+        "content MISSING 9 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 9,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 50,
+        "hiddenButtons": 0,
+        "findings": 55,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:28.7%",
+        "2000-2500:66.5%",
+        "2500-3000:77.8%",
+        "3000-3500:58.1%",
+        "3500-4000:63.3%",
+        "4000-4500:41.5%",
+        "4500-5000:36.8%",
+        "5000-5500:48.5%",
+        "5500-6000:20%",
+        "6000-6500:18.2%",
+        "7000-7500:18.1%",
+        "7500-8000:39.8%",
+        "8500-9000:32.8%",
+        "9000-9201:30.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "path": "/de/haendler-werkstatt/autohaus-amann-hersbruck",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.16,
+      "textPct": 15.04,
+      "heightDelta": 41,
+      "originH": 8017,
+      "edsH": 7976,
+      "alignedPct": 5.82,
+      "alignedUsed": true,
+      "totalShift": 177,
+      "steps": [
+        {
+          "y": 1724,
+          "shift": -85,
+          "cumulative": -85
+        },
+        {
+          "y": 3503,
+          "shift": 9,
+          "cumulative": -76
+        },
+        {
+          "y": 3668,
+          "shift": 32,
+          "cumulative": -44
+        },
+        {
+          "y": 4062,
+          "shift": 6,
+          "cumulative": -38
+        },
+        {
+          "y": 4170,
+          "shift": 6,
+          "cumulative": -32
+        },
+        {
+          "y": 5061,
+          "shift": -4,
+          "cumulative": -36
+        },
+        {
+          "y": 5906,
+          "shift": -18,
+          "cumulative": -54
+        },
+        {
+          "y": 7102,
+          "shift": 12,
+          "cumulative": -42
+        },
+        {
+          "y": 7371,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 7616,
+          "shift": -1,
+          "cumulative": -42
+        },
+        {
+          "y": 7689,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 7754,
+          "shift": -1,
+          "cumulative": -42
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 400,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 177px total, largest step 85px (strict bound 80px, tolerance 400px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 21,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:31.7%",
+        "2000-2500:35%",
+        "2500-3000:24.1%",
+        "5000-5500:15.4%",
+        "6000-6500:34.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "path": "/de/haendler-werkstatt/autohaus-amann-stuehlingen",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.21,
+      "textPct": 15.13,
+      "heightDelta": 41,
+      "originH": 8017,
+      "edsH": 7976,
+      "alignedPct": 5.89,
+      "alignedUsed": true,
+      "totalShift": 177,
+      "steps": [
+        {
+          "y": 1724,
+          "shift": -85,
+          "cumulative": -85
+        },
+        {
+          "y": 3503,
+          "shift": 9,
+          "cumulative": -76
+        },
+        {
+          "y": 3668,
+          "shift": 32,
+          "cumulative": -44
+        },
+        {
+          "y": 4170,
+          "shift": 12,
+          "cumulative": -32
+        },
+        {
+          "y": 5061,
+          "shift": -4,
+          "cumulative": -36
+        },
+        {
+          "y": 5906,
+          "shift": -18,
+          "cumulative": -54
+        },
+        {
+          "y": 7102,
+          "shift": 12,
+          "cumulative": -42
+        },
+        {
+          "y": 7371,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 7616,
+          "shift": -1,
+          "cumulative": -42
+        },
+        {
+          "y": 7689,
+          "shift": 1,
+          "cumulative": -41
+        },
+        {
+          "y": 7754,
+          "shift": -1,
+          "cumulative": -42
+        },
+        {
+          "y": 7861,
+          "shift": 1,
+          "cumulative": -41
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 400,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 177px total, largest step 85px (strict bound 80px, tolerance 400px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 20,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:31.7%",
+        "2000-2500:35%",
+        "2500-3000:24.1%",
+        "5000-5500:15.4%",
+        "6000-6500:34.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "path": "/de/haendler-werkstatt/autohaus-bojahr-heusweiler",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.21,
+      "textPct": 20.85,
+      "heightDelta": -89,
+      "originH": 6383,
+      "edsH": 6472,
+      "alignedPct": 4.48,
+      "alignedUsed": true,
+      "totalShift": 95,
+      "steps": [
+        {
+          "y": 941,
+          "shift": 24,
+          "cumulative": 24
+        },
+        {
+          "y": 1200,
+          "shift": 2,
+          "cumulative": 26
+        },
+        {
+          "y": 2911,
+          "shift": 8,
+          "cumulative": 34
+        },
+        {
+          "y": 4459,
+          "shift": 56,
+          "cumulative": 90
+        },
+        {
+          "y": 5465,
+          "shift": -1,
+          "cumulative": 89
+        },
+        {
+          "y": 5670,
+          "shift": -1,
+          "cumulative": 88
+        },
+        {
+          "y": 6100,
+          "shift": 1,
+          "cumulative": 89
+        },
+        {
+          "y": 6204,
+          "shift": -1,
+          "cumulative": 88
+        },
+        {
+          "y": 6248,
+          "shift": 1,
+          "cumulative": 89
+        }
+      ],
+      "offsetBound": 64,
+      "offsetTolerance": 319,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 95px total, largest step 56px (strict bound 64px, tolerance 319px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.4%",
+        "4500-5000:29.3%",
+        "5000-5500:28.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "path": "/de/haendler-werkstatt/autohaus-finkbeiner-baiersbronn",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.91,
+      "textPct": 14.94,
+      "heightDelta": 39,
+      "originH": 7222,
+      "edsH": 7183,
+      "alignedPct": 8.54,
+      "alignedUsed": true,
+      "totalShift": 197,
+      "steps": [
+        {
+          "y": 892,
+          "shift": -95,
+          "cumulative": -95
+        },
+        {
+          "y": 1200,
+          "shift": 1,
+          "cumulative": -94
+        },
+        {
+          "y": 2599,
+          "shift": 1,
+          "cumulative": -93
+        },
+        {
+          "y": 2911,
+          "shift": 8,
+          "cumulative": -85
+        },
+        {
+          "y": 3433,
+          "shift": 69,
+          "cumulative": -16
+        },
+        {
+          "y": 4418,
+          "shift": -3,
+          "cumulative": -19
+        },
+        {
+          "y": 6490,
+          "shift": -20,
+          "cumulative": -39
+        }
+      ],
+      "offsetBound": 72,
+      "offsetTolerance": 361,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 197px total, largest step 95px (strict bound 72px, tolerance 361px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:32.6%",
+        "1000-1500:20.9%",
+        "1500-2000:31.3%",
+        "2000-2500:28.8%",
+        "4500-5000:20.9%",
+        "5500-6000:38.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "path": "/de/haendler-werkstatt/autohaus-philipp-bischofswerda",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.72,
+      "textPct": 15.35,
+      "heightDelta": 44,
+      "originH": 8038,
+      "edsH": 7994,
+      "alignedPct": 6.26,
+      "alignedUsed": true,
+      "totalShift": 152,
+      "steps": [
+        {
+          "y": 1742,
+          "shift": -88,
+          "cumulative": -88
+        },
+        {
+          "y": 3524,
+          "shift": 10,
+          "cumulative": -78
+        },
+        {
+          "y": 3678,
+          "shift": 32,
+          "cumulative": -46
+        },
+        {
+          "y": 4082,
+          "shift": 6,
+          "cumulative": -40
+        },
+        {
+          "y": 4190,
+          "shift": 6,
+          "cumulative": -34
+        },
+        {
+          "y": 5081,
+          "shift": -4,
+          "cumulative": -38
+        },
+        {
+          "y": 7116,
+          "shift": -6,
+          "cumulative": -44
+        }
+      ],
+      "offsetBound": 80,
+      "offsetTolerance": 401,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 152px total, largest step 88px (strict bound 80px, tolerance 401px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 5,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:30.9%",
+        "2000-2500:37.8%",
+        "2500-3000:23.7%",
+        "3000-3500:15.2%",
+        "6000-6500:33.4%",
+        "6500-7000:16.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "path": "/de/haendler-werkstatt/autohaus-schmid-schwaig",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.05,
+      "textPct": 15.48,
+      "heightDelta": 72,
+      "originH": 7842,
+      "edsH": 7770,
+      "alignedPct": 5.59,
+      "alignedUsed": true,
+      "totalShift": 146,
+      "steps": [
+        {
+          "y": 1724,
+          "shift": -85,
+          "cumulative": -85
+        },
+        {
+          "y": 3503,
+          "shift": 9,
+          "cumulative": -76
+        },
+        {
+          "y": 4140,
+          "shift": 26,
+          "cumulative": -50
+        },
+        {
+          "y": 5037,
+          "shift": -4,
+          "cumulative": -54
+        },
+        {
+          "y": 5882,
+          "shift": -18,
+          "cumulative": -72
+        },
+        {
+          "y": 6925,
+          "shift": -1,
+          "cumulative": -73
+        },
+        {
+          "y": 7196,
+          "shift": 1,
+          "cumulative": -72
+        },
+        {
+          "y": 7600,
+          "shift": -1,
+          "cumulative": -73
+        },
+        {
+          "y": 7686,
+          "shift": 1,
+          "cumulative": -72
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 392,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 146px total, largest step 85px (strict bound 78px, tolerance 392px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 9,
+        "hiddenButtons": 0,
+        "findings": 23,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:31.7%",
+        "2000-2500:35%",
+        "2500-3000:24.1%",
+        "4000-4500:15.7%",
+        "5000-5500:15.3%",
+        "6000-6500:38.8%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "path": "/de/haendler-werkstatt/gebr-ahnefeld-parchim",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.33,
+      "textPct": 18.21,
+      "heightDelta": -57,
+      "originH": 7275,
+      "edsH": 7332,
+      "alignedPct": 4.73,
+      "alignedUsed": true,
+      "totalShift": 105,
+      "steps": [
+        {
+          "y": 987,
+          "shift": 24,
+          "cumulative": 24
+        },
+        {
+          "y": 1200,
+          "shift": 2,
+          "cumulative": 26
+        },
+        {
+          "y": 2911,
+          "shift": 8,
+          "cumulative": 34
+        },
+        {
+          "y": 3123,
+          "shift": 33,
+          "cumulative": 67
+        },
+        {
+          "y": 3579,
+          "shift": 12,
+          "cumulative": 79
+        },
+        {
+          "y": 4470,
+          "shift": -4,
+          "cumulative": 75
+        },
+        {
+          "y": 4655,
+          "shift": 1,
+          "cumulative": 76
+        },
+        {
+          "y": 6339,
+          "shift": -19,
+          "cumulative": 57
+        },
+        {
+          "y": 6504,
+          "shift": -1,
+          "cumulative": 56
+        },
+        {
+          "y": 6947,
+          "shift": 1,
+          "cumulative": 57
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 363,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 105px total, largest step 33px (strict bound 73px, tolerance 363px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 6,
+        "hiddenButtons": 0,
+        "findings": 20,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "restoreAtDelivery live widget (as archetype de-haendler-werkstatt-abb-autohaus-goerlitz-html): the dealer map ships as the live Google Maps embed; its Google logo, Nutzungsbedingungen and Fehler-melden links render inside the cross-origin map iframe, which the content probe cannot read — waived only after checking the page content.json: these 3 links are its only MISSING/HIDDEN findings.",
+        "waives": [
+          "content"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.4%",
+        "4500-5000:20.5%",
+        "5500-6000:37.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "path": "/de/haendler-werkstatt/kurt-atzinger-nutzfahrzeuge-parsberg",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.47,
+      "textPct": 21.9,
+      "heightDelta": -8,
+      "originH": 7240,
+      "edsH": 7248,
+      "alignedPct": 9.01,
+      "alignedUsed": true,
+      "totalShift": 54,
+      "steps": [
+        {
+          "y": 1997,
+          "shift": 14,
+          "cumulative": 14
+        },
+        {
+          "y": 3470,
+          "shift": 17,
+          "cumulative": 31
+        },
+        {
+          "y": 4436,
+          "shift": -3,
+          "cumulative": 28
+        },
+        {
+          "y": 5278,
+          "shift": -19,
+          "cumulative": 9
+        },
+        {
+          "y": 7239,
+          "shift": -1,
+          "cumulative": 8
+        }
+      ],
+      "offsetBound": 72,
+      "offsetTolerance": 362,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 5 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 5,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 20,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:34.6%",
+        "1500-2000:49.5%",
+        "2000-2500:22.5%",
+        "3500-4000:16.6%",
+        "4500-5000:21.8%",
+        "5500-6000:27%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "path": "/de/haendler-werkstatt/premiumservice-andreas-pahl-buedelsdorf",
+      "template": "dealer",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.24,
+      "textPct": 16.45,
+      "heightDelta": -11,
+      "originH": 6655,
+      "edsH": 6666,
+      "alignedPct": 4.87,
+      "alignedUsed": true,
+      "totalShift": 57,
+      "steps": [
+        {
+          "y": 989,
+          "shift": 15,
+          "cumulative": 15
+        },
+        {
+          "y": 1174,
+          "shift": 2,
+          "cumulative": 17
+        },
+        {
+          "y": 2885,
+          "shift": 16,
+          "cumulative": 33
+        },
+        {
+          "y": 3852,
+          "shift": -3,
+          "cumulative": 30
+        },
+        {
+          "y": 5866,
+          "shift": -19,
+          "cumulative": 11
+        },
+        {
+          "y": 6393,
+          "shift": 1,
+          "cumulative": 12
+        },
+        {
+          "y": 6434,
+          "shift": -1,
+          "cumulative": 11
+        }
+      ],
+      "offsetBound": 67,
+      "offsetTolerance": 332,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 4 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 17,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:18%",
+        "4000-4500:15.4%",
+        "5000-5500:29.1%"
+      ],
+      "error": null
+    }
+  ]
+}

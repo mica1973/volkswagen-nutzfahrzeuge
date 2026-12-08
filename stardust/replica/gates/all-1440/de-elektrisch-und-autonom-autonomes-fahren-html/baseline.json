@@ -1,0 +1,79 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T01:57:14.644Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomes-fahren.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 9660,
+  "settle": true,
+  "chunks": 11,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 15,
+    "intervals": 4,
+    "chains": 11,
+    "delays": [
+      2000,
+      2500,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9660,
+    "pct": 0.73,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    9660,
+    9660
+  ],
+  "noiseFloor": 0.04,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 1452,
+      "h": 136,
+      "pct": 0.9
+    },
+    {
+      "y": 1732,
+      "h": 176,
+      "pct": 3.9
+    }
+  ],
+  "variableShare": 3.23,
+  "maskArg": "1452:136,1732:176",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-08T01:58:04.199Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

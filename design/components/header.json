@@ -1,0 +1,143 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "is-hidden",
+      "class": "is-hidden"
+    },
+    {
+      "name": "is-scrolled",
+      "class": "is-scrolled"
+    },
+    {
+      "name": "is-solid",
+      "class": "is-solid"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "topbar",
+      "selector": ".header .topbar",
+      "description": "64px bar; transparent with the shim gradient over a stage, white with a 1px rule when scrolled or solid"
+    },
+    {
+      "part": "brand",
+      "selector": ".header .topbar-brand",
+      "description": "VW logo link (authored link, logo painted by CSS) + wordmark paragraph"
+    },
+    {
+      "part": "quicklinks",
+      "selector": ".header .topbar-menu",
+      "description": "desktop (>=960px) Menü trigger + quick links"
+    },
+    {
+      "part": "tools",
+      "selector": ".header .topbar-actions",
+      "description": "dealer, search, account, burger triggers (authored #dealer/#search/#account/#menu links with icons)"
+    },
+    {
+      "part": "anchors",
+      "selector": ".header .topbar-anchors",
+      "description": "in-page anchor row built from page sections carrying `anchor` section metadata; scrolled states only"
+    },
+    {
+      "part": "drawer",
+      "selector": ".header .nav-drawer",
+      "description": "menu drawer: primary + secondary lists, dealer line, legal links; nested lists open as levels"
+    },
+    {
+      "part": "level",
+      "selector": ".header .nav-drawer-body li.is-open > ul",
+      "repeats": true,
+      "description": "an opened sub-level covering the drawer body"
+    },
+    {
+      "part": "panel",
+      "selector": ".header .nav-panel",
+      "repeats": true,
+      "description": "dealer / search / account sheets"
+    }
+  ],
+  "properties": [
+    {
+      "name": "brand",
+      "type": "richtext",
+      "required": true,
+      "part": "brand",
+      "description": "/nav section style `brand`: logo link paragraph, then the wordmark paragraph"
+    },
+    {
+      "name": "quicklinks",
+      "type": "list",
+      "part": "quicklinks",
+      "description": "/nav section style `quicklinks`: one list of links; `#menu` opens the drawer",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "tools",
+      "type": "list",
+      "part": "tools",
+      "description": "/nav section style `tools`: `:icon:` + label links to #dealer, #search, #account, #menu",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "menu",
+      "type": "richtext",
+      "part": "drawer",
+      "description": "/nav section style `menu`: primary list, secondary list (nested lists = levels), dealer link paragraph"
+    },
+    {
+      "name": "menu-legal",
+      "type": "richtext",
+      "part": "drawer",
+      "description": "/nav section style `menu-legal`: legal link list + Impressum paragraph"
+    },
+    {
+      "name": "panel-dealer",
+      "type": "richtext",
+      "part": "panel",
+      "description": "/nav section style `panel-dealer`: label, h2 dealer name, address, link"
+    },
+    {
+      "name": "panel-search",
+      "type": "richtext",
+      "part": "panel",
+      "description": "/nav section style `panel-search`: h2 + placeholder paragraph"
+    },
+    {
+      "name": "panel-account",
+      "type": "richtext",
+      "part": "panel",
+      "description": "/nav section style `panel-account`: h2, link lists, note, bold CTA links"
+    },
+    {
+      "name": "header-style",
+      "type": "select",
+      "options": [
+        "solid"
+      ],
+      "description": "page metadata: `solid` paints the bar white at rest and offsets main by 64px (pages without a stage)"
+    },
+    {
+      "name": "anchor",
+      "type": "text",
+      "part": "anchors",
+      "description": "section metadata on a page section: its label in the anchor row (`id` optional)"
+    }
+  ]
+}

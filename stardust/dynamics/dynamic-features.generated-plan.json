@@ -1,0 +1,1983 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-07T15:06:12.782Z",
+  "input": "stardust/current/_dynamics.json",
+  "target": "https://main--0c262195--aemcoder.aem.live",
+  "migrated": "stardust/migrated",
+  "knowledge": null,
+  "chrome": null
+ },
+ "rows": [
+  {
+   "id": "a-unknown-third-party-host-smetric-volkswagen-com",
+   "class": "A",
+   "feature": "unknown third-party host smetric.volkswagen.com",
+   "pages": 13,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "smetric.volkswagen.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-v1-4-1-cms-victor-bff-vwonehub-io",
+   "class": "A",
+   "feature": "unknown third-party host v1-4-1.cms-victor-bff.vwonehub.io",
+   "pages": 13,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v1-4-1.cms-victor-bff.vwonehub.io"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-get-app-authproxy-vwn-de-authenticated",
+   "class": "A",
+   "feature": "first-party API GET /app/authproxy/vwn-de/authenticated",
+   "pages": 13,
+   "probed": 13,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /app/authproxy/vwn-de/authenticated?scope → 403"
+   ],
+   "pattern": "decided-out",
+   "disposition": "data-fed",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "none (session-bound off-origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-get-app-authproxy-vwn-de-cidk-authenticate",
+   "class": "A",
+   "feature": "first-party API GET /app/authproxy/vwn-de-cidk/authenticated",
+   "pages": 13,
+   "probed": 13,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /app/authproxy/vwn-de-cidk/authenticated?scope → 403"
+   ],
+   "pattern": "decided-out",
+   "disposition": "data-fed",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "none (session-bound off-origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-unknown-third-party-host-vw-tam-lighthouselabs-eu",
+   "class": "A",
+   "feature": "unknown third-party host vw-tam.lighthouselabs.eu",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "vw-tam.lighthouselabs.eu"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-smartsignals2-smart-digital-solut",
+   "class": "A",
+   "feature": "unknown third-party host smartsignals2.smart-digital-solutions.de",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "smartsignals2.smart-digital-solutions.de"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-www-google-com",
+   "class": "A",
+   "feature": "unknown third-party host www.google.com",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "www.google.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "delivered-by-capture",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row",
+   "alreadyDelivered": "output already carries \"www.google.com\""
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "read-settings",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "— (keys name endpoints, ids, vendors)"
+  },
+  {
+   "id": "a-unknown-third-party-host-oneapi-volkswagen-com",
+   "class": "A",
+   "feature": "unknown third-party host oneapi.volkswagen.com",
+   "pages": 9,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "oneapi.volkswagen.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-v1-580-1-mofa-feature-app-io",
+   "class": "A",
+   "feature": "unknown third-party host v1-580-1.mofa.feature-app.io",
+   "pages": 4,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v1-580-1.mofa.feature-app.io"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-api-tech-fan-vwapps-run",
+   "class": "A",
+   "feature": "unknown third-party host api.tech.fan.vwapps.run",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "api.tech.fan.vwapps.run"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-v3-128-1-gsl-feature-app-io",
+   "class": "A",
+   "feature": "unknown third-party host v3-128-1.gsl.feature-app.io",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v3-128-1.gsl.feature-app.io"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-v3-99-3-ds-dcc-feature-app-io",
+   "class": "A",
+   "feature": "unknown third-party host v3-99-3.ds.dcc.feature-app.io",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v3-99-3.ds.dcc.feature-app.io"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn-mvs-fan-vwapps-run",
+   "class": "A",
+   "feature": "unknown third-party host cdn.mvs.fan.vwapps.run",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.mvs.fan.vwapps.run"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn-cspfa-fan-vwapps-run",
+   "class": "A",
+   "feature": "unknown third-party host cdn.cspfa.fan.vwapps.run",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.cspfa.fan.vwapps.run"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-api-prod-trade-in-cloud-wholesale",
+   "class": "A",
+   "feature": "unknown third-party host api.prod.trade-in.cloud.wholesaleservices.de",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "api.prod.trade-in.cloud.wholesaleservices.de"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-v3-27-7-garage-feature-app-io",
+   "class": "A",
+   "feature": "unknown third-party host v3-27-7.garage.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v3-27-7.garage.feature-app.io"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-v1-396-0-mydealer-feature-app-io",
+   "class": "A",
+   "feature": "unknown third-party host v1-396-0.mydealer.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v1-396-0.mydealer.feature-app.io"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-v2-161-0-forms-dcc-feature-app-io",
+   "class": "A",
+   "feature": "unknown third-party host v2-161-0.forms.dcc.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v2-161-0.forms.dcc.feature-app.io"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-get-app-authproxy-vwn-de-proxy-v2-customer",
+   "class": "A",
+   "feature": "first-party API GET /app/authproxy/vwn-de/proxy/v2/customers/__userId__/personalData",
+   "pages": 1,
+   "probed": 13,
+   "reach": {
+    "pages": 6,
+    "of": 100
+   },
+   "evidence": [
+    "GET /app/authproxy/vwn-de/proxy/v2/customers/__userId__/personalData → 403"
+   ],
+   "pattern": "decided-out",
+   "disposition": "data-fed",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "none (session-bound off-origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-first-party-api-get-app-authproxy-vwn-de-user",
+   "class": "A",
+   "feature": "first-party API GET /app/authproxy/vwn-de/user",
+   "pages": 1,
+   "probed": 13,
+   "reach": {
+    "pages": 6,
+    "of": 100
+   },
+   "evidence": [
+    "GET /app/authproxy/vwn-de/user → 403"
+   ],
+   "pattern": "decided-out",
+   "disposition": "data-fed",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "none (session-bound off-origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn-ebk-fan-vwapps-run",
+   "class": "A",
+   "feature": "unknown third-party host cdn.ebk.fan.vwapps.run",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.ebk.fan.vwapps.run"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-enabled",
+   "class": "CR",
+   "feature": "client-rendered slot js-enabled",
+   "pages": 13,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    ".embeddedServiceHelpButton .helpButton .uiButton { backgroun",
+    ".LGLeeN-keyboard-shortcuts-view{display:-webkit-box;display:",
+    "Auf- & Umbauten für Gewerbekunden fix konfiguriert @font-fac",
+    ".yNHHyP-marker-view .IPAZAH-content-container>*{pointer-even"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-js-personalization-show-default",
+   "class": "CR",
+   "feature": "client-rendered slot js-personalization-show-default",
+   "pages": 13,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "{\"spaGlobalConfig\":{\"consentConfiguration\":{\"documentKey\":\"1",
+    "{\"spaGlobalConfig\":{\"consentConfiguration\":{\"showConsentProb",
+    "{\"spaGlobalConfig\":{\"consentConfiguration\":{\"connectionId\":\"",
+    "{\"spaGlobalConfig\":{\"consentConfiguration\":{\"resourceHostId\""
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-framework-react",
+   "class": "CR",
+   "feature": "client framework react",
+   "pages": 13,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-anchortarget-styledanchorwrapper-sc-",
+   "class": "CR",
+   "feature": "client-rendered slot AnchorTarget__StyledAnchorWrapper-sc-7886fa1d-0 gcaVUK",
+   "pages": 5,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "data-component=feature-app-section"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-anchortarget-styledanchorwrapper-sc-",
+   "class": "CR",
+   "feature": "client-rendered slot AnchorTarget__StyledAnchorWrapper-sc-7886fa1d-0",
+   "pages": 4,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "data-component=feature-app-section"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-client-rendered-slot-sc-iexkaa-hnhhdh",
+   "class": "CR",
+   "feature": "client-rendered slot sc-iEXKAA hNHHDh",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "data-component=disclaimer"
+   ],
+   "pattern": "settled-dom-snapshot",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "inspect the consumer"
+  },
+  {
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "feature": "main empty at load, filled after (client-rendered page)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "text at load 110 → settled 771"
+   ],
+   "pattern": "client-rendered-page",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "capture",
+   "decision": "human-browser capture; never migrate blank"
+  },
+  {
+   "id": "d-first-party-data-file-get-de-global-config-json",
+   "class": "D",
+   "feature": "first-party data file GET /de.global-config.json",
+   "pages": 13,
+   "probed": 13,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /de.global-config.json → 200"
+   ],
+   "pattern": "sheet-sync",
+   "disposition": "data-fed",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "data",
+   "decision": "none (sync from the source origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "d-first-party-data-file-get-de-feature-apps-json",
+   "class": "D",
+   "feature": "first-party data file GET /de.feature-apps.json",
+   "pages": 13,
+   "probed": 13,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /de.feature-apps.json → 200"
+   ],
+   "pattern": "sheet-sync",
+   "disposition": "data-fed",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "data",
+   "decision": "none (sync from the source origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "d-first-party-data-file-get-de-haendler-werkstatt-mydealer-c",
+   "class": "D",
+   "feature": "first-party data file GET /de/haendler-werkstatt.mydealer-config.json",
+   "pages": 13,
+   "probed": 13,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /de/haendler-werkstatt.mydealer-config.json → 200"
+   ],
+   "pattern": "sheet-sync",
+   "disposition": "data-fed",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "data",
+   "decision": "none (sync from the source origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "d-first-party-data-file-get-de-navigation-flyout-json",
+   "class": "D",
+   "feature": "first-party data file GET /de.navigation-flyout.json",
+   "pages": 13,
+   "probed": 13,
+   "reach": {
+    "pages": 100,
+    "of": 100
+   },
+   "evidence": [
+    "GET /de.navigation-flyout.json → 200"
+   ],
+   "pattern": "sheet-sync",
+   "disposition": "data-fed",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "data",
+   "decision": "none (sync from the source origin)",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "f-form-backend-salesforce-pardot",
+   "class": "F",
+   "feature": "form backend: Salesforce / Pardot",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "service.force.com"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production backend (vendor form id + field mapping)"
+  },
+  {
+   "id": "f-form-fileuploadform-no-action-js-wired-1-fields",
+   "class": "F",
+   "feature": "form \"fileUploadForm\" → no action (JS-wired) (1 fields)",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "file:file",
+    "filename"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-less-control-group-in-section-anchortarget-styledanch",
+   "class": "F",
+   "feature": "form-less control group in section.AnchorTarget__StyledAnchorWrapper-sc-7886fa1d-0 (114 controls)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "t_model,t_model,t_model,t_model,t_model,t_model,t_model,t_model,t_model,t_model,t_model,t_model"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "widget",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-sc-jotxnr-no-action-js-wired-1-fields",
+   "class": "F",
+   "feature": "form \"sc-jOtxnr\" → no action (JS-wired) (1 fields)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "text:"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-less-control-group-in-body-3-controls",
+   "class": "F",
+   "feature": "form-less control group in body (3 controls)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "defaultSlide,AnalyticsSlide,MarketingSlide"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "widget",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-less-control-group-in-section-anchortarget-styledanch",
+   "class": "F",
+   "feature": "form-less control group in section.AnchorTarget__StyledAnchorWrapper-sc-7886fa1d-0 (4 controls)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "category-filter,category-filter"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "widget",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "f-form-protection-captcha-antibot",
+   "class": "F",
+   "feature": "form protection: captcha / antibot",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "js.hcaptcha.com",
+    "767c417ff42a.w.hcaptcha.com",
+    "newassets.hcaptcha.com",
+    "2c698795ff88.w.hcaptcha.com"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production backend (vendor form id + field mapping)"
+  },
+  {
+   "id": "f-form-sc-kbbbtk-no-action-js-wired-2-fields",
+   "class": "F",
+   "feature": "form \"sc-kbBBtk\" → no action (JS-wired) (2 fields)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "select:,select:"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "i18n-locale-variants-de-at-de-ch-de-de",
+   "class": "I18N",
+   "feature": "locale variants de-AT,de-CH,de-DE",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "i18n-locale-variants-de-de-de-ch-de-at",
+   "class": "I18N",
+   "feature": "locale variants de-DE,de-CH,de-AT",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "i18n-locale-variants-de-at-de-de",
+   "class": "I18N",
+   "feature": "locale variants de-AT,de-DE",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "i18n-locale-variants-de-de-de-de-de-de",
+   "class": "I18N",
+   "feature": "locale variants de-DE,de-DE,de-DE",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "https://connect-pro.io/de-DE?country=DE&publisher=VWN&campaign=VWN_ConnectPro2026"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "l-listing-candidate-mainbase-styledmaincontainer-sc-c711b1e9",
+   "class": "L",
+   "feature": "listing candidate MainBase__StyledMainContainer-sc-c711b1e9-0 gOKknf (3 cards)",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-sc-dfszxc-ctobuj-8-cards",
+   "class": "L",
+   "feature": "listing candidate sc-dFSzXC cToBuJ (8 cards)",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-sc-hqfndv-ezleml-7-cards",
+   "class": "L",
+   "feature": "listing candidate sc-hQfNDv ezleml (7 cards)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-expand-collapse-module-styledlist-sc-dd3",
+   "class": "L",
+   "feature": "listing candidate expand-collapse-module__StyledList-sc-dd384e3f-1 iLOHiR (6 cards)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-sc-flwzab-iovpuv-6-cards",
+   "class": "L",
+   "feature": "listing candidate sc-flwzAB iovpuv (6 cards)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-sc-hwfkaj-fzvhcu-7-cards",
+   "class": "L",
+   "feature": "listing candidate sc-hwfkaJ fzvHCu (7 cards)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-sc-dfszxc-ctobuj-9-cards",
+   "class": "L",
+   "feature": "listing candidate sc-dFSzXC cToBuJ (9 cards)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-sc-ksblle-criiyh-6-cards",
+   "class": "L",
+   "feature": "listing candidate sc-kSBllE crIiyh (6 cards)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "l-listing-candidate-sc-hwfkaj-fzvhcu-6-cards",
+   "class": "L",
+   "feature": "listing candidate sc-hwfkaJ fzvHCu (6 cards)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "listing-index-backed",
+   "disposition": "index-backed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "listings",
+   "decision": "index-driven or editorially curated?"
+  },
+  {
+   "id": "t-unknown-third-party-host-feature-services-vwonehub-io",
+   "class": "T",
+   "feature": "unknown third-party host feature-services.vwonehub.io",
+   "pages": 13,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "feature-services.vwonehub.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "dpm.demdex.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-smart-digital-solutions-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn.smart-digital-solutions.com",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.smart-digital-solutions.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "connect.facebook.net",
+    "js.adsrvr.org",
+    "insight.adsrvr.org",
+    "match.adsrvr.org"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-secure-gl-imrworldwide-com",
+   "class": "T",
+   "feature": "unknown third-party host secure-gl.imrworldwide.com",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "secure-gl.imrworldwide.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn4-userzoom-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn4.userzoom.com",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn4.userzoom.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-www-facebook-com",
+   "class": "T",
+   "feature": "unknown third-party host www.facebook.com",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "www.facebook.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "delivered-by-capture",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids",
+   "alreadyDelivered": "output already carries \"www.facebook.com\""
+  },
+  {
+   "id": "t-unknown-third-party-host-adservice-google-com",
+   "class": "T",
+   "feature": "unknown third-party host adservice.google.com",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "adservice.google.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-chat-live-chat-widget",
+   "class": "T",
+   "feature": "chat: live chat widget",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "d.la3-c1-fra.salesforceliveagent.com",
+    "d.la11-core1.sfdc-yzvdd4.salesforceliveagent.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-assets-volkswagen-com",
+   "class": "T",
+   "feature": "unknown third-party host assets.volkswagen.com",
+   "pages": 9,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "assets.volkswagen.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "delivered-by-capture",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids",
+   "alreadyDelivered": "output already carries \"assets.volkswagen.com\""
+  },
+  {
+   "id": "t-unknown-third-party-host-mid-rkdms-com",
+   "class": "T",
+   "feature": "unknown third-party host mid.rkdms.com",
+   "pages": 6,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "mid.rkdms.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-tags-rd-linksynergy-com",
+   "class": "T",
+   "feature": "unknown third-party host tags.rd.linksynergy.com",
+   "pages": 5,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "tags.rd.linksynergy.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-ads-scorecardresearch-com",
+   "class": "T",
+   "feature": "unknown third-party host ads.scorecardresearch.com",
+   "pages": 4,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "ads.scorecardresearch.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-ml314-com",
+   "class": "T",
+   "feature": "unknown third-party host ml314.com",
+   "pages": 4,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "ml314.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-uipglob-semasio-net",
+   "class": "T",
+   "feature": "unknown third-party host uipglob.semasio.net",
+   "pages": 4,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "uipglob.semasio.net"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-loadm-exelator-com",
+   "class": "T",
+   "feature": "unknown third-party host loadm.exelator.com",
+   "pages": 4,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "loadm.exelator.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-load77-exelator-com",
+   "class": "T",
+   "feature": "unknown third-party host load77.exelator.com",
+   "pages": 4,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "load77.exelator.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-idpix-media6degrees-com",
+   "class": "T",
+   "feature": "unknown third-party host idpix.media6degrees.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "idpix.media6degrees.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-track2-securedvisit-com",
+   "class": "T",
+   "feature": "unknown third-party host track2.securedvisit.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "track2.securedvisit.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-dsum-sec-casalemedia-com",
+   "class": "T",
+   "feature": "unknown third-party host dsum-sec.casalemedia.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "dsum-sec.casalemedia.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-media-vw-mediaservice-avp-tech",
+   "class": "T",
+   "feature": "unknown third-party host media.vw.mediaservice.avp.tech",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "media.vw.mediaservice.avp.tech"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "delivered-by-capture",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids",
+   "alreadyDelivered": "output already carries \"media.vw.mediaservice.avp.tech\""
+  },
+  {
+   "id": "t-unknown-third-party-host-aa-agkn-com",
+   "class": "T",
+   "feature": "unknown third-party host aa.agkn.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "aa.agkn.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-d-agkn-com",
+   "class": "T",
+   "feature": "unknown third-party host d.agkn.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "d.agkn.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-idsync-rlcdn-com",
+   "class": "T",
+   "feature": "unknown third-party host idsync.rlcdn.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "idsync.rlcdn.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-global-ib-ibi-com",
+   "class": "T",
+   "feature": "unknown third-party host global.ib-ibi.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "global.ib-ibi.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-pippio-com",
+   "class": "T",
+   "feature": "unknown third-party host pippio.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "pippio.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-ib-mookie1-com",
+   "class": "T",
+   "feature": "unknown third-party host ib.mookie1.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "ib.mookie1.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-px-ads-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host px.ads.linkedin.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "px.ads.linkedin.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-i-liadm-com",
+   "class": "T",
+   "feature": "unknown third-party host i.liadm.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "i.liadm.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-i6-liadm-com",
+   "class": "T",
+   "feature": "unknown third-party host i6.liadm.com",
+   "pages": 3,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "i6.liadm.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-simage2-pubmatic-com",
+   "class": "T",
+   "feature": "unknown third-party host simage2.pubmatic.com",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "simage2.pubmatic.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-bronson-vwfs-io",
+   "class": "T",
+   "feature": "unknown third-party host cdn.bronson.vwfs.io",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.bronson.vwfs.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-v2-29-0-visualizerx-feature-app-i",
+   "class": "T",
+   "feature": "unknown third-party host v2-29-0.visualizerx.feature-app.io",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v2-29-0.visualizerx.feature-app.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-secure-insightexpressai-com",
+   "class": "T",
+   "feature": "unknown third-party host secure.insightexpressai.com",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "secure.insightexpressai.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-pixel-tapad-com",
+   "class": "T",
+   "feature": "unknown third-party host pixel.tapad.com",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "pixel.tapad.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-prod-trade-in-cloud-wholesale",
+   "class": "T",
+   "feature": "unknown third-party host cdn.prod.trade-in.cloud.wholesaleservices.de",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.prod.trade-in.cloud.wholesaleservices.de"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-v4-182-10-configurator-feature-ap",
+   "class": "T",
+   "feature": "unknown third-party host v4-182-10.configurator.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v4-182-10.configurator.feature-app.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-v3-7-2-marketing-code-feature-app",
+   "class": "T",
+   "feature": "unknown third-party host v3-7-2.marketing-code.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v3-7-2.marketing-code.feature-app.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-v3-128-1-gsl-feature-app-io",
+   "class": "T",
+   "feature": "unknown third-party host v3-128-1.gsl.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v3-128-1.gsl.feature-app.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-v1-580-1-mofa-feature-app-io",
+   "class": "T",
+   "feature": "unknown third-party host v1-580-1.mofa.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v1-580-1.mofa.feature-app.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-cspfa-fan-vwapps-run",
+   "class": "T",
+   "feature": "unknown third-party host cdn.cspfa.fan.vwapps.run",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.cspfa.fan.vwapps.run"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-vw-tam-lighthouselabs-eu",
+   "class": "T",
+   "feature": "unknown third-party host vw-tam.lighthouselabs.eu",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "vw-tam.lighthouselabs.eu"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-v1-396-0-mydealer-feature-app-io",
+   "class": "T",
+   "feature": "unknown third-party host v1-396-0.mydealer.feature-app.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "v1-396-0.mydealer.feature-app.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-eb2-3lift-com",
+   "class": "T",
+   "feature": "unknown third-party host eb2.3lift.com",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "eb2.3lift.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-match-sync-ad-cpe-dotomi-com",
+   "class": "T",
+   "feature": "unknown third-party host match.sync.ad.cpe.dotomi.com",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "match.sync.ad.cpe.dotomi.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-fts-webcalc-vwfs-io",
+   "class": "T",
+   "feature": "unknown third-party host cdn.fts.webcalc.vwfs.io",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.fts.webcalc.vwfs.io"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-dmp-truoptik-com",
+   "class": "T",
+   "feature": "unknown third-party host dmp.truoptik.com",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "dmp.truoptik.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-mvs-fan-vwapps-run",
+   "class": "T",
+   "feature": "unknown third-party host cdn.mvs.fan.vwapps.run",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "cdn.mvs.fan.vwapps.run"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "pages": 12,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "FileUploadFrame",
+    "1440×720",
+    "1200×720"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "resolve the runtime src from a rendered capture"
+  },
+  {
+   "id": "v-maps-embedded-map-service",
+   "class": "V",
+   "feature": "maps: embedded map service",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "maps.googleapis.com",
+    "maps.gstatic.com"
+   ],
+   "pattern": "media-as-url",
+   "disposition": "embed-passthrough",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "delivered-by-capture",
+   "phase": "media",
+   "decision": "none (player ids are public)",
+   "alreadyDelivered": "output already carries \"maps.googleapis.com\""
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "pages": 13,
+   "probed": 13,
+   "reach": null,
+   "evidence": [
+    "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras/volkswagen-apps-login-und-shop.html",
+    "https://vwid.vwgroup.io/account",
+    "https://www.volkswagen-genuine-accessories.com/de/de/",
+    "https://www.volkswagen.de/de.sso.html"
+   ],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "delivered-by-capture",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?",
+   "alreadyDelivered": "output already carries \"https://vwid.vwgroup.io/account\""
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-0",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 0)",
+   "pages": 2,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?"
+  },
+  {
+   "id": "x-commerce-signals-cart-false-prices-14",
+   "class": "X",
+   "feature": "commerce signals (cart: false, prices: 14)",
+   "pages": 1,
+   "probed": 13,
+   "reach": null,
+   "evidence": [],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?"
+  }
+ ]
+}

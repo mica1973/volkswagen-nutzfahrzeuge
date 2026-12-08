@@ -1,0 +1,278 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-connect-pro-dienste-proactive-service-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-connect-pro-dienste-proactive-service-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8415,
+    "mode": "overlap"
+  },
+  "heightDelta": 82,
+  "differingPixels": 1508595,
+  "pct": 12.68,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-connect-pro-dienste-proactive-service-html/diff.png",
+  "masks": [
+    {
+      "yA": 1312,
+      "h": 36,
+      "yB": 1312
+    },
+    {
+      "yA": 1592,
+      "h": 116,
+      "yB": 1592
+    }
+  ],
+  "maskedRows": 152,
+  "textPct": 14.63,
+  "textBoxes": 264,
+  "textPixels": 1460138,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 26.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 47.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 14.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 20.9
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 18.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 40.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 10.5
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 5
+    },
+    {
+      "y0": 8000,
+      "y1": 8415,
+      "pct": 6.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.22,
+    "differingPixels": 508673,
+    "compared": {
+      "width": 1440,
+      "height": 8363,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4225,
+        "shift": -90,
+        "cumulative": -90
+      },
+      {
+        "y": 5628,
+        "shift": 17,
+        "cumulative": -73
+      },
+      {
+        "y": 6394,
+        "shift": -8,
+        "cumulative": -81
+      },
+      {
+        "y": 7144,
+        "shift": -1,
+        "cumulative": -82
+      },
+      {
+        "y": 7912,
+        "shift": 1,
+        "cumulative": -81
+      },
+      {
+        "y": 7953,
+        "shift": -1,
+        "cumulative": -82
+      }
+    ],
+    "maxOffset": 90,
+    "totalShift": 118,
+    "insertedRows": 18,
+    "deletedRows": 100,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.5,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 9.8,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6.7,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 34.1,
+        "unaligned": 26.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 5,
+        "unaligned": 47.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2,
+        "unaligned": 14.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 3.5,
+        "unaligned": 20.9
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 3.1,
+        "unaligned": 18.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.7,
+        "unaligned": 40.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.6,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 1.1,
+        "unaligned": 5
+      },
+      {
+        "y0": 8000,
+        "y1": 8497,
+        "pct": 0.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-connect-pro-dienste-proactive-service-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 85,
+    "totalShift": 118,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 118px total — −90px at y=4225, +17px at y=5628, −8px at y=6394, −1px at y=7144, +1px at y=7912, −1px at y=7953 (bound 85px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.03%)"
+}

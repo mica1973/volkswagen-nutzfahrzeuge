@@ -1,0 +1,343 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7243,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 198598,
+  "pct": 1.9,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 7.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 1.6
+    },
+    {
+      "y0": 7000,
+      "y1": 7243,
+      "pct": 1.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.57,
+    "differingPixels": 59876,
+    "compared": {
+      "width": 1440,
+      "height": 7247,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1190,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 5343,
+        "shift": 1,
+        "cumulative": 2
+      },
+      {
+        "y": 6323,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 6472,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 6960,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 7022,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 7243,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 8,
+    "insertedRows": 4,
+    "deletedRows": 4,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.4,
+        "unaligned": 2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.6,
+        "unaligned": 1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.3,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 7000,
+        "y1": 7243,
+        "pct": 0.8,
+        "unaligned": 1.6
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.html",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "16d912edcdc78590",
+      "reference": "74234e98afe7498f",
+      "archetype": "dbfb9897e85eaec7",
+      "captures": "0d157fb3f2f913de",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "d568b51d0621760e",
+      "page content": "b82717c521fa8d30"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 0,
+          "textNodes": 170,
+          "controls": 98,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section#service-teile-zubehoer",
+            "path": "section#teaser-slider > ul.dl-slider__track > li#teaser-slider__slide-3 > a.dl-offer__media",
+            "text": "klicken sie hier, um mehr informationen zu erhalten",
+            "cutMin": 292,
+            "cutMax": 292
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section#service-teile-zubehoer",
+            "path": "ul.dl-slider__track > li#teaser-slider__slide-3 > div.dl-offer__copy > h4.dl-offer__h",
+            "text": "glasreparatur service: steinschlag, was nun?",
+            "cutMin": 157,
+            "cutMax": 157
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section#service-teile-zubehoer",
+            "path": "ul.dl-slider__track > li#teaser-slider__slide-3 > div.dl-offer__copy > div.dl-offer__p",
+            "text": "zeit und geld sparen: bei einem steinschlag muss nicht immer",
+            "cutMin": 268,
+            "cutMax": 268
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section#service-teile-zubehoer",
+            "path": "ul.dl-slider__track > li#teaser-slider__slide-3 > div.dl-offer__copy > a.dl-offer__a",
+            "text": "mehr zu glasreparatur service erfahren",
+            "cutMin": 166,
+            "cutMax": 166
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "section#service-teile-zubehoer",
+            "path": "li#teaser-slider__slide-3 > div.dl-offer__copy > a.dl-offer__a > span",
+            "text": "mehr zu glasreparatur service erfahren",
+            "cutMin": 166,
+            "cutMax": 166
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-07T14:55:15.846Z"
+  }
+}

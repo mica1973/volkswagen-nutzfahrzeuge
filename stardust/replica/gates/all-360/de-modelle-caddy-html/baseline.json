@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T02:38:35.235Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html",
+  "width": 360,
+  "vh": 900,
+  "height": 17515,
+  "settle": true,
+  "chunks": 20,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 30,
+    "intervals": 4,
+    "chains": 26,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 17515,
+    "pct": 0.03,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    17515,
+    17515
+  ],
+  "noiseFloor": 0.05,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 5712,
+      "h": 116,
+      "pct": 15.5
+    }
+  ],
+  "variableShare": 0.66,
+  "maskArg": "5712:116",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-08T02:39:32.722Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

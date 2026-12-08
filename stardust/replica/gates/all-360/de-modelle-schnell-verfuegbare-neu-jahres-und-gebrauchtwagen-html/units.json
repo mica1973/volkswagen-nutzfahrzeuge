@@ -1,0 +1,40 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T10:11:15.507Z",
+  "tol": 4,
+  "n": 6,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+  "at": "2026-12-08T10:10:45.858Z",
+  "docH": 15664
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+  "at": "2026-12-08T10:11:15.437Z",
+  "docH": 12786
+ },
+ "results": [
+  {
+   "sel": "main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 1,
+  "requiredOff": 0
+ }
+}

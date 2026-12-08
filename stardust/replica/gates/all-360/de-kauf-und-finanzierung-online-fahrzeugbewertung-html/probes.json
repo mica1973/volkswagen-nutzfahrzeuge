@@ -1,0 +1,92 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:53:51.971Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 2,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 2,
+   "missingButtons": 3,
+   "hiddenButtons": 0,
+   "controlState": 1,
+   "countDeltas": 1,
+   "findings": 9,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 0,
+   "textNodes": 74,
+   "controls": 46,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ti-tabs",
+    "path": "div.feature-app-wrapper > div.feature-app.trade-in > div.ti-tabs > button",
+    "text": "myvolkswagen",
+    "cutMin": 70,
+    "cutMax": 70
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ti-tabs",
+    "path": "div.feature-app-wrapper > div.feature-app.trade-in > div.ti-tabs > button",
+    "text": "myvolkswagen",
+    "cutMin": 67,
+    "cutMax": 67
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 0,
+   "textNodes": 222,
+   "controls": 177,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 4,
+   "within": 8,
+   "off": 4,
+   "hidden": 0,
+   "missing": 3,
+   "errors": 0,
+   "requiredOff": 7
+  },
+  "required": true,
+  "errors": []
+ }
+}

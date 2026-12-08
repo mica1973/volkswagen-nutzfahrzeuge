@@ -1,0 +1,799 @@
+{
+  "live": "stardust/replica/motion/de-modelle-transporter-html-live.json",
+  "build": "stardust/replica/motion/de-modelle-transporter-html-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 93,
+  "counts": {
+    "behaviors": 111,
+    "parity": 10,
+    "missing": 92,
+    "extra": 0,
+    "tolerance": 1,
+    "dead": 4,
+    "advisory": 4
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "parity",
+      "note": "Δheight 53px, restore at y≤800, 300ms",
+      "line": "motion header scroll-morph: parity (Δheight 53px, restore at y≤800, 300ms)"
+    },
+    {
+      "cls": "widget",
+      "name": "[data-testid=content-slider-arrows] button[aria-label='Zum nächsten Inhalt'] → .cs__arrow[aria-label='Zum nächsten Inhalt']",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [data-testid=content-slider-arrows] button[aria-label='Zum nächsten Inhalt'] → .cs__arrow[aria-label='Zum nächsten Inhalt']: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "[data-testid=content-slider-filter-Laderaum] → .cs__chip[data-testid=content-slider-filter-Laderaum]",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget [data-testid=content-slider-filter-Laderaum] → .cs__chip[data-testid=content-slider-filter-Laderaum]: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "#sectiongroup_122092340_highlightfeaturesect_item_1_head",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #sectiongroup_122092340_highlightfeaturesect_item_1_head: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": "button[aria-label='Inhalt ausklappen'] → .xc__btn",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget button[aria-label='Inhalt ausklappen'] → .xc__btn: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": "a[class*=StyledImageLink] → .cs__img",
+      "state": "parity",
+      "note": "img.transform; 2200ms; paired by order",
+      "line": "motion hover a[class*=StyledImageLink] → .cs__img: parity (img.transform; 2200ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "[data-testid=focus-teaser-media-wrapper] a → .ft__media a",
+      "state": "parity",
+      "note": "img.transform; 2200ms; paired by order",
+      "line": "motion hover [data-testid=focus-teaser-media-wrapper] a → .ft__media a: parity (img.transform; 2200ms; paired by order)"
+    },
+    {
+      "cls": "hover",
+      "name": "a[class*=hUtOCI] → .tlink",
+      "state": "parity",
+      "note": "self.color; n/a; paired by order",
+      "line": "motion hover a[class*=hUtOCI] → .tlink: parity (self.color; n/a; paired by order)"
+    },
+    {
+      "cls": "entrance",
+      "name": "bKULgu",
+      "state": "missing",
+      "note": "fired on 4 element(s) on live",
+      "line": "motion entrance bKULgu: MISSING on build (fired on 4 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "ciAbGt",
+      "state": "missing",
+      "note": "fired on 3 element(s) on live",
+      "line": "motion entrance ciAbGt: MISSING on build (fired on 3 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "ctSaHi",
+      "state": "missing",
+      "note": "fired on 3 element(s) on live",
+      "line": "motion entrance ctSaHi: MISSING on build (fired on 3 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "eLxdOb",
+      "state": "missing",
+      "note": "fired on 4 element(s) on live",
+      "line": "motion entrance eLxdOb: MISSING on build (fired on 4 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fBxhlL",
+      "state": "missing",
+      "note": "fired on 3 element(s) on live",
+      "line": "motion entrance fBxhlL: MISSING on build (fired on 3 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "fadeIn",
+      "state": "missing",
+      "note": "fired on 3 element(s) on live",
+      "line": "motion entrance fadeIn: MISSING on build (fired on 3 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "gHhsxq",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance gHhsxq: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "hpbiSt",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance hpbiSt: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "iSgEvv",
+      "state": "missing",
+      "note": "fired on 1 element(s) on live",
+      "line": "motion entrance iSgEvv: MISSING on build (fired on 1 element(s) on live)"
+    },
+    {
+      "cls": "entrance",
+      "name": "pulse",
+      "state": "missing",
+      "note": "fired on 3 element(s) on live",
+      "line": "motion entrance pulse: MISSING on build (fired on 3 element(s) on live)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "missing",
+      "note": "1 event(s) on live, 100ms",
+      "line": "motion transition background-color: MISSING on build (1 event(s) on live, 100ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "bottom",
+      "state": "missing",
+      "note": "3 event(s) on live, 300ms",
+      "line": "motion transition bottom: MISSING on build (3 event(s) on live, 300ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "17 event(s) on live, 16 on build, 100ms",
+      "line": "motion transition color: parity (17 event(s) on live, 16 on build, 100ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "height",
+      "state": "parity",
+      "note": "3 event(s) on live, 1 on build, 400ms",
+      "line": "motion transition height: parity (3 event(s) on live, 1 on build, 400ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "29 event(s) on live, 13 on build, 800ms",
+      "line": "motion transition opacity: parity (29 event(s) on live, 13 on build, 800ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "31 event(s) on live, 11 on build, 2200ms",
+      "line": "motion transition transform: parity (31 event(s) on live, 11 on build, 2200ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "visibility",
+      "state": "tolerance",
+      "deltas": [
+        "timing delta 200ms > 150ms [longest duration: live 300ms, build 100ms]"
+      ],
+      "note": "2 event(s) on live, 1 on build",
+      "line": "motion transition visibility: timing delta 200ms > 150ms [longest duration: live 300ms, build 100ms] (2 event(s) on live, 1 on build)"
+    },
+    {
+      "cls": "class",
+      "name": "AiKGj",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class AiKGj: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ZvYMA",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class ZvYMA: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "animation-enter",
+      "state": "missing",
+      "note": "trigger class added 5× on live, never on build",
+      "line": "motion class animation-enter: MISSING on build (trigger class added 5× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "animation-enter-active",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class animation-enter-active: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "animation-enter-done",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class animation-enter-done: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "animation-exit",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class animation-exit: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "animation-exit-active",
+      "state": "missing",
+      "note": "trigger class added 9× on live, never on build",
+      "line": "motion class animation-exit-active: MISSING on build (trigger class added 9× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "animation-exit-done",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class animation-exit-done: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bBzeWT",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class bBzeWT: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bIQhbi",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class bIQhbi: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bLyOHi",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class bLyOHi: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bTAnyn",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class bTAnyn: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bVANOa",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class bVANOa: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bZwqGr",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class bZwqGr: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bpGOBX",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class bpGOBX: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bsvIrm",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class bsvIrm: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "bzbkoq",
+      "state": "missing",
+      "note": "trigger class added 5× on live, never on build",
+      "line": "motion class bzbkoq: MISSING on build (trigger class added 5× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cHEjlV",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class cHEjlV: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "cZgaEZ",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class cZgaEZ: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "chnYCa",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class chnYCa: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "crQmEb",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class crQmEb: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "dFhOli",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class dFhOli: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "dOrEUE",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class dOrEUE: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "dSqNZx",
+      "state": "missing",
+      "note": "trigger class added 20× on live, never on build",
+      "line": "motion class dSqNZx: MISSING on build (trigger class added 20× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "doCwEn",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class doCwEn: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "duieTu",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class duieTu: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "eQuCUJ",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class eQuCUJ: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "eUYvHa",
+      "state": "missing",
+      "note": "trigger class added 3× on live, never on build",
+      "line": "motion class eUYvHa: MISSING on build (trigger class added 3× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "efVZhT",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class efVZhT: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "eodgVT",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class eodgVT: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ezUzHg",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class ezUzHg: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "fOgiZO",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class fOgiZO: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "fadeClassName-enter",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class fadeClassName-enter: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "fadeClassName-enter-active",
+      "state": "missing",
+      "note": "trigger class added 20× on live, never on build",
+      "line": "motion class fadeClassName-enter-active: MISSING on build (trigger class added 20× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "fadeClassName-enter-done",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class fadeClassName-enter-done: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "fadeClassName-exit",
+      "state": "missing",
+      "note": "trigger class added 14× on live, never on build",
+      "line": "motion class fadeClassName-exit: MISSING on build (trigger class added 14× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "fadeClassName-exit-active",
+      "state": "missing",
+      "note": "trigger class added 16× on live, never on build",
+      "line": "motion class fadeClassName-exit-active: MISSING on build (trigger class added 16× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "fiVyvW",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class fiVyvW: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "frAnQN",
+      "state": "missing",
+      "note": "trigger class added 5× on live, never on build",
+      "line": "motion class frAnQN: MISSING on build (trigger class added 5× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "gDnlTF",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class gDnlTF: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "gEBetX",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class gEBetX: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "gIeWrE",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class gIeWrE: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "guKBMX",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class guKBMX: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "gvwvWc",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class gvwvWc: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hDDLlr",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hDDLlr: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hPrHmL",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hPrHmL: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hSKuqV",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hSKuqV: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "haNrya",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class haNrya: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hlrwSZ",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hlrwSZ: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hqGYQC",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class hqGYQC: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hvfKnQ",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hvfKnQ: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "hwFgmn",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class hwFgmn: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "iBigOT",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class iBigOT: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "iCEYCV",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class iCEYCV: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "iFLIug",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class iFLIug: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "iKDPiI",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class iKDPiI: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "iRKsHo",
+      "state": "missing",
+      "note": "trigger class added 22× on live, never on build",
+      "line": "motion class iRKsHo: MISSING on build (trigger class added 22× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "itGPBg",
+      "state": "missing",
+      "note": "trigger class added 8× on live, never on build",
+      "line": "motion class itGPBg: MISSING on build (trigger class added 8× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jDmMaT",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class jDmMaT: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jJWtth",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class jJWtth: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jZqrdt",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class jZqrdt: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jdzKLb",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class jdzKLb: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jiweiY",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class jiweiY: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jpTIXo",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class jpTIXo: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jtTrJK",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class jtTrJK: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jwSVXA",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class jwSVXA: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "jylmQR",
+      "state": "missing",
+      "note": "trigger class added 5× on live, never on build",
+      "line": "motion class jylmQR: MISSING on build (trigger class added 5× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "kKqFcS",
+      "state": "missing",
+      "note": "trigger class added 3× on live, never on build",
+      "line": "motion class kKqFcS: MISSING on build (trigger class added 3× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "kPqlnL",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class kPqlnL: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "kRoWno",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class kRoWno: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "kSJNfq",
+      "state": "missing",
+      "note": "trigger class added 6× on live, never on build",
+      "line": "motion class kSJNfq: MISSING on build (trigger class added 6× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "kUJsER",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class kUJsER: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "kbNdkJ",
+      "state": "missing",
+      "note": "trigger class added 2× on live, never on build",
+      "line": "motion class kbNdkJ: MISSING on build (trigger class added 2× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ktffhA",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class ktffhA: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloaded",
+      "state": "missing",
+      "note": "trigger class added 45× on live, never on build",
+      "line": "motion class lazyloaded: MISSING on build (trigger class added 45× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "lazyloading",
+      "state": "missing",
+      "note": "trigger class added 42× on live, never on build",
+      "line": "motion class lazyloading: MISSING on build (trigger class added 42× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "leuXtQ",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class leuXtQ: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ls-is-cached",
+      "state": "missing",
+      "note": "trigger class added 3× on live, never on build",
+      "line": "motion class ls-is-cached: MISSING on build (trigger class added 3× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "ocIWK",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class ocIWK: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "wsJAM",
+      "state": "missing",
+      "note": "trigger class added 1× on live, never on build",
+      "line": "motion class wsJAM: MISSING on build (trigger class added 1× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "is-dim",
+      "state": "advisory",
+      "note": "added 6× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-dim: extra on build — advisory (added 6× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "is-open",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-open: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "topbar--hidden",
+      "state": "advisory",
+      "note": "added 6× on build, never on live — check it drives no invented behavior",
+      "line": "motion class topbar--hidden: extra on build — advisory (added 6× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "class",
+      "name": "topbar--scrolled",
+      "state": "advisory",
+      "note": "added 2× on build, never on live — check it drives no invented behavior",
+      "line": "motion class topbar--scrolled: extra on build — advisory (added 2× on build, never on live — check it drives no invented behavior)"
+    },
+    {
+      "cls": "media",
+      "name": "video#1 loop-0x360-730k",
+      "state": "parity",
+      "note": "paused on both",
+      "line": "motion media video#1 loop-0x360-730k: parity (paused on both)"
+    },
+    {
+      "cls": "media",
+      "name": "video#2 TR200132MOVDE-47s-16x9-0x360-730k",
+      "state": "parity",
+      "note": "paused on both",
+      "line": "motion media video#2 TR200132MOVDE-47s-16x9-0x360-730k: parity (paused on both)"
+    }
+  ]
+}

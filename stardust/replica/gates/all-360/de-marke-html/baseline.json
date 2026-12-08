@@ -1,0 +1,120 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-07T17:29:23.218Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/marke.html",
+  "width": 360,
+  "vh": 900,
+  "height": 18733,
+  "settle": true,
+  "chunks": 21,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 28,
+    "intervals": 4,
+    "chains": 24,
+    "delays": [
+      2000,
+      2500,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 18733,
+    "pct": 3.5,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    18733,
+    18733
+  ],
+  "noiseFloor": 1.96,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 12,
+      "h": 236,
+      "pct": 36.4
+    },
+    {
+      "y": 332,
+      "h": 276,
+      "pct": 62.3
+    },
+    {
+      "y": 1452,
+      "h": 236,
+      "pct": 52.5
+    },
+    {
+      "y": 2492,
+      "h": 36,
+      "pct": 4.2
+    },
+    {
+      "y": 2832,
+      "h": 196,
+      "pct": 30.3
+    },
+    {
+      "y": 5252,
+      "h": 176,
+      "pct": 38.6
+    },
+    {
+      "y": 6352,
+      "h": 196,
+      "pct": 36
+    },
+    {
+      "y": 7792,
+      "h": 196,
+      "pct": 41.8
+    },
+    {
+      "y": 9792,
+      "h": 76,
+      "pct": 2.7
+    },
+    {
+      "y": 11232,
+      "h": 36,
+      "pct": 0.6
+    }
+  ],
+  "variableShare": 8.86,
+  "maskArg": "12:236,332:276,1452:236,2492:36,2832:196,5252:176,6352:196,7792:196,9792:76,11232:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-07T17:30:45.563Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

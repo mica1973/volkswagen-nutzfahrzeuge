@@ -1,0 +1,207 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T05:26:58.269Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://cluster-article--0c262195--aemcoder.aem.live",
+    "edsHostOverride": "https://cluster-article--0c262195--aemcoder.aem.live",
+    "only": [
+      "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+      "path": "/de/elektrisch-und-autonom/elektromobilitaet-vwnde-6286",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 23.62,
+      "textPct": 30.81,
+      "heightDelta": -239,
+      "originH": 10303,
+      "edsH": 10542,
+      "alignedPct": 6.03,
+      "alignedUsed": true,
+      "totalShift": 435,
+      "steps": [
+        {
+          "y": 1743,
+          "shift": -12,
+          "cumulative": -12
+        },
+        {
+          "y": 2678,
+          "shift": 8,
+          "cumulative": -4
+        },
+        {
+          "y": 3834,
+          "shift": 40,
+          "cumulative": 36
+        },
+        {
+          "y": 6059,
+          "shift": 123,
+          "cumulative": 159
+        },
+        {
+          "y": 6108,
+          "shift": 164,
+          "cumulative": 323
+        },
+        {
+          "y": 7609,
+          "shift": -21,
+          "cumulative": 302
+        },
+        {
+          "y": 7751,
+          "shift": -63,
+          "cumulative": 239
+        },
+        {
+          "y": 8776,
+          "shift": -1,
+          "cumulative": 238
+        },
+        {
+          "y": 9458,
+          "shift": 1,
+          "cumulative": 239
+        },
+        {
+          "y": 10124,
+          "shift": -1,
+          "cumulative": 238
+        },
+        {
+          "y": 10303,
+          "shift": 1,
+          "cumulative": 239
+        }
+      ],
+      "offsetBound": 103,
+      "offsetTolerance": 515,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 12 / HIDDEN 0",
+        "units off 26 hidden 0 missing 3"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 435px total, largest step 164px (strict bound 103px, tolerance 515px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 12,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 34,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 0,
+        "off": 26,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 0,
+        "requiredOff": 29
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:21.9%",
+        "4500-5000:20.6%",
+        "6000-6500:51.2%",
+        "6500-7000:54.9%",
+        "7000-7500:53.2%",
+        "7500-8000:63.9%",
+        "8000-8500:78.1%",
+        "8500-9000:54.5%",
+        "9000-9500:45.2%"
+      ],
+      "error": null
+    }
+  ]
+}

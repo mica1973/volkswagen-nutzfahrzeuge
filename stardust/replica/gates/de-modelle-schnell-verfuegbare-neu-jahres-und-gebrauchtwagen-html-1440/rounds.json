@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T17-24-12-134Z",
+          "at": "2026-12-07T17:33:57.042Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T17-35-52-857Z",
+          "at": "2026-12-07T17:46:26.965Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-47-02-811Z",
+          "at": "2026-12-07T17:52:14.247Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-06-57-632Z",
+          "at": "2026-12-07T18:08:53.974Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.313Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "vehicle search feature app (cars.app quicksearch, dynamic-features row 3) and dealer promo banner not rebuilt; offers carousel and FAQ heading missing; large height delta",
+          "at": "2026-12-07T18:23:29.091Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

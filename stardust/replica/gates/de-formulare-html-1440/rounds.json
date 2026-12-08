@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T17-24-12-134Z",
+          "at": "2026-12-07T17:33:57.041Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T17-35-52-857Z",
+          "at": "2026-12-07T17:46:26.964Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-47-02-811Z",
+          "at": "2026-12-07T17:52:14.246Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-06-57-632Z",
+          "at": "2026-12-07T18:08:53.974Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.308Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel within bar; content typo drift (source fixed 'Angebobtsanfrage' after capture) corrected after the cap; 360 build 370px shorter (stage/link-list spacing)",
+          "at": "2026-12-07T18:23:29.424Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

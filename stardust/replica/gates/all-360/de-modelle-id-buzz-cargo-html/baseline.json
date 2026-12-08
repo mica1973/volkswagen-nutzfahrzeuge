@@ -1,0 +1,122 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T05:10:27.161Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html",
+  "width": 360,
+  "vh": 900,
+  "height": 37748,
+  "settle": true,
+  "chunks": 42,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 47,
+    "intervals": 4,
+    "chains": 43,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      50000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 37716,
+    "pct": 12.22,
+    "heightDelta": -32
+  },
+  "captures": 2,
+  "heights": [
+    37748,
+    37708
+  ],
+  "noiseFloor": 12.68,
+  "heightSpread": 40,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 11932,
+      "h": 176,
+      "pct": 66.4
+    },
+    {
+      "y": 12132,
+      "h": 2056,
+      "pct": 72.1
+    },
+    {
+      "y": 14272,
+      "h": 3476,
+      "pct": 100
+    },
+    {
+      "y": 18112,
+      "h": 176,
+      "pct": 10.9
+    },
+    {
+      "y": 18572,
+      "h": 2316,
+      "pct": 83
+    },
+    {
+      "y": 20912,
+      "h": 1656,
+      "pct": 94.8
+    },
+    {
+      "y": 22592,
+      "h": 5256,
+      "pct": 100
+    },
+    {
+      "y": 27872,
+      "h": 796,
+      "pct": 86.2
+    },
+    {
+      "y": 28712,
+      "h": 76,
+      "pct": 1.8
+    },
+    {
+      "y": 28812,
+      "h": 8836,
+      "pct": 20
+    }
+  ],
+  "variableShare": 65.82,
+  "maskArg": "11932:176,12132:2056,14272:3476,18112:176,18572:2316,20912:1656,22592:5256,27872:796,28712:76,28812:8836",
+  "stable": false,
+  "reason": "heights 37748 vs 37708",
+  "frozenAt": "2026-12-08T05:11:59.109Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

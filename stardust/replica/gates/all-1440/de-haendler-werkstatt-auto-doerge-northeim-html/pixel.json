@@ -1,0 +1,296 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-doerge-northeim-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-doerge-northeim-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8192,
+    "mode": "overlap"
+  },
+  "heightDelta": 7,
+  "differingPixels": 1304011,
+  "pct": 11.05,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-doerge-northeim-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.81,
+  "textBoxes": 261,
+  "textPixels": 1069445,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 11.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 40.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 33.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 2.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 8.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 29.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 4.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8192,
+      "pct": 3.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.76,
+    "differingPixels": 922293,
+    "compared": {
+      "width": 1440,
+      "height": 8255,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1899,
+        "shift": -51,
+        "cumulative": -51
+      },
+      {
+        "y": 3371,
+        "shift": 1,
+        "cumulative": -50
+      },
+      {
+        "y": 3684,
+        "shift": 9,
+        "cumulative": -41
+      },
+      {
+        "y": 3955,
+        "shift": 31,
+        "cumulative": -10
+      },
+      {
+        "y": 4142,
+        "shift": 1,
+        "cumulative": -9
+      },
+      {
+        "y": 4351,
+        "shift": 12,
+        "cumulative": 3
+      },
+      {
+        "y": 5242,
+        "shift": -4,
+        "cumulative": -1
+      },
+      {
+        "y": 7277,
+        "shift": -6,
+        "cumulative": -7
+      },
+      {
+        "y": 7487,
+        "shift": 1,
+        "cumulative": -6
+      },
+      {
+        "y": 7707,
+        "shift": -1,
+        "cumulative": -7
+      },
+      {
+        "y": 8021,
+        "shift": 1,
+        "cumulative": -6
+      },
+      {
+        "y": 8062,
+        "shift": -1,
+        "cumulative": -7
+      }
+    ],
+    "maxOffset": 51,
+    "totalShift": 119,
+    "insertedRows": 56,
+    "deletedRows": 63,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 11.3,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 49.9,
+        "unaligned": 40.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.2,
+        "unaligned": 33.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.4,
+        "unaligned": 13.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 16.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8.6,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.4,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.6,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.1,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.2,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 8.1,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 29.2,
+        "unaligned": 29.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 2,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.5,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8199,
+        "pct": 1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-doerge-northeim-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 82,
+    "totalShift": 119,
+    "pass": false
+  },
+  "reason": "offsets: 12 step(s), 119px total — −51px at y=1899, +1px at y=3371, +9px at y=3684, +31px at y=3955, +1px at y=4142, +12px at y=4351, … 6 more (bound 82px)"
+}

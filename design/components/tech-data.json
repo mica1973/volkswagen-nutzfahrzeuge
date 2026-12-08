@@ -1,0 +1,67 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "tech-data",
+  "title": "Tech data",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "price",
+      "selector": ".tech-data .tech-data-price",
+      "description": "price label + bold figure"
+    },
+    {
+      "part": "figures",
+      "selector": ".tech-data .tech-data-list > li",
+      "description": "key figure card (label, value), horizontal scroll row",
+      "repeats": true
+    },
+    {
+      "part": "button",
+      "selector": ".tech-data .tech-data-btn",
+      "description": "technical data ghost button"
+    },
+    {
+      "part": "breadcrumb",
+      "selector": ".tech-data .tech-data-crumbs",
+      "description": "breadcrumb list, shown from 560px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "figures",
+      "type": "list",
+      "part": "figures",
+      "description": "[label | value] rows; a value with <strong> is the price",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "part": "figures",
+          "description": "label paragraph"
+        },
+        {
+          "name": "value",
+          "type": "richtext",
+          "part": "figures",
+          "description": "value paragraph"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "link",
+      "part": "button",
+      "description": "technical data link (em = ghost button)"
+    },
+    {
+      "name": "breadcrumb",
+      "type": "richtext",
+      "part": "breadcrumb",
+      "description": "list of links, last item = current page"
+    }
+  ]
+}

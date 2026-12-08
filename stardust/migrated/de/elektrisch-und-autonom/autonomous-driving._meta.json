@@ -1,0 +1,152 @@
+{
+  "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "mood-gallery",
+    "teaser",
+    "cards",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Autonomous Driving: Explore the Future of Mobility",
+    "description": "Explore more about autonomous driving: Our Future-proof, safe, and innovative mobility solutions. Discover more now!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Autonomous Driving: Explore the Future of Mobility",
+    "description": "Explore more about autonomous driving: Our Future-proof, safe, and innovative mobility solutions. Discover more now!",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomous-driving.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "990f39a23cbb",
+  "sourceProposedSha": "8a59aad2547b",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "pixel-gate-360",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/elektrisch-und-autonom/autonomous-driving.html: strings 44, missing 0 | h 18→14 li 9→3 a 27→18; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-elektrisch-und-autonom-autonomous-driving-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: pixel aligned 14.8% (unaligned 24.32%) > 10% — aligned 14.80% (unaligned 24.32%), offsets 368px, height delta -328px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 8.87% (unaligned 21.27%), offsets 157px, height delta -5px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 6 P2 (delivery-lint --path /de/elektrisch-und-autonom/autonomous-driving)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-elektrisch-und-autonom-autonomous-driving/251014-moia-vwn-ridepooling-in-context-of-hh-videoforwebsite-v02-0x360.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-elektrisch-und-autonom-autonomous-driving/ib00469movclean-15s-16x9-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz/privacy-notice-test-drives-info.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz/data-processing-general-communication.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/datenschutz/data-processing-of-personal-data-in-the-event-of-a-traffic-accident.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/elektrisch-und-autonom/autonomous-driving.html",
+  "outputPathDefault": null,
+  "sidecar": "de/elektrisch-und-autonom/autonomous-driving._meta.json",
+  "driverVersion": "1"
+}

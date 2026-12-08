@@ -1,0 +1,7 @@
+{
+  "writtenBy": "cluster-program session 10 (manual evidence)",
+  "at": "2026-12-08T05:29:33Z",
+  "defect": "instrument: the gate host served stale block code — run 2026-12-08T05:03Z (gate-r5.sh 360) captured cluster-program--0c262195--aemcoder.aem.live while its CDN still answered /blocks/columns/columns.css with the 04:27:15 build (Last-Modified 04:27:15 GMT, Age 3466 s, no 'columns.lists' rule) although the branch head dd0ebec carries it (aem.page and ?cache-busted aem.live serve it); admin cache purge returned 200 without refreshing aem.live",
+  "effect": "the 'columns lists' variant this round was meant to measure was not applied: eds height identical to the previous round (grand-california 25916 px both rounds, pixel 35.01 % both rounds)",
+  "next": "re-gate on cluster-program--0c262195--aemcoder.aem.page (serves dd0ebec)"
+}

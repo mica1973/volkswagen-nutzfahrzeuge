@@ -1,0 +1,18 @@
+/* footnotes — hidden in main until the footer moves them into its disclaimer band */
+main .footnotes {
+  display: none;
+}
+
+.footer .footnotes {
+  display: block;
+}
+
+/* program pages (`footnotes program`): a long unbreakable note link (a bare URL) must not widen
+   the footer's note column past the viewport — the source breaks it (word-break: break-word) */
+.footer .footnotes.program :is(p, a) {
+  overflow-wrap: anywhere;
+}
+
+.footer .footnotes.program li > * {
+  min-width: 0;
+}

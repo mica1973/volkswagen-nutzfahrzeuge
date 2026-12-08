@@ -1,0 +1,7 @@
+# Served /sitemap.xml: every published page (incl. /search) from the `sitemap` index in
+# helix-query.yaml; chrome / fragments / library excluded there (and carry Robots: noindex).
+sitemaps:
+  default:
+    source: /sitemap-index.json
+    destination: /sitemap.xml
+    lastmod: YYYY-MM-DD

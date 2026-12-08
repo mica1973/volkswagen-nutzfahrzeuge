@@ -1,0 +1,481 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics (rollout D2-dynamic)",
+  "writtenAt": "2026-12-08T12:16:17Z",
+  "plan": "stardust/dynamic-features.md",
+  "origin": "https://main--0c262195--aemcoder.aem.live"
+ },
+ "method": "self rows implemented from the pattern catalogue (search-index-backed: helix-query.yaml + /search widget; settled-DOM snapshots; media-as-url); every other row ships its interim tier under one owner decision batch (stardust/dynamic-features.md § Decision batch); martech carried over all-disabled",
+ "decisionBatch": [
+  "Martech & consent: enable CMP + tag routes in stardust/martech-contract.json",
+  "Backends: form endpoint (Salesforce/Pardot), sign-in/session (authproxy), order portal",
+  "Feature apps: VW feature-app / one-hub service access",
+  "Business: listing bands index vs curated; locale tree scope; search corpus scope",
+  "Capture: runtime iframe src; human check of the test-drive capture",
+  "Form protection: hCaptcha key + verification"
+ ],
+ "features": [
+  {
+   "id": "martech-tag-stack",
+   "feature": "third-party tags, analytics and pixels (46 hosts)",
+   "class": "T",
+   "pages": 100,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "stardust/martech-contract.json: 2 routes (GTM x2), all enabled:false; scripts/martech.js ships off; replay: 0 of 23 gated host patterns requested on /de and /de/haendlersuche",
+   "owner": "enable tag routes (GTM DC-8670988 / DC-6304901, Adobe Analytics report suite, pixels, chat) in stardust/martech-contract.json — see stardust/martech-handoff.md",
+   "checks": [
+    {
+     "type": "consent-gate",
+     "path": "/de",
+     "forbiddenHosts": [
+      "googletagmanager.com",
+      "doubleclick.net",
+      "demdex.net",
+      "smetric.volkswagen",
+      "facebook.net",
+      "adsrvr.org",
+      "userzoom.com",
+      "imrworldwide.com",
+      "salesforceliveagent.com",
+      "agkn.com",
+      "scorecardresearch.com",
+      "linkedin.com",
+      "rlcdn.com",
+      "adnxs.com",
+      "rubiconproject.com",
+      "casalemedia.com",
+      "securedvisit.com",
+      "mookie1.com",
+      "pippio.com",
+      "ib-ibi.com",
+      "rkdms.com",
+      "smart-digital-solutions",
+      "lighthouselabs.eu"
+     ]
+    },
+    {
+     "type": "consent-gate",
+     "path": "/de/haendlersuche",
+     "forbiddenHosts": [
+      "googletagmanager.com",
+      "doubleclick.net",
+      "demdex.net",
+      "smetric.volkswagen",
+      "facebook.net",
+      "adsrvr.org",
+      "userzoom.com",
+      "imrworldwide.com",
+      "salesforceliveagent.com",
+      "agkn.com",
+      "scorecardresearch.com",
+      "linkedin.com",
+      "rlcdn.com",
+      "adnxs.com",
+      "rubiconproject.com",
+      "casalemedia.com",
+      "securedvisit.com",
+      "mookie1.com",
+      "pippio.com",
+      "ib-ibi.com",
+      "rkdms.com",
+      "smart-digital-solutions",
+      "lighthouselabs.eu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "consent-cmp",
+   "feature": "source consent manager (VW one-hub cookie layer)",
+   "class": "T",
+   "pages": 100,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-business-decision",
+   "status": "scaffolded-awaiting-owner",
+   "verifiedBy": "contract consent.cmp = null (model owner-decision); no CMP host requested on /de",
+   "owner": "name the CMP id/script in martech-contract.json consent.cmp",
+   "checks": [
+    {
+     "type": "consent-gate",
+     "path": "/de",
+     "forbiddenHosts": [
+      "feature-services.vwonehub.io",
+      "cookielaw.org",
+      "onetrust.com",
+      "usercentrics.eu",
+      "consentmanager.net"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vw-feature-services",
+   "feature": "VW feature-app / one-hub services (15 hosts)",
+   "class": "A",
+   "pages": 8,
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-human-capture",
+   "status": "interim",
+   "verifiedBy": "settled DOM ships as content: /de renders 2 .feature-app slots; no feature-app / one-hub host requested",
+   "owner": "access to VW feature-app / one-hub services (dealer search, configurator, trade-in) on the new host",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": "main .feature-app",
+     "min": 2
+    },
+    {
+     "type": "consent-gate",
+     "path": "/de",
+     "forbiddenHosts": [
+      "feature-app.io",
+      "vwonehub.io",
+      "vwapps.run",
+      "oneapi.volkswagen.com",
+      "trade-in-cloud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "auth-proxy",
+   "feature": "first-party session APIs /app/authproxy/vwn-de(-cidk)/authenticated",
+   "class": "A",
+   "pages": 100,
+   "disposition": "data-fed",
+   "reproducibility": "needs-backend",
+   "status": "interim",
+   "verifiedBy": "signed-out state ships; no /app/authproxy call (host-bound, 404 on target); account panel opens with source links · pre-push: account panel 400px \"Hallo Besucher\", Escape closes",
+   "owner": "sign-in / session backend (authproxy) on the new host",
+   "checks": [
+    {
+     "type": "click-dialog",
+     "path": "/de",
+     "trigger": "header a.topbar-trigger[href=\"#account\"]"
+    },
+    {
+     "type": "no-page-errors",
+     "paths": [
+      "/de"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "datalayer-settings",
+   "feature": "CMS/app settings object dataLayer",
+   "class": "A",
+   "pages": 8,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "settings recorded in martech-contract.json dataLayers [\"dataLayer\"]; built only in the consented phase (off); pages render without it, 0 page errors",
+   "checks": [
+    {
+     "type": "no-page-errors",
+     "paths": [
+      "/de",
+      "/de/modelle/transporter",
+      "/de/haendlersuche"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cr-slots",
+   "feature": "client-rendered React slots (personalization default, anchor wrappers)",
+   "class": "CR",
+   "pages": 8,
+   "disposition": "static-snapshot",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "settled DOM captured by extract and authored: /de 15 sections, 13.4k chars of main text",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": "main .section",
+     "min": 12
+    },
+    {
+     "type": "dom-count",
+     "path": "/de/modelle/transporter",
+     "selector": "main .section",
+     "min": 5
+    }
+   ]
+  },
+  {
+   "id": "site-config-json",
+   "feature": "first-party data files (global-config, feature-apps, mydealer-config, navigation-flyout)",
+   "class": "D",
+   "pages": 100,
+   "disposition": "data-fed",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "navigation-flyout content authored into the /nav document (drawer levels); global-config / feature-apps / mydealer-config recorded only (no visible output)",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": "header #nav-drawer a[href]",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "forms",
+   "feature": "lead/contact forms (test drive, quote, dealer contact, DSA, newsletter)",
+   "class": "F",
+   "pages": 6,
+   "disposition": "rebuild-native",
+   "reproducibility": "needs-backend",
+   "status": "interim",
+   "verifiedBy": "form UI rebuilt (form block, multi-step); submit shows \"kein Formular-Backend verbunden\"; /de/formulare/angebotsanfrage 8 fields, 5 required",
+   "owner": "production form endpoint + field mapping (Salesforce / Pardot)",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de/formulare/angebotsanfrage",
+     "selector": ".form form input, .form form select, .form form textarea",
+     "min": 8
+    },
+    {
+     "type": "dom-count",
+     "path": "/de/formulare/haendler-kontakt",
+     "selector": ".form form",
+     "min": 1
+    }
+   ]
+  },
+  {
+   "id": "locale-switch",
+   "feature": "locale variants de-DE / de-AT / de-CH",
+   "class": "I18N",
+   "pages": 3,
+   "disposition": "rebuild-native",
+   "reproducibility": "needs-business-decision",
+   "status": "interim",
+   "verifiedBy": "B2 re-probe: false positive (external connect-pro.io deep link with locale param); only de-DE in scope; alternates kept as links — /de/connect-pro-dienste/connect-pro carries 5 connect-pro.io links",
+   "owner": "scope of the locale trees (de-AT, de-CH)",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de/connect-pro-dienste/connect-pro",
+     "selector": "main a[href*=\"connect-pro.io\"]",
+     "min": 5
+    }
+   ]
+  },
+  {
+   "id": "teaser-listings",
+   "feature": "card listings (models, services, california world)",
+   "class": "L",
+   "pages": 8,
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-business-decision",
+   "status": "interim",
+   "verifiedBy": "listing bands ship as authored rows (editorial): /de 11 model tiles, 5 cards",
+   "owner": "listing bands index-driven or editorially curated?",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".model-tiles a",
+     "min": 11
+    },
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": ".cards li",
+     "min": 5
+    }
+   ]
+  },
+  {
+   "id": "runtime-iframe",
+   "feature": "iframe without src (runtime-injected embed: Salesforce chat FileUploadFrame)",
+   "class": "V",
+   "pages": 8,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-human-capture",
+   "status": "interim",
+   "verifiedBy": "belongs to the live-chat tag (martech, disabled); not reproduced; no salesforceliveagent request",
+   "owner": "resolve the runtime src from a rendered capture / enable the chat route",
+   "checks": [
+    {
+     "type": "consent-gate",
+     "path": "/de",
+     "forbiddenHosts": [
+      "salesforceliveagent.com",
+      "service.force.com"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dealer-map",
+   "feature": "embedded map service (dealer search/details)",
+   "class": "V",
+   "pages": 2,
+   "disposition": "embed-passthrough",
+   "reproducibility": "self",
+   "status": "done",
+   "verifiedBy": "media-as-url: map link + embed on both dealer pages (/de/haendlersuche 1 iframe, 2 maps links; dealer page 3 maps links)",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de/haendlersuche",
+     "selector": "main a[href*=\"google\"][href*=\"maps\"]",
+     "min": 2
+    },
+    {
+     "type": "dom-count",
+     "path": "/de/haendler-werkstatt/abb-autohaus-goerlitz",
+     "selector": "main a[href*=\"maps\"]",
+     "min": 3
+    }
+   ]
+  },
+  {
+   "id": "account-commerce",
+   "feature": "sign-in / account links, order portal, commerce signals",
+   "class": "X",
+   "pages": 100,
+   "disposition": "embed-passthrough",
+   "reproducibility": "needs-backend",
+   "status": "interim",
+   "verifiedBy": "deep links to the source apps kept (vwid.vwgroup.io account, accessories shop) on /de",
+   "owner": "auth / commerce on the new host (statement needed; not decided-out)",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de",
+     "selector": "main a[href*=\"vwid.vwgroup.io\"]",
+     "min": 1
+    }
+   ]
+  },
+  {
+   "id": "header-menu",
+   "feature": "header menu flyout + mobile drawer",
+   "class": "M",
+   "pages": 100,
+   "disposition": "rebuild-native",
+   "reproducibility": "self",
+   "status": "pending push",
+   "verifiedBy": "header contract (stardust/chrome/header-contract.json) is the spec; drawer opens as a dialog from the Menü trigger, Escape closes · pre-push: drawer 525px, Escape closes (aria-modal now set only while open — the replay selector matched hidden panels before)",
+   "checks": [
+    {
+     "type": "click-dialog",
+     "path": "/de",
+     "trigger": "header a.topbar-trigger[href=\"#menu\"]"
+    }
+   ]
+  },
+  {
+   "id": "header-search",
+   "feature": "header search",
+   "class": "S",
+   "pages": 100,
+   "disposition": "index-backed",
+   "reproducibility": "self",
+   "status": "pending push",
+   "verifiedBy": "helix-query.yaml (default index → /query-index.json; excludes chrome, fragments, library, /search) + /search page (widgets/search, coverage row origin dynamics); header form submits to /search?q=. Source (2026-12-08, search.feature-app.io results view, term \"crafter\"): 114 results over the full VW corpus incl. 14 configurator models; scoped to the 100 migrated pages: 8 pages. Replay valid only after the code push + index build. Pre-push replay (live origin, working-tree header.js + widgets/search served via route, index mocked from the live corpus): header submit → /search?q=crafter; 7 results vs source-scoped 8; top-3 Crafter | Auf- & Umbauten | Umbauten finden vs source Crafter | Konfigurator | Auf- & Umbauten → expected FAIL (count/ranking), recorded; search panel dialog 1440px \"Suche\", Escape closes.",
+   "owner": "search corpus scope: the source search spans the whole VW NF site (configurator models, layers); only the 100 migrated pages are indexed (second corpus not reproduced)",
+   "checks": [
+    {
+     "type": "fetch-json",
+     "url": "/query-index.json",
+     "minRows": 90,
+     "expectKeys": [
+      "total",
+      "data"
+     ]
+    },
+    {
+     "type": "search-query",
+     "path": "/search",
+     "param": "q",
+     "term": "crafter",
+     "resultSelector": ".search .search-results li",
+     "titleSelector": ".search-result-title",
+     "expectCount": 8,
+     "expectTitles": [
+      "Der Crafter: Die robuste Lösung für Ihr Business",
+      "Konfigurator: Hier gestalten Sie Ihr Nutzfahrzeug",
+      "Auf- & Umbauten für Gewerbekunden fix konfiguriert"
+     ],
+     "expectIncludes": "/de/modelle/crafter",
+     "source": {
+      "url": "https://www.volkswagen-nutzfahrzeuge.de/de.html (header search layer)",
+      "visible": "114 Ergebnisse \"crafter\" (14 models + 100 pages)",
+      "scope": "source hits whose page is in coverage (8 of 32 distinct pages)",
+      "readAt": "2026-12-08"
+     }
+    },
+    {
+     "type": "click-dialog",
+     "path": "/de",
+     "trigger": "header a.topbar-trigger[href=\"#search\"]",
+     "headingIncludes": "Suche"
+    }
+   ]
+  },
+  {
+   "id": "form-captcha",
+   "feature": "form protection: hCaptcha antibot on the test-drive form",
+   "class": "F",
+   "pages": 1,
+   "disposition": "rebuild-native",
+   "reproducibility": "needs-backend",
+   "status": "interim",
+   "verifiedBy": "interim form ships without captcha and without a backend; no hcaptcha host requested",
+   "owner": "hCaptcha site key + server-side verification with the form backend",
+   "checks": [
+    {
+     "type": "consent-gate",
+     "path": "/de/formulare/probefahrtanfrage",
+     "forbiddenHosts": [
+      "hcaptcha.com"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cr-testdrive-page",
+   "feature": "test-drive request page is client-rendered (main empty at load)",
+   "class": "CR",
+   "pages": 1,
+   "disposition": "static-snapshot",
+   "reproducibility": "needs-human-capture",
+   "status": "interim",
+   "verifiedBy": "settled capture is non-blank: main 777 chars, 4-step form wizard with 10 fields",
+   "owner": "human check of the settled test-drive capture against the source feature app",
+   "checks": [
+    {
+     "type": "dom-count",
+     "path": "/de/formulare/probefahrtanfrage",
+     "selector": ".form form input, .form form select, .form form textarea",
+     "min": 10
+    }
+   ]
+  }
+ ],
+ "lastReplay": {
+  "at": "2026-12-08",
+  "origin": "https://main--0c262195--aemcoder.aem.live",
+  "result": "22/27 pass, exit 1",
+  "failing": [
+   "auth-proxy click-dialog",
+   "header-menu click-dialog",
+   "header-search fetch-json (query-index 404)",
+   "header-search search-query",
+   "header-search click-dialog"
+  ],
+  "note": "all 5 failures depend on unpushed code (header.js aria-modal-while-open, helix-query.yaml, widgets/search); re-run dynamics-check after the checkpoint push and once /query-index.json total settles (~100). search-query is expected to stay FAIL on count/ranking (7 vs source-scoped 8) — owner decision on search corpus/ranking."
+ }
+}

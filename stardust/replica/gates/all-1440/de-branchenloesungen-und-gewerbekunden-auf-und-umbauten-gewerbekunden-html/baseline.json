@@ -1,0 +1,135 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T04:35:02.170Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 23441,
+  "settle": true,
+  "chunks": 27,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 30,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 155,
+    "intervals": 4,
+    "chains": 151,
+    "delays": [
+      2000,
+      2500,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 23415,
+    "pct": 3.31,
+    "heightDelta": -26
+  },
+  "captures": 2,
+  "heights": [
+    23441,
+    23421
+  ],
+  "noiseFloor": 3.23,
+  "heightSpread": 20,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 17212,
+      "h": 816,
+      "pct": 61
+    },
+    {
+      "y": 18192,
+      "h": 56,
+      "pct": 26.7
+    },
+    {
+      "y": 18352,
+      "h": 676,
+      "pct": 86.3
+    },
+    {
+      "y": 19072,
+      "h": 296,
+      "pct": 17.8
+    },
+    {
+      "y": 19392,
+      "h": 956,
+      "pct": 45.5
+    },
+    {
+      "y": 20392,
+      "h": 376,
+      "pct": 15.9
+    },
+    {
+      "y": 20812,
+      "h": 56,
+      "pct": 9.9
+    },
+    {
+      "y": 20892,
+      "h": 176,
+      "pct": 9.4
+    },
+    {
+      "y": 21092,
+      "h": 136,
+      "pct": 8.5
+    },
+    {
+      "y": 21252,
+      "h": 236,
+      "pct": 10
+    },
+    {
+      "y": 21532,
+      "h": 576,
+      "pct": 63.7
+    },
+    {
+      "y": 22192,
+      "h": 496,
+      "pct": 5.6
+    },
+    {
+      "y": 22712,
+      "h": 616,
+      "pct": 14.5
+    }
+  ],
+  "variableShare": 23.35,
+  "maskArg": "17212:816,18192:56,18352:676,19072:296,19392:956,20392:376,20812:56,20892:176,21092:136,21252:236,21532:576,22192:496,22712:616",
+  "stable": false,
+  "reason": "heights 23441 vs 23421",
+  "frozenAt": "2026-12-08T04:36:25.671Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

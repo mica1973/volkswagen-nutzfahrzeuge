@@ -1,0 +1,5 @@
+clip-probe http://localhost:8791/de-html-proposed.html @ 1440px — docH 12439, 486 text nodes, 172 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×8     in div.xc__area  div.xc__area > div.xc__content > div.t-body.rt > p  "macht volle arbeitsalltage mit mehr digitaler übersicht, ein"  cut 18px
+  🔴 TEXT CLIPPED           ×2     in div.xc__area  div.xc__content > div.t-body.rt > p > span.nb  "multivan"  cut 18px
+Clipped: 10 (text clipped 10, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 22, scroll-hidden 3, horizontal 11)
+json → stardust/replica/gates/de-html-1440/clip-iter2.json

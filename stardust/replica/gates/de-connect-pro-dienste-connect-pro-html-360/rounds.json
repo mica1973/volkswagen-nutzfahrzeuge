@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T13:37:53.432Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T13:41:09.064Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T13:44:20.788Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; pixel PASS (aligned 0.18%, unaligned 1.30%, 3 x 1px steps), Δh -1, clipped 0, units PASS, chrome parity quiet, no overflow. Remaining content-diff reds/yellow are live session drift: video toolbar aria-label long/short form alternates between sessions; the floating action bar's 'Mehr' dropdown (hidden fixed bar) appears only in some sessions (iter1, iter3, not iter2) — build carries it (majority), no pixel effect.",
+          "at": "2026-12-07T13:44:59.378Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T18-51-50-930Z",
+          "at": "2026-12-07T18:53:31.571Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T18-56-13-549Z",
+          "at": "2026-12-07T18:57:56.487Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T23-32-42-933Z",
+          "at": "2026-12-07T23:43:38.044Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T23-50-14-300Z",
+          "at": "2026-12-07T23:53:26.274Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T00-07-40-686Z",
+          "at": "2026-12-08T00:10:56.233Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.680Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

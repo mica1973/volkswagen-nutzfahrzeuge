@@ -1,0 +1,214 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-modelle-konfiguration-laden-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-modelle-konfiguration-laden-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3155,
+    "mode": "overlap"
+  },
+  "heightDelta": -78,
+  "differingPixels": 113094,
+  "pct": 2.49,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-modelle-konfiguration-laden-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 12.84,
+  "textBoxes": 126,
+  "textPixels": 574772,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3155,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.49,
+    "differingPixels": 113094,
+    "compared": {
+      "width": 1440,
+      "height": 3155,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 4.7,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3155,
+        "pct": 3.8,
+        "unaligned": 3.8
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 3.19,
+      "steps": 3,
+      "totalShift": 84
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/modelle/konfiguration-laden",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/modelle/konfiguration-laden",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/konfiguration-laden.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f6b1d9f79d82e56e",
+      "reference": "889af801e8d43fc1",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "692e8f3c7ccbf432",
+      "instruments": "d6218edebfcf3990",
+      "page content": "9e6987acec88684a",
+      "shared code": "f5cdeaeeeb66526e",
+      "block accordion": "dee1df90b7f7b9af",
+      "block breadcrumb": "33775f5585325542",
+      "block feature-app": "205889315d78422a",
+      "block hero": "588ba99ffeb7b3d6",
+      "block single-column": "3c70fecf8290ea0f",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 76,
+          "controls": 49,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 247,
+          "controls": 179,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:11:50.569Z"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "de-rechtliches-impressum-html",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "single-column"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "bc",
+    "band",
+    "lg__sections"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "31a352c56c49",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Alles zu unseren Produktsicherheitsinformationen",
+    "description": "Alle Informationen zur Produktsicherheit: Lesen Sie, wie wir Ihre Sicherheit beim Kauf unserer Produkte gewährleisten.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Alles zu unseren Produktsicherheitsinformationen",
+    "description": "Alle Informationen zur Produktsicherheit: Lesen Sie, wie wir Ihre Sicherheit beim Kauf unserer Produkte gewährleisten.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/produktsicherheitsinformationen.html"
+  },
+  "migratedAt": "2026-12-07T19:06:15Z",
+  "designSha": "2a37c4b18648",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9a397bcde5b1",
+  "sourceProposedSha": "31945ad238a5",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-rechtliches-impressum-html",
+  "archetypeSha": "4636641632f1",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "delivery-lint",
+    "content-count",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-static/variance.json): hero h1 wraps (height), h2/p families = heading sections, lead copy, extra modules — budgeted as block variants (teaser heading, accordion faq flat, cards text-teasers, feature-app form/band, steps, table, hero headline lead)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/rechtliches/produktsicherheitsinformationen)",
+    "content-count": "count.mjs: headings/lists/links equal capture→render; only visually-hidden a11y suffixes (Öffnet einen externen Link / E-Mail) not carried",
+    "pixel-gate-1440": "aligned 1.05% (unaligned 1.98%), offsets 16px, height delta 16px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 1.47% (unaligned 4.61%), offsets 40px, height delta 40px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/idhub/content/dam/onehub_master/downloads/product-safety/volkswagen-sicherheitshinweise-de.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/idhub/content/dam/onehub_master/downloads/product-safety-cv/volkswagen-cv-sicherheitshinweise-de.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/rechtliches/produktsicherheitsinformationen.html",
+  "outputPathDefault": null,
+  "sidecar": "de/rechtliches/produktsicherheitsinformationen._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,4394 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-07T10:55:32.738Z",
+    "stardustVersion": "0.10.0",
+    "notes": "module candidates detected by extract --prep (AEM section ids, styled-component namespaces, cross-page heading repeats, system components, vision for promo-layer); confirm/name in the replica preserve cascade"
+  },
+  "modules": [
+    {
+      "id": "candidate-f819d7",
+      "name": "site-header",
+      "slots": [
+        {
+          "name": "logo",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "nav",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "utility-links",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-ecommerce-vielen-dank-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-accordion-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-formulare-dsa-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-formulare-haendler-kontakt-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-formulare-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-formulare-probefahrtanfrage-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendlersuche-details-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-haendlersuche-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-konfigurator-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-kontakt-newsletter-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-meine-bestellungen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-cookie-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-datenschutz-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-datenschutzerklaerungen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-eu-data-act-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-impressum-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-kontakt-cyber-security-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-nutzungsbedingungen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-unternehmen-fahrzeugabholung-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "header"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "header"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "system"
+      ]
+    },
+    {
+      "id": "candidate-a928d4",
+      "name": "site-footer",
+      "slots": [
+        {
+          "name": "link-columns",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "social",
+          "type": "list",
+          "required": false
+        },
+        {
+          "name": "legal-links",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "disclaimers",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-ecommerce-vielen-dank-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-accordion-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-formulare-dsa-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-formulare-haendler-kontakt-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-formulare-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-formulare-probefahrtanfrage-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendlersuche-details-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-haendlersuche-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-konfigurator-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-kontakt-newsletter-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-meine-bestellungen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-cookie-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-datenschutz-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-datenschutzerklaerungen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-eu-data-act-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-impressum-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-kontakt-cyber-security-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-nutzungsbedingungen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-unternehmen-fahrzeugabholung-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "footer"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "footer"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "system"
+      ]
+    },
+    {
+      "id": "candidate-6e5ce5",
+      "name": "breadcrumb",
+      "slots": [
+        {
+          "name": "trail",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-ecommerce-vielen-dank-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-accordion-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-formulare-dsa-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-formulare-haendler-kontakt-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-formulare-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-formulare-probefahrtanfrage-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-haendlersuche-details-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-haendlersuche-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-kontakt-newsletter-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-meine-bestellungen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-cookie-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-datenschutz-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-datenschutzerklaerungen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-eu-data-act-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-impressum-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-kontakt-cyber-security-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-nutzungsbedingungen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-unternehmen-fahrzeugabholung-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "nav > ol"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "nav > ol"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "system"
+      ]
+    },
+    {
+      "id": "candidate-91f4b3",
+      "name": "editorial-teaser",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-fahrzeugabholung-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "[class^=\"editorial-teaser__Styled\"]"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "namespace"
+      ]
+    },
+    {
+      "id": "candidate-e7d120",
+      "name": "related-teasers",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-unternehmen-fahrzeugabholung-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "h2:contains(\"Das könnte Sie auch interessieren\")"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "candidate-ac5d84",
+      "name": "stage",
+      "slots": [
+        {
+          "name": "headline",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "copy",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-ecommerce-vielen-dank-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-accordion-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-formulare-dsa-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-formulare-haendler-kontakt-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-formulare-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-formulare-probefahrtanfrage-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-kontakt-newsletter-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-cookie-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-datenschutz-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-datenschutzerklaerungen-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-eu-data-act-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-impressum-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-kontakt-cyber-security-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-rechtliches-nutzungsbedingungen-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+          "selector": "#stage"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "#stage_copy"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "#stage"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-4a1018",
+      "name": "feature-app",
+      "slots": [
+        {
+          "name": "app",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "config",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "#featureappsection_17"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "selector": "#featureappsection_17"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-accordion-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-formulare-dsa-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-formulare-haendler-kontakt-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-formulare-probefahrtanfrage-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendlersuche-details-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-haendlersuche-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-html",
+          "selector": "#featureappsection"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "#sectiongroup_7015560_featureappsection_89"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "#featureappsection_63"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "#sectiongroup_1427407_featureappsection_63"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "#sectiongroup_1427407_featureappsection_1168859393"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "#sectiongroup_6852761_featureappsection_17"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#sectiongroup_1426843887_featureappsection_17"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "#sectiongroup_1551781764_featureappsection_89"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "#sectiongroup_1427407_featureappsection_636182575"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#sectiongroup_6852761_featureappsection_17"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-081bae",
+      "name": "next-best-actions",
+      "slots": [
+        {
+          "name": "actions",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-meine-bestellungen-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "[class^=\"NextBestActionGroup__Styled\"]"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "namespace"
+      ]
+    },
+    {
+      "id": "candidate-f96c65",
+      "name": "heading-section",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "#headingsection_21095"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "#sectiongroup_1767200_headingsection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "#sectiongroup_1877673_headingsection_39601"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "#sectiongroup_1877673_headingsection_39601"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "#sectiongroup_1312395_headingsection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-formulare-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-html",
+          "selector": "#sectiongroup_1144713_headingsection"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "#sectiongroup_6917314_headingsection"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "#sectiongroup_5024314_headingsection_93601"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "#sectiongroup_1044124_headingsection"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#sectiongroup_406430792_headingsection"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "#sectiongroup_9905374_headingsection"
+        },
+        {
+          "slug": "de-rechtliches-datenschutz-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-rechtliches-eu-data-act-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "#headingsection"
+        },
+        {
+          "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+          "selector": "#headingsection_423233567"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "#sectiongroup_1637688596_headingsection"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "#headingsection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-ffbaf5",
+      "name": "video",
+      "slots": [
+        {
+          "name": "video",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "poster",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "[class^=\"video-with-focal-point__Styled\"]"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "namespace"
+      ]
+    },
+    {
+      "id": "candidate-81171f",
+      "name": "single-column",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "#sectiongroup_995928522_singlecolumnsection"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "#sectiongroup_7759305_singlecolumnsection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "#sectiongroup_7610928_singlecolumnsection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "#sectiongroup_7610928_singlecolumnsection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "#sectiongroup_1885681_singlecolumnsection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "#sectiongroup_1885681313_singlecolumnsection"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "#sectiongroup_894218714_singlecolumnsection_256697238"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#singlecolumnsection_1900993939"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "#sectiongroup_9905374_singlecolumnsection"
+        },
+        {
+          "slug": "de-rechtliches-datenschutzerklaerungen-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-rechtliches-impressum-html",
+          "selector": "#singlecolumnsection_1864375071"
+        },
+        {
+          "slug": "de-rechtliches-kontakt-cyber-security-html",
+          "selector": "#singlecolumnsection_333820902"
+        },
+        {
+          "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-rechtliches-nutzungsbedingungen-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+          "selector": "#singlecolumnsection"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "#sectiongroup_1637688596_singlecolumnsection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-1192fb",
+      "name": "dealer-services",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "services",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+          "selector": "h2:contains(\"Unsere Service Leistungen\")"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "candidate-1247cb",
+      "name": "dealer-contacts",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "contacts",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        },
+        {
+          "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+          "selector": "h3:contains(\"Ihre Ansprechpartner\")"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "candidate-75d90c",
+      "name": "simple-stage",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "breadcrumb",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-ecommerce-vielen-dank-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-accordion-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-formulare-dsa-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-formulare-haendler-kontakt-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-formulare-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-formulare-probefahrtanfrage-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-cookie-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-datenschutz-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-datenschutzerklaerungen-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-eu-data-act-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-impressum-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-kontakt-cyber-security-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-nutzungsbedingungen-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+          "selector": "[class^=\"simple-stage__Styled\"]"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "namespace"
+      ]
+    },
+    {
+      "id": "candidate-cdd495",
+      "name": "expand-collapse",
+      "slots": [
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "[class^=\"expand-collapse-module__Styled\"]"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "namespace"
+      ]
+    },
+    {
+      "id": "candidate-2b0989",
+      "name": "content-slider",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "slides",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "#contentslidersection"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "#contentslidersection"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "#sectiongroup_864252321_contentslidersection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "#sectiongroup_3461236_contentslidersection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "#sectiongroup_346123601_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "#sectiongroup_8504519_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "#sectiongroup_8504519_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "#sectiongroup_8504519_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "#sectiongroup_2134747528_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#sectiongroup_269269106_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "#sectiongroup_2104184_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "#sectiongroup_2013905807_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "#sectiongroup_671463340_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "#sectiongroup_8504519_contentslidersection"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#sectiongroup_2117688770_contentslidersection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-cc0d33",
+      "name": "focus-teaser",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "#sectiongroup_1900736128_focusteasersection"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-california-welt-california-zubehoer-html",
+          "selector": "#focusteasersection_1598027363"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "#sectiongroup_5059664_focusteasersection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "#sectiongroup_317160488_focusteasersection"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#sectiongroup_817154190_focusteasersection"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "#focusteasersection"
+        },
+        {
+          "slug": "de-unternehmen-karriere-html",
+          "selector": "#focusteasersection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-358f2f",
+      "name": "two-columns",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "left",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "right",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "#sectiongroup_1408955162_twocolumnssection"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "#sectiongroup_9087027_twocolumnssection"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "#sectiongroup_1863941_twocolumnssection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "#sectiongroup_144180630_twocolumnssection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+          "selector": "#sectiongroup_1877673_twocolumnssection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "#sectiongroup_1096039_twocolumnssection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "#sectiongroup_1096039056_twocolumnssection"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "#sectiongroup_1118198602_twocolumnssection"
+        },
+        {
+          "slug": "de-html",
+          "selector": "#sectiongroup_1751323_twocolumnssection"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "#sectiongroup_510596782_twocolumnssection_13"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "#sectiongroup_2073983_twocolumnssection"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "#sectiongroup_9478371_twocolumnssection"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#sectiongroup_1248739_twocolumnssection"
+        },
+        {
+          "slug": "de-unternehmen-fahrzeugabholung-html",
+          "selector": "#sectiongroup_6941817_twocolumnssection_349949986"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-b8a817",
+      "name": "newsletter-teaser",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-kontakt-newsletter-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "h2:contains(\"Volkswagen Nutzfahrzeuge Newsletter\")"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "candidate-5b4f01",
+      "name": "similar-models",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "models",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "h2:contains(\"Entdecken Sie ähnliche Modelle\")"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "candidate-429f7d",
+      "name": "highlight-gallery",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "[class^=\"HighlightGallery__Styled\"]"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "namespace"
+      ]
+    },
+    {
+      "id": "candidate-380eb0",
+      "name": "promo-layer",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "ctas",
+          "type": "list",
+          "required": false
+        },
+        {
+          "name": "footnote",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": null
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": null
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "selector": null
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": null
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": null
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": null
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+          "selector": null
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": null
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+          "selector": null
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+          "selector": null
+        },
+        {
+          "slug": "de-unternehmen-75-jahre-bulli-html",
+          "selector": null
+        },
+        {
+          "slug": "de-unternehmen-fahrzeugabholung-html",
+          "selector": null
+        }
+      ],
+      "status": "candidate",
+      "confidence": "speculative",
+      "signals": [
+        "vision"
+      ]
+    },
+    {
+      "id": "candidate-d1391a",
+      "name": "accordion",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "#accordionsection"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "#accordionsection"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "#sectiongroup_1080809459_accordionsection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "#sectiongroup_1534922511_accordionsection"
+        },
+        {
+          "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+          "selector": "#sectiongroup_1724058645_accordionsection"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "#sectiongroup_674319593_accordionsection"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#sectiongroup_1426843887_accordionsection"
+        },
+        {
+          "slug": "de-modelle-id-california-cruise-html",
+          "selector": "#sectiongroup_648283458_accordionsection"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "#sectiongroup_1001319_accordionsection"
+        },
+        {
+          "slug": "de-promo-multistop-pathfinder-html",
+          "selector": "#sectiongroup_9905374_accordionsection"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "#sectiongroup_110574955_accordionsection"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "#sectiongroup_1291436401_accordionsection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-6fae7d",
+      "name": "dealer-finder-teaser",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-modelle-amarok-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-modelle-grand-california-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        },
+        {
+          "slug": "de-modelle-id-buzz-html",
+          "selector": "h3:contains(\"Gesucht, gefunden\")"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "candidate-e75bc0",
+      "name": "faq",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-besitzer-und-service-myvolkswagen-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-connect-pro-dienste-proactive-service-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        },
+        {
+          "slug": "de-unternehmen-html",
+          "selector": "h2:contains(\"Häufig gestellte Fragen\")"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "heading"
+      ]
+    },
+    {
+      "id": "candidate-2b2f36",
+      "name": "power-teaser",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "media",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "#sectiongroup_1346088774_powerteasersection"
+        },
+        {
+          "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "selector": "#sectiongroup_1606745_powerteasersection"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "#sectiongroup_2817828_powerteasersection"
+        },
+        {
+          "slug": "de-connect-pro-dienste-connect-pro-html",
+          "selector": "#sectiongroup_144180630_powerteasersection"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "#powerteasersection"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "#sectiongroup_4647944_powerteasersection"
+        },
+        {
+          "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+          "selector": "#powerteasersection"
+        },
+        {
+          "slug": "de-modelle-transporter-modelle-html",
+          "selector": "#powerteasersection"
+        },
+        {
+          "slug": "de-unternehmen-nachhaltigkeit-html",
+          "selector": "#powerteasersection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-d00b39",
+      "name": "form",
+      "slots": [
+        {
+          "name": "fields",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "submit",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-california-welt-california-club-html",
+          "selector": "form"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-accordion-html",
+          "selector": "form"
+        },
+        {
+          "slug": "de-formulare-angebotsanfrage-html",
+          "selector": "form"
+        },
+        {
+          "slug": "de-formulare-dsa-html",
+          "selector": "form"
+        },
+        {
+          "slug": "de-formulare-haendler-kontakt-html",
+          "selector": "form"
+        },
+        {
+          "slug": "de-formulare-probefahrtanfrage-html",
+          "selector": "form"
+        },
+        {
+          "slug": "de-modelle-konfiguration-laden-html",
+          "selector": "form"
+        },
+        {
+          "slug": "de-rechtliches-digital-service-act-html",
+          "selector": "form"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "speculative",
+      "signals": [
+        "form"
+      ]
+    },
+    {
+      "id": "candidate-b20c3f",
+      "name": "intro-copy",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-besitzer-und-service-digitale-extras-html",
+          "selector": "#sectiongroup_1346088774_introcopysection"
+        },
+        {
+          "slug": "de-modelle-caddy-california-html",
+          "selector": "#sectiongroup_5024314_introcopysection"
+        },
+        {
+          "slug": "de-modelle-caddy-cargo-html",
+          "selector": "#sectiongroup_1427407_introcopysection"
+        },
+        {
+          "slug": "de-modelle-caddy-html",
+          "selector": "#sectiongroup_1427407_introcopysection"
+        },
+        {
+          "slug": "de-modelle-california-html",
+          "selector": "#sectiongroup_1427407_introcopysection"
+        },
+        {
+          "slug": "de-modelle-multivan-html",
+          "selector": "#sectiongroup_1427407_introcopysection"
+        },
+        {
+          "slug": "de-rechtliches-eu-data-act-html",
+          "selector": "#introcopysection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-6fa833",
+      "name": "mood-gallery",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+          "selector": "#moodgallerysection"
+        },
+        {
+          "slug": "de-california-welt-california-erlebnisse-html",
+          "selector": "#sectiongroup_995928522_moodgallerysection"
+        },
+        {
+          "slug": "de-california-welt-html",
+          "selector": "#sectiongroup_2717349_moodgallerysection_5"
+        },
+        {
+          "slug": "de-marke-html",
+          "selector": "#sectiongroup_6917314_moodgallerysection"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#sectiongroup_1426843887_moodgallerysection"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#moodgallerysection_1"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-436bf5",
+      "name": "usp",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-california-welt-html",
+          "selector": "#sectiongroup_9200171_uspsection"
+        },
+        {
+          "slug": "de-modelle-caravelle-html",
+          "selector": "#uspsection"
+        },
+        {
+          "slug": "de-modelle-crafter-html",
+          "selector": "#uspsection"
+        },
+        {
+          "slug": "de-modelle-id-buzz-cargo-html",
+          "selector": "#uspsection_1993868526"
+        },
+        {
+          "slug": "de-modelle-transporter-html",
+          "selector": "#sectiongroup_519114312_uspsection"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "section-id"
+      ]
+    },
+    {
+      "id": "candidate-cfb63e",
+      "name": "reading-time",
+      "slots": [
+        {
+          "name": "minutes",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "de-california-welt-california-magazin-html",
+          "selector": "[class^=\"reading-timebox__Styled\"]"
+        },
+        {
+          "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+          "selector": "[class^=\"reading-timebox__Styled\"]"
+        }
+      ],
+      "status": "candidate",
+      "confidence": "high",
+      "signals": [
+        "namespace"
+      ]
+    }
+  ],
+  "pageTypes": {
+    "landing": {
+      "count": 4,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+      "slugs": [
+        "de-html",
+        "de-california-welt-html",
+        "de-marke-html",
+        "de-unternehmen-html"
+      ]
+    },
+    "listing": {
+      "count": 8,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html",
+      "slugs": [
+        "de-konfigurator-html",
+        "de-modelle-html",
+        "de-formulare-html",
+        "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+        "de-modelle-transporter-modelle-html",
+        "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+        "de-elektrisch-und-autonom-id-buzz-storys-html",
+        "de-california-welt-california-magazin-html"
+      ]
+    },
+    "unique": {
+      "count": 3,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html",
+      "slugs": [
+        "de-haendlersuche-html",
+        "de-meine-bestellungen-html",
+        "de-haendlersuche-details-html"
+      ],
+      "note": "app shells (dealer search map, dealer details, order portal)"
+    },
+    "static": {
+      "count": 13,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html",
+      "slugs": [
+        "de-modelle-konfiguration-laden-html",
+        "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+        "de-rechtliches-impressum-html",
+        "de-rechtliches-nutzungsbedingungen-html",
+        "de-rechtliches-datenschutz-html",
+        "de-rechtliches-cookie-html",
+        "de-rechtliches-lizenzhinweise-dritter-html",
+        "de-rechtliches-kontakt-cyber-security-html",
+        "de-rechtliches-datenschutzerklaerungen-html",
+        "de-rechtliches-digital-service-act-html",
+        "de-rechtliches-produktsicherheitsinformationen-html",
+        "de-rechtliches-eu-data-act-html",
+        "de-ecommerce-vielen-dank-html"
+      ]
+    },
+    "program": {
+      "count": 13,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html",
+      "slugs": [
+        "de-modelle-crafter-html",
+        "de-modelle-caddy-html",
+        "de-modelle-caddy-cargo-html",
+        "de-modelle-california-html",
+        "de-modelle-amarok-html",
+        "de-modelle-transporter-html",
+        "de-modelle-id-buzz-html",
+        "de-modelle-id-buzz-cargo-html",
+        "de-modelle-grand-california-html",
+        "de-modelle-caravelle-html",
+        "de-modelle-multivan-html",
+        "de-modelle-caddy-california-html",
+        "de-modelle-id-california-cruise-html"
+      ]
+    },
+    "article": {
+      "count": 28,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html",
+      "slugs": [
+        "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+        "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+        "de-connect-pro-dienste-connect-pro-html",
+        "de-connect-pro-dienste-proactive-service-html",
+        "de-connect-pro-dienste-fleet-interface-data-html",
+        "de-connect-pro-dienste-myvolkswagen-business-html",
+        "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+        "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+        "de-kauf-und-finanzierung-wartungsvertraege-html",
+        "de-besitzer-und-service-digitale-extras-html",
+        "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+        "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+        "de-besitzer-und-service-myvolkswagen-html",
+        "de-besitzer-und-service-myvolkswagen-business-html",
+        "de-elektrisch-und-autonom-elektromobilitaet-html",
+        "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+        "de-elektrisch-und-autonom-autonomes-fahren-html",
+        "de-elektrisch-und-autonom-autonomous-driving-html",
+        "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+        "de-california-welt-california-club-html",
+        "de-california-welt-california-erlebnisse-html",
+        "de-california-welt-california-zubehoer-html",
+        "de-unternehmen-karriere-html",
+        "de-unternehmen-nachhaltigkeit-html",
+        "de-unternehmen-75-jahre-bulli-html",
+        "de-unternehmen-fahrzeugabholung-html",
+        "de-kontakt-hilfe-und-dialogcenter-html",
+        "de-promo-multistop-pathfinder-html"
+      ]
+    },
+    "form": {
+      "count": 6,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/probefahrtanfrage.html",
+      "slugs": [
+        "de-kontakt-newsletter-html",
+        "de-formulare-probefahrtanfrage-html",
+        "de-formulare-angebotsanfrage-html",
+        "de-formulare-haendler-kontakt-html",
+        "de-formulare-dsa-html",
+        "de-formulare-angebotsanfrage-accordion-html"
+      ]
+    },
+    "dealer": {
+      "count": 25,
+      "repUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html",
+      "slugs": [
+        "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+        "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+        "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+        "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+        "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+        "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+        "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+        "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+        "de-haendler-werkstatt-andreas-witt-berlin-html",
+        "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+        "de-haendler-werkstatt-asa-autohaus-halle-html",
+        "de-haendler-werkstatt-ascari-roettingen-html",
+        "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+        "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+        "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+        "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+        "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+        "de-haendler-werkstatt-auto-denk-neureichenau-html",
+        "de-haendler-werkstatt-auto-doerge-northeim-html",
+        "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+        "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+        "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+        "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+        "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+        "de-haendler-werkstatt-autohaus-amann-hersbruck-html"
+      ],
+      "note": "site-specific type (not in the default catalog): 25 dealer microsite pages on one template"
+    }
+  }
+}

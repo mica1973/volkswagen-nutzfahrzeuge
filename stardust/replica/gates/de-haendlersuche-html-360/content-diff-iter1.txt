@@ -1,0 +1,60 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 19 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 17 body; 0 img
+  build: 21 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 17 body; 25 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 12 / build 15; icons: source 11 / build 15
+  accepted (invisible, nothing lost): 1 SAME IMAGE — "#main ↔ Filterauswahl"
+root "header"
+  source: 5 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 2 body; 0 img
+  build: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 2
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 5 / build 5
+root "footer"
+  source: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  build: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+
+Findings: 39 (3 structural 🔴)
+Tiers: looks-same 🔴 3 · nothing-lost 🟡 10 · accepted 🟢 1 (owner 0, auto 1) · advisory 26
+  🔴 ICON DIFF [main]: source inline svg 0 0 12 12 / 1 shape(s) (0×0) vs build inline svg einzoomen (0×0) at "button#1". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg auszoomen (0×0) at "button#2". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🔴 ICON DIFF [main]: source inline svg #main (24×24) vs build inline svg info (24×24) at "button#3". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟠 EXTRA [main]: build cta "Nutzungsbedingungen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "Fehler bei Google Maps melden" has no source source — Unexpected node with no source.
+  🟡 MISSING SR-ONLY TEXT [main]: source body ": 1" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING SR-ONLY TEXT [main]: source body "4.7 von 5" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING SR-ONLY TEXT [main]: source body "Back to dealer list" (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 EXTRA [main]: build body "Kurzbefehle" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Kartendaten ©2026 GeoBasis-DE/BKG (©2009), Googl" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "ABB Autohaus Görlitz GmbH" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING ARIA-LABEL [main]: source <div> aria-label="list" has no build <div> with that aria-label (build <div> aria-labels: "Karte", "ABB Autohaus Görlitz GmbH", "Händlerliste"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Standort ermitteln, suggestion 1 of 1" has no build <button> with that aria-label (build <button> aria-labels: "Filterauswahl"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="List" has no build <button> with that aria-label (build <button> aria-labels: "Filterauswahl"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Map" has no build <button> with that aria-label (build <button> aria-labels: "Filterauswahl"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <div> aria-label="ABB Autohaus Görlitz GmbH, selected" has no build <div> with that aria-label (build <div> aria-labels: "Karte", "ABB Autohaus Görlitz GmbH", "Händlerliste"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <div> aria-label="ABB Autohaus Görlitz GmbH, selected" has no build <div> with that aria-label (build <div> aria-labels: "Karte", "ABB Autohaus Görlitz GmbH", "Händlerliste"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Kontaktinformationen anzeigen ABB Autohaus Görli" has no build <button> with that aria-label (build <button> aria-labels: "Filterauswahl"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [main]: build <section> aria-label="Händlersuche" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <div> aria-label="Karte" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <div> aria-label="ABB Autohaus Görlitz GmbH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [main]: build <div> title="ABB Autohaus Görlitz GmbH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <svg> aria-label="einzoomen" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <svg> aria-label="auszoomen" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <div> aria-label="ABB Autohaus Görlitz GmbH" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <div> aria-label="4.7 von 5" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <svg> aria-label="info" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <svg> aria-label="List Tools" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [main]: source inline svg #main (24×24) at "standort ermitteln, suggestion 1 of 1" is at "standort ermitteln" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #main (12×12) at "4.7 von 5 4.7" is at "4.7" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #main (12×12) at "4.7 von 5 4.7" is at "4.7" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #main (12×12) at "4.7 von 5 4.7" is at "4.7" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #main (12×12) at "4.7 von 5 4.7" is at "4.7" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg #main (12×12) at "4.7 von 5 4.7" is at "4.7" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 32 44 / 4 shape(s) (0×0) at "abb autohaus görlitz gmbh" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 8 8 / 1 shape(s) (0×0) at "abb autohaus görlitz gmbh" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg bookmark (24×24) at "button#4" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg List Tools (0×0) at "button#5" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [header]: build body "ABB Autohaus Görlitz" has no source source — Build copy with no source — invented/placeholder; confirm intended.

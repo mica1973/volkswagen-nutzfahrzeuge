@@ -1,0 +1,4481 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--0c262195--aemcoder.aem.live/de",
+ "at": "2026-12-08T13:41:17.868Z",
+ "shots": "stardust/.work/chrome/header-build-live3",
+ "widths": {
+  "390": {
+   "root": "body>header>div",
+   "controls": [
+    {
+     "name": "Volkswagen Nutzfahrzeuge",
+     "key": "volkswagen nutzfahrzeuge",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1)>a",
+     "href": "https://main--0c262195--aemcoder.aem.live/de",
+     "expanded": null,
+     "rect": [
+      16,
+      17,
+      30,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Ausschließlich Service",
+     "key": "ausschließlich service",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav>div:nth-of-type(2)>ul>li:nth-of-type(1)>a",
+     "expanded": "false",
+     "rect": [
+      222,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Zum Händler",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/abb-autohaus-goerlitz"
+         }
+        ],
+        "headings": [
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Schließen"
+        ],
+        "options": 0,
+        "rect": [
+         24,
+         10,
+         350,
+         165
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-001-Ausschlie-lich-Service-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Zum Händler",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/haendler-werkstatt/abb-autohaus-goerlitz"
+         }
+        ],
+        "headings": [
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Schließen"
+        ],
+        "options": 0,
+        "rect": [
+         24,
+         10,
+         350,
+         165
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-002-Ausschlie-lich-Service-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-panel-dealer>button",
+       "expanded": null,
+       "rect": [
+        330,
+        10,
+        44,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 3
+        },
+        "key": {
+         "opened": false,
+         "hides": 3
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Suche",
+     "key": "suche",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#nav>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+     "expanded": "false",
+     "rect": [
+      262,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suche"
+        ],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Schließen",
+         "Schaltfläche, um Suchbegriff abzusenden"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         8,
+         358,
+         112
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-003-Suche-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [
+         "Suche"
+        ],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [
+         "Schließen",
+         "Schaltfläche, um Suchbegriff abzusenden"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         8,
+         358,
+         112
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-004-Suche-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-panel-search>button",
+       "expanded": null,
+       "rect": [
+        330,
+        10,
+        44,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 4
+        },
+        "key": {
+         "opened": false,
+         "hides": 4
+        }
+       }
+      },
+      {
+       "name": "Suche",
+       "key": "suche",
+       "role": "input",
+       "kind": "search",
+       "sel": "#nav-panel-search>div>form>input",
+       "expanded": null,
+       "rect": [
+        16,
+        83,
+        326,
+        37
+       ],
+       "actions": {},
+       "search": {
+        "probe": "nutzfahrzeuge",
+        "typeahead": {
+         "links": 16,
+         "options": 0
+        },
+        "submit": "https://main--0c262195--aemcoder.aem.live/search?q={q}"
+       }
+      },
+      {
+       "name": "Schaltfläche, um Suchbegriff abzusenden",
+       "key": "schaltfläche um suchbegriff abzusenden",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#nav-panel-search>div>form>button",
+       "expanded": null,
+       "rect": [
+        342,
+        86,
+        32,
+        32
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Anmelden",
+     "key": "anmelden",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#nav>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+     "expanded": "false",
+     "rect": [
+      302,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Meine Konfigurationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/uds-my-configurations-list.html"
+         },
+         {
+          "text": "Hilfe & Kontakt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/hilfe-und-dialogcenter"
+         },
+         {
+          "text": "Meine Fahrzeuge & Produkte",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html"
+         },
+         {
+          "text": "Meine Verträge",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html"
+         },
+         {
+          "text": "Anmelden als Privatkunde",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html"
+         },
+         {
+          "text": "Anmelden als Gewerbekunde",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen-business"
+         }
+        ],
+        "headings": [
+         "Hallo Besucher"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Schließen"
+        ],
+        "options": 0,
+        "rect": [
+         24,
+         10,
+         350,
+         393
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.hero-track"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "a.button"
+        },
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "button"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 0,
+         "delay": 300,
+         "easing": "ease",
+         "target": "div.hero-slide"
+        },
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "button.is-current"
+        },
+        {
+         "kind": "animation",
+         "prop": "hero-fill",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "button.is-current"
+        }
+       ],
+       "shot": "390-005-Anmelden-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Meine Konfigurationen",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/uds-my-configurations-list.html"
+         },
+         {
+          "text": "Hilfe & Kontakt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/hilfe-und-dialogcenter"
+         },
+         {
+          "text": "Meine Fahrzeuge & Produkte",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html"
+         },
+         {
+          "text": "Meine Verträge",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html"
+         },
+         {
+          "text": "Anmelden als Privatkunde",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html"
+         },
+         {
+          "text": "Anmelden als Gewerbekunde",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen-business"
+         }
+        ],
+        "headings": [
+         "Hallo Besucher"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Schließen"
+        ],
+        "options": 0,
+        "rect": [
+         24,
+         10,
+         350,
+         393
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-006-Anmelden-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Schließen",
+       "key": "schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-panel-account>button",
+       "expanded": null,
+       "rect": [
+        330,
+        10,
+        44,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 8
+        },
+        "key": {
+         "opened": false,
+         "hides": 8
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Menü",
+     "key": "menü",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav>div:nth-of-type(2)>ul>li:nth-of-type(4)>a",
+     "expanded": "false",
+     "rect": [
+      342,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Modelle & Konfigurator",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/modelle"
+         },
+         {
+          "text": "Connect Pro Dienste",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html"
+         },
+         {
+          "text": "Fahrzeugsuche & Marktplatz",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz.html"
+         },
+         {
+          "text": "Branchenlösungen & Gewerbekunden",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden.html"
+         },
+         {
+          "text": "Kauf & Finanzierung",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung.html"
+         },
+         {
+          "text": "Besitzer & Service",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service.html"
+         },
+         {
+          "text": "Elektrisch & Autonom",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom.html"
+         },
+         {
+          "text": "California Welt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/california-welt"
+         },
+         {
+          "text": "Marke",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/marke"
+         },
+         {
+          "text": "Unternehmen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/unternehmen"
+         },
+         {
+          "text": "ABB Autohaus Görlitz GmbH",
+          "href": "https://main--0c262195--aemcoder.aem.live/de#dealer"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/nutzungsbedingungen"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/datenschutzerklaerungen"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/cookie"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/lizenzhinweise-dritter"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/digital-service-act"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/eu-data-act"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/produktsicherheitsinformationen"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/hilfe-und-dialogcenter"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/haendlersuche"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/newsletter"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/impressum"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         14,
+         358,
+         827
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-007-Men--click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Modelle & Konfigurator",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/modelle"
+         },
+         {
+          "text": "Connect Pro Dienste",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html"
+         },
+         {
+          "text": "Fahrzeugsuche & Marktplatz",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz.html"
+         },
+         {
+          "text": "Branchenlösungen & Gewerbekunden",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden.html"
+         },
+         {
+          "text": "Kauf & Finanzierung",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung.html"
+         },
+         {
+          "text": "Besitzer & Service",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service.html"
+         },
+         {
+          "text": "Elektrisch & Autonom",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom.html"
+         },
+         {
+          "text": "California Welt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/california-welt"
+         },
+         {
+          "text": "Marke",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/marke"
+         },
+         {
+          "text": "Unternehmen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/unternehmen"
+         },
+         {
+          "text": "ABB Autohaus Görlitz GmbH",
+          "href": "https://main--0c262195--aemcoder.aem.live/de#dealer"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/nutzungsbedingungen"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/datenschutzerklaerungen"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/cookie"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/lizenzhinweise-dritter"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/digital-service-act"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/eu-data-act"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/produktsicherheitsinformationen"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/hilfe-und-dialogcenter"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/haendlersuche"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/newsletter"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/impressum"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         16,
+         14,
+         358,
+         827
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-008-Men--key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Menü schließen",
+       "key": "menü schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        330,
+        14,
+        44,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "hides": 26
+        },
+        "key": {
+         "opened": false,
+         "hides": 26
+        }
+       }
+      },
+      {
+       "name": "Modelle & Konfigurator",
+       "key": "modelle konfigurator",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        129,
+        358,
+        43
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/konfigurator"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/modelle/konfiguration-laden"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html"
+           },
+           {
+            "text": "Vorgängermodelle und Oldtimer",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           16,
+           14,
+           358,
+           363
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hero-track"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.button"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 0,
+           "delay": 300,
+           "easing": "ease",
+           "target": "div.hero-slide"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button.is-current"
+          },
+          {
+           "kind": "animation",
+           "prop": "hero-fill",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.is-current"
+          }
+         ],
+         "shot": "390-009-Modelle-Konfigurator-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/konfigurator"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/modelle/konfiguration-laden"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html"
+           },
+           {
+            "text": "Vorgängermodelle und Oldtimer",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           16,
+           14,
+           358,
+           363
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-010-Modelle-Konfigurator-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": true
+       },
+       "children": []
+      },
+      {
+       "name": "Connect Pro Dienste",
+       "key": "connect pro dienste",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        172,
+        358,
+        43
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Fahrzeugsuche & Marktplatz",
+       "key": "fahrzeugsuche marktplatz",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(3)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        214,
+        358,
+        43
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Branchenlösungen & Gewerbekunden",
+       "key": "branchenlösungen gewerbekunden",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(1)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        257,
+        358,
+        38
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Kauf & Finanzierung",
+       "key": "kauf finanzierung",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(2)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        294,
+        358,
+        38
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Besitzer & Service",
+       "key": "besitzer service",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(3)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        332,
+        358,
+        38
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Elektrisch & Autonom",
+       "key": "elektrisch autonom",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(4)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        370,
+        358,
+        38
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "California Welt",
+       "key": "california welt",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(5)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        407,
+        358,
+        38
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Unternehmen",
+       "key": "unternehmen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(7)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        483,
+        358,
+        38
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "ABB Autohaus Görlitz GmbH",
+       "key": "abb autohaus görlitz gmbh",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>p>a",
+       "expanded": "false",
+       "rect": [
+        16,
+        556,
+        225,
+        24
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top"
+    },
+    {
+     "at": "down"
+    },
+    {
+     "at": "up"
+    },
+    {
+     "at": "back"
+    }
+   ],
+   "states": 10,
+   "truncated": null,
+   "loads": 4,
+   "requests": 311,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header>div",
+   "controls": [
+    {
+     "name": "Volkswagen Nutzfahrzeuge",
+     "key": "volkswagen nutzfahrzeuge",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav>div:nth-of-type(1)>div:nth-of-type(1)>p:nth-of-type(1)>a",
+     "href": "https://main--0c262195--aemcoder.aem.live/de",
+     "expanded": null,
+     "rect": [
+      60,
+      17,
+      30,
+      30
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Menü",
+     "key": "menü",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav>div:nth-of-type(1)>div:nth-of-type(2)>ul>li:nth-of-type(1)>a",
+     "expanded": "false",
+     "rect": [
+      240,
+      19,
+      38,
+      26
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Modelle & Konfigurator",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/modelle"
+         },
+         {
+          "text": "Connect Pro Dienste",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html"
+         },
+         {
+          "text": "Fahrzeugsuche & Marktplatz",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz.html"
+         },
+         {
+          "text": "Branchenlösungen & Gewerbekunden",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden.html"
+         },
+         {
+          "text": "Kauf & Finanzierung",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung.html"
+         },
+         {
+          "text": "Besitzer & Service",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service.html"
+         },
+         {
+          "text": "Elektrisch & Autonom",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom.html"
+         },
+         {
+          "text": "California Welt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/california-welt"
+         },
+         {
+          "text": "Marke",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/marke"
+         },
+         {
+          "text": "Unternehmen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/unternehmen"
+         },
+         {
+          "text": "ABB Autohaus Görlitz GmbH",
+          "href": "https://main--0c262195--aemcoder.aem.live/de#dealer"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/nutzungsbedingungen"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/datenschutzerklaerungen"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/cookie"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/lizenzhinweise-dritter"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/digital-service-act"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/eu-data-act"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/produktsicherheitsinformationen"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/hilfe-und-dialogcenter"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/haendlersuche"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/newsletter"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/impressum"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         525,
+         900
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "right",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.topbar-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "left",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.topbar-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.topbar-trigger"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.topbar-trigger"
+        }
+       ],
+       "shot": "1440-001-Men--click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Modelle & Konfigurator",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/modelle"
+         },
+         {
+          "text": "Connect Pro Dienste",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html"
+         },
+         {
+          "text": "Fahrzeugsuche & Marktplatz",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz.html"
+         },
+         {
+          "text": "Branchenlösungen & Gewerbekunden",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden.html"
+         },
+         {
+          "text": "Kauf & Finanzierung",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung.html"
+         },
+         {
+          "text": "Besitzer & Service",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service.html"
+         },
+         {
+          "text": "Elektrisch & Autonom",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom.html"
+         },
+         {
+          "text": "California Welt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/california-welt"
+         },
+         {
+          "text": "Marke",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/marke"
+         },
+         {
+          "text": "Unternehmen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/unternehmen"
+         },
+         {
+          "text": "ABB Autohaus Görlitz GmbH",
+          "href": "https://main--0c262195--aemcoder.aem.live/de#dealer"
+         },
+         {
+          "text": "Nutzungsbedingungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/nutzungsbedingungen"
+         },
+         {
+          "text": "Datenschutzerklärungen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/datenschutzerklaerungen"
+         },
+         {
+          "text": "Cookie-Richtlinie",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/cookie"
+         },
+         {
+          "text": "Lizenzhinweise Dritter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/lizenzhinweise-dritter"
+         },
+         {
+          "text": "Angaben zum Digital Service Act (DSA)",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/digital-service-act"
+         },
+         {
+          "text": "EU Data Act",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/eu-data-act"
+         },
+         {
+          "text": "Produktsicherheitsinformationen",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/produktsicherheitsinformationen"
+         },
+         {
+          "text": "Rückrufe",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html"
+         },
+         {
+          "text": "Vorschriften",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html"
+         },
+         {
+          "text": "Kontakt",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/hilfe-und-dialogcenter"
+         },
+         {
+          "text": "Händlersuche",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/haendlersuche"
+         },
+         {
+          "text": "Newsletter",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/kontakt/newsletter"
+         },
+         {
+          "text": "VERTRAG WIDERRUFEN",
+          "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html"
+         },
+         {
+          "text": "Impressum",
+          "href": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/impressum"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Menü schließen",
+         "ABB Autohaus Görlitz GmbH"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         525,
+         900
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "1440-002-Men--key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Menü schließen",
+       "key": "menü schließen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        421,
+        14,
+        44,
+        44
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 26
+        },
+        "key": {
+         "opened": false,
+         "hides": 26
+        }
+       }
+      },
+      {
+       "name": "Modelle & Konfigurator",
+       "key": "modelle konfigurator",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        129,
+        405,
+        47
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/konfigurator"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/modelle/konfiguration-laden"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html"
+           },
+           {
+            "text": "Vorgängermodelle und Oldtimer",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-003-Modelle-Konfigurator-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Nutzfahrzeugkategorien entdecken",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/nutzfahrzeugkategorien.html"
+           },
+           {
+            "text": "Modelle konfigurieren",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/konfigurator"
+           },
+           {
+            "text": "Konfiguration laden",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/modelle/konfiguration-laden"
+           },
+           {
+            "text": "Modelle vergleichen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vergleichen.html"
+           },
+           {
+            "text": "Vorgängermodelle und Oldtimer",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-004-Modelle-Konfigurator-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 6
+          },
+          "key": {
+           "opened": false,
+           "hides": 6
+          }
+         }
+        },
+        {
+         "name": "Vorgängermodelle und Oldtimer",
+         "key": "vorgängermodelle und oldtimer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>ul>li:nth-of-type(5)>p>a",
+         "expanded": "false",
+         "rect": [
+          60,
+          248,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Vorgängermodelle",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle.html"
+             },
+             {
+              "text": "Oldtimer",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html"
+             },
+             {
+              "text": "Bulli Historie",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-005-Vorg-ngermodelle-und-Oldtimer-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Vorgängermodelle",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle.html"
+             },
+             {
+              "text": "Oldtimer",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer.html"
+             },
+             {
+              "text": "Bulli Historie",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-006-Vorg-ngermodelle-und-Oldtimer-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Connect Pro Dienste",
+       "key": "connect pro dienste",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        176,
+        405,
+        47
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Connect Pro",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/connect-pro"
+           },
+           {
+            "text": "Proactive Service",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/proactive-service"
+           },
+           {
+            "text": "Fleet Interface Data",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/fleet-interface-data"
+           },
+           {
+            "text": "myVolkswagen Business",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/myvolkswagen-business"
+           },
+           {
+            "text": "Multistop Pathfinder",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.button"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hero-track"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 0,
+           "delay": 300,
+           "easing": "ease",
+           "target": "div.hero-slide"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button.is-current"
+          },
+          {
+           "kind": "animation",
+           "prop": "hero-fill",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.is-current"
+          }
+         ],
+         "shot": "1440-007-Connect-Pro-Dienste-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Connect Pro",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/connect-pro"
+           },
+           {
+            "text": "Proactive Service",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/proactive-service"
+           },
+           {
+            "text": "Fleet Interface Data",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/fleet-interface-data"
+           },
+           {
+            "text": "myVolkswagen Business",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/myvolkswagen-business"
+           },
+           {
+            "text": "Multistop Pathfinder",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/multistop-pathfinder.html"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-008-Connect-Pro-Dienste-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 6
+          },
+          "key": {
+           "opened": false,
+           "hides": 6
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Fahrzeugsuche & Marktplatz",
+       "key": "fahrzeugsuche marktplatz",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(3)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        223,
+        405,
+        47
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Fahrzeugsuche",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen"
+           },
+           {
+            "text": "Fahrzeuge online kaufen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC"
+           },
+           {
+            "text": "Digitaler Marktplatz",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 0,
+           "delay": 300,
+           "easing": "ease",
+           "target": "div.hero-slide"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.button"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hero-track"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button.is-current"
+          },
+          {
+           "kind": "animation",
+           "prop": "hero-fill",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.is-current"
+          }
+         ],
+         "shot": "1440-009-Fahrzeugsuche-Marktplatz-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Fahrzeugsuche",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen"
+           },
+           {
+            "text": "Fahrzeuge online kaufen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?pageIndex-app=1&t_manuf-app=BQ&t_stocks-app=vwndeodp&sort-app=DEFAULT&sortdirection-app=ASC"
+           },
+           {
+            "text": "Digitaler Marktplatz",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-010-Fahrzeugsuche-Marktplatz-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 4
+          },
+          "key": {
+           "opened": false,
+           "hides": 4
+          }
+         }
+        }
+       ]
+      },
+      {
+       "name": "Branchenlösungen & Gewerbekunden",
+       "key": "branchenlösungen gewerbekunden",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(1)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        270,
+        405,
+        38
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Umbaulösungen und Hersteller finden",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/umbauten-finden"
+           },
+           {
+            "text": "Umbauten entdecken & konfigurieren",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden"
+           },
+           {
+            "text": "Groß- und Sonderkunden",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden.html"
+           },
+           {
+            "text": "Branchenlösungen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen.html"
+           },
+           {
+            "text": "ONE Business ID Vorteile",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hero-track"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 0,
+           "delay": 300,
+           "easing": "ease",
+           "target": "div.hero-slide"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.button"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button.is-current"
+          },
+          {
+           "kind": "animation",
+           "prop": "hero-fill",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.is-current"
+          }
+         ],
+         "shot": "1440-011-Branchenl-sungen-Gewerbekunden-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Umbaulösungen und Hersteller finden",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/umbauten-finden"
+           },
+           {
+            "text": "Umbauten entdecken & konfigurieren",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/auf-und-umbauten-gewerbekunden"
+           },
+           {
+            "text": "Groß- und Sonderkunden",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden.html"
+           },
+           {
+            "text": "Branchenlösungen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen.html"
+           },
+           {
+            "text": "ONE Business ID Vorteile",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/branchenloesungen-und-gewerbekunden/exklusive-vorteile-fuer-gewerbekunden"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-012-Branchenl-sungen-Gewerbekunden-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 6
+          },
+          "key": {
+           "opened": false,
+           "hides": 6
+          }
+         }
+        },
+        {
+         "name": "Groß- und Sonderkunden",
+         "key": "groß und sonderkunden",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(1)>ul>li:nth-of-type(3)>p>a",
+         "expanded": "false",
+         "rect": [
+          60,
+          204,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Großkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"
+             },
+             {
+              "text": "Kommunen & Behörden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/kommunen-und-behoerden.html"
+             },
+             {
+              "text": "Journalisten",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/journalisten.html"
+             },
+             {
+              "text": "Sportvereine",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/sportvereine.html"
+             },
+             {
+              "text": "Menschen mit Behinderung",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/menschen-mit-behinderung.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-013-Gro---und-Sonderkunden-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Großkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html"
+             },
+             {
+              "text": "Kommunen & Behörden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/kommunen-und-behoerden.html"
+             },
+             {
+              "text": "Journalisten",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/journalisten.html"
+             },
+             {
+              "text": "Sportvereine",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/sportvereine.html"
+             },
+             {
+              "text": "Menschen mit Behinderung",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/menschen-mit-behinderung.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-014-Gro---und-Sonderkunden-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Branchenlösungen",
+         "key": "branchenlösungen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(1)>ul>li:nth-of-type(4)>p>a",
+         "expanded": "false",
+         "rect": [
+          488,
+          204,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Bau & Handwerk",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html"
+             },
+             {
+              "text": "Gewerbliche Personenbeförderung",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/gewerbliche-personenbefoerderung.html"
+             },
+             {
+              "text": "Service & mobile Werkstätten",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/service-und-mobile-werkstaetten.html"
+             },
+             {
+              "text": "Kurier, Logistik & Handel",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html"
+             },
+             {
+              "text": "Kühlfahrzeuge",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html"
+             },
+             {
+              "text": "Feuerwehr",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/feuerwehr.html"
+             },
+             {
+              "text": "Rettungsdienste",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/rettungsdienste.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-015-Branchenl-sungen-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Bau & Handwerk",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/bau-und-handwerk.html"
+             },
+             {
+              "text": "Gewerbliche Personenbeförderung",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/gewerbliche-personenbefoerderung.html"
+             },
+             {
+              "text": "Service & mobile Werkstätten",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/service-und-mobile-werkstaetten.html"
+             },
+             {
+              "text": "Kurier, Logistik & Handel",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kurier-logistik-und-handel.html"
+             },
+             {
+              "text": "Kühlfahrzeuge",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/kuehlfahrzeuge.html"
+             },
+             {
+              "text": "Feuerwehr",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/feuerwehr.html"
+             },
+             {
+              "text": "Rettungsdienste",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/branchenloesungen/rettungsdienste.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-016-Branchenl-sungen-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Kauf & Finanzierung",
+       "key": "kauf finanzierung",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(2)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        308,
+        405,
+        38
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Online-Fahrzeugbewertung",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/kauf-und-finanzierung/online-fahrzeugbewertung"
+           },
+           {
+            "text": "Aktionen & Angebote",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote.html"
+           },
+           {
+            "text": "Gebrauchtwagen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen.html"
+           },
+           {
+            "text": "Finanzierung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung.html"
+           },
+           {
+            "text": "Leasing",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing.html"
+           },
+           {
+            "text": "Versicherungen & Garantien",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html"
+           },
+           {
+            "text": "Wartungsverträge",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/kauf-und-finanzierung/wartungsvertraege"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 0,
+           "delay": 300,
+           "easing": "ease",
+           "target": "div.hero-slide"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hero-track"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.button"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button.is-current"
+          },
+          {
+           "kind": "animation",
+           "prop": "hero-fill",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.is-current"
+          }
+         ],
+         "shot": "1440-017-Kauf-Finanzierung-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Online-Fahrzeugbewertung",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/kauf-und-finanzierung/online-fahrzeugbewertung"
+           },
+           {
+            "text": "Aktionen & Angebote",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote.html"
+           },
+           {
+            "text": "Gebrauchtwagen",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen.html"
+           },
+           {
+            "text": "Finanzierung",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung.html"
+           },
+           {
+            "text": "Leasing",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing.html"
+           },
+           {
+            "text": "Versicherungen & Garantien",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html"
+           },
+           {
+            "text": "Wartungsverträge",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/kauf-und-finanzierung/wartungsvertraege"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-018-Kauf-Finanzierung-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": false,
+           "hides": 8
+          },
+          "key": {
+           "opened": false,
+           "hides": 8
+          }
+         }
+        },
+        {
+         "name": "Aktionen & Angebote",
+         "key": "aktionen angebote",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(2)>ul>li:nth-of-type(2)>p>a",
+         "expanded": "false",
+         "rect": [
+          488,
+          160,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "E-Auto-Förderung",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html"
+             },
+             {
+              "text": "Für Privatkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/privatkunden.html"
+             },
+             {
+              "text": "Für Gewerbekunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/gewerbekunden.html"
+             },
+             {
+              "text": "Relax Paket",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/relax-paket.html"
+             },
+             {
+              "text": "Sondermodelle „Generation“",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/sondermodelle-generation.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-019-Aktionen-Angebote-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "E-Auto-Förderung",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html"
+             },
+             {
+              "text": "Für Privatkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/privatkunden.html"
+             },
+             {
+              "text": "Für Gewerbekunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/gewerbekunden.html"
+             },
+             {
+              "text": "Relax Paket",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/relax-paket.html"
+             },
+             {
+              "text": "Sondermodelle „Generation“",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/sondermodelle-generation.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-020-Aktionen-Angebote-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Gebrauchtwagen",
+         "key": "gebrauchtwagen",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(2)>ul>li:nth-of-type(3)>p>a",
+         "expanded": "false",
+         "rect": [
+          60,
+          204,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "ProfiPartner für Gebrauchtwagen",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html"
+             },
+             {
+              "text": "Zertifizierte Gebrauchtwagen",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/zertifizierte-gebrauchtwagen.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-021-Gebrauchtwagen-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "ProfiPartner für Gebrauchtwagen",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html"
+             },
+             {
+              "text": "Zertifizierte Gebrauchtwagen",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/zertifizierte-gebrauchtwagen.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-022-Gebrauchtwagen-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Finanzierung",
+         "key": "finanzierung",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(2)>ul>li:nth-of-type(4)>p>a",
+         "expanded": "false",
+         "rect": [
+          488,
+          204,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Für Privatkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung/privatkunden.html"
+             },
+             {
+              "text": "Für Gewerbekunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung/gewerbekunden.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-023-Finanzierung-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Für Privatkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung/privatkunden.html"
+             },
+             {
+              "text": "Für Gewerbekunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/finanzierung/gewerbekunden.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-024-Finanzierung-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Leasing",
+         "key": "leasing",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(2)>ul>li:nth-of-type(5)>p>a",
+         "expanded": "false",
+         "rect": [
+          60,
+          248,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Für Privatkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html"
+             },
+             {
+              "text": "Für Gewerbekunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/gewerbekunden.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-025-Leasing-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Für Privatkunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html"
+             },
+             {
+              "text": "Für Gewerbekunden",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/gewerbekunden.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-026-Leasing-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Versicherungen & Garantien",
+         "key": "versicherungen garantien",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(2)>ul>li:nth-of-type(6)>p>a",
+         "expanded": "false",
+         "rect": [
+          488,
+          248,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Garantien",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html"
+             },
+             {
+              "text": "Kfz-Versicherung für Nutzfahrzeuge",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/kfz-versicherung.html"
+             },
+             {
+              "text": "Restschuldversicherungen",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/restschuldversicherung.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-027-Versicherungen-Garantien-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Garantien",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html"
+             },
+             {
+              "text": "Kfz-Versicherung für Nutzfahrzeuge",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/kfz-versicherung.html"
+             },
+             {
+              "text": "Restschuldversicherungen",
+              "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/restschuldversicherung.html"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             72,
+             960,
+             828
+            ]
+           },
+           "expanded": "true",
+           "focus": "panel",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 0,
+             "delay": 300,
+             "easing": "ease",
+             "target": "div.hero-slide"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button"
+            },
+            {
+             "kind": "transition",
+             "prop": "visibility",
+             "ms": 100,
+             "delay": 0,
+             "easing": "ease-in-out",
+             "target": "a.button"
+            },
+            {
+             "kind": "transition",
+             "prop": "transform",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.hero-track"
+            },
+            {
+             "kind": "transition",
+             "prop": "width",
+             "ms": 300,
+             "delay": 0,
+             "easing": "ease",
+             "target": "button.is-current"
+            },
+            {
+             "kind": "animation",
+             "prop": "hero-fill",
+             "ms": null,
+             "delay": null,
+             "easing": null,
+             "target": "button.is-current"
+            }
+           ],
+           "shot": "1440-028-Versicherungen-Garantien-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Besitzer & Service",
+       "key": "besitzer service",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(3)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        346,
+        405,
+        38
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Reparatur & Service",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service.html"
+           },
+           {
+            "text": "Digitale Extras",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/digitale-extras"
+           },
+           {
+            "text": "Hilfreiches für Besitzer",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/hilfreiches.html"
+           },
+           {
+            "text": "Ersatzteile und Betriebsflüssigkeiten",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten"
+           },
+           {
+            "text": "Original Zubehör und Lifestyle Produkte",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte"
+           },
+           {
+            "text": "myVolkswagen",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen"
+           },
+           {
+            "text": "myVolkswagen Business",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen-business"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 0,
+           "delay": 300,
+           "easing": "ease",
+           "target": "div.hero-slide"
+          },
+          {
+           "kind": "transition",
+           "prop": "visibility",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "a.button"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.hero-track"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 300,
+           "delay": 0,
+           "easing": "ease",
+           "target": "button.is-current"
+          },
+          {
+           "kind": "animation",
+           "prop": "hero-fill",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "button.is-current"
+          }
+         ],
+         "shot": "1440-029-Besitzer-Service-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Reparatur & Service",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service.html"
+           },
+           {
+            "text": "Digitale Extras",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/digitale-extras"
+           },
+           {
+            "text": "Hilfreiches für Besitzer",
+            "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/hilfreiches.html"
+           },
+           {
+            "text": "Ersatzteile und Betriebsflüssigkeiten",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten"
+           },
+           {
+            "text": "Original Zubehör und Lifestyle Produkte",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/original-zubehoer-und-lifestyle-produkte"
+           },
+           {
+            "text": "myVolkswagen",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen"
+           },
+           {
+            "text": "myVolkswagen Business",
+            "href": "https://main--0c262195--aemcoder.aem.live/de/besitzer-und-service/myvolkswagen-business"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Zurück"
+          ],
+          "options": 0,
+          "rect": [
+           0,
+           0,
+           960,
+           900
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-030-Besitzer-Service-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Zurück",
+         "key": "zurück",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(1)>button:nth-of-type(1)",
+         "expanded": null,
+         "rect": [
+          60,
+          14,
+          44,
+          44
+         ],
+         "actions": {
+          "hover": null,
+          "click": null,
+          "key": null
+         }
+        },
+        {
+         "name": "Reparatur & Service",
+         "key": "reparatur service",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(3)>ul>li:nth-of-type(1)>p>a",
+         "expanded": "false",
+         "rect": [
+          60,
+          160,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": null,
+          "key": null
+         }
+        },
+        {
+         "name": "Digitale Extras",
+         "key": "digitale extras",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(3)>ul>li:nth-of-type(2)>p>a",
+         "expanded": "false",
+         "rect": [
+          488,
+          160,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": null,
+          "key": null
+         }
+        },
+        {
+         "name": "Hilfreiches für Besitzer",
+         "key": "hilfreiches für besitzer",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(3)>ul>li:nth-of-type(3)>p>a",
+         "expanded": "false",
+         "rect": [
+          60,
+          204,
+          412,
+          40
+         ],
+         "actions": {
+          "hover": null,
+          "click": null,
+          "key": null
+         }
+        }
+       ]
+      },
+      {
+       "name": "Elektrisch & Autonom",
+       "key": "elektrisch autonom",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(4)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        383,
+        405,
+        38
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "California Welt",
+       "key": "california welt",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(5)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        421,
+        405,
+        38
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Unternehmen",
+       "key": "unternehmen",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>ul:nth-of-type(2)>li:nth-of-type(7)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        496,
+        405,
+        38
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "ABB Autohaus Görlitz GmbH",
+       "key": "abb autohaus görlitz gmbh",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-drawer>div:nth-of-type(2)>p>a",
+       "expanded": "false",
+       "rect": [
+        60,
+        570,
+        225,
+        24
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Modelle",
+     "key": "modelle",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav>div:nth-of-type(1)>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+     "href": "https://main--0c262195--aemcoder.aem.live/de/modelle",
+     "expanded": null,
+     "rect": [
+      299,
+      19,
+      55,
+      26
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Konfigurieren",
+     "key": "konfigurieren",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav>div:nth-of-type(1)>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+     "href": "https://main--0c262195--aemcoder.aem.live/de/konfigurator",
+     "expanded": null,
+     "rect": [
+      373,
+      19,
+      95,
+      26
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Schnell verfügbare Fahrzeuge",
+     "key": "schnell verfügbare fahrzeuge",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav>div:nth-of-type(1)>div:nth-of-type(2)>ul>li:nth-of-type(4)>a",
+     "href": "https://main--0c262195--aemcoder.aem.live/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+     "expanded": null,
+     "rect": [
+      488,
+      19,
+      204,
+      26
+     ],
+     "actions": {}
+    },
+    {
+     "name": "ABB Autohaus Görlitz",
+     "key": "abb autohaus görlitz",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav>div:nth-of-type(2)>ul>li:nth-of-type(1)>a",
+     "expanded": "false",
+     "rect": [
+      1119,
+      16,
+      165,
+      32
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Suche",
+     "key": "suche",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#nav>div:nth-of-type(2)>ul>li:nth-of-type(2)>a",
+     "expanded": "false",
+     "rect": [
+      1300,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Anmelden",
+     "key": "anmelden",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#nav>div:nth-of-type(2)>ul>li:nth-of-type(3)>a",
+     "expanded": "false",
+     "rect": [
+      1348,
+      16,
+      32,
+      32
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top"
+    },
+    {
+     "at": "down"
+    },
+    {
+     "at": "up"
+    },
+    {
+     "at": "back"
+    }
+   ],
+   "states": 30,
+   "truncated": null,
+   "loads": 99,
+   "requests": 5699,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "nutzfahrzeuge"
+}

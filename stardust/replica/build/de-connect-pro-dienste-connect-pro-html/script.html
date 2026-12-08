@@ -1,0 +1,38 @@
+<script>
+/* Minimal prototype JS (logged): topbar scroll-state morph + in-page anchor row with scroll-spy, floating action bar
+   reveal (fixed chrome, recreation-procedure § Fixed and sticky chrome), accordion + "Mehr anzeigen" toggles,
+   video play/pause (interaction parity). Observed on live 2026-12-07 (stardust/replica/motion/<slug>-live.json). */
+(function(){
+  /* header: observed 3-state machine — top (64px, transparent) until the stage has scrolled away (restore observed
+     between y 500 and 800, the stage ends at 765); scrolling down: white bar slid -64px keeping the 53px anchor row;
+     scrolling up: full 117px header; transform 0.3s (source). Scroll-spy marks the current anchor. */
+  var tb=document.getElementById('topbar'), st=document.getElementById('connect-pro'), last=window.scrollY;
+  var links=[].slice.call(document.querySelectorAll('.topbar__anchors a')), cur=document.querySelector('.topbar__anchors-cur');
+  function th(){return st?st.offsetTop+st.offsetHeight:800;}
+  function spy(){var y=window.scrollY+120, on=null;links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t&&t.getBoundingClientRect().top+window.scrollY<=y)on=a;});
+    links.forEach(function(a){a.setAttribute('aria-current',a===on?'true':'false');});if(on&&cur)cur.textContent=on.textContent;}
+  /* floating action bar: observed — its visually-hidden panel wrapper is released past y 300–400 on the way down and
+     re-hidden at the top; the bar fades/slides in (opacity + translateY 104px, 400 ms linear). */
+  var fab=document.getElementById('fab'), FAB=350;
+  function onScroll(){var y=window.scrollY;
+    if(y<=th()){tb.classList.remove('topbar--scrolled','topbar--hidden');}
+    else{tb.classList.add('topbar--scrolled');if(y>last)tb.classList.add('topbar--hidden');else if(y<last)tb.classList.remove('topbar--hidden');spy();}
+    if(fab){if(y>FAB&&y>last)fab.classList.add('is-shown');else if(y<=FAB)fab.classList.remove('is-shown');}
+    last=y;}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  /* accordion: one item open at a time; the head toggles its body */
+  document.querySelectorAll('.acc__head').forEach(function(h){h.addEventListener('click',function(){var it=h.closest('.acc__item');var o=!it.classList.contains('is-open');
+    it.parentNode.querySelectorAll('.acc__item.is-open').forEach(function(x){x.classList.remove('is-open');x.querySelector('.acc__body').hidden=true;x.querySelector('.acc__head').setAttribute('aria-expanded','false');});
+    if(o){it.classList.add('is-open');it.querySelector('.acc__body').hidden=false;h.setAttribute('aria-expanded','true');}});});
+  /* "Mehr anzeigen (2)": reveals the items past the fourth, then hides itself */
+  document.querySelectorAll('.acc__morebtn').forEach(function(b){b.addEventListener('click',function(){var a=b.closest('.acc');a.classList.add('is-all');
+    a.querySelectorAll('.acc__item--more .acc__head').forEach(function(x){x.removeAttribute('tabindex');});b.closest('.acc__more').hidden=true;});});
+  /* video: play/pause from the toolbar button or a click on the frame */
+  document.querySelectorAll('.vp').forEach(function(f){var v=f.querySelector('video'), b=f.querySelector('.vp__btn');
+    function t(){if(v.paused){v.play();b.setAttribute('aria-label','Video pausieren');}else{v.pause();b.setAttribute('aria-label','Video starten');}}
+    b.addEventListener('click',t);f.querySelector('.vp__shade').addEventListener('click',t);
+    /* toolbar: observed fade (fadeClassName enter/exit, opacity 0.3s) — hidden 3 s after the last pointer move while playing */
+    var idle=null;function wake(){f.classList.remove('is-idle');clearTimeout(idle);if(!v.paused)idle=setTimeout(function(){f.classList.add('is-idle');},3000);}
+    f.addEventListener('mousemove',wake);v.addEventListener('play',wake);v.addEventListener('pause',wake);});
+})();
+</script>

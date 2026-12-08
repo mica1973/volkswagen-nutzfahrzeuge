@@ -1,0 +1,222 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6404,
+    "mode": "overlap"
+  },
+  "heightDelta": -86,
+  "differingPixels": 981168,
+  "pct": 10.64,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.4,
+  "textBoxes": 202,
+  "textPixels": 837312,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 22.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 11.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 9.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 27.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 30.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6404,
+      "pct": 5.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.83,
+    "differingPixels": 451007,
+    "compared": {
+      "width": 1440,
+      "height": 6490,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 962,
+        "shift": 22,
+        "cumulative": 22
+      },
+      {
+        "y": 1221,
+        "shift": 1,
+        "cumulative": 23
+      },
+      {
+        "y": 2932,
+        "shift": 9,
+        "cumulative": 32
+      },
+      {
+        "y": 3088,
+        "shift": 33,
+        "cumulative": 65
+      },
+      {
+        "y": 3599,
+        "shift": 12,
+        "cumulative": 77
+      },
+      {
+        "y": 5487,
+        "shift": 9,
+        "cumulative": 86
+      }
+    ],
+    "maxOffset": 86,
+    "totalShift": 86,
+    "insertedRows": 86,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 4.7,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.9,
+        "unaligned": 22.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 11.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.5,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.9,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.5,
+        "unaligned": 9.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 15.3,
+        "unaligned": 27.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 17.9,
+        "unaligned": 30.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6404,
+        "pct": 0.2,
+        "unaligned": 5.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-auto-guenther-raschau-markersbach-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 64,
+    "totalShift": 86,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 86px total — +22px at y=962, +1px at y=1221, +9px at y=2932, +33px at y=3088, +12px at y=3599, +9px at y=5487 (bound 64px)"
+}

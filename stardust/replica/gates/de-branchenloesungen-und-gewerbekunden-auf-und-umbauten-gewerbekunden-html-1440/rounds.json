@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-08T04-39-59-864Z",
+          "at": "2026-12-08T05:24:04.671Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.306Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "first counted round (all-2026-12-08T04-39-59-864Z; the two earlier runs froze no stable reference: reference-unstable, not counted); decided before the cap — the residual classes are not fixable in this unit: aligned 17.17% (unaligned 17.43%), Δh +1974 of 23441 (8.4%), content MISSING 16, units missing 6 — the conversions feature app (featureappsection_17, Umbaulösungen results) has no settled source and stays out (dynamic-features.md), and the session-personalised dealer frame (mydealermovingframe) is not delivered; no clip",
+          "at": "2026-12-08T06:31:50.837Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

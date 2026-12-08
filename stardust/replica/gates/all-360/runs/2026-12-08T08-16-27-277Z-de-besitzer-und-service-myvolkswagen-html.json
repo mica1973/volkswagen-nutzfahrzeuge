@@ -1,0 +1,790 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T08:16:27.276Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://cluster-article-2--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://cluster-article-2--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-besitzer-und-service-myvolkswagen-html",
+      "de-california-welt-california-erlebnisse-html",
+      "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "de-promo-multistop-pathfinder-html",
+      "de-connect-pro-dienste-fleet-interface-data-html"
+    ]
+  },
+  "totals": {
+    "pages": 6,
+    "pass": 0,
+    "pixelOnlyPass": 3,
+    "overridePass": 1,
+    "fail": 6,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 3,
+    "failHeight": 2,
+    "failClip": 0,
+    "failContent": 3,
+    "failUnits": 6,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 3,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-html",
+      "path": "/de/besitzer-und-service/myvolkswagen",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 13.95,
+      "textPct": 15.45,
+      "heightDelta": -40,
+      "originH": 7516,
+      "edsH": 7556,
+      "alignedPct": 10.58,
+      "alignedUsed": true,
+      "totalShift": 80,
+      "steps": [
+        {
+          "y": 1083,
+          "shift": -20,
+          "cumulative": -20
+        },
+        {
+          "y": 1380,
+          "shift": 4,
+          "cumulative": -16
+        },
+        {
+          "y": 5023,
+          "shift": 56,
+          "cumulative": 40
+        }
+      ],
+      "offsetBound": 75,
+      "offsetTolerance": 375,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 10.58% (unaligned 13.95%) > 10%",
+        "units off 0 hidden 0 missing 7"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 7,
+        "errors": 0,
+        "requiredOff": 7
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-besitzer-und-service-myvolkswagen-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:35%",
+        "2000-2500:15.1%",
+        "2500-3000:28.7%",
+        "4000-4500:32.6%",
+        "4500-5000:31.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-california-welt-california-erlebnisse-html",
+      "path": "/de/california-welt/california-erlebnisse",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.22,
+      "textPct": 13.38,
+      "heightDelta": -17,
+      "originH": 10793,
+      "edsH": 10810,
+      "alignedPct": 4.05,
+      "alignedUsed": true,
+      "totalShift": 27,
+      "steps": [
+        {
+          "y": 2520,
+          "shift": -3,
+          "cumulative": -3
+        },
+        {
+          "y": 5899,
+          "shift": 20,
+          "cumulative": 17
+        },
+        {
+          "y": 5926,
+          "shift": 1,
+          "cumulative": 18
+        },
+        {
+          "y": 5979,
+          "shift": -1,
+          "cumulative": 17
+        },
+        {
+          "y": 6456,
+          "shift": 1,
+          "cumulative": 18
+        },
+        {
+          "y": 7356,
+          "shift": -1,
+          "cumulative": 17
+        }
+      ],
+      "offsetBound": 108,
+      "offsetTolerance": 539,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 2 / HIDDEN 0",
+        "units off 0 hidden 0 missing 4"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 13,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 2,
+        "within": 6,
+        "off": 0,
+        "hidden": 0,
+        "missing": 4,
+        "errors": 0,
+        "requiredOff": 4
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-california-welt-california-erlebnisse-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2500-3000:26.1%",
+        "3000-3500:19.3%",
+        "4500-5000:16.4%",
+        "6000-6500:27.6%",
+        "7000-7500:18.1%",
+        "8000-8500:40.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+      "path": "/de/connect-pro-dienste/fleet-interface-data",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.01,
+      "textPct": 16.09,
+      "heightDelta": -53,
+      "originH": 10396,
+      "edsH": 10449,
+      "alignedPct": 4.14,
+      "alignedUsed": true,
+      "totalShift": 81,
+      "steps": [
+        {
+          "y": 1260,
+          "shift": 35,
+          "cumulative": 35
+        },
+        {
+          "y": 2667,
+          "shift": 1,
+          "cumulative": 36
+        },
+        {
+          "y": 3682,
+          "shift": -1,
+          "cumulative": 35
+        },
+        {
+          "y": 3829,
+          "shift": -1,
+          "cumulative": 34
+        },
+        {
+          "y": 4022,
+          "shift": 11,
+          "cumulative": 45
+        },
+        {
+          "y": 4078,
+          "shift": 6,
+          "cumulative": 51
+        },
+        {
+          "y": 4139,
+          "shift": 3,
+          "cumulative": 54
+        },
+        {
+          "y": 4176,
+          "shift": 5,
+          "cumulative": 59
+        },
+        {
+          "y": 5105,
+          "shift": -2,
+          "cumulative": 57
+        },
+        {
+          "y": 7805,
+          "shift": -5,
+          "cumulative": 52
+        },
+        {
+          "y": 8114,
+          "shift": 1,
+          "cumulative": 53
+        },
+        {
+          "y": 9264,
+          "shift": -1,
+          "cumulative": 52
+        }
+      ],
+      "offsetBound": 104,
+      "offsetTolerance": 519,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 2"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 5,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 24,
+        "off": 0,
+        "hidden": 0,
+        "missing": 2,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "cluster-article: 360 round 1 (2026-12-08T07-45-15): units only — pixel, height, clip and content pass. Units: the only deltas are origin accordion question runs split by the TextWithNonBreakingSafewords .nb spans (Volkswagen / Nutzfahrzeuge / Business / California / Multistop / Pathfinder …) that the DA pipeline does not carry (spans unwrapped; a -22 px question height where the unbroken run wraps one line less) — same class as the 1440 override and de-connect-pro-dienste-connect-pro-html; every question is served with the same words.",
+        "waives": [
+          "units"
+        ]
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-connect-pro-dienste-fleet-interface-data-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:30.4%",
+        "5000-5500:21.3%",
+        "5500-6000:27.8%",
+        "6500-7000:38.2%",
+        "7000-7500:36.8%",
+        "7500-8000:41.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "path": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 22.71,
+      "textPct": 24.25,
+      "heightDelta": -1014,
+      "originH": 16921,
+      "edsH": 17935,
+      "alignedPct": 22.71,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 22.71% > 10%",
+        "Δh -1014px > 5% of 16921",
+        "content MISSING 7 / HIDDEN 0",
+        "units off 26 hidden 0 missing 3"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 7,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 32,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 0,
+        "off": 26,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 0,
+        "requiredOff": 29
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-elektrisch-und-autonom-elektromobilitaet-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:16.8%",
+        "3000-3500:21.1%",
+        "5000-5500:36.2%",
+        "6500-7000:20.2%",
+        "9500-10000:50.9%",
+        "10000-10500:16.5%",
+        "10500-11000:54.2%",
+        "11000-11500:22.1%",
+        "11500-12000:52.6%",
+        "12000-12500:55.7%",
+        "12500-13000:55.3%",
+        "13000-13500:75.6%",
+        "13500-14000:44.8%",
+        "14000-14500:50.8%",
+        "14500-15000:47.2%",
+        "15000-15500:23%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "path": "/de/kauf-und-finanzierung/wartungsvertraege",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 14.02,
+      "textPct": 18.01,
+      "heightDelta": 911,
+      "originH": 15090,
+      "edsH": 14179,
+      "alignedPct": 14.02,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel 14.02% > 10%",
+        "Δh 911px > 5% of 15090",
+        "content MISSING 7 / HIDDEN 0",
+        "units off 2 hidden 0 missing 0"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 7,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 23,
+        "hiddenButtons": 0,
+        "findings": 36,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 10,
+        "off": 2,
+        "hidden": 0,
+        "missing": 0,
+        "errors": 0,
+        "requiredOff": 2
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-kauf-und-finanzierung-wartungsvertraege-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:26.5%",
+        "500-1000:19.1%",
+        "1500-2000:24.3%",
+        "2000-2500:27.9%",
+        "10000-10500:46.1%",
+        "10500-11000:26.5%",
+        "11000-11500:59.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-promo-multistop-pathfinder-html",
+      "path": "/de/promo/multistop-pathfinder",
+      "template": "article",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.18,
+      "textPct": 16.6,
+      "heightDelta": -23,
+      "originH": 9489,
+      "edsH": 9512,
+      "alignedPct": 3.75,
+      "alignedUsed": true,
+      "totalShift": 161,
+      "steps": [
+        {
+          "y": 1005,
+          "shift": 62,
+          "cumulative": 62
+        },
+        {
+          "y": 1447,
+          "shift": -3,
+          "cumulative": 59
+        },
+        {
+          "y": 3789,
+          "shift": 19,
+          "cumulative": 78
+        },
+        {
+          "y": 4401,
+          "shift": -8,
+          "cumulative": 70
+        },
+        {
+          "y": 4503,
+          "shift": 1,
+          "cumulative": 71
+        },
+        {
+          "y": 4556,
+          "shift": -1,
+          "cumulative": 70
+        },
+        {
+          "y": 5218,
+          "shift": 1,
+          "cumulative": 71
+        },
+        {
+          "y": 5271,
+          "shift": -1,
+          "cumulative": 70
+        },
+        {
+          "y": 5435,
+          "shift": 1,
+          "cumulative": 71
+        },
+        {
+          "y": 5488,
+          "shift": -1,
+          "cumulative": 70
+        },
+        {
+          "y": 5669,
+          "shift": 1,
+          "cumulative": 71
+        },
+        {
+          "y": 6069,
+          "shift": -55,
+          "cumulative": 16
+        }
+      ],
+      "offsetBound": 95,
+      "offsetTolerance": 474,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "units"
+      ],
+      "unwaived": [
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "units off 0 hidden 0 missing 3"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 161px total, largest step 62px (strict bound 95px, tolerance 474px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 1,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 12,
+        "off": 0,
+        "hidden": 0,
+        "missing": 3,
+        "errors": 0,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/de-promo-multistop-pathfinder-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:33.5%",
+        "4500-5000:36.3%",
+        "5500-6000:36.7%",
+        "6000-6500:20.5%"
+      ],
+      "error": null
+    }
+  ]
+}

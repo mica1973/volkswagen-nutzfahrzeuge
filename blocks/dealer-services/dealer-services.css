@@ -1,0 +1,100 @@
+/* dealer-services — service overview list (source: dl-over) */
+.dealer-services .dealer-services-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  margin: 24px 0 0;
+  padding: 0 var(--g2);
+  list-style: none;
+}
+
+.dealer-services .dealer-services-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dealer-services .dealer-services-item p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.dealer-services .dealer-services-icon svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+/* band head (section default content) */
+main .section:has(.dealer-services) {
+  padding-top: 56px;
+}
+
+main .section:has(.dealer-services) > .default-content-wrapper :is(h2, h3) {
+  color: var(--c-ink);
+  font-size: var(--fs-h2);
+  font-weight: 200;
+}
+
+main .section:has(.dealer-services) > .default-content-wrapper strong {
+  font-weight: 700;
+}
+
+@media (width >= 960px) {
+  main .section:has(.dealer-services) {
+    padding-top: 80px;
+    text-align: center;
+  }
+
+  .dealer-services .dealer-services-list {
+    justify-content: center;
+    margin-top: 41px;
+  }
+}
+
+/* variant `intro`: introduction column + service list column */
+.dealer-services.intro {
+  display: grid;
+  gap: 40px;
+  padding: 0 var(--g2);
+  text-align: start;
+}
+
+.dealer-services.intro .dealer-services-intro :is(h2, h3, h4) {
+  margin: 0 0 24px;
+  color: var(--c-ink);
+  font-size: var(--fs-h2);
+  font-weight: 700;
+}
+
+.dealer-services.intro .dealer-services-intro p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.dealer-services.intro .dealer-services-aside :is(h2, h3, h4) {
+  margin: 0;
+  color: var(--c-ink);
+  font-size: var(--fs-h3, 1.5rem);
+  font-weight: 200;
+}
+
+.dealer-services.intro .dealer-services-list {
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 24px;
+  padding: 0;
+}
+
+@media (width >= 960px) {
+  main .section:has(.dealer-services.intro) {
+    text-align: start;
+  }
+
+  .dealer-services.intro {
+    grid-template-columns: 2fr 1fr;
+    gap: 80px;
+  }
+}

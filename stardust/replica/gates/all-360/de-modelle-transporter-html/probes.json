@@ -1,0 +1,212 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T10:31:45.090Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 3,
+   "hiddenHeadings": 0,
+   "extraHeadings": 6,
+   "missingLinks": 3,
+   "hiddenLinks": 0,
+   "movedLinks": 2,
+   "extraLinks": 18,
+   "missingButtons": 22,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 51,
+   "structural": 6,
+   "missing": 6,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 29,
+   "offPage": 114,
+   "textNodes": 358,
+   "controls": 228,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der crafter",
+    "cutMin": 29,
+    "cutMax": 254
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der crafter",
+    "cutMin": 29,
+    "cutMax": 192
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zur ladungssicherung",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "exterieur (4)",
+    "cutMin": 46,
+    "cutMax": 149
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "exterieur (4)",
+    "cutMin": 34,
+    "cutMax": 137
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#leistung-und-komfort-clever-kombiniert > a > strong",
+    "text": "clever kombiniert",
+    "cutMin": 65,
+    "cutMax": 150
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zur-ladungssicherung",
+    "text": "details zur",
+    "cutMin": 70,
+    "cutMax": 70
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-radio-und-navigation",
+    "text": "details zu",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#konfigurieren-bestellen-planen--mit-myvolkswagen-business",
+    "text": "konfigurieren, bestellen, planen –",
+    "cutMin": 248,
+    "cutMax": 248
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#konfigurieren-bestellen-planen--mit-myvolkswagen-business > strong",
+    "text": "mit myvolkswagen business",
+    "cutMin": 188,
+    "cutMax": 188
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.mood-gallery-media.media",
+    "path": "ul.mood-gallery-list > li.mood-gallery-item > div.mood-gallery-media.media > button.mood-gallery-zoom",
+    "text": "bauarbeiter steigen aus deinem vw transporter kombi aus, im ",
+    "cutMin": 273,
+    "cutMax": 273
+   }
+  ],
+  "origin": {
+   "textClipped": 3,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 3,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 1,
+   "horizontal": 33,
+   "offPage": 135,
+   "textNodes": 712,
+   "controls": 385,
+   "total": 6
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 11,
+   "within": 82,
+   "off": 6,
+   "hidden": 0,
+   "missing": 18,
+   "errors": 0,
+   "requiredOff": 24
+  },
+  "required": true,
+  "errors": []
+ }
+}

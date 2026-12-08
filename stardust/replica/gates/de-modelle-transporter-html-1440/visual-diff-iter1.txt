@@ -1,0 +1,2700 @@
+[live-session] waiting to pace live navigations to www.volkswagen-nutzfahrzeuge.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 336 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/de-modelle-transporter-html-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • HEADING FACE: <h1> "Bereit für deine Mission:Der Tra" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Aktionen und Angebote" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Transporter Kastenwagen ab 298  " is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Einsteigen und 5 Jahre entspannt" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Mehr Transporter Power als jemal" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Ein Auftritt, der begeistert" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Ihr vielseitiger Partner für jed" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Mehr Flexibilität, mehr Effizien" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Laderaum und Ausstattungen" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Laderaumvolumen und -" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zur Ladungssicherung" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Anhängevorrichtungen" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Lackierungen" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Rädern" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zum Lichtdesign" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zum Fahrerarbeitsplatz" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zum Innenraum" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Technologie und Komfort" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zum Digital Cockpit" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Radio und Navigation" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Schnittstellen und An" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zur Klimatisierung" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zum digitalen Innenspieg" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Antrieben" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Fahrerassistenzsystem" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Details zu Parkhilfen" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Verbrenner, Hybrid oder Vollelek" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Sind Sie bereit für ein e-Fahrze" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Monat für Monat sparen: jetzt au" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Branchenlösungen und Umbauten" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Starke Lösungen für harte Jobs" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Für alle, die noch mehr bewegen " is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Cool bleiben mit cleveren Lösung" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Bereit, wenn jede Sekunde zählt" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Mobilität, die sich Ihren Anford" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Volkswagen Transporter Kastenwag" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Digitale Dienste und Konnektivit" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Die digitale Flottenlösung: Conn" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Konfigurieren, bestellen, planen" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Machen Ihren Alltag leichter: di" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Macht Ihren Transporter noch sma" is 18.08px Liberation Sans in build vs 18.08px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Interaktives 360°-Erlebnis" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Vielseitig wie Ihr Job: Der Tran" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Der Transporter Kastenwagen" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Mehr Platz für große Aufgaben" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Bringt Team und Ladung zusammen" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Raumwunder für Arbeit und Abente" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Einfach fragen statt lange suche" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Der Transporter Kombi" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Flexibilität, die Ihre Arbeit le" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Der Transporter Pritschenwagen" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Für schwere Lasten und große Zie" is 34.496px Liberation Sans in build vs 34.496px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Ausstattungslinien" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Transporter Kastenwagen Hochdach" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Transporter Kastenwagen Plus" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Transporter Kastenwagen mit L-Tr" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Entdecken Sie ähnliche Modelle" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Effizienz und Gewerbe gut kombin" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Leistung und Komfort clever komb" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Digital, flexibel und dennoch ro" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Effizienz und Gewerbe gut kombin" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Leistung und Komfort clever komb" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Digital, flexibel und dennoch ro" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Ausgezeichnete Leistung" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Red Dot Design Award 2025 & iF D" is 18.72px Liberation Sans in build vs 18.72px vw-text in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Transporter zur besten Design-Ne" is 18.72px Liberation Sans in build vs 18.72px vw-text in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Zum Newsletter anmelden" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Das könnte Sie auch interessiere" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Unsere Marke: Volkswagen  Nutzfa" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Ihr Wunschfahrzeug jetzt online " is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Ihr Wunschauto steht schon für S" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Unsere Marke: Volkswagen  Nutzfa" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Ihr Wunschfahrzeug jetzt online " is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Ihr Wunschauto steht schon für S" is 25.856px Liberation Sans in build vs 25.856px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • IMAGE DID NOT LOAD: tr003175pic-vw-transporter-light-design-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA== rendered 389x389 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: tr003214pic-vw-transporter-driver-working-space-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA== rendered 389x389 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: tr003181pic-vw-transporter-interior-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA== rendered 389x389 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: tr003182pic-vw-transporter-drive-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA== rendered 389x389 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: tr003119pic-vw-transporter-driving-assisstance-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA== rendered 389x389 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • IMAGE DID NOT LOAD: tr003178pic-vw-transporter-parking-assisstance-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA== rendered 389x389 but natural 0x0. Rendered a box but natural 0×0 — the image URL failed to load; fix the src.
+  • FLUSH-LEFT TEXT: <h2> "Galerie" sits at left 0px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 19892,
+  "textLen": 16901,
+  "images": [
+   {
+    "src": "nf001257pic-stage?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+    "natural": "1440x810",
+    "rendered": "1440x750",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AS1491PIC-vw-manufacturers-warranty-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "864x486",
+    "rendered": "840x472",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "660x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "480x270",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "480x270",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003183pic-vw-transporter-loading-space-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003169pic-vw-transporter-cargo-securing-loading-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003194pic-vw-transporter-foldable-towbar-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003242pic-vw-transporter-paint-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003207pic-vw-transporter-wheels-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003199pic-vw-transporter-digital-cockpit-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003118pic-vw-transporter-radio-navigation-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003125on-vw-transporter-interfaces--connections-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003209pic-vw-transporter-clima-control-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003211pic-vw-transporter-digital-interior-mirror-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nf001258pic-vw-e-range-bev-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "839x472",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003190pic-vw-transporter-construction-craft-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lebensmittelausbau-transporter_9d.jpg",
+    "natural": "685x325",
+    "rendered": "356x200",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0007de020-volkswagen-transporter-kastenwagen-mit-regaleinrichtung-fuer-bau-elektriker-mit-hd-einrichtung-fahrzeug-gesamtansicht_0.jpg",
+    "natural": "2000x948",
+    "rendered": "356x200",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sortimo_Kastenwagen1.jpg",
+    "natural": "450x213",
+    "rendered": "356x200",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fit_zel_speeder_1_0.jpg",
+    "natural": "685x325",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mod000239pic-vw-connect-pro-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mod000253pic-vw-transporter-myvolkswagen-business-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003262pic-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ib000564pic-vw-transporter-volkswagen-app-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TR200132MOVDE-47s-16x9-preview?Zm10PXdlYnAmcWx0PTc5JndpZD0xOTIwJmJmYz1vZmYmZDY2Mg==",
+    "natural": "960x540",
+    "rendered": "950x535",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003234pic-vw-transporter-e-kastenwagen-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nf001256pic-vw-transporter-kombi-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003236pic-transporter-pritschenwagen-flat-bed-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003272pic-vw-transporter-van-kasten-gallery-01-2x1?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+    "natural": "950x475",
+    "rendered": "960x480",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003186pic-vw-transporter-kombi-gallery-02-2x1?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD01MDAmYmZjPW9mZiZhMDhl",
+    "natural": "475x238",
+    "rendered": "480x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003169pic-vw-transporter-pritsche-flatbed-gallery-03-3x2?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD02ODAmYmZjPW9mZiY0MTRm",
+    "natural": "532x355",
+    "rendered": "540x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transporter-kastenwagen-hochdach-tile?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM=",
+    "natural": "360x216",
+    "rendered": "382x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transporter-kastenwagen-plus-tile?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM=",
+    "natural": "360x216",
+    "rendered": "382x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transporter-kastenwagen-l-trennwand-tile?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM=",
+    "natural": "360x216",
+    "rendered": "382x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "id000242pic-vw-id-buzz-m-teaser?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cr001947pic-vw-new-crafter-range-focus-teaser-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cdc000993pic-vw-caddy-cargo-l-teaser?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003195pic-vw-transporter-red-dot-award-16x9?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5",
+    "natural": "720x405",
+    "rendered": "840x473",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003177pic-vw-transporter-autonis-award-16x9?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5",
+    "natural": "720x405",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003264pic-vw-transporter-kombi-campaign-teaser-m?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ca001726pic_new_car_search_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Fahrzeugsuche_Startseite_Uebersicht_PP-Teaser_1920x2560px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": ">",
+    "natural": "267x150",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Bereit für deine Mission:Der Tra",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Aktionen und Angebote",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen ab 298  ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Einsteigen und 5 Jahre entspannt",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Mehr Transporter Power als jemal",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ein Auftritt, der begeistert",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ihr vielseitiger Partner für jed",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Mehr Flexibilität, mehr Effizien",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Laderaum und Ausstattungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Laderaumvolumen und -",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zur Ladungssicherung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Anhängevorrichtungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Lackierungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Rädern",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Lichtdesign",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Fahrerarbeitsplatz",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Innenraum",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Technologie und Komfort",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Digital Cockpit",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Radio und Navigation",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Schnittstellen und An",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zur Klimatisierung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum digitalen Innenspieg",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Antrieben",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Fahrerassistenzsystem",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Parkhilfen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Verbrenner, Hybrid oder Vollelek",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sind Sie bereit für ein e-Fahrze",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Monat für Monat sparen: jetzt au",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Branchenlösungen und Umbauten",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Starke Lösungen für harte Jobs",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Für alle, die noch mehr bewegen ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cool bleiben mit cleveren Lösung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bereit, wenn jede Sekunde zählt",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mobilität, die sich Ihren Anford",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Umbaulösungen von unseren\nAufbau",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Hygieneausbau Trans-",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Transporter Kastenwag",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Transporter Kastenwag",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "FIT-ZEL Speeder 2",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Digitale Dienste und Konnektivit",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Die digitale Flottenlösung: Conn",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Konfigurieren, bestellen, planen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Machen Ihren Alltag leichter: di",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Macht Ihren Transporter noch sma",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Interaktives 360°-Erlebnis",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Vielseitig wie Ihr Job: Der Tran",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Der Transporter Kastenwagen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mehr Platz für große Aufgaben",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bringt Team und Ladung zusammen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Raumwunder für Arbeit und Abente",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Einfach fragen statt lange suche",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Der Transporter Kombi",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flexibilität, die Ihre Arbeit le",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Der Transporter Pritschenwagen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Für schwere Lasten und große Zie",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ausstattungslinien",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen Hochdach",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen Plus",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen mit L-Tr",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Entdecken Sie ähnliche Modelle",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Effizienz und Gewerbe gut kombin",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leistung und Komfort clever komb",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Digital, flexibel und dennoch ro",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Effizienz und Gewerbe gut kombin",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leistung und Komfort clever komb",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Digital, flexibel und dennoch ro",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ausgezeichnete Leistung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Red Dot Design Award 2025 & iF D",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.72px",
+    "family": "vw-text",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter zur besten Design-Ne",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.72px",
+    "family": "vw-text",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Zum Newsletter anmelden",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere Marke: Volkswagen  Nutzfa",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschfahrzeug jetzt online ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschauto steht schon für S",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere Marke: Volkswagen  Nutzfa",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschfahrzeug jetzt online ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschauto steht schon für S",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "vw-head",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "sc-guNwuy",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-jxOSlx",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-UoxQT",
+    "width": 936,
+    "left": 252
+   },
+   {
+    "sel": "sc-fROACx",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-jxOSlx",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-leHGUY",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "ContentSliderSection__StyledCopyWrapper-sc-580aa512-1",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-dFSzXC",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 20124,
+  "textLen": 16964,
+  "images": [
+   {
+    "src": "nf001257pic-stage?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTEwODAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmNjdkZQ==",
+    "natural": "1440x810",
+    "rendered": "1440x750",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AS1491PIC-vw-manufacturers-warranty-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "864x486",
+    "rendered": "840x472",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003263pic-vw-transporter-loading-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9MzgzJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjc3NGY=",
+    "natural": "532x300",
+    "rendered": "480x270",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003228pic-vw-transporter-charging-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTY4MCZoZWk9MzgzJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjc3NGY=",
+    "natural": "532x300",
+    "rendered": "480x270",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003183pic-vw-transporter-loading-space-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003169pic-vw-transporter-cargo-securing-loading-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003194pic-vw-transporter-foldable-towbar-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003242pic-vw-transporter-paint-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003207pic-vw-transporter-wheels-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003175pic-vw-transporter-light-design-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA==",
+    "natural": "0x0",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "tr003214pic-vw-transporter-driver-working-space-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA==",
+    "natural": "0x0",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "tr003181pic-vw-transporter-interior-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA==",
+    "natural": "0x0",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "tr003199pic-vw-transporter-digital-cockpit-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003118pic-vw-transporter-radio-navigation-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003125on-vw-transporter-interfaces--connections-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003209pic-vw-transporter-clima-control-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003211pic-vw-transporter-digital-interior-mirror-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003182pic-vw-transporter-drive-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA==",
+    "natural": "0x0",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "tr003119pic-vw-transporter-driving-assisstance-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA==",
+    "natural": "0x0",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "tr003178pic-vw-transporter-parking-assisstance-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE5MjAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmYmIzZA==",
+    "natural": "0x0",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "nf001258pic-vw-e-range-bev-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NTQwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjhhODc=",
+    "natural": "839x472",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003190pic-vw-transporter-construction-craft-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003190pic-vw-transporter-construction-craft-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003208pic-vw-transporter-courier-logistics-commerce-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE0NDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmZTZmNg==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003192pic-vw-transporter-refrigerated-transport-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE0NDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmZTZmNg==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr2567-vw-transporter-fire-brigade-rescue-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE0NDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmZTZmNg==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cv001185pic-vw-caravelle-transporter-passenger-transport-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE0NDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmZTZmNg==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vw-multivan-t61-folded-out-k90-active_01.jpg",
+    "natural": "1200x600",
+    "rendered": "356x200",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "llt-dk5_0_25.jpg",
+    "natural": "3264x1548",
+    "rendered": "356x200",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2_1f_bf.jpg",
+    "natural": "1632x774",
+    "rendered": "356x200",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Sortimo_Kastenwagen1.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mod000239pic-vw-connect-pro-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mod000253pic-vw-transporter-myvolkswagen-business-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003262pic-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ib000564pic-vw-transporter-volkswagen-app-1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9NTAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjBmYzU=",
+    "natural": "360x360",
+    "rendered": "389x389",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "c9969c6999d390d787e2364a9138ba04.png",
+    "natural": "1920x1080",
+    "rendered": "1584x727",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "549b9892369161ee8d9408dee7d207e8.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e248d440f26f00b4bdb7a684797c3bb8.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "f2aa378ce3ad4ac4f573ea7c3876be01.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "8e5f686d718a7ae718cce5a3942f84e4.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7746143f2415c36c93a199f0647c2b9b.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "7fc543dfaccee55440d94a917e8cd91d.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e9c55426717c745fd79b732896f7afa9.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1564b838799df63f7600af2b74586cb0.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "78179f5161c5f6f046f2519b69d76732.png",
+    "natural": "238x238",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "46a8cbb2816a19ac0bb5568a3945df35.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "33782ad488ee73523b7ae111cd5c15a3.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d7e9af49e58275a079d3e2130ceb01e1.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "e1e9075719e3da0aaecd09218735ccf9.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cae09d84981e5db4a44f42ddd4a4b511.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "727114034fbbc7bc450a4317f2527082.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "50a900bcb6879014dacc59e3485d493a.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "367706513d9d888aba8aa9d0fb59c756.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "bddf9a746263d2ed493af44da74f3730.png",
+    "natural": "512x512",
+    "rendered": "46x46",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003234pic-vw-transporter-e-kastenwagen-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003234pic-vw-transporter-e-kastenwagen-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003235pic-vw-transporter-kastenwagen-plus-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE0NDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmZTZmNg==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003150on-vw-transporter-kastenwagen-l-trennwand-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTE5MjAmaGVpPTE0NDAmYWxpZ249MC4wMCwwLjAwJmJmYz1vZmYmZTZmNg==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nf001256pic-vw-transporter-kombi-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nf001256pic-vw-transporter-kombi-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003236pic-transporter-pritschenwagen-flat-bed-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003236pic-transporter-pritschenwagen-flat-bed-4x3?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTk2MCZoZWk9NzIwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjRhMTM=",
+    "natural": "864x648",
+    "rendered": "840x630",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003272pic-vw-transporter-van-kasten-gallery-01-2x1?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD05NjAmYmZjPW9mZiZiZjg0",
+    "natural": "950x475",
+    "rendered": "960x480",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003186pic-vw-transporter-kombi-gallery-02-2x1?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD01MDAmYmZjPW9mZiZhMDhl",
+    "natural": "475x238",
+    "rendered": "480x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003169pic-vw-transporter-pritsche-flatbed-gallery-03-3x2?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD02ODAmYmZjPW9mZiY0MTRm",
+    "natural": "532x355",
+    "rendered": "540x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transporter-kastenwagen-hochdach-tile?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM=",
+    "natural": "360x216",
+    "rendered": "382x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transporter-kastenwagen-plus-tile?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM=",
+    "natural": "360x216",
+    "rendered": "382x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "transporter-kastenwagen-l-trennwand-tile?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTUwMCZoZWk9MzAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjAxZjM=",
+    "natural": "360x216",
+    "rendered": "382x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "id000242pic-vw-id-buzz-m-teaser?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cr001947pic-vw-new-crafter-range-focus-teaser-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cdc000993pic-vw-caddy-cargo-l-teaser?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "id000242pic-vw-id-buzz-m-teaser?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cr001947pic-vw-new-crafter-range-focus-teaser-16x9?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cdc000993pic-vw-caddy-cargo-l-teaser?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003195pic-vw-transporter-red-dot-award-16x9?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5",
+    "natural": "720x405",
+    "rendered": "840x473",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003177pic-vw-transporter-autonis-award-16x9?Zm10PXdlYnAtYWxwaGEmcWx0PTc5JndpZD04MDAmYmZjPW9mZiY2MTg5",
+    "natural": "720x405",
+    "rendered": "780x439",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003264pic-vw-transporter-kombi-campaign-teaser-m?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ca001726pic_new_car_search_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Fahrzeugsuche_Startseite_Uebersicht_PP-Teaser_1920x2560px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "387x290",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tr003264pic-vw-transporter-kombi-campaign-teaser-m?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ca001726pic_new_car_search_1x1?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Fahrzeugsuche_Startseite_Uebersicht_PP-Teaser_1920x2560px?Zml0PWNyb3AsMSZmbXQ9d2VicC1hbHBoYSZxbHQ9Nzkmd2lkPTgwMCZoZWk9NjAwJmFsaWduPTAuMDAsMC4wMCZiZmM9b2ZmJjg3NDk=",
+    "natural": "720x540",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Bereit für deine Mission:Der Tra",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Aktionen und Angebote",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen ab 298  ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Einsteigen und 5 Jahre entspannt",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Mehr Transporter Power als jemal",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ein Auftritt, der begeistert",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ihr vielseitiger Partner für jed",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Mehr Flexibilität, mehr Effizien",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Laderaum und Ausstattungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Laderaumvolumen und -",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zur Ladungssicherung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Anhängevorrichtungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Lackierungen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Rädern",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Lichtdesign",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Fahrerarbeitsplatz",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Innenraum",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Technologie und Komfort",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum Digital Cockpit",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Radio und Navigation",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Schnittstellen und An",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zur Klimatisierung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zum digitalen Innenspieg",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Antrieben",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Fahrerassistenzsystem",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Details zu Parkhilfen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Verbrenner, Hybrid oder Vollelek",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sind Sie bereit für ein e-Fahrze",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Monat für Monat sparen: jetzt au",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Branchenlösungen und Umbauten",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Starke Lösungen für harte Jobs",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Für alle, die noch mehr bewegen ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cool bleiben mit cleveren Lösung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bereit, wenn jede Sekunde zählt",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mobilität, die sich Ihren Anford",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Umbaulösungen von unseren Aufbau",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Multivan mit Kassette",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Transporter Low-Liner",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Transporter Planenauf",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Volkswagen Transporter Kastenwag",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Digitale Dienste und Konnektivit",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Die digitale Flottenlösung: Conn",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Konfigurieren, bestellen, planen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Machen Ihren Alltag leichter: di",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Macht Ihren Transporter noch sma",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.08px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Interaktives 360°-Erlebnis",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Vielseitig wie Ihr Job: Der Tran",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Der Transporter Kastenwagen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mehr Platz für große Aufgaben",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bringt Team und Ladung zusammen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Raumwunder für Arbeit und Abente",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Einfach fragen statt lange suche",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Der Transporter Kombi",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Flexibilität, die Ihre Arbeit le",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Der Transporter Pritschenwagen",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Für schwere Lasten und große Zie",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "34.496px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Galerie",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ausstattungslinien",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen Hochdach",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen Plus",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter Kastenwagen mit L-Tr",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Entdecken Sie ähnliche Modelle",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Effizienz und Gewerbe gut kombin",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leistung und Komfort clever komb",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Digital, flexibel und dennoch ro",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Effizienz und Gewerbe gut kombin",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Leistung und Komfort clever komb",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Digital, flexibel und dennoch ro",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ausgezeichnete Leistung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Red Dot Design Award 2025 & iF D",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transporter zur besten Design-Ne",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "18.72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Zum Newsletter anmelden",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Das könnte Sie auch interessiere",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere Marke: Volkswagen  Nutzfa",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschfahrzeug jetzt online ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschauto steht schon für S",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Unsere Marke: Volkswagen  Nutzfa",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschfahrzeug jetzt online ",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ihr Wunschauto steht schon für S",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "25.856px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "h2",
+    "text": "Galerie",
+    "left": 0
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "bst__row",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sg__head",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "hsec__copy",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "tot__grid",
+    "width": 936,
+    "left": 252
+   },
+   {
+    "sel": "ft",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "hsec__h",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "hsec__copy",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "usp",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sg__head",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "cs__copy",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "cs__track",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sg__head",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}
