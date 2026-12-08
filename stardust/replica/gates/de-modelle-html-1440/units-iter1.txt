@@ -1,0 +1,69 @@
+[live-session] waiting to pace live navigations to www.volkswagen-nutzfahrzeuge.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 389 ms
+unit-geometry @ 1440px, tol 4px — https://www.volkswagen-nutzfahrzeuge.de/de/modelle.html vs http://localhost:8791/de-modelle-html-proposed.html
+unit 1 of model-tile (required) main div[role="button"][aria-label]=.mtile: origin 60,233 429×336 vs served 60,233 429×336 → Δx 0 Δy 0 Δw 0 Δh 0; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-cVrUCI.gzKMkZ#1" | 20,20 40×24 | 20,20 40×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "neu" | 28,21 24×21 | 28,21 24×21 | 0 | 0 | 0 | 0 | ✓ |
+| image "der neue caddy" | 32,48 365×183 | 32,48 365×183 | 0 | 0 | 0 | 0 | ✓ |
+| heading "der neue caddy" | 20,239 389×22 | 20,239 389×22 | 0 | 0 | 0 | 0 | ✓ |
+| button "1" | 186,266 24×24 | 186,265 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 34.200,60 € inkl. mwst." | 20,268 192×24 | 20,268 192×24 | 0 | 0 | 0 | 0 | ✓ |
+| button "2" | 187,290 24×24 | 187,289 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 28.740,00 € exkl. mwst." | 20,292 193×24 | 20,292 193×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of model-tile (required) main div[role="button"][aria-label]=.mtile: origin 505,233 429×336 vs served 505,233 429×336 → Δx 0 Δy 0 Δw 0 Δh 0; 11 elements: 11 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-cVrUCI.jSJQER#1" | 20,20 180×24 | 20,20 180×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.sc-cVrUCI.frVWlH#1" | 204,20 112×24 | 204,20 112×24 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:svg#1" | 385,20 24×24 | 385,20 24×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "mit auf- und umbaulösung" | 28,21 164×21 | 28,21 164×21 | 0 | 0 | 0 | 0 | ✓ |
+| text "aktionsangebot" | 212,21 96×21 | 212,21 96×21 | 0 | 0 | 0 | 0 | ✓ |
+| image "der id. buzz" | 32,48 365×183 | 32,48 365×183 | 0 | 0 | 0 | 0 | ✓ |
+| heading "der id. buzz" | 20,239 389×22 | 20,239 389×22 | 0 | 0 | 0 | 0 | ✓ |
+| button "1" | 186,266 24×24 | 186,265 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 52.270,75 € inkl. mwst." | 20,268 192×24 | 20,268 192×24 | 0 | 0 | 0 | 0 | ✓ |
+| button "2" | 187,290 24×24 | 187,289 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 43.925,00 € exkl. mwst." | 20,292 193×24 | 20,292 193×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of model-tile (required) main div[role="button"][aria-label]=.mtile: origin 60,585 429×336 vs served 60,585 429×336 → Δx 0 Δy 0 Δw 0 Δh 0; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-cVrUCI.gzKMkZ#1" | 20,20 40×24 | 20,20 40×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "neu" | 28,21 24×21 | 28,21 24×21 | 0 | 0 | 0 | 0 | ✓ |
+| image "der neue multivan" | 32,48 365×183 | 32,48 365×183 | 0 | 0 | 0 | 0 | ✓ |
+| heading "der neue multivan" | 20,239 389×22 | 20,239 389×22 | 0 | 0 | 0 | 0 | ✓ |
+| button "1" | 186,266 24×24 | 186,265 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 57.465,10 € inkl. mwst." | 20,268 192×24 | 20,268 192×24 | 0 | 0 | 0 | 0 | ✓ |
+| button "2" | 187,290 24×24 | 187,289 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 48.290,00 € exkl. mwst." | 20,292 193×24 | 20,292 193×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of model-tile (required) main div[role="button"][aria-label]=.mtile: origin 505,585 429×336 vs served 505,585 429×336 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-cVrUCI.gzKMkZ#1" | 20,20 40×24 | 20,20 40×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "neu" | 28,21 24×21 | 28,21 24×21 | 0 | 0 | 0 | 0 | ✓ |
+| image "der id. california cruise" | 32,48 365×183 | 32,48 365×183 | 0 | 0 | 0 | 0 | ✓ |
+| heading "der id. california cruise" | 20,239 389×22 | 20,239 389×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of model-tile (required) main div[role="button"][aria-label]=.mtile: origin 60,937 429×336 vs served 60,937 429×336 → Δx 0 Δy 0 Δw 0 Δh 0; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-cVrUCI.gzKMkZ#1" | 20,20 40×24 | 20,20 40×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "neu" | 28,21 24×21 | 28,21 24×21 | 0 | 0 | 0 | 0 | ✓ |
+| image "der neue caddy california" | 32,48 365×183 | 32,48 365×183 | 0 | 0 | 0 | 0 | ✓ |
+| heading "der neue caddy california" | 20,239 389×22 | 20,239 389×22 | 0 | 0 | 0 | 0 | ✓ |
+| button "1" | 186,266 24×24 | 186,265 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 41.174,00 € inkl. mwst." | 20,268 192×24 | 20,268 192×24 | 0 | 0 | 0 | 0 | ✓ |
+| button "2" | 187,290 24×24 | 187,289 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 34.600,00 € exkl. mwst." | 20,292 193×24 | 20,292 193×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of model-tile (required) main div[role="button"][aria-label]=.mtile: origin 505,937 429×336 vs served 505,937 429×336 → Δx 0 Δy 0 Δw 0 Δh 0; 8 elements: 8 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-cVrUCI.gzKMkZ#1" | 20,20 40×24 | 20,20 40×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "neu" | 28,21 24×21 | 28,21 24×21 | 0 | 0 | 0 | 0 | ✓ |
+| image "der neue california" | 32,48 365×183 | 32,48 365×183 | 0 | 0 | 0 | 0 | ✓ |
+| heading "der neue california" | 20,239 389×22 | 20,239 389×22 | 0 | 0 | 0 | 0 | ✓ |
+| button "1" | 186,266 24×24 | 186,265 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 66.086,65 € inkl. mwst." | 20,268 192×24 | 20,268 192×24 | 0 | 0 | 0 | 0 | ✓ |
+| button "2" | 187,290 24×24 | 187,289 24×24 | 0 | -1 | 0 | 0 | ✓ |
+| text "ab 55.535,00 € exkl. mwst." | 20,292 193×24 | 20,292 193×24 | 0 | 0 | 0 | 0 | ✓ |
+Units: 6 compared; elements within 47, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/de-modelle-html-1440/units-iter1.json

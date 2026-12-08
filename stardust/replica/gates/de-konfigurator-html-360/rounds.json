@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T17-33-57-154Z",
+          "at": "2026-12-07T17:44:19.426Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T18-09-57-298Z",
+          "at": "2026-12-07T18:14:39.398Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.682Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "configurator model grid is a VW feature app (dynamic-features row 3) snapshot; offsets from tile price-row heights; 'Neu: KI testen' teaser link not in capture (post-capture dynamic)",
+          "at": "2026-12-07T18:23:28.922Z",
+          "counted": 2
+        }
+      ]
+    }
+  }
+}

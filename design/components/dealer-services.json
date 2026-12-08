@@ -1,0 +1,42 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dealer-services",
+  "title": "Dealer services",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "intro"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".dealer-services .dealer-services-list",
+      "description": "centred row of services ≥960"
+    },
+    {
+      "part": "item",
+      "selector": ".dealer-services .dealer-services-item",
+      "description": "check mark + service name",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "services",
+      "type": "list",
+      "part": "item",
+      "description": "one row per service: [name]",
+      "of": [
+        {
+          "name": "name",
+          "type": "text",
+          "part": "item",
+          "description": "service name"
+        }
+      ]
+    }
+  ]
+}

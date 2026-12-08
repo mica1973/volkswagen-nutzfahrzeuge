@@ -1,0 +1,83 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "carousel",
+  "title": "Carousel",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "offers"
+    },
+    {
+      "name": "single"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".carousel .carousel-list",
+      "description": "1/2/4 cards per view"
+    },
+    {
+      "part": "card",
+      "selector": ".carousel .carousel-card",
+      "description": "card; whole card links to the heading link",
+      "repeats": true
+    },
+    {
+      "part": "image",
+      "selector": ".carousel .carousel-img",
+      "description": "square, contained"
+    },
+    {
+      "part": "action",
+      "selector": ".carousel .carousel-action",
+      "description": "result-count pill or button"
+    },
+    {
+      "part": "arrows",
+      "selector": ".carousel .carousel-arrows",
+      "description": "prev / next"
+    },
+    {
+      "part": "dots",
+      "selector": ".carousel .carousel-lentils",
+      "description": "below 560"
+    }
+  ],
+  "properties": [
+    {
+      "name": "cards",
+      "type": "list",
+      "part": "card",
+      "description": "rows [picture | linked heading, text, action paragraph]",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "image",
+          "description": "picture"
+        },
+        {
+          "name": "heading",
+          "type": "link",
+          "part": "card",
+          "description": "heading whose link is the card target"
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "part": "card",
+          "description": "paragraph"
+        },
+        {
+          "name": "action",
+          "type": "text",
+          "part": "action",
+          "description": "plain paragraph = disabled count; link = button"
+        }
+      ]
+    }
+  ]
+}

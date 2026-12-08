@@ -1,0 +1,49 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T03:52:12.348Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere.html",
+  "at": "2026-12-08T02:47:26.262Z",
+  "docH": 3797
+ },
+ "eds": {
+  "url": "https://cluster-article--0c262195--aemcoder.aem.page/de/unternehmen/karriere",
+  "at": "2026-12-08T03:52:12.266Z",
+  "docH": 3877
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 0,
+  "within": 0,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 2,
+  "requiredOff": 0
+ }
+}

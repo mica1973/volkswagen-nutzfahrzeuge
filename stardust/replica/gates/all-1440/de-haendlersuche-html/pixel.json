@@ -1,0 +1,97 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendlersuche-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendlersuche-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1902,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 102733,
+  "pct": 3.75,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-haendlersuche-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 2.81,
+  "textBoxes": 75,
+  "textPixels": 251881,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 5.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 1902,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 3.75,
+    "differingPixels": 102733,
+    "compared": {
+      "width": 1440,
+      "height": 1902,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.4,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.9,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 1902,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 3.75,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null
+}

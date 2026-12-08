@@ -1,0 +1,254 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 7243,
+    "mode": "overlap"
+  },
+  "heightDelta": -24,
+  "differingPixels": 649277,
+  "pct": 6.23,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 12.02,
+  "textBoxes": 234,
+  "textPixels": 887965,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 21.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 4.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 34.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7243,
+      "pct": 4.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.53,
+    "differingPixels": 264742,
+    "compared": {
+      "width": 1440,
+      "height": 7272,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1190,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2901,
+        "shift": 9,
+        "cumulative": 10
+      },
+      {
+        "y": 3089,
+        "shift": 6,
+        "cumulative": 16
+      },
+      {
+        "y": 3457,
+        "shift": 6,
+        "cumulative": 22
+      },
+      {
+        "y": 3565,
+        "shift": 6,
+        "cumulative": 28
+      },
+      {
+        "y": 4456,
+        "shift": -4,
+        "cumulative": 24
+      },
+      {
+        "y": 6472,
+        "shift": -1,
+        "cumulative": 23
+      },
+      {
+        "y": 6915,
+        "shift": 1,
+        "cumulative": 24
+      }
+    ],
+    "maxOffset": 28,
+    "totalShift": 34,
+    "insertedRows": 29,
+    "deletedRows": 5,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.1,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.5,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.7,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.8,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 21.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 20.4,
+        "unaligned": 34.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.2,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.6,
+        "unaligned": 3.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7243,
+        "pct": 0.8,
+        "unaligned": 4.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-haendler-werkstatt-abb-autohaus-goerlitz-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 72,
+    "totalShift": 34,
+    "pass": true
+  },
+  "reason": null
+}

@@ -1,0 +1,162 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:36:08.828Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 2,
+   "hiddenHeadings": 0,
+   "extraHeadings": 5,
+   "missingLinks": 5,
+   "hiddenLinks": 0,
+   "movedLinks": 1,
+   "extraLinks": 13,
+   "missingButtons": 7,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 32,
+   "structural": 7,
+   "missing": 7,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 2,
+   "horizontal": 23,
+   "offPage": 59,
+   "textNodes": 208,
+   "controls": 137,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 5,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#der-id-buzz-cargo > strong",
+    "text": "der id. buzz cargo",
+    "cutMin": 137,
+    "cutMax": 197
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "der id. buzz cargo",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > div.content-slider-extra > p",
+    "text": "ab 40.645,00 € exkl. mwst.",
+    "cutMin": 135,
+    "cutMax": 273
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "3. id. buzz pro mit langem radstand - energieverbrauch kombi",
+    "cutMin": 12,
+    "cutMax": 12
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "volkswagen naturstrom®",
+    "cutMin": 132,
+    "cutMax": 192
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "volkswagen naturstrom®",
+    "cutMin": 132,
+    "cutMax": 181
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#für-alle-die-ihre-flotte-erfolgreich-elektrisieren-wollen",
+    "text": "für alle, die ihre flotte erfolgreich elektrisieren wollen",
+    "cutMin": 245,
+    "cutMax": 245
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   }
+  ],
+  "origin": {
+   "textClipped": 2,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 5,
+   "scrollHidden": 4,
+   "horizontal": 18,
+   "offPage": 104,
+   "textNodes": 427,
+   "controls": 271,
+   "total": 2
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 4,
+   "within": 0,
+   "off": 9,
+   "hidden": 0,
+   "missing": 3,
+   "errors": 0,
+   "requiredOff": 12
+  },
+  "required": true,
+  "errors": []
+ }
+}

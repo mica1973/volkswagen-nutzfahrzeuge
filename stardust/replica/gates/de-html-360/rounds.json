@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T12:40:16.292Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T12:49:23.484Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T13:05:04.387Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; pixel PASS (1440 0.48%, 360 1.40%), Δh 0/1, clipped 0, units PASS, chrome parity quiet. Remaining content-diff reds are not build defects: (a) 2 MISSING CTA = the live loop-clone slides' links (stage clones carry no text/href by the carousel clone rule); (b) icon anchors that drift with the live session (video toolbar aria-label long/short between sessions; 360 'Mehr' dropdown in the floating bar shown only in some sessions — added after iter3, hidden fixed bar, no pixel effect). nothing-lost yellows = clone texts + session-only 'Mehr'.",
+          "at": "2026-12-07T13:06:39.150Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T16-23-31-544Z",
+          "at": "2026-12-07T16:26:06.556Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T16-28-40-835Z",
+          "at": "2026-12-07T16:31:14.561Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T16-58-11-434Z",
+          "at": "2026-12-07T17:00:51.299Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-08-03-818Z",
+          "at": "2026-12-07T17:11:02.671Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-12-20-997Z",
+          "at": "2026-12-07T17:17:38.425Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-52-06-918Z",
+          "at": "2026-12-07T18:01:29.390Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-15-56-478Z",
+          "at": "2026-12-07T18:19:40.736Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T10-22-50-434Z",
+          "at": "2026-12-08T10:25:49.344Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "round 2026-12-07T17-52-06-918Z measured a re-frozen origin (consent flag changed the capture settings), not the served page — evidence stardust/replica/gates/de-html-360/reference-refreeze-2026-12-07.txt; original reference restored",
+          "at": "2026-12-07T18:15:52.119Z",
+          "counted": 6
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dealer-profile",
+  "title": "Dealer profile",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "background",
+      "selector": ".dealer-profile .dealer-profile-bg",
+      "description": "ink gradient band behind the stage"
+    },
+    {
+      "part": "stage",
+      "selector": ".dealer-profile .dealer-profile-stage",
+      "description": "image left (bleeds), head right from 960"
+    },
+    {
+      "part": "head",
+      "selector": ".dealer-profile .dealer-profile-head",
+      "description": "kicker, h1 dealer name, rating (stars, text, info)"
+    },
+    {
+      "part": "media",
+      "selector": ".dealer-profile .dealer-profile-media",
+      "description": "location image"
+    },
+    {
+      "part": "resp",
+      "selector": ".dealer-profile .dealer-profile-resp",
+      "description": "responsibility note with impressum link (under the head ≥960, under the logo below)"
+    },
+    {
+      "part": "card",
+      "selector": ".dealer-profile .dealer-profile-card",
+      "description": "white contact card with the logo on its top edge"
+    },
+    {
+      "part": "select",
+      "selector": ".dealer-profile .dealer-profile-select",
+      "description": "department listbox styled as a select"
+    },
+    {
+      "part": "links",
+      "selector": ".dealer-profile .dealer-profile-link",
+      "description": "address / phone icon links"
+    },
+    {
+      "part": "hours",
+      "selector": ".dealer-profile .dealer-profile-hours",
+      "description": "computed opening state + hours grid"
+    },
+    {
+      "part": "ctas",
+      "selector": ".dealer-profile .dealer-profile-ctas",
+      "description": "pill buttons"
+    }
+  ],
+  "properties": [
+    {
+      "name": "stage",
+      "type": "richtext",
+      "part": "head",
+      "description": "row [picture | kicker, h1, rating paragraph \"4.7 | <a>n Bewertungen</a>\"]"
+    },
+    {
+      "name": "logo",
+      "type": "image",
+      "part": "card",
+      "description": "row [logo picture | responsibility paragraph]"
+    },
+    {
+      "name": "departments",
+      "type": "list",
+      "part": "select",
+      "description": "row [label | list of department names]; first = selected",
+      "of": [
+        {
+          "name": "department",
+          "type": "text",
+          "part": "select",
+          "description": "list item"
+        }
+      ]
+    },
+    {
+      "name": "contact",
+      "type": "richtext",
+      "part": "links",
+      "description": "row [address link (maps), phone link]"
+    },
+    {
+      "name": "hours",
+      "type": "list",
+      "part": "hours",
+      "description": "rows [days | times], e.g. [Montag - Freitag | 07:00 - 18:00 Uhr]",
+      "of": [
+        {
+          "name": "days",
+          "type": "text",
+          "part": "hours",
+          "description": "day or day range"
+        },
+        {
+          "name": "times",
+          "type": "text",
+          "part": "hours",
+          "description": "HH:MM - HH:MM Uhr"
+        }
+      ]
+    },
+    {
+      "name": "actions",
+      "type": "list",
+      "part": "ctas",
+      "description": "row of italic link paragraphs",
+      "of": [
+        {
+          "name": "action",
+          "type": "link",
+          "part": "ctas",
+          "description": "pill button"
+        }
+      ]
+    }
+  ]
+}

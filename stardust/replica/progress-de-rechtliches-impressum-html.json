@@ -1,0 +1,83 @@
+{
+  "de-rechtliches-impressum-html": {
+    "pageType": "static",
+    "archetype": "de-rechtliches-impressum-html",
+    "covers": ["legal and information pages (13 pages)"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html",
+    "prototype": "stardust/prototypes/de-rechtliches-impressum-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-rechtliches-impressum-html-proposed.css"],
+    "builder": "stardust/replica/build/de-rechtliches-impressum-html/ (src.html + build.cjs; header/footer as the de-modelle-html build — live chrome identical, footer text byte-equal; sprite from ../de-html)",
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE (gate.sh default timer hold, default consent dismissal)",
+    "sourceSpecCompare": {
+      "1440": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra (after wrapping the three content sections in one .lg__sections wrapper, the live granularity)",
+      "360": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 2,
+        "decision": "pass at iter1 (--full); iter2 = post-motion pixel round, unchanged",
+        "result": {
+          "pixelPct": 0.03,
+          "pixelPctFinalBuild": 0.03,
+          "heightDelta": 0,
+          "offsets": "none (alignment not used)",
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a — no repeated-unit family on this page (units.json)",
+          "chromeParity": "within tolerance",
+          "overflow": "none (scrollWidth 1440)",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE <h1> 'Anbieterkennzeichnung' vw-head → 'Liberation Sans' (advisory)", "why": "probe reads the declared fallback name; the self-hosted vw-head face loads on both captures (gate font check) — R-01 fonts policy, same advisory as de-html / de-modelle-html", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "header dealer state 'ABB Autohaus Görlitz' (geo-resolved myDealerId=20315)", "where": "topbar quick actions", "restoreAtDelivery": "dealer name from the myDealer service" }
+        ]
+      },
+      "360": {
+        "iterations": 2,
+        "decision": "pass at iter1 (--full); iter2 = post-motion pixel round, unchanged",
+        "result": {
+          "pixelPct": 0.00,
+          "pixelPctFinalBuild": 0.00,
+          "heightDelta": 0,
+          "offsets": "none (alignment not used)",
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a — no repeated-unit family on this page",
+          "chromeParity": "within tolerance",
+          "overflow": "none (scrollWidth 360)",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE <h1> (advisory)", "why": "as at 1440", "permanent": true },
+          { "probe": "content", "flag": "advisory 🟡 EXTRA [header] 'ABB Autohaus Görlitz'", "why": "dealer name sits in the hidden-at-360 dealer button (capture state, same markup as the gated archetypes); advisory tier, not nothing-lost", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "breadcrumb hidden below 560 px (as live)", "where": "breadcrumb", "restoreAtDelivery": "as built" },
+          { "what": "as 1440 (dealer)", "where": "topbar", "restoreAtDelivery": "see 1440" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/de-rechtliches-impressum-html-2560/cap-iter.json)",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-rechtliches-impressum-html-live.json): header static across the scroll traversal (solid bar at rest, no morph); breadcrumb link hover colour rgb(41,48,67) → rgb(115,62,1); 0 animations, 0 transitions, 0 class mutations, no widgets",
+      "implemented": "breadcrumb link hover colour (--c-withdraw); no JS — motion-compare: 1 parity, 0 missing, 0 extra (stardust/replica/motion/de-rechtliches-impressum-html-compare.json); post-motion pixel round unchanged (1440 0.03 %, 360 0.00 %)",
+      "dead": ["header scroll-morph — dead on live (static on both sides), not required"]
+    },
+    "captureState": [
+      { "what": "header dealer state 'ABB Autohaus Görlitz'", "where": "topbar", "restoreAtDelivery": "dealer name from the myDealer service" }
+    ],
+    "residuals": [],
+    "notes": [
+      "New modules: .hstage (headline-only stage, centred h1, g1 / g4 inline pads, s270 top), .tcs (two-columns copy section: stacked with s100 gap < 560, two columns with a g2 gutter from 560 — the 560–959 split is not measured by the gate widths), .lg__sections (content-section wrapper, s270 top).",
+      "Compensations copied from earlier archetypes (canon back-ports already requested): .topbar--solid (de-modelle-html), .bc breadcrumb (de-modelle-html), footer disclaimer hyphenation + inner-span underline (article)."
+    ]
+  }
+}

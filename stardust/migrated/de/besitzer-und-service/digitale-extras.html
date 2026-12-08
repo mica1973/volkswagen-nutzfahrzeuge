@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-08T00:39:05Z
+  page:             Digitale Extras für Ihren Volkswagen
+  slug:             de-besitzer-und-service-digitale-extras-html
+  pagePath:         migrated/de/besitzer-und-service/digitale-extras.html
+  renderBranch:     A'
+  template:         de-connect-pro-dienste-connect-pro-html
+  archetypePath:    stardust/prototypes/de-connect-pro-dienste-connect-pro-html-proposed.html
+  archetypeSha:     4f8268ff157c
+  sourceCurrent:    stardust/current/pages/de-besitzer-und-service-digitale-extras-html.json
+  againstDirection: stardust/direction.md (Active)
+  design:           design/ (sha: 652055b7172c)
+  migrationJson:    stardust/migration.json (sha: 9528d382f1b6)
+  directionJson:    stardust/direction.json (sha: null)
+  canonShas:        header:c826eba509b8 footer:e1cff238e6f9 css:c3f113ea7cfd
+  decisionTrace:    digitale-extras._meta.json
+  brokenInternalLinks: 37
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --font-head: vw-head, Arimo, "Liberation Sans", sans-serif;
+  --font-text: vw-text, Arimo, "Liberation Sans", sans-serif;
+
+  /* colours (source palette) */
+  --c-ink: rgb(27, 34, 54);
+  --c-ink-2: rgb(41, 48, 67);
+  --c-ink-3: rgb(72, 78, 95);
+  --c-bg: rgb(246, 245, 242);
+  --c-white: rgb(255, 255, 255);
+  --c-line: rgb(208, 209, 213);
+  --c-line-2: rgb(231, 232, 234);
+  --c-muted: rgb(161, 164, 172);
+  --c-overlay: rgba(17, 25, 46, 0.6);
+  --c-hover: rgb(204, 189, 171);
+  --c-focus: rgb(240, 130, 3);
+  --c-withdraw: rgb(115, 62, 1);
+
+  /* grid gutters (grid001..grid006) */
+  --g1: min(4.16vw, 106.66px);
+  --g2: min(8.33vw, 213.33px);
+  --g3: min(12.5vw, 320px);
+  --g4: min(16.66vw, 426.66px);
+  --g5: min(20.83vw, 533.33px);
+  --g6: min(25vw, 640px);
+
+  /* dynamic spacing (size-dynamicNNNN), <560 tier */
+  --s020: 4px; --s040: 12px; --s050: 12px; --s100: 20px; --s120: 24px; --s130: 24px;
+  --s140: 28px; --s150: 28px; --s200: 32px; --s250: 44px; --s270: 56px; --s300: 72px;
+  --s350: 100px; --s450: 156px;
+
+  /* type ramp (clamp values lifted verbatim) */
+  --fs-h1: clamp(2.5rem, 2.19rem + 0.88vw, 3.25rem);
+  --fs-h2: clamp(1.75rem, 1.49rem + 0.74vw, 2.38rem);
+  --fs-h3: clamp(1.38rem, 1.22rem + 0.44vw, 1.75rem);
+  --fs-h4: clamp(1.13rem, 1.13rem + 0vw, 1.13rem);
+  --fs-lead: clamp(1.13rem, 1.02rem + 0.29vw, 1.38rem);
+  --ls: calc(-0.02em + 0.02rem);
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Digitale Extras für Ihren Volkswagen","description":"Alles zu digitalen Extras für Ihren Volkswagen: VW Connect, Upgrades, Updates, Funktionen und Infos rund um die Nutzung und Aktivierung.","mainEntityOfPage":"https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digitale Extras für Ihren Volkswagen</title>
+<meta name="description" content="Alles zu digitalen Extras für Ihren Volkswagen: VW Connect, Upgrades, Updates, Funktionen und Infos rund um die Nutzung und Aktivierung.">
+<meta property="og:description" content="Mit Connect Pro verwalten Sie Ihre Flotte digital und behalten Fahrzeugstatus, Standorte und Wartungsinformationen zentral im Blick. ">
+<meta property="og:title" content="Connect Pro">
+<meta property="og:type" content="website">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/canon.css">
+<link rel="stylesheet" href="../../assets/de-connect-pro-dienste-connect-pro-html-proposed.css">
+</head>
+<body class="vwn">
+<div class="topbar-sticky" id="topbar">
+ <header class="topbar" role="banner">
+  <div class="topbar__shim"></div>
+  <nav class="topbar__nav" aria-label="Topbar Menü">
+   <div class="topbar__left">
+    <div class="topbar__brand">
+     <span class="topbar__logo"><a href="../../de.html" aria-label="Volkswagen Nutzfahrzeuge"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><title>Volkswagen Nutzfahrzeuge</title><path d="M12 22.586c-5.786 0-10.543-4.8-10.543-10.586 0-1.2.214-2.357.6-3.471l6.172 12c.085.171.171.3.385.3.215 0 .3-.129.386-.3l2.871-6.386q.064-.129.129-.129c.086 0 .086.086.129.129l2.914 6.386c.086.171.171.3.386.3.214 0 .3-.129.385-.3l6.172-12c.385 1.071.6 2.228.6 3.471-.043 5.786-4.8 10.586-10.586 10.586m0-13.329c-.086 0-.086-.086-.129-.128l-3.3-7.115a10.12 10.12 0 0 1 6.858 0l-3.3 7.115c-.043.042-.043.128-.129.128m-3.471 7.714c-.086 0-.086-.085-.129-.128L3 6.47c.943-1.542 2.314-2.828 3.9-3.728l3.814 8.228c.086.172.172.215.3.215h1.972c.128 0 .214-.043.3-.215l3.771-8.228c1.586.9 2.957 2.186 3.9 3.728L15.6 16.843q-.065.128-.129.128c-.085 0-.085-.085-.128-.128L13.286 12.3c-.086-.171-.172-.214-.3-.214h-1.972c-.128 0-.214.043-.3.214l-2.057 4.543c-.043.043-.043.128-.128.128M12 24c6.643 0 12-5.357 12-12S18.643 0 12 0 0 5.357 0 12s5.357 12 12 12"/></svg></a></span>
+     <span class="topbar__wordmark">Nutzfahrzeuge</span>
+    </div>
+    <ul class="topbar__menu">
+     <li><button type="button"><span>Menü</span></button></li>
+     <li><a href="../../de/modelle.html">Modelle</a></li>
+     <li><a href="../../de/konfigurator.html">Konfigurieren</a></li>
+     <li><a href="../../de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html">Schnell verfügbare Fahrzeuge</a></li>
+    </ul>
+   </div>
+   <ul class="topbar__actions">
+    <li class="topbar__dealer"><button class="topbar__btn" type="button" aria-label="Ausschließlich Service"><span class="topbar__dealer-name">ABB Autohaus Görlitz</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.998.953c-2.344 0-4.606.714-6.3 2.135-1.715 1.437-2.792 3.554-2.792 6.209 0 1.415.537 2.908 1.265 4.292.737 1.4 1.715 2.777 2.704 3.984a30.5 30.5 0 0 0 2.84 3.032c.415.381.796.701 1.114.933.158.114.318.22.47.303.104.055.375.199.699.199.32 0 .588-.14.692-.195.153-.081.313-.186.471-.3.318-.228.7-.545 1.115-.922a30 30 0 0 0 2.843-3.01c.99-1.202 1.969-2.577 2.706-3.983.729-1.392 1.264-2.896 1.264-4.333 0-2.668-1.076-4.787-2.792-6.221C16.6 1.658 14.339.953 11.997.953M4.906 9.297c0-2.068.819-3.622 2.076-4.676 1.277-1.071 3.06-1.668 5.016-1.668 1.957 0 3.74.591 5.016 1.657 1.255 1.05 2.075 2.603 2.075 4.687 0 .973-.374 2.142-1.036 3.405-.654 1.247-1.546 2.507-2.478 3.639a28 28 0 0 1-2.644 2.802c-.379.344-.696.605-.93.773a11 11 0 0 1-.932-.783c-.761-.7-1.715-1.69-2.647-2.828-.934-1.14-1.826-2.403-2.48-3.647-.664-1.26-1.036-2.416-1.036-3.361m6.816 10.796q0-.002.022-.01zm.534-.009.022.01q0 .001-.022-.01m3.057-13.852-3.8 4.896L9.345 8.61 7.829 9.914l2.705 3.143.006.006.005.006c.077.09.469.54 1.108.482l.01-.001.01-.001c.467-.052.759-.366.802-.412l.005-.005.044-.044 4.369-5.63zm-3.269 5.514.002.002z"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Suche"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22.771 21.601l-5.591-5.979a9.06 9.06 0 001.837-5.624 8.723 8.723 0 00-9-9 8.699 8.699 0 00-9 9 8.69 8.69 0 009 9 9.18 9.18 0 005.764-1.944l5.53 5.913zm-12.754-4.603a6.697 6.697 0 01-7-7 6.697 6.697 0 017-7 6.697 6.697 0 017 7 6.697 6.697 0 01-7 7z"/></svg></button></li>
+    <li><button class="topbar__btn" type="button" aria-label="Anmelden"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M11.72 3.004C6.61 3.134 3 6.836 3 12c0 5.257 3.743 9 9 9s9-3.743 9-9c0-5.164-3.61-8.866-8.72-8.996L12 3zm.582-2C18.508 1.147 23 5.738 23 12c0 6.362-4.638 11-11 11S1 18.362 1 12C1 5.739 5.492 1.148 11.698 1.003L12 1l.302.003z"/><path d="M11.825 7.005C10.439 7.082 9.5 8.078 9.5 9.5c0 1.481 1.019 2.5 2.5 2.5s2.5-1.019 2.5-2.5c0-1.422-.939-2.418-2.325-2.495L12 7zm.395-2c2.474.105 4.28 1.983 4.28 4.495 0 2.586-1.914 4.5-4.5 4.5s-4.5-1.914-4.5-4.5c0-2.512 1.807-4.39 4.28-4.495L12 5zM8.936 14.113l.784 1.84-1.332.562-.495.217-.279.128c-1.209.567-1.676.985-1.786 1.54l-.077.397-.077.41-1.967-.361.16-.836c.266-1.342 1.168-2.149 2.898-2.96l.368-.169.926-.398zM14.47 14.113l-.784 1.84 1.51.64.46.204.136.063c1.209.567 1.676.985 1.786 1.54l.154.807 1.967-.361a60 60 0 0 0-.159-.836c-.266-1.342-1.168-2.149-2.898-2.96l-.368-.169-.425-.186z"/></svg></button></li>
+    <li class="topbar__burger"><button class="topbar__btn" type="button" aria-label="Menü"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M0 4h24v2H0zM0 11h14v2H0zM0 18h20v2H0z"/></svg></button></li>
+   </ul>
+  </nav>
+  <div class="topbar__anchors"><nav aria-label="Seiteninterne Navigation"><ul id="InPageNavBarList"><li><a href="#connect-pro" aria-current="false"><span>Connect Pro</span></a></li><li><a href="#vorteile" aria-current="false"><span>Vorteile</span></a></li><li><a href="#produktvorstellung" aria-current="false"><span>Produktvorstellung</span></a></li><li><a href="#zugang" aria-current="false"><span>Zugang</span></a></li><li><a href="#faq" aria-current="false"><span>FAQs</span></a></li><li><a href="#kontakt" aria-current="false"><span>Kontakt</span></a></li></ul></nav><button class="topbar__anchors-mob" type="button" aria-expanded="false"><span class="topbar__anchors-cur">Connect Pro</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 18.999c-.45 0-.873-.178-1.189-.5L1.025 8.502l.95-.93 9.785 9.996a.34.34 0 0 0 .48-.001l9.784-9.995.951.93-9.785 9.996c-.317.324-.74.501-1.19.501"/></svg></button></div>
+ </header>
+</div>
+
+<main class="page-main" data-template="de-connect-pro-dienste-connect-pro-html">
+<section class="band" data-module="hero" id="s1" data-section="1"><div class="hero basic"><div><div><p><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ib000661pic-stage.webp" alt="Kaffeepause für zwei Handwerker:innen in der Fahrerkabine eines VW Nutzfahrzeugs in den Bergen."></p><p><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ib000661pic-stage-mobile.webp" alt="Kaffeepause für zwei Handwerker:innen in der Fahrerkabine eines VW Nutzfahrzeugs in den Bergen."></p></div><div><h1><strong>Digitale Extras aktivieren und nutzen</strong></h1><p><em><a href="https://www.myvolkswagen.net/">Registrierung und Log-in</a></em></p><p><strong><a href="https://connect-shop.volkswagen.com/?intcmp=DE_DigitaleExtras">Dienste für Ihr Modell finden</a></strong></p><ul><li><a href="../../de/index.html" data-broken-link="true">Startseite</a></li><li><a href="../../de/besitzer-und-service.html" data-broken-link="true">Besitzer &amp; Service</a></li><li>Digitale Extras</li></ul></div></div></div></section>
+<section class="band" data-module="single-column" id="s2" data-section="2"><div class="single-column"><div><div><h2><strong>Verbunden mit einer Welt voller Möglichkeiten</strong></h2><p>Ihr Fahrzeug, Ihr Smartphone und digitale Extras bilden ein starkes Team. Sie haben wichtige Informationen immer griffbereit, steuern Funktionen bequem und sind auch unterwegs mit Ihrem Volkswagen Nutzfahrzeug verbunden.</p></div></div></div><div class="section-metadata"><div><div>anchor</div><div>Was ist Konnektivität?</div></div><div><div>id</div><div>was-ist-konnektivitaet</div></div></div></section>
+<section class="band" data-module="single-column" id="s3" data-section="3"><div class="single-column medium toolbar"><div><div><p><em><a href="../../media/de-besitzer-und-service-digitale-extras/k-1730-008-vw-connectivity-video-succinctly-describes-the-possibilitie.mp4" data-broken-link="true">Erklärvideo mit prägnanter Darstellung der Möglichkeiten von Konnektivität.</a></em></p></div></div></div></section>
+<section class="band" data-module="single-column" id="s4" data-section="4"><h2><strong>Funktionen und Pakete, die zu Ihnen passen</strong></h2><div class="single-column"><div><div><p>Machen Sie Ihr Volkswagen Nutzfahrzeug zu einem Begleiter, der perfekt zu Ihnen passt: Mit den passenden digitalen Diensten und Zusatzpaketen nutzen Sie genau die Funktionen, die Ihren Alltag komfortabler, flexibler und individueller machen. Entdecken Sie das volle Potenzial Ihres Fahrzeugs.</p></div></div></div><div class="teaser heading"><div><div><h3><strong>VW Connect –</strong> das kostenlose Basispaket</h3><p>Mit dem kostenlosen Basispaket VW Connect stehen Ihnen je nach Fahrzeug und Modelljahr viele nützliche Funktionen zur Verfügung, zum Beispiel aktuelle Fahrdaten und Fahrzeuginformationen wie der Status von Türen und Licht sowie die Parkposition.</p><p><a href="../../de/besitzer-und-service/myvolkswagen/login.html" data-broken-link="true">Jetzt VW Connect kostenlos aktivieren</a></p></div></div></div><div class="content-slider"><div><div><ul><li>Alle (8)</li><li>Fahrzeug im Blick (4)</li><li>eHybrid (1)</li><li>e-Hybrid (1)</li><li>Komfort (1)</li><li>Konnektivität (1)</li></ul></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/as1408-vwcv-california-service-06-landscape-1x1.webp" alt="Eine Servicemitarbeiterin steht mit einem Tablet vor einem offenen VW Nutzfahrzeug und blickt in die Kamera."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Fahrzeugstatus/sectiongroup/groupParsys/contentslidersection/1.cslider" data-broken-link="true">Mehr zu <strong>Fahrzeugstatus</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/mu002767pic-vw-multivan-parkposition-1x1.webp" alt="Ein Mann blickt auf sein Smartphone mit der Volkswagen App, im Hintergrund steht ein Multivan"></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Parkposition/sectiongroup/groupParsys/contentslidersection/2.cslider" data-broken-link="true">Mehr zu <strong>Parkposition</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ib000564pic-vw-id-buzz-volkswagen-app-1x1.webp" alt="Die Volkswagen App geöffnet auf einem Smartphone in der Hand einer Person."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Verriegeln%20und%20Entriegeln/sectiongroup/groupParsys/contentslidersection/3.cslider" data-broken-link="true">Mehr zu <strong>Verriegeln &amp; Entriegeln</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/mu002854pic-vw-multivan-laden-1x1.webp" alt="Ein VW Multivan parkt in einer verschneiten Landschaft und zwei Personen starten den Ladevorgang an der Ladesäule."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Laden/sectiongroup/groupParsys/contentslidersection/4.cslider" data-broken-link="true">Mehr zu <strong>Laden</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ib000364pic-vw-id-buzz-we-connect-personal-comfort-4x3.webp" alt="Eine Frau steuert die Klimatisierung über die Volkswagen App auf ihrem Smartphone."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Klimatisierung%20in%20Ihrem%20E-Fahrzeug/sectiongroup/groupParsys/contentslidersection/5.cslider" data-broken-link="true">Mehr zu <strong>Klimatisierung in Ihrem E-Fahrzeug</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/as1374-vw-connect-service-terminplanung-1x1.webp" alt="Eine Servicemitarbeiterin sitzt am Schreibtisch und telefoniert per Headset."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Service-Terminplanung/sectiongroup/groupParsys/contentslidersection/6.cslider" data-broken-link="true">Mehr zu <strong>Service-Terminplanung</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ib000347pic-vw-id-buzz-we-connect-1x1.webp" alt="Mann mit Smartphone in der Hand steht an einen VW ID. Buzz gelehnt."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Fahrzeugzustandsbericht/sectiongroup/groupParsys/contentslidersection/7.cslider" data-broken-link="true">Mehr zum <strong>Fahrzeugzustandsbericht</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/am001511pic-1x1.webp" alt="Zwei Personen stehen neben dem VW Amarok."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Over-the-Air%20Updates/sectiongroup/groupParsys/contentslidersection/8.cslider" data-broken-link="true">Details zu <strong>Over-the-Air Updates für Ihr Nutzfahrzeug</strong></a></h3></div></div></div><div class="section-metadata"><div><div>anchor</div><div>Digitale Extras</div></div><div><div>id</div><div>digitale-extras</div></div></div></section>
+<section class="band" data-module="teaser" id="s5" data-section="5"><div class="teaser heading"><div><div><h2>Unsere Extras. <strong>Ihre Möglichkeiten.</strong></h2><p>Erweitern Sie Ihren Volkswagen ganz nach Ihren Wünschen: Wählen Sie aus zusätzlichen Paketen und praktischen Funktionen, die Ihren Alltag erleichtern und jede Fahrt noch angenehmer machen.</p><p><a href="../../de/besitzer-und-service/myvolkswagen/login.html" data-broken-link="true">Jetzt VW Connect kostenlos aktivieren</a></p></div></div></div></section>
+<section class="band" data-module="content-slider" id="s6" data-section="6"><div class="content-slider"><div><div><ul><li>Alle (10)</li><li>Mobile Online Dienste (2)</li><li>Upgrades (5)</li><li>Digitale Extras (1)</li><li>In-Car Apps (1)</li><li>Software 5.0 (1)</li></ul></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/cv001203pic-1x1.webp" alt="Ein Mann in einem Volkswagen bedient VW Connect Plus."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/VW%20Connect%20Plus/contentslidersection/1.cslider" data-broken-link="true">Details zu <strong>VW Connect Plus</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/cr001958pic-voice-assistant-1x1.webp" alt="Zwei Frauen benutzen den Sprachassistenten in einem VW Crafter."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Sprachassistent%20%22IDA%22/contentslidersection/2.cslider" data-broken-link="true">Mehr zu <strong>Sprachbedienung/Sprachassistent</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ic0660-acc-1x1.webp" alt="Illustration zeigt schematisch anhand eines VW ID.7 die Funktionsweise des Front Assist."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Automatische%20Distanzregelung%20ACC/contentslidersection/3.cslider" data-broken-link="true">Mehr zu <strong>Automatische Distanzregelung ACC</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/mu002899on-1x1.webp" alt="VW Multivan parkt vor modernen Gebäuden."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Fernlichtassistent%20%22Light%20Assist%22/contentslidersection/4.cslider" data-broken-link="true">Mehr zum <strong>Fernlichtassistenten "Light Assist"</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/connec1750342129299-ladeempfehlung-1x1.webp" alt="Ein Mädchen reicht ihrem Vater einen Cookie während er am Steuer ist."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Live-Empfehlungen/contentslidersection/5.cslider" data-broken-link="true">Mehr zu <strong>Live-Empfehlungen</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ib000817pic-air-conditioning-1x1.webp" alt="Klimaanlage „Air Care Climatronic“ im Innenraum eines VW"></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Klimaanlage%20%E2%80%9EAir%20Care%20Climatronic%E2%80%9C/contentslidersection/6.cslider" data-broken-link="true">Mehr zu <strong>„Air Care Climatronic“</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ca001683pic-ambient-lighting-effect-1x1.webp" alt="Blauer Ambientebeleuchtungseffekt im VW California."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Ambientebeleuchtung/contentslidersection/7.cslider" data-broken-link="true">Mehr zur <strong>Ambientebeleuchtung</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/as1446pic-1x1.webp" alt="Paar nutzt In-Car App Fahrzeugservice im VW Infotainment-System."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Fahrzeugservice/contentslidersection/8.cslider" data-broken-link="true">Mehr zu <strong>Fahrzeugservice</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/in-car-app-airconsole-16-9.webp" alt="Vater mit zwei Kindern im Volkswagen, die Kinder spielen mit der AirConsole."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/AirConsole%20-%20Gaming%20an%20Bord/contentslidersection/9.cslider" data-broken-link="true">Mehr zu <strong>AirConsole</strong></a></h3></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/wellne1776848896917image-wellness-screen-en-16-9-1.webp" alt="Wellness Screen in einem Volkswagen."></div><div><h3><a href="../../de/besitzer-und-service/digitale-extras.html/__cslider/Wellness/contentslidersection/10.cslider" data-broken-link="true">Mehr zu <strong>Wellness im ID. Buzz</strong></a></h3></div></div></div></section>
+<section class="band" data-module="single-column" id="s7" data-section="7"><h2><strong>So nutzen Sie Ihre Digitalen Extras</strong></h2><div class="single-column"><div><div><p>Alles, was Sie brauchen, ist nur wenige Klicks entfernt: Aktivieren Sie Ihre gewünschten Funktionen bequem per App oder direkt im Fahrzeug.</p></div></div></div><div class="teaser"><div><div><h3><strong>VW Connect in wenigen Schritten aktivieren</strong></h3><p>Mit VW Connect holen Sie Digitale Extras ganz einfach in Ihr Fahrzeug. Nach der Aktivierung stehen Ihnen alle passenden Funktionen direkt zur Verfügung.</p><p><strong><a href="../../de/besitzer-und-service/software-konnektivitaet-und-apps/vw-connect/aktivierung.html" data-broken-link="true">Jetzt VW Connect aktivieren</a></strong></p></div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/251212-vwn-enrollment-mod3-4-de-1.webp" alt="Grafische Darstellung von Volkswagen App, einem Lenkrad und zwei Volkswagen Fahrzeugen im Hintergrund."></div></div></div><div class="teaser light"><div><div><h3><strong>Die Volkswagen App</strong> - der digitale Begleiter für Ihren Volkswagen</h3><p>Mit der Volkswagen App greifen Sie bequem auf die digitalen Dienste rund um Ihren Volkswagen zu. Die App ist Voraussetzung, um diese zu aktivieren und Ihr Fahrzeug zu vernetzen. Über die App haben Sie Zugriff auf die Dienste von VW Connect, We Connect oder Car-Net und können zum Beispiel eine Routenplanung erstellen und den Fahrzeugstatus prüfen. Und mit We Charge laden und bezahlen Sie unterwegs besonders komfortabel.</p><p><strong><a href="https://apps.apple.com/de/app/id1517566572">Im App Store herunterladen</a></strong></p><p><strong><a href="https://play.google.com/store/apps/details?id=com.volkswagen.weconnect&amp;hl=de">Bei Google Play herunterladen</a></strong></p></div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/connec1723642099684image-woman-with-smartphone-at-window-ger-qrcode.webp" alt="Frau schaut auf ein Smartphone. Im Hintergrund ein roter Volkswagen. Rechts die Logos vom App Store und Google Play Store sowie ein QR Code dorthin."></div></div></div><div class="section-metadata"><div><div>anchor</div><div>Aktivierung</div></div><div><div>id</div><div>aktivierung</div></div></div></section>
+<section class="band" data-module="columns" id="s8" data-section="8"><h2><strong>Software &amp; Updates</strong></h2><div class="columns wide-first"><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/idsoft1765814635891image-display.png" alt="Infotainment-Display mit geöffneter Startseite und verschiedenen App-Kacheln."><p><sup>1</sup></p><p>1. Abbildung kann je nach Software-Version vom Auslieferungsstand abweichen.</p></div><div><h3>Aktuelle ID. Software 6</h3><p>Mit der neuesten ID. Software 6 profitieren Sie von zusätzlichen Funktionen, mehr Komfort und verbesserten Digitalen Extras in Ihrem Volkswagen.</p></div></div></div><div class="columns wide-last"><div><div><h3>Software- und Kartenupdates</h3><p>Über regelmäßige Software- und Kartenupdates erhalten Sie neue Funktionen, optimierte Services und aktuelle Karten für Ihr Navigationssystem. Bequem und einfach installiert.</p><p><a href="../../de/besitzer-und-service/digitale-extras/updates-fuer-software-karten-und-radio.html" data-broken-link="true">Mehr zu den Updates</a></p></div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/as1024-16x9.webp" alt="Eine Frau sitzt in einem VW mit einem Handy in der Hand,"></div></div></div><div class="single-column"><div><div><h3><strong>Smartphone und Fahrzeug clever verbinden</strong></h3></div></div></div><div class="columns wide-first"><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/am001498pic-vw-amarok-online-sprachbedienung-5x3.webp" alt="Ein Mann sitzt in einem VW Amarok und bedient ein Handy."></div><div><h3>App-Connect</h3><p>Mit App-Connect bringen Sie ausgewählte Smartphone-Apps wie Navigation, Musik oder Nachrichten direkt auf das Fahrzeugdisplay. Ganz einfach über Android Auto oder Apple CarPlay. So steuern Sie Ihre Lieblings-Apps bequem über das Infotainment-System Ihres Volkswagen.</p><p><a href="../../de/besitzer-und-service/digitale-extras/handy-und-fahrzeug-verbinden.html" data-broken-link="true">App-Connect im Überblick</a></p></div></div></div><div class="section-metadata"><div><div>anchor</div><div>Software &amp; Updates</div></div><div><div>id</div><div>software-und-updates</div></div></div></section>
+<section class="band" data-module="accordion" id="s9" data-section="9"><div class="accordion media"><div><div><p><strong>Weiterführende Informationen</strong></p></div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/as1508pic-digital-services-additional-info.webp" alt="VW Servicemitarbeiterin mit Headset am Computer."></div><div><h3>Haben Sie Fragen zu <strong>Apps und digitalen Dienste?</strong></h3><p>Haben Sie Fragen oder Feedback zu unseren digitalen Diensten oder Apps? Dann kontaktieren Sie uns gern telefonisch oder über unser Kontaktformular.</p><p><strong>So erreichen Sie uns:</strong></p><p><a href="tel:08004088800">0800-40 888 00</a></p><p>Unterstützt Ihr Telefonprovider diese Nummer nicht, rufen Sie bitte <a href="tel:+49%205363%209223300">+49 5363 9223300</a> an. Die Kosten richten sich nach dem jeweiligen Tarif Ihres Anbieters. Bei Anrufen aus dem Ausland können Roaming-Gebühren anfallen.</p><p>Wir sind für Sie da. Deutschlandweit. Von 7:00 Uhr - 23:00 Uhr, 7 Tage die Woche.</p><p><strong><a href="https://www.volkswagen.de/de/formulare/cic.html">Eine Anfrage stellen</a></strong></p></div></div></div></section>
+<section class="band" data-module="cards" id="s10" data-section="10"><h2><strong>Das könnte Sie auch interessieren</strong></h2><div class="cards links"><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/ib000661pic-stage.webp" alt="Kaffeepause für zwei Handwerker:innen in der Fahrerkabine eines VW Nutzfahrzeugs in den Bergen."></div><div><p><a href="../../de/besitzer-und-service/digitale-extras/index.html" data-broken-link="true">Digitale Extras</a></p><h3><strong>Finden Sie die passenden digitalen Dienste</strong> für Ihr Modell – einfach auswählen und direkt loslegen.</h3><p><a href="https://connect-shop.volkswagen.com/?intcmp=DE_DigitaleExtras">Dienste für Ihr Modell finden</a></p></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/am001498pic-vw-amarok-online-sprachbedienung-1x1.webp" alt="Person hinter dem Steuer eines Volkswagen mit einem Smartphone in der Hand."><p><sup>2</sup></p><p>2. Darstellung kann je nach App-Version und Software-Version des Fahrzeugs abweichen.</p></div><div><p><a href="../../de/besitzer-und-service/digitale-extras/index.html" data-broken-link="true">Digitale Extras</a></p><h3><strong>Verbinden Sie Ihr Smartphone ganz einfach mit Ihrem Volkswagen Nutzfahrzeug</strong> – für Musik, Navigation und smarte Funktionen direkt auf dem Infotainment-System.</h3><p><a href="../../de/besitzer-und-service/digitale-extras/handy-und-fahrzeug-verbinden.html" data-broken-link="true">Mehr zu App-Connect</a></p></div></div><div><div><img src="https://content.da.live/aemcoder/0c262195/media/de-besitzer-und-service-digitale-extras/motiv-05-connectpro-v6-1x1.webp" alt="Connect Pro Boxenstopp Team wertet Daten am Bildschirm aus."></div><div><p><a href="../../de/connect-pro-dienste.html" data-broken-link="true">Connect Pro Dienste</a></p><h3><strong>Connect Pro&#8288;<sup>3</sup></strong></h3><p><a href="../../de/connect-pro-dienste/connect-pro/index.html" data-broken-link="true">Mehr zu Connect Pro</a></p></div></div></div></section>
+<section class="band" data-module="action-bar" id="s11" data-section="11"><div class="action-bar release"><div><div><p><strong><a href="https://connect-shop.volkswagen.com/landingPage">:share-android: Dienste für Ihr Modell finden</a></strong></p></div></div><div><div><p><a href="https://www.myvolkswagen.net/">:profile: VW Connect kostenlos aktivieren</a></p></div></div></div><div class="footnotes"><div><div>3.</div><div><p>Die Nutzung des Connect Pro Portals ist für Sie kostenfrei. Ausgewählte Services können bei Aktivierung kostenpflichtig sein. Die Verfügbarkeit von Connect Pro und der Dienste hängt von Land, Modell, Modelljahr, Ausstattung und Software-Version des Fahrzeugs ab. Mehr unter „Fragen und Antworten“ auf <a href="../../de/connect-pro-dienste.html" data-broken-link="true">volkswagen-nutzfahrzeuge.de/uptime</a>.</p></div></div></div><div class="metadata"><div><div>title</div><div>Digitale Extras für Ihren Volkswagen</div></div><div><div>description</div><div>Alles zu digitalen Extras für Ihren Volkswagen: VW Connect, Upgrades, Updates, Funktionen und Infos rund um die Nutzung und Aktivierung.</div></div></div></section>
+</main>
+
+<footer class="footer">
+ <div class="footer__wrap">
+  <div class="footer__body">
+   <div class="footer__main">
+    <nav><h2>Über Volkswagen</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-newsroom.com/de"><span>News</span></a></li>
+     <li><a class="footer__link" href="../../de/unternehmen.html"><span>Unternehmen</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-karriere.de/de.html"><span>Karriere</span></a></li>
+     <li><a class="footer__link" href="../../de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html" data-broken-link="true"><span>Großkunden</span></a></li>
+     <li><a class="footer__link" href="../../de/unternehmen/erklaerung-zur-barrierefreiheit.html"><span>Erklärung zur Barrierefreiheit</span></a></li>
+    </ul></nav>
+    <nav><h2>Konzern</h2><ul>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de"><span>Volkswagen Konzern</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/investoren-15766"><span>Investor Relations</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-group.com/de/integritaet-und-compliance-15705"><span>Compliance im Konzern</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/kontakt-cyber-security.html"><span>Kontakt Cyber Security</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen.de/de.sso.html"><span>Volkswagen PKW</span></a></li>
+    </ul></nav>
+    <nav><h2>Social Media</h2><ul>
+     <li><a class="footer__link" href="https://www.facebook.com/VolkswagenNutzfahrzeuge"><span>Facebook</span></a></li>
+     <li><a class="footer__link" href="https://www.instagram.com/volkswagen_nutzfahrzeuge"><span>Instagram</span></a></li>
+     <li><a class="footer__link" href="http://www.youtube.com/c/vwnutzfahrzeuge"><span>YouTube</span></a></li>
+     <li><a class="footer__link" href="https://www.tiktok.com/@volkswagen_nutzfahrzeuge"><span>TikTok</span></a></li>
+     <li><a class="footer__link" href="https://www.linkedin.com/company/volkswagen-commercial-vehicles-/"><span>LinkedIn</span></a></li>
+    </ul></nav>
+   </div>
+   <nav class="footer__bottom" aria-label="Zusätzliche Navigation im Seitenfuß">
+    <div class="footer__lang"><nav aria-label="Sprache wechseln"></nav></div>
+    <ul class="footer__legal">
+     <li><a class="footer__link" href="../../de/rechtliches/impressum.html"><span>Impressum</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/nutzungsbedingungen.html"><span>Nutzungsbedingungen</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/datenschutzerklaerungen.html"><span>Datenschutzerklärungen</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/cookie.html"><span>Cookie-Richtlinie</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/lizenzhinweise-dritter.html"><span>Lizenzhinweise Dritter</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/digital-service-act.html"><span>Angaben zum Digital Service Act (DSA)</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/eu-data-act.html"><span>EU Data Act</span></a></li>
+     <li><a class="footer__link" href="../../de/rechtliches/produktsicherheitsinformationen.html"><span>Produktsicherheitsinformationen</span></a></li>
+     <li><a class="footer__link" href="../../de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html" data-broken-link="true"><span>Rückrufe</span></a></li>
+     <li><a class="footer__link" href="../../de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html" data-broken-link="true"><span>Vorschriften</span></a></li>
+     <li><a class="footer__link" href="https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/hilfe-und-dialogcenter.html" data-broken-link="true"><span>Kontakt</span></a></li>
+     <li><a class="footer__link" href="../../de/haendlersuche.html"><span>Händlersuche</span></a></li>
+     <li><a class="footer__link" href="../../de/kontakt/newsletter.html"><span>Newsletter</span></a></li>
+     <li><a class="footer__link is-withdraw" href="../../de/formulare/withdrawal.html" data-broken-link="true"><span>VERTRAG WIDERRUFEN</span></a></li>
+    </ul>
+   </nav>
+   <div class="footer__copy"><div><div>© Volkswagen 2026</div></div></div>
+  </div>
+  <div class="footer__discl">
+   <section>
+    <h2>Disclaimer von Volkswagen AG</h2>
+    <div class="footer__discl-list">
+     <ol>
+      <li><span>1.</span><div>Die Anmeldung und Nutzung des Connect Pro Portals ist für Sie kostenfrei. Ausgewählte Services können bei Aktivierung kostenpflichtig sein. Bitte beachten Sie, dass die Verfügbarkeit von Connect Pro und der einzelnen Dienste von Land, Modell, Modelljahr, Ausstattung und Softwareversion des Fahrzeugs abhängt. Eine Übersicht mit den von Connect Pro unterstützten Fahrzeugmodellen finden Sie unter „<a href="https://connect-pro.io/de/?open=faq"><span>Fragen und Antworten</span></a>“. Zur Verfügung stehen ausgewählte Dienste der Pakete VW Connect / We Connect und VW Connect Plus / We Connect Plus. Weitere Informationen zu den Voraussetzungen einer Nutzung dieser Dienste und deren Inhalte finden Sie im Abschnitt „<a href="https://connect-pro.io/de/?open=legal"><span>Rechtliches</span></a>“. Eine gleichzeitige Nutzung von Connect Pro (mit ONE <span class="nb">Business</span> ID) und VW Connect bzw. VW Connect Plus (mit <span class="nb">Volkswagen</span> ID) ist aus rechtlichen Gründen nur für den ID. <span class="nb">Buzz</span> erlaubt. Für alle anderen Fahrzeugmodelle ist eine gleichzeitige Nutzung von geschäftlichen und privaten Funktionen nicht zulässig.</div></li>
+      <li><span>2.</span><div>Die Markteinführung von Proactive Service erfolgt in Deutschland sukzessive ab Q4/2026.</div></li>
+     </ol>
+     <ol>
+      <li><span></span><div>Die in dieser Darstellung gezeigten Fahrzeuge und Ausstattungen können in einzelnen Details vom aktuellen deutschen Lieferprogramm abweichen. Abgebildet sind teilweise Sonderausstattungen der Fahrzeuge gegen Mehrpreis.<br>Bitte beachten Sie auch unseren Konfigurator für eine Übersicht der aktuell verfügbaren Modelle und Ausstattungen.<br><br>Die angegebenen Verbrauchs- und Emissionswerte beziehen sich nicht auf ein einzelnes Fahrzeug und sind nicht Bestandteil des Angebots, sondern dienen allein Vergleichszwecken zwischen den verschiedenen Fahrzeugtypen. Zusatzausstattungen und Zubehör (Anbauteile, Reifenformat usw.) können relevante Fahrzeugparameter, wie <span class="nb">z.&nbsp;B.</span> Gewicht, Rollwiderstand und Aerodynamik verändern und neben Witterungs- und Verkehrsbedingungen sowie dem individuellen Fahrverhalten den Kraftstoffverbrauch, den Stromverbrauch, die CO₂-Emissionen&nbsp;und die Fahrleistungswerte eines Fahrzeugs beeinflussen.<br><br>Weitere Informationen zum offiziellen Kraftstoffverbrauch und den offiziellen spezifischen CO₂-Emissionen&nbsp;neuer Personenkraftwagen können dem „Leitfaden über den Kraftstoffverbrauch, die CO₂-Emissionen&nbsp;und den Stromverbrauch neuer Personenkraftwagen“ entnommen werden, der an allen Verkaufsstellen und bei der DAT Deutsche Automobil Treuhand GmbH, Hellmuth-Hirth-Str. 1, D-73760 Ostfildern oder unter <a href="https://www.dat.de/co2"><span>www.dat.de/co2</span></a> erhältlich ist.</div></li>
+     </ol>
+    </div>
+   </section>
+  </div>
+ </div>
+</footer>
+<script>
+/* Minimal prototype JS (logged): topbar scroll-state morph + in-page anchor row with scroll-spy, floating action bar
+   reveal (fixed chrome, recreation-procedure § Fixed and sticky chrome), accordion + "Mehr anzeigen" toggles,
+   video play/pause (interaction parity). Observed on live 2026-12-07 (stardust/replica/motion/<slug>-live.json). */
+(function(){
+  /* header: observed 3-state machine — top (64px, transparent) until the stage has scrolled away (restore observed
+     between y 500 and 800, the stage ends at 765); scrolling down: white bar slid -64px keeping the 53px anchor row;
+     scrolling up: full 117px header; transform 0.3s (source). Scroll-spy marks the current anchor. */
+  var tb=document.getElementById('topbar'), st=document.getElementById('connect-pro'), last=window.scrollY;
+  var links=[].slice.call(document.querySelectorAll('.topbar__anchors a')), cur=document.querySelector('.topbar__anchors-cur');
+  function th(){return st?st.offsetTop+st.offsetHeight:800;}
+  function spy(){var y=window.scrollY+120, on=null;links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t&&t.getBoundingClientRect().top+window.scrollY<=y)on=a;});
+    links.forEach(function(a){a.setAttribute('aria-current',a===on?'true':'false');});if(on&&cur)cur.textContent=on.textContent;}
+  /* floating action bar: observed — its visually-hidden panel wrapper is released past y 300–400 on the way down and
+     re-hidden at the top; the bar fades/slides in (opacity + translateY 104px, 400 ms linear). */
+  var fab=document.getElementById('fab'), FAB=350;
+  function onScroll(){var y=window.scrollY;
+    if(y<=th()){tb.classList.remove('topbar--scrolled','topbar--hidden');}
+    else{tb.classList.add('topbar--scrolled');if(y>last)tb.classList.add('topbar--hidden');else if(y<last)tb.classList.remove('topbar--hidden');spy();}
+    if(fab){if(y>FAB&&y>last)fab.classList.add('is-shown');else if(y<=FAB)fab.classList.remove('is-shown');}
+    last=y;}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  /* accordion: one item open at a time; the head toggles its body */
+  document.querySelectorAll('.acc__head').forEach(function(h){h.addEventListener('click',function(){var it=h.closest('.acc__item');var o=!it.classList.contains('is-open');
+    it.parentNode.querySelectorAll('.acc__item.is-open').forEach(function(x){x.classList.remove('is-open');x.querySelector('.acc__body').hidden=true;x.querySelector('.acc__head').setAttribute('aria-expanded','false');});
+    if(o){it.classList.add('is-open');it.querySelector('.acc__body').hidden=false;h.setAttribute('aria-expanded','true');}});});
+  /* "Mehr anzeigen (2)": reveals the items past the fourth, then hides itself */
+  document.querySelectorAll('.acc__morebtn').forEach(function(b){b.addEventListener('click',function(){var a=b.closest('.acc');a.classList.add('is-all');
+    a.querySelectorAll('.acc__item--more .acc__head').forEach(function(x){x.removeAttribute('tabindex');});b.closest('.acc__more').hidden=true;});});
+  /* video: play/pause from the toolbar button or a click on the frame */
+  document.querySelectorAll('.vp').forEach(function(f){var v=f.querySelector('video'), b=f.querySelector('.vp__btn');
+    function t(){if(v.paused){v.play();b.setAttribute('aria-label','Video pausieren');}else{v.pause();b.setAttribute('aria-label','Video starten');}}
+    b.addEventListener('click',t);f.querySelector('.vp__shade').addEventListener('click',t);
+    /* toolbar: observed fade (fadeClassName enter/exit, opacity 0.3s) — hidden 3 s after the last pointer move while playing */
+    var idle=null;function wake(){f.classList.remove('is-idle');clearTimeout(idle);if(!v.paused)idle=setTimeout(function(){f.classList.add('is-idle');},3000);}
+    f.addEventListener('mousemove',wake);v.addEventListener('play',wake);v.addEventListener('pause',wake);});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+{
+  "a": "stardust/replica/gates/all-360/de-california-welt-california-magazin-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-california-welt-california-magazin-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8577,
+    "mode": "overlap"
+  },
+  "heightDelta": 189,
+  "differingPixels": 892471,
+  "pct": 31.2,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-california-welt-california-magazin-html/diff.png",
+  "masks": [
+    {
+      "yA": 12,
+      "h": 416,
+      "yB": 12
+    },
+    {
+      "yA": 6012,
+      "h": 216,
+      "yB": 6012
+    }
+  ],
+  "maskedRows": 632,
+  "textPct": 30.13,
+  "textBoxes": 169,
+  "textPixels": 570086,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 7.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 30.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 38.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 44.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 71.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 63.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 60.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 32.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 40
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 35.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 43.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 3
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3.5
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 8
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 9.3
+    },
+    {
+      "y0": 8500,
+      "y1": 8577,
+      "pct": 4.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 26.25,
+    "differingPixels": 780955,
+    "compared": {
+      "width": 360,
+      "height": 8264,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 774,
+        "shift": 128,
+        "cumulative": 128
+      },
+      {
+        "y": 859,
+        "shift": -1,
+        "cumulative": 127
+      },
+      {
+        "y": 1077,
+        "shift": 1,
+        "cumulative": 128
+      },
+      {
+        "y": 1130,
+        "shift": -1,
+        "cumulative": 127
+      },
+      {
+        "y": 1295,
+        "shift": 1,
+        "cumulative": 128
+      },
+      {
+        "y": 3847,
+        "shift": -128,
+        "cumulative": 0
+      },
+      {
+        "y": 6396,
+        "shift": -189,
+        "cumulative": -189
+      }
+    ],
+    "maxOffset": 189,
+    "totalShift": 449,
+    "insertedRows": 130,
+    "deletedRows": 319,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 12,
+        "unaligned": 2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 23.8,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.3,
+        "unaligned": 30.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1,
+        "unaligned": 38.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 23.5,
+        "unaligned": 44.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 57.8,
+        "unaligned": 71.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 57.7,
+        "unaligned": 63.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 69.4,
+        "unaligned": 60.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 32.3,
+        "unaligned": 32.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 40,
+        "unaligned": 40
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 35.2,
+        "unaligned": 35.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 43.1,
+        "unaligned": 43.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 39.9,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 17,
+        "unaligned": 3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.1,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.2,
+        "unaligned": 8
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.7,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 8500,
+        "y1": 8766,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-california-welt-california-magazin-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 88,
+    "totalShift": 449,
+    "pass": false
+  },
+  "reason": "pixel aligned 26.25% (unaligned 31.2%) > 10%",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.09%)"
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "social-links",
+  "title": "Social links",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".social-links .social-links-head",
+      "description": "centred bold band head"
+    },
+    {
+      "part": "list",
+      "selector": ".social-links .social-links-list",
+      "description": "centred row of round icon links"
+    },
+    {
+      "part": "link",
+      "selector": ".social-links .social-links-link",
+      "description": "40px circle, 1px ink border, network icon by host; link text visually hidden",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "head",
+      "type": "text",
+      "part": "head",
+      "description": "row [paragraph]"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "part": "link",
+      "description": "row [list of links to the social profiles]",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "part": "link",
+          "description": "profile link; text = network name"
+        }
+      ]
+    }
+  ]
+}

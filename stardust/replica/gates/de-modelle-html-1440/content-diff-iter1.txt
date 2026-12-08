@@ -1,0 +1,42 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 135 text nodes — 0 headings, 0 eyebrows, 8 CTAs, 127 body; 22 img
+  build: 135 text nodes — 21 headings, 0 eyebrows, 8 CTAs, 106 body; 22 img
+  editable texts (outermost h*/p/ul/ol): source 23 / build 23
+  attributes (placeholder/aria-label/title): source 30 / build 30; icons: source 12 / build 12
+  accepted (invisible, nothing lost): 12 SAME IMAGE — "#main ↔ 0 0 24 24 / 1 shape(s)", "#main ↔ 0 0 24 24 / 1 shape(s)", "#main ↔ 0 0 24 24 / 1 shape(s)", "#main ↔ 0 0 24 24 / 1 shape(s)" …
+root "header"
+  source: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  build: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 2 / build 2
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 5 / build 5
+root "footer"
+  source: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  build: 37 text nodes — 4 headings, 0 eyebrows, 30 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+
+Findings: 21 (21 structural 🔴)
+Tiers: looks-same 🔴 21 · nothing-lost 🟡 0 · accepted 🟢 12 (owner 0, auto 12) · advisory 0
+  🔴 ROLE SWAP [main]: "Der neue Caddy" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der ID. Buzz" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der neue Multivan" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der ID. California Cruise" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der neue Caddy California" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der neue California" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der Grand California" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der Caravelle" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der e-Caravelle" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der Transporter Kombi" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der e-Transporter Kombi" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der neue Caddy Cargo / Caddy Flexible" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der ID. Buzz Cargo" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der Transporter Kasten" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der e-Transporter Kasten" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der Crafter" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der Amarok" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der Transporter Pritsche DoKa" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Der e-Transporter Pritsche DoKa" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Auf- und Umbaulösungen mit Partner" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [main]: "Taxi / Funkmietwagen" is a body in the source but a heading in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.

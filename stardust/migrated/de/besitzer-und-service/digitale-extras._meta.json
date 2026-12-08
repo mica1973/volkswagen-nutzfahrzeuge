@@ -1,0 +1,233 @@
+{
+  "slug": "de-besitzer-und-service-digitale-extras-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "teaser",
+    "content-slider",
+    "columns",
+    "accordion",
+    "cards",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Digitale Extras für Ihren Volkswagen",
+    "description": "Alles zu digitalen Extras für Ihren Volkswagen: VW Connect, Upgrades, Updates, Funktionen und Infos rund um die Nutzung und Aktivierung.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Digitale Extras für Ihren Volkswagen",
+    "description": "Alles zu digitalen Extras für Ihren Volkswagen: VW Connect, Upgrades, Updates, Funktionen und Infos rund um die Nutzung und Aktivierung.",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html"
+  },
+  "migratedAt": "2026-12-08T00:39:05Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "79553fefe05c",
+  "sourceProposedSha": "4c4270a261c7",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/besitzer-und-service/digitale-extras.html: strings 83, missing 0 | h 39→36 li 18→15 a 88→42; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-besitzer-und-service-digitale-extras-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "aligned 2.40% (unaligned 16.19%), offsets 155px, height delta -49px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 4.16% (unaligned 16.20%), offsets 209px, height delta 9px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 7 P2 (delivery-lint --path /de/besitzer-und-service/digitale-extras)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-besitzer-und-service-digitale-extras/k-1730-008-vw-connectivity-video-succinctly-describes-the-possibilitie.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Fahrzeugstatus/sectiongroup/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Parkposition/sectiongroup/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Verriegeln%20und%20Entriegeln/sectiongroup/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Laden/sectiongroup/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Klimatisierung%20in%20Ihrem%20E-Fahrzeug/sectiongroup/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Service-Terminplanung/sectiongroup/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Fahrzeugzustandsbericht/sectiongroup/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Over-the-Air%20Updates/sectiongroup/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/myvolkswagen/login.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/VW%20Connect%20Plus/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Sprachassistent%20%22IDA%22/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Automatische%20Distanzregelung%20ACC/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Fernlichtassistent%20%22Light%20Assist%22/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Live-Empfehlungen/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Klimaanlage%20%E2%80%9EAir%20Care%20Climatronic%E2%80%9C/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Ambientebeleuchtung/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Fahrzeugservice/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/AirConsole%20-%20Gaming%20an%20Bord/contentslidersection/9.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras.html/__cslider/Wellness/contentslidersection/10.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/vw-connect/aktivierung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras/updates-fuer-software-karten-und-radio.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras/handy-und-fahrzeug-verbinden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/digitale-extras",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/digitale-extras",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/digitale-extras/handy-und-fahrzeug-verbinden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/connect-pro-dienste/connect-pro",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/besitzer-und-service/digitale-extras.html",
+  "outputPathDefault": null,
+  "sidecar": "de/besitzer-und-service/digitale-extras._meta.json",
+  "driverVersion": "1"
+}

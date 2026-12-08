@@ -1,0 +1,190 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-kontakt-hilfe-und-dialogcenter-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-kontakt-hilfe-und-dialogcenter-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5221,
+    "mode": "overlap"
+  },
+  "heightDelta": 221,
+  "differingPixels": 898011,
+  "pct": 11.94,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-kontakt-hilfe-und-dialogcenter-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.78,
+  "textBoxes": 144,
+  "textPixels": 795978,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 13.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 21.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 46.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 33
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5221,
+      "pct": 5.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.91,
+    "differingPixels": 384893,
+    "compared": {
+      "width": 1440,
+      "height": 5442,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2468,
+        "shift": -126,
+        "cumulative": -126
+      },
+      {
+        "y": 3186,
+        "shift": -71,
+        "cumulative": -197
+      },
+      {
+        "y": 3934,
+        "shift": -1,
+        "cumulative": -198
+      },
+      {
+        "y": 4447,
+        "shift": -23,
+        "cumulative": -221
+      }
+    ],
+    "maxOffset": 221,
+    "totalShift": 221,
+    "insertedRows": 0,
+    "deletedRows": 221,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 7.9,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 19.8,
+        "unaligned": 13.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 16,
+        "unaligned": 21.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 2.1,
+        "unaligned": 46.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.8,
+        "unaligned": 33
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5442,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-kontakt-hilfe-und-dialogcenter-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 221,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 221px total — −126px at y=2468, −71px at y=3186, −1px at y=3934, −23px at y=4447 (bound 54px)"
+}

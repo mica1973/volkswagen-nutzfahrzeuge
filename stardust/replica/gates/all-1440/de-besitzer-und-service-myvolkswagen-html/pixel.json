@@ -1,0 +1,174 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-besitzer-und-service-myvolkswagen-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-besitzer-und-service-myvolkswagen-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4896,
+    "mode": "overlap"
+  },
+  "heightDelta": -152,
+  "differingPixels": 1133291,
+  "pct": 16.07,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-besitzer-und-service-myvolkswagen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.8,
+  "textBoxes": 193,
+  "textPixels": 955528,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 18.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 18.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 25.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 17.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 41
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 24.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3
+    },
+    {
+      "y0": 4500,
+      "y1": 4896,
+      "pct": 6.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.7,
+    "differingPixels": 414644,
+    "compared": {
+      "width": 1440,
+      "height": 5048,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1503,
+        "shift": 32,
+        "cumulative": 32
+      },
+      {
+        "y": 2438,
+        "shift": 40,
+        "cumulative": 72
+      },
+      {
+        "y": 3884,
+        "shift": 80,
+        "cumulative": 152
+      }
+    ],
+    "maxOffset": 152,
+    "totalShift": 152,
+    "insertedRows": 152,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 18.1,
+        "unaligned": 18.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.6,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.5,
+        "unaligned": 18.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 10.2,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 17.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 41
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 13.8,
+        "unaligned": 24.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 3
+      },
+      {
+        "y0": 4500,
+        "y1": 4896,
+        "pct": 0,
+        "unaligned": 6.1
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-besitzer-und-service-myvolkswagen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 152,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 152px total — +32px at y=1503, +40px at y=2438, +80px at y=3884 (bound 49px)"
+}

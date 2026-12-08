@@ -1,0 +1,104 @@
+{
+  "slug": "de-promo-multistop-pathfinder-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "teaser",
+    "default-content"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Multistop Pathfinder | Volkswagen Nutzfahrzeuge",
+    "description": "Erfahren Sie hier alles über den neuen Multistop Pathfinder, die zukunftsweisende Auslieferungs-Lösung für die KEP-Branche von Volkswagen Nutzfahrzeuge.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Multistop Pathfinder | Volkswagen Nutzfahrzeuge",
+    "description": "Erfahren Sie hier alles über den neuen Multistop Pathfinder, die zukunftsweisende Auslieferungs-Lösung für die KEP-Branche von Volkswagen Nutzfahrzeuge.",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/promo/multistop-pathfinder.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "691a8a505d9d",
+  "sourceProposedSha": "e5276c6f6c6e",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/promo/multistop-pathfinder.html: strings 64, missing 0 | h 20→20 li 35→26 a 7→7; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-promo-multistop-pathfinder-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: units off 0 hidden 0 missing 3 — aligned 3.22% (unaligned 10.17%), offsets 175px, height delta -7px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: units off 0 hidden 0 missing 3 — aligned 3.75% (unaligned 12.18%), offsets 161px, height delta -23px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 2 P2 (delivery-lint --path /de/promo/multistop-pathfinder)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-promo-multistop-pathfinder/multistop-pathfinder-touren-und-routenplanung-eng-hd-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/promo/multistop-pathfinder/release-notes.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/promo/multistop-pathfinder.html",
+  "outputPathDefault": null,
+  "sidecar": "de/promo/multistop-pathfinder._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,74 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T07:15:59.870Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/fahrzeugabholung.html",
+  "width": 360,
+  "vh": 900,
+  "height": 12391,
+  "settle": true,
+  "chunks": 14,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 23,
+    "intervals": 4,
+    "chains": 19,
+    "delays": [
+      2000,
+      2500,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 12391,
+    "pct": 0.07,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    12391,
+    12391
+  ],
+  "noiseFloor": 0.82,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4112,
+      "h": 576,
+      "pct": 55.5
+    }
+  ],
+  "variableShare": 4.65,
+  "maskArg": "4112:576",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-08T07:16:49.601Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

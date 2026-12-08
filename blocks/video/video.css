@@ -1,0 +1,120 @@
+/* video — brand video beside copy (source: two-columns 8|16 with video-with-focal-point) */
+.video .video-layout {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  row-gap: 20px;
+  max-width: 2560px;
+  margin: auto;
+}
+
+.video .video-copy,
+.video .video-media {
+  grid-column: 1 / -1;
+  padding-inline: var(--g2);
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.video .video-copy strong {
+  font-weight: 700;
+}
+
+.video .video-copy h3 {
+  font-family: var(--font-text);
+  font-size: 1.17em;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
+.video .video-copy * + p {
+  margin-top: var(--s100);
+}
+
+.video .video-copy .video-link {
+  margin-top: var(--s100);
+}
+
+.video .video-player {
+  position: relative;
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #000;
+}
+
+.video .video-player video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.video .video-bar {
+  position: absolute;
+  bottom: 10px;
+  left: 9px;
+}
+
+.video .video-bar button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 60px;
+  background: var(--c-overlay);
+  color: var(--c-white);
+  cursor: pointer;
+}
+
+@media (width >= 1280px) {
+  .video.has-copy .video-copy {
+    grid-column: 1 / 9;
+    padding-inline: var(--g2) 0;
+  }
+
+  .video.has-copy .video-media {
+    grid-column: 9 / -1;
+    padding-inline: var(--g1) var(--g2);
+  }
+}
+
+@media (width >= 2560px) {
+  .video.has-copy .video-copy {
+    padding-inline-start: var(--g3);
+  }
+
+  .video.has-copy .video-media {
+    padding-inline-end: var(--g3);
+  }
+}
+
+/* section-group head (foundation request: canon .sg__head not lifted) — scoped override */
+main .section:has(.video) > .default-content-wrapper {
+  padding-inline: var(--g2);
+}
+
+main .section:has(.video) > .default-content-wrapper h2 {
+  color: var(--c-ink);
+  font-size: var(--fs-h1);
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+main .section:has(.video) > .default-content-wrapper strong {
+  font-weight: 700;
+}
+
+main .section:has(.video) > div + div {
+  margin-top: var(--s130);
+}
+
+@media (width >= 1280px) {
+  main .section:has(.video) > .default-content-wrapper {
+    padding-inline: var(--g4);
+  }
+}

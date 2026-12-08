@@ -1,0 +1,233 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-unternehmen-75-jahre-bulli-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-unternehmen-75-jahre-bulli-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6671,
+    "mode": "overlap"
+  },
+  "heightDelta": -100,
+  "differingPixels": 2340167,
+  "pct": 24.36,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-unternehmen-75-jahre-bulli-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 20.46,
+  "textBoxes": 166,
+  "textPixels": 1073566,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 82.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 48.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 17.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 21.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 31.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 28.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 25.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 12.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 28.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 9.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 4
+    },
+    {
+      "y0": 6500,
+      "y1": 6671,
+      "pct": 5.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 12.34,
+    "differingPixels": 1203491,
+    "compared": {
+      "width": 1440,
+      "height": 6773,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 916,
+        "shift": 20,
+        "cumulative": 20
+      },
+      {
+        "y": 5252,
+        "shift": 1,
+        "cumulative": 21
+      },
+      {
+        "y": 5755,
+        "shift": 80,
+        "cumulative": 101
+      },
+      {
+        "y": 5958,
+        "shift": -1,
+        "cumulative": 100
+      },
+      {
+        "y": 6409,
+        "shift": 1,
+        "cumulative": 101
+      },
+      {
+        "y": 6492,
+        "shift": -1,
+        "cumulative": 100
+      }
+    ],
+    "maxOffset": 101,
+    "totalShift": 104,
+    "insertedRows": 102,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 82.9,
+        "unaligned": 82.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 50.1,
+        "unaligned": 48.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.2,
+        "unaligned": 17.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.6,
+        "unaligned": 21.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 31.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.1,
+        "unaligned": 28.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 4.4,
+        "unaligned": 25.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.2,
+        "unaligned": 12.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.7,
+        "unaligned": 28.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 14,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.7,
+        "unaligned": 4
+      },
+      {
+        "y0": 6500,
+        "y1": 6671,
+        "pct": 0,
+        "unaligned": 5.1
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-unternehmen-75-jahre-bulli-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 67,
+    "totalShift": 104,
+    "pass": false
+  },
+  "reason": "pixel aligned 12.34% (unaligned 24.36%) > 10%"
+}

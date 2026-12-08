@@ -1,0 +1,13 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/impressum.html (live side from cache stardust/replica/gates/de-rechtliches-impressum-html-360/chrome-live.json, probed 2026-12-07T13:55:34.328Z — delete the file to re-probe)
+  build: http://localhost:8791/de-rechtliches-impressum-html-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 5/5 icons
+  region live:  header.sc-jaXxmE.eHRrMG[role=banner] — [role=banner] landmark, box 0,0 360×65; selector #reactmount > div > div > div > div:nth-of-type(1) > div > div > header
+  region build: header.topbar[role=banner] — [role=banner] landmark, box 0,0 360×65; selector #topbar > header
+
+■ footer: ✓ parity — 37 paired of 37/37 texts, 0/0 icons
+  region live:  footer.footer__StyledFooter-sc-2e7c1bdb-4.jENspw — outermost <footer>, box 0,1856 360×2196; selector #reactmount > div > div > div > div:nth-of-type(2) > footer
+  region build: footer.footer — outermost <footer>, box 0,1856 360×2196; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

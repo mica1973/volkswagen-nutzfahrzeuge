@@ -1,0 +1,195 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-id-buzz-storys-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-id-buzz-storys-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5040,
+    "mode": "overlap"
+  },
+  "heightDelta": -744,
+  "differingPixels": 3322476,
+  "pct": 45.78,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-id-buzz-storys-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 37.07,
+  "textBoxes": 179,
+  "textPixels": 774661,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 48.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 31.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21.5
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 36.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 59.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 51.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 41.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 64.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 77.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 28.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5040,
+      "pct": 0.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 43.13,
+    "differingPixels": 3592275,
+    "compared": {
+      "width": 1440,
+      "height": 5784,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 896,
+        "shift": 53,
+        "cumulative": 53
+      },
+      {
+        "y": 1082,
+        "shift": 16,
+        "cumulative": 69
+      },
+      {
+        "y": 2988,
+        "shift": 128,
+        "cumulative": 197
+      },
+      {
+        "y": 4252,
+        "shift": 203,
+        "cumulative": 400
+      },
+      {
+        "y": 5040,
+        "shift": 344,
+        "cumulative": 744
+      }
+    ],
+    "maxOffset": 744,
+    "totalShift": 744,
+    "insertedRows": 744,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 48.8,
+        "unaligned": 48.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 38.1,
+        "unaligned": 31.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.9,
+        "unaligned": 21.5
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 17.4,
+        "unaligned": 36.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 55.8,
+        "unaligned": 59.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 73.5,
+        "unaligned": 51.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 27.7,
+        "unaligned": 41.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 54.3,
+        "unaligned": 64.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 59,
+        "unaligned": 77.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.5,
+        "unaligned": 28.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5040,
+        "pct": 89.9,
+        "unaligned": 0.7
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-id-buzz-storys-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 50,
+    "totalShift": 744,
+    "pass": false
+  },
+  "reason": "pixel aligned 43.13% (unaligned 45.78%) > 10%"
+}

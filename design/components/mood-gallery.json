@@ -1,0 +1,97 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "mood-gallery",
+  "title": "Mood gallery",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "mg-2",
+      "class": "mg-2"
+    },
+    {
+      "name": "mg-3",
+      "class": "mg-3"
+    },
+    {
+      "name": "mg-4",
+      "class": "mg-4"
+    },
+    {
+      "name": "mg-5",
+      "class": "mg-5"
+    },
+    {
+      "name": "right",
+      "class": "right",
+      "description": "program 3-item mosaic: row 1 wide + narrow at 2:1, third item right half of row 2 at 3:2"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".mood-gallery .mood-gallery-list",
+      "description": "mosaic from 960px shaped by item count (mg-2..mg-5); swipe slider below"
+    },
+    {
+      "part": "item",
+      "selector": ".mood-gallery .mood-gallery-item",
+      "description": "image or cinemagraph",
+      "repeats": true
+    },
+    {
+      "part": "media",
+      "selector": ".mood-gallery .mood-gallery-media",
+      "description": "rounded, cover"
+    },
+    {
+      "part": "zoom",
+      "selector": ".mood-gallery .mood-gallery-zoom",
+      "description": "full-cover button on image items (label = alt), opens the gallery layer"
+    },
+    {
+      "part": "layer",
+      "selector": ".mood-gallery .mood-gallery-layer",
+      "description": "modal dialog with the enlarged image"
+    },
+    {
+      "part": "disclaimer",
+      "selector": ".mood-gallery .mood-gallery-discl",
+      "description": "footnote lines over the media"
+    },
+    {
+      "part": "dots",
+      "selector": ".mood-gallery .mood-gallery-lentils",
+      "description": "slider dots below 960px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "part": "item",
+      "description": "one row per item, reading order",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "media",
+          "description": "picture (alt labels the zoom button)"
+        },
+        {
+          "name": "video",
+          "type": "link",
+          "part": "media",
+          "description": ".mp4 link = muted looping cinemagraph; link text = accessible description"
+        },
+        {
+          "name": "disclaimer",
+          "type": "richtext",
+          "part": "disclaimer",
+          "description": "\"<sup>n</sup>\" refs and \"n. text\" lines"
+        }
+      ]
+    }
+  ]
+}

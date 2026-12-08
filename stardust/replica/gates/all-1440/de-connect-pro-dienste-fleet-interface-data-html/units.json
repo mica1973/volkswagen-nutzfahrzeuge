@@ -1,0 +1,1162 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T08:43:06.704Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/fleet-interface-data.html",
+  "at": "2026-12-08T02:28:53.391Z",
+  "docH": 7407
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/connect-pro-dienste/fleet-interface-data",
+  "at": "2026-12-08T08:43:06.632Z",
+  "docH": 7487
+ },
+ "results": [
+  {
+   "sel": "[data-testid=\"teaser-item-container\"] > *=.cards.text-teasers .cards-card",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 230
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 230,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:voll integriert",
+       "role": "heading",
+       "text": "voll integriert",
+       "edsText": "voll integriert",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 31
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 31,
+        "sel": "h3#voll-integriert",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:nutzen sie fahrzeugdaten direkt in ihren",
+       "role": "text",
+       "text": "nutzen sie fahrzeugdaten direkt in ihren bestehenden systeme",
+       "edsText": "nutzen sie fahrzeugdaten direkt in ihren bestehenden systeme",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 75,
+        "w": 332,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 75,
+        "w": 332,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 130,
+       "y": 2390,
+       "w": 380,
+       "h": 230
+      },
+      "eds": {
+       "x": 130,
+       "y": 2400,
+       "w": 380,
+       "h": 230
+      },
+      "dx": 0,
+      "dy": 10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 230
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 230,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:passende daten für ihren bedarf",
+       "role": "heading",
+       "text": "passende daten für ihren bedarf",
+       "edsText": "passende daten für ihren bedarf",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 62
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 62,
+        "sel": "h3#passende-daten-für-ihren-bedarf",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:greifen sie je nach verfügbarkeit auf un",
+       "role": "text",
+       "text": "greifen sie je nach verfügbarkeit auf unterschiedliche repar",
+       "edsText": "greifen sie je nach verfügbarkeit auf unterschiedliche repar",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 106,
+        "w": 332,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 106,
+        "w": 332,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 530,
+       "y": 2390,
+       "w": 380,
+       "h": 230
+      },
+      "eds": {
+       "x": 530,
+       "y": 2400,
+       "w": 380,
+       "h": 230
+      },
+      "dx": 0,
+      "dy": 10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 230
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 230,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:datenbasiert planen",
+       "role": "heading",
+       "text": "datenbasiert planen",
+       "edsText": "datenbasiert planen",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 31
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 31,
+        "sel": "h3#datenbasiert-planen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:aktuelle fahrzeuginformationen helfen ih",
+       "role": "text",
+       "text": "aktuelle fahrzeuginformationen helfen ihnen, abläufe besser ",
+       "edsText": "aktuelle fahrzeuginformationen helfen ihnen, abläufe besser ",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 75,
+        "w": 332,
+        "h": 96
+       },
+       "eds": {
+        "x": 24,
+        "y": 75,
+        "w": 332,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 930,
+       "y": 2390,
+       "w": 380,
+       "h": 230
+      },
+      "eds": {
+       "x": 930,
+       "y": 2400,
+       "w": 380,
+       "h": 230
+      },
+      "dx": 0,
+      "dy": 10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-dWTlHi.intMVV > div.sc-kQwWFH.ipszrA > div.EditableComponent__StyledEditableComponent-sc-ce164f1a-0.gxuGQa"
+     },
+     "eds": {
+      "path": "div.cards.text-teasers > ul.cards-list > li.cards-card"
+     },
+     "rows": [
+      {
+       "key": "box:div.sc-hrGSpw.kYhIPR#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 254
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 380,
+        "h": 254,
+        "sel": "div.cards-title",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:betriebskosten besser steuern",
+       "role": "heading",
+       "text": "betriebskosten besser steuern",
+       "edsText": "betriebskosten besser steuern",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 62
+       },
+       "eds": {
+        "x": 24,
+        "y": 24,
+        "w": 332,
+        "h": 62,
+        "sel": "h3#betriebskosten-besser-steuern",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "26/31/200",
+        "eds": "26/31/200"
+       }
+      },
+      {
+       "key": "text:nutzen sie fahrzeugdaten, um einsparpote",
+       "role": "text",
+       "text": "nutzen sie fahrzeugdaten, um einsparpotenziale zu erkennen u",
+       "edsText": "nutzen sie fahrzeugdaten, um einsparpotenziale zu erkennen u",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 106,
+        "w": 332,
+        "h": 96
+       },
+       "eds": {
+        "x": 24,
+        "y": 106,
+        "w": 332,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 330,
+       "y": 2640,
+       "w": 380,
+       "h": 254
+      },
+      "eds": {
+       "x": 330,
+       "y": 2650,
+       "w": 380,
+       "h": 254
+      },
+      "dx": 0,
+      "dy": 10,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:was ist fleet interface data von volkswa",
+       "role": "button",
+       "text": "was ist fleet interface data von volkswagen ?",
+       "edsText": "was ist fleet interface data von volkswagen?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:was ist fleet interface data von volkswa",
+       "role": "heading",
+       "text": "was ist fleet interface data von volkswagen ?",
+       "edsText": "was ist fleet interface data von volkswagen?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#was-ist-fleet-interface-data-von-volkswagen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "was ist fleet interface data von ?",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 380,
+       "h": 22,
+       "absY": 4773,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:was ist fleet interface data von ?"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "volkswagen",
+       "boxed": false,
+       "x": 271,
+       "y": 15,
+       "w": 100,
+       "h": 22,
+       "absY": 4773,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:volkswagen"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4758,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 4839,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 81,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:für wen eignet sich fleet interface data",
+       "role": "button",
+       "text": "für wen eignet sich fleet interface data?",
+       "edsText": "für wen eignet sich fleet interface data?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:für wen eignet sich fleet interface data",
+       "role": "heading",
+       "text": "für wen eignet sich fleet interface data?",
+       "edsText": "für wen eignet sich fleet interface data?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#für-wen-eignet-sich-fleet-interface-data",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4815,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 4896,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 81,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:welche fahrzeugdaten stellt fleet interf",
+       "role": "button",
+       "text": "welche fahrzeugdaten stellt fleet interface data bereit?",
+       "edsText": "welche fahrzeugdaten stellt fleet interface data bereit?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:welche fahrzeugdaten stellt fleet interf",
+       "role": "heading",
+       "text": "welche fahrzeugdaten stellt fleet interface data bereit?",
+       "edsText": "welche fahrzeugdaten stellt fleet interface data bereit?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#welche-fahrzeugdaten-stellt-fleet-interface-data-bereit",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4872,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 4953,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 81,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:kann ich fleet interface data mit meiner",
+       "role": "button",
+       "text": "kann ich fleet interface data mit meiner bestehenden fuhrpar",
+       "edsText": "kann ich fleet interface data mit meiner bestehenden fuhrpar",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 56,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:kann ich fleet interface data mit meiner",
+       "role": "heading",
+       "text": "kann ich fleet interface data mit meiner bestehenden fuhrpar",
+       "edsText": "kann ich fleet interface data mit meiner bestehenden fuhrpar",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 904,
+        "h": 22,
+        "sel": "h3#kann-ich-fleet-interface-data-mit-meiner-bestehenden-fuhrparksoftware-nutzen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 932,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 240,
+       "y": 4929,
+       "w": 960,
+       "h": 57
+      },
+      "eds": {
+       "x": 240,
+       "y": 5010,
+       "w": 960,
+       "h": 57
+      },
+      "dx": 0,
+      "dy": 81,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 8,
+  "within": 24,
+  "off": 0,
+  "hidden": 0,
+  "missing": 2,
+  "errors": 0,
+  "requiredOff": 2
+ }
+}

@@ -1,0 +1,86 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T05:42:28.120Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-buzz-cargo.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 24794,
+  "settle": true,
+  "chunks": 28,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 12,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 45,
+    "intervals": 4,
+    "chains": 41,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 24732,
+    "pct": 14.53,
+    "heightDelta": -62
+  },
+  "captures": 2,
+  "heights": [
+    24794,
+    24794
+  ],
+  "noiseFloor": 0.44,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 9852,
+      "h": 636,
+      "pct": 53.5
+    },
+    {
+      "y": 17732,
+      "h": 96,
+      "pct": 4.6
+    },
+    {
+      "y": 17852,
+      "h": 96,
+      "pct": 2.7
+    }
+  ],
+  "variableShare": 3.34,
+  "maskArg": "9852:636,17732:96,17852:96",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-08T05:43:57.652Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

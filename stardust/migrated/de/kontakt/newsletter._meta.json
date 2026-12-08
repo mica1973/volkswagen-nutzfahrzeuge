@@ -1,0 +1,92 @@
+{
+  "slug": "de-kontakt-newsletter-html",
+  "type": "form",
+  "renderBranch": "A'",
+  "template": "de-formulare-probefahrtanfrage-html",
+  "modules": [
+    "hero",
+    "breadcrumb"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "cf7e9f6e0f10",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Newsletter: Nichts verpassen, immer informiert",
+    "description": "Bleiben Sie auf dem Laufenden: So erhalten Sie Neuigkeiten, Angebote und mehr direkt in Ihr Postfach. Jetzt abonnieren!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Newsletter: Nichts verpassen, immer informiert",
+    "description": "Bleiben Sie auf dem Laufenden: So erhalten Sie Neuigkeiten, Angebote und mehr direkt in Ihr Postfach. Jetzt abonnieren!",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html"
+  },
+  "migratedAt": "2026-12-08T01:16:05Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "3d2ebdf3b389",
+  "sourceProposedSha": "922dc2860bf2",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-formulare-probefahrtanfrage-html",
+  "archetypeSha": null,
+  "variants": [
+    "hero.editorial breadcrumb"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "delivery-lint",
+    "content-fidelity",
+    "variance-probe",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "aligned 1.23% (unaligned 1.71%), offsets 24px, height delta -24px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "7.21%, height delta 0px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "content-count": "content-diff: 245 (0 structural 🔴) (form-cdiff-newsletter.log)",
+    "delivery-lint": "0 P0 · 0 P1 · 2 P2 (delivery-lint --path /de/kontakt/newsletter)",
+    "content-fidelity": "gen-form-sib.mjs from the hydrated capture: headings, copy, field labels, options, placeholders, button labels and links verbatim (ZWSP kept); dropped only hCaptcha/recaptcha response fields (dynamic-features rows 8/16) and empty paragraphs; content-diff looks-same 0 / nothing-lost 0 (form-cdiff-*.log)",
+    "variance-probe": "■ https://www.volkswagen-nutzfahrzeuge.de/de/kontakt/newsletter.html: 3 delta(s) — variants [hero.editorial breadcrumb] (form-variance2.log)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/kontakt/newsletter.html",
+  "outputPathDefault": null,
+  "sidecar": "de/kontakt/newsletter._meta.json",
+  "driverVersion": "1"
+}

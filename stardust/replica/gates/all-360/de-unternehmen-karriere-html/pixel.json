@@ -1,0 +1,344 @@
+{
+  "a": "stardust/replica/gates/all-360/de-unternehmen-karriere-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-unternehmen-karriere-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5701,
+    "mode": "overlap"
+  },
+  "heightDelta": -55,
+  "differingPixels": 195300,
+  "pct": 9.52,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-unternehmen-karriere-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.39,
+  "textBoxes": 146,
+  "textPixels": 519124,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 41.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 7.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 30.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 3.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 7.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.7
+    },
+    {
+      "y0": 5500,
+      "y1": 5701,
+      "pct": 6.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.37,
+    "differingPixels": 173583,
+    "compared": {
+      "width": 360,
+      "height": 5761,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3536,
+        "shift": 56,
+        "cumulative": 56
+      },
+      {
+        "y": 4740,
+        "shift": -1,
+        "cumulative": 55
+      },
+      {
+        "y": 4784,
+        "shift": 1,
+        "cumulative": 56
+      },
+      {
+        "y": 5078,
+        "shift": -1,
+        "cumulative": 55
+      },
+      {
+        "y": 5122,
+        "shift": 1,
+        "cumulative": 56
+      },
+      {
+        "y": 5247,
+        "shift": -1,
+        "cumulative": 55
+      },
+      {
+        "y": 5291,
+        "shift": 1,
+        "cumulative": 56
+      },
+      {
+        "y": 5416,
+        "shift": -1,
+        "cumulative": 55
+      },
+      {
+        "y": 5460,
+        "shift": 1,
+        "cumulative": 56
+      },
+      {
+        "y": 5700,
+        "shift": -1,
+        "cumulative": 55
+      }
+    ],
+    "maxOffset": 56,
+    "totalShift": 65,
+    "insertedRows": 60,
+    "deletedRows": 5,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 41.2,
+        "unaligned": 41.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.9,
+        "unaligned": 7.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 30.4,
+        "unaligned": 30.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 10.4,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.6,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 1.2,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 5500,
+        "y1": 5701,
+        "pct": 0.5,
+        "unaligned": 6.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-unternehmen-karriere-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 57,
+    "totalShift": 65,
+    "pass": false
+  },
+  "reason": "offsets: 10 step(s), 65px total — +56px at y=3536, −1px at y=4740, +1px at y=4784, −1px at y=5078, +1px at y=5122, −1px at y=5247, … 4 more (bound 57px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/karriere",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/unternehmen/karriere",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/karriere.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "3290686568d07334",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "16039f30e211e520",
+      "instruments": "d6218edebfcf3990",
+      "page content": "ced785d2ec1b7457",
+      "shared code": "f5cdeaeeeb66526e",
+      "block cards": "8c6f18deba59530f",
+      "block focus-teaser": "1744c536574c9d5f",
+      "block hero": "588ba99ffeb7b3d6",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 1,
+          "extraLinks": 3,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 5,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 7,
+          "textNodes": 69,
+          "controls": 53,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+            "text": "vorfahren oder vorführen",
+            "cutMin": 132,
+            "cutMax": 175
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+            "text": "vorfahren oder vorführen",
+            "cutMin": 25,
+            "cutMax": 132
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cards-img.media",
+            "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+            "text": "",
+            "cutMin": 255,
+            "cutMax": 255
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 7,
+          "textNodes": 213,
+          "controls": 183,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T10:18:26.066Z"
+  }
+}

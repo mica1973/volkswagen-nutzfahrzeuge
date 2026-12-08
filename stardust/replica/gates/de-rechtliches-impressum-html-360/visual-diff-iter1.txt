@@ -1,0 +1,102 @@
+[live-session] waiting to pace live navigations to www.volkswagen-nutzfahrzeuge.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 421 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/de-rechtliches-impressum-html-360/vdiff-iter1/
+
+build red flags (advisory): 
+  • HEADING FACE: <h1> "Anbieterkennzeichnung" is 40px Liberation Sans in build vs 40px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1856,
+  "textLen": 1478,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Anbieterkennzeichnung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "40px",
+    "family": "vw-head",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "sc-eyvILC",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "sc-eyvILC",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "sc-eyvILC",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "sc-eyvILC",
+    "width": 300,
+    "left": 30
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1856,
+  "textLen": 1478,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Anbieterkennzeichnung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hstage__in",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "scs__text",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "tcs__col",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "tcs__col",
+    "width": 300,
+    "left": 30
+   },
+   {
+    "sel": "scs__text",
+    "width": 300,
+    "left": 30
+   }
+  ]
+ }
+}

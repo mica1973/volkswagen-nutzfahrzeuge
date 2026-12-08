@@ -1,0 +1,167 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T14:52:51.601Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 3,
+   "horizontal": 11,
+   "offPage": 53,
+   "textNodes": 486,
+   "controls": 172,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.discl__scroll",
+    "path": "section > ol > li > div",
+    "text": "pro - energieverbrauch kombiniert: 20,9 - 19,0 kwh/100 km; c",
+    "cutMin": 17,
+    "cutMax": 17
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.mofa__list",
+    "path": "div.mofa__slider > ul.mofa__list > li.mofa__slide.is-off > div.cartile",
+    "text": "neu der neue caddy cargo / caddy flexible ab 31.511,20 € ink",
+    "cutMin": 272,
+    "cutMax": 272
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cartile",
+    "path": "div.cartile > div.cartile__body > div.cartile__info > h3.t-h4",
+    "text": "der neue caddy cargo / caddy flexible",
+    "cutMin": 217,
+    "cutMax": 217
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cartile",
+    "path": "div.cartile__body > div.cartile__info > div.cartile__prices > div.price.price--b",
+    "text": "ab 31.511,20 € inkl. mwst.",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cartile",
+    "path": "div.cartile__body > div.cartile__info > div.cartile__prices > div.price",
+    "text": "ab 26.480,00 € exkl. mwst.",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cartile",
+    "path": "div.cartile > div.cartile__body > div.cartile__ctas > a.btn.btn--primary",
+    "text": "konfigurieren",
+    "cutMin": 69,
+    "cutMax": 69
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cartile",
+    "path": "div.cartile__body > div.cartile__ctas > a.btn.btn--primary > span",
+    "text": "konfigurieren",
+    "cutMin": 31,
+    "cutMax": 31
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.lcf__list",
+    "path": "ul.lcf__list > li.lcf__item.is-off > div.lcf__card > a",
+    "text": "für alle, die ihre flotte erfolgreich elektrisieren wollensi",
+    "cutMin": 184,
+    "cutMax": 184
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.lcf__list",
+    "path": "div.lcf__card > a > div > div.t-h4",
+    "text": "für alle, die ihre flotte erfolgreich elektrisieren wollen",
+    "cutMin": 175,
+    "cutMax": 175
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.lcf__list",
+    "path": "div.lcf__card > a > div > p.t-body",
+    "text": "sie bringen ihr geschäft auf zukunftskurs: leise, leistungss",
+    "cutMin": 183,
+    "cutMax": 183
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.lcf__list",
+    "path": "li.lcf__item.is-off > div.lcf__card > div > button.btn.lcf__btn",
+    "text": "0 treffer anzeigen",
+    "cutMin": 89,
+    "cutMax": 89
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.lcf__list",
+    "path": "div.lcf__card > div > button.btn.lcf__btn > span",
+    "text": "0 treffer anzeigen",
+    "cutMin": 52,
+    "cutMax": 52
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.discl__scroll",
+    "path": "section > ol > li > span",
+    "text": "9.",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 15,
+   "within": 170,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

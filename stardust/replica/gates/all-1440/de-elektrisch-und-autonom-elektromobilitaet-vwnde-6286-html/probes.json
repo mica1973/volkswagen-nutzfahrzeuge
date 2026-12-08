@@ -1,0 +1,132 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T08:45:28.146Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 12,
+   "hiddenLinks": 0,
+   "movedLinks": 3,
+   "extraLinks": 13,
+   "missingButtons": 3,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 2,
+   "findings": 34,
+   "structural": 12,
+   "missing": 12,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 2,
+   "horizontal": 12,
+   "offPage": 12,
+   "textNodes": 196,
+   "controls": 119,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#der-etransporter-kastenwagen > strong",
+    "text": "der e‑transporter kastenwagen",
+    "cutMin": 77,
+    "cutMax": 157
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "4. e‑transporter kastenwagen - energieverbrauch kombiniert: ",
+    "cutMin": 213,
+    "cutMax": 237
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-3 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "der e‑transporter kastenwagen",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > div.content-slider-extra > p",
+    "text": "ab 49.890,00 € exkl. mwst.",
+    "cutMin": 82,
+    "cutMax": 82
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "6. caddy edition ehybrid - verbrauch bei leerer batterie kom",
+    "cutMin": 9,
+    "cutMax": 9
+   }
+  ],
+  "origin": {
+   "textClipped": 6,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 5,
+   "scrollHidden": 0,
+   "horizontal": 13,
+   "offPage": 20,
+   "textNodes": 416,
+   "controls": 254,
+   "total": 6
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 4,
+   "within": 0,
+   "off": 8,
+   "hidden": 0,
+   "missing": 3,
+   "errors": 0,
+   "requiredOff": 11
+  },
+  "required": true,
+  "errors": []
+ }
+}

@@ -1,0 +1,421 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-modelle-caddy-california-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-modelle-caddy-california-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 13250,
+    "mode": "overlap"
+  },
+  "heightDelta": 223,
+  "differingPixels": 5119276,
+  "pct": 26.83,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-modelle-caddy-california-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 27.1,
+  "textBoxes": 434,
+  "textPixels": 1947700,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 37.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 7.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 26.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 22.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 6.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 14.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 45.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 36.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 68.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 16.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 10.5
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 32.7
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 24
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 26.7
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 58.6
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 72.6
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 69.8
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 73.5
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 11.2
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 4
+    },
+    {
+      "y0": 13000,
+      "y1": 13250,
+      "pct": 6.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.17,
+    "differingPixels": 1005212,
+    "compared": {
+      "width": 1440,
+      "height": 13500,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 767,
+        "shift": -41,
+        "cumulative": -41
+      },
+      {
+        "y": 1409,
+        "shift": -1,
+        "cumulative": -42
+      },
+      {
+        "y": 1726,
+        "shift": -8,
+        "cumulative": -50
+      },
+      {
+        "y": 1919,
+        "shift": 1,
+        "cumulative": -49
+      },
+      {
+        "y": 2119,
+        "shift": -1,
+        "cumulative": -50
+      },
+      {
+        "y": 2446,
+        "shift": 1,
+        "cumulative": -49
+      },
+      {
+        "y": 2538,
+        "shift": 23,
+        "cumulative": -26
+      },
+      {
+        "y": 3464,
+        "shift": -4,
+        "cumulative": -30
+      },
+      {
+        "y": 4613,
+        "shift": -24,
+        "cumulative": -54
+      },
+      {
+        "y": 5721,
+        "shift": -74,
+        "cumulative": -128
+      },
+      {
+        "y": 6050,
+        "shift": -20,
+        "cumulative": -148
+      },
+      {
+        "y": 6643,
+        "shift": -76,
+        "cumulative": -224
+      },
+      {
+        "y": 12631,
+        "shift": 1,
+        "cumulative": -223
+      },
+      {
+        "y": 13017,
+        "shift": -1,
+        "cumulative": -224
+      },
+      {
+        "y": 13338,
+        "shift": 1,
+        "cumulative": -223
+      }
+    ],
+    "maxOffset": 224,
+    "totalShift": 277,
+    "insertedRows": 27,
+    "deletedRows": 250,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.6,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.1,
+        "unaligned": 17.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.9,
+        "unaligned": 37.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.6,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.7,
+        "unaligned": 16.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.7,
+        "unaligned": 26.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.4,
+        "unaligned": 22.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.5,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 8.2,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 18.4,
+        "unaligned": 14.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4.5,
+        "unaligned": 45.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 16.4,
+        "unaligned": 36.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.5,
+        "unaligned": 68.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.8,
+        "unaligned": 16.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.5,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.8,
+        "unaligned": 32.7
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0.3,
+        "unaligned": 24
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0.7,
+        "unaligned": 26.7
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 44.4,
+        "unaligned": 58.6
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 6.9,
+        "unaligned": 72.6
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 2.1,
+        "unaligned": 69.8
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0.6,
+        "unaligned": 73.5
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0.8,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0.4,
+        "unaligned": 4
+      },
+      {
+        "y0": 13000,
+        "y1": 13473,
+        "pct": 0.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-modelle-caddy-california-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 135,
+    "totalShift": 277,
+    "pass": false
+  },
+  "reason": "offsets: 15 step(s), 277px total — −41px at y=767, −1px at y=1409, −8px at y=1726, +1px at y=1919, −1px at y=2119, +1px at y=2446, … 9 more (bound 135px)"
+}

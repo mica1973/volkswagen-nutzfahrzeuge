@@ -1,0 +1,29 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-cc0d33",
+  "title": "focus-teaser",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "media",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

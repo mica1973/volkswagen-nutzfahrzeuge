@@ -1,0 +1,135 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-formulare-angebotsanfrage-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-formulare-angebotsanfrage-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 2427,
+    "mode": "overlap"
+  },
+  "heightDelta": 8,
+  "differingPixels": 74569,
+  "pct": 1.2,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-formulare-angebotsanfrage-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2427,
+      "pct": 3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.5,
+    "differingPixels": 31031,
+    "compared": {
+      "width": 2560,
+      "height": 2435,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 235,
+        "shift": -8,
+        "cumulative": -8
+      }
+    ],
+    "maxOffset": 8,
+    "totalShift": 8,
+    "insertedRows": 0,
+    "deletedRows": 8,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.8,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2435,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-formulare-angebotsanfrage-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 24,
+    "totalShift": 8,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/angebotsanfrage",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/formulare/angebotsanfrage",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/angebotsanfrage.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f0456dee949cce15",
+      "reference": "74234e98afe7498f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6e5aa23080dc2f2b",
+      "instruments": "d6218edebfcf3990",
+      "page content": "c196dd5c613db69a",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block form": "b84c4e7583126d2e",
+      "block hero": "588ba99ffeb7b3d6"
+    },
+    "probes": {},
+    "at": "2026-12-08T11:02:07.599Z"
+  }
+}

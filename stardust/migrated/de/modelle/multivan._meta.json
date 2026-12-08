@@ -1,0 +1,254 @@
+{
+  "slug": "de-modelle-multivan-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "tech-data",
+    "teaser",
+    "columns",
+    "single-column",
+    "usp",
+    "feature-app",
+    "focus-teaser",
+    "accordion",
+    "cards",
+    "newsletter",
+    "action-bar",
+    "content-slider",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "36c06429cb0b",
+    "footer": "203076f2a95d",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der neue Multivan | Volkswagen Nutzfahrzeuge",
+    "description": "Entdecken Sie den neuen Multivan mit modernem Design, 32,7 cm großem (12,9 Zoll) Display, flexiblen Sitzen und vielen neuen Komfortfunktionen.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der neue Multivan | Volkswagen Nutzfahrzeuge",
+    "description": "Entdecken Sie den neuen Multivan mit modernem Design, 32,7 cm großem (12,9 Zoll) Display, flexiblen Sitzen und vielen neuen Komfortfunktionen.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html"
+  },
+  "migratedAt": "2026-12-07T22:12:25Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "d788cf9ea3b3",
+  "sourceProposedSha": "b6f4704a3306",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "accordion.faq.flat action-bar.release cards.text-teasers.offer columns.wide-first content-slider.no-chips feature-app.band.config feature-app.form.inline feature-app.offers feature-app.visualizer focus-teaser.media-left hero.basic.notes-below teaser.heading teaser.light"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 1 / HIDDEN 0; units off 1 hidden 0 missing 9 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 5.78% (unaligned 16.27%), offsets 345px, height delta -3px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: content MISSING 1 / HIDDEN 0; units off 1 hidden 0 missing 5 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 7.07% (unaligned 25.04%), offsets 342px, height delta 278px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 2 P2 (delivery-lint --path /de/modelle/multivan)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "link-transform",
+      "source": "action:visualizer::configurator-transition",
+      "target": "#",
+      "reason": "feature-app action command (visualizer -> configurator transition) is not a URL; authored as # like the source's other unwired action-bar entries"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__ui/technische-daten/showroomNodeId/~~multivan/tenant/commercial.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__layer/layers/angebote_und_finanzp/grossraum_deals/multivan/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__layer/layers/angebote_und_finanzp/aktionen_und_angebot/f_r_privatkunden/multivan-ehybrid-leasing/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-multivan/multivan-iq-light-video-16x9-neu-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__layer/layers/neuer_multivan_2026/lichtdesign1/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__layer/layers/neuer_multivan_2026/ambientebeleuchtung1/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-multivan/mu0100708movclean-30s-16x9-showroom-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__cslider/Volkswagen%20App/sectiongroup_8504519/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__cslider/Online-Navigation%20und%20Unterhaltung/sectiongroup_8504519/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__cslider/Digitale%20Extras/sectiongroup_8504519/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/multivan.html/__cslider/Android%20Auto%20und%20Apple%20CarPlay/sectiongroup_8504519/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/taxi-funkmietwagen.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252270084-70067-Multivan%2BFunkmietwagen%2BTrend%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/caddy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/multivan.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/multivan.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/multivan._meta.json",
+  "driverVersion": "1"
+}

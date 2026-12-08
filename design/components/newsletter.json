@@ -1,0 +1,52 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "newsletter",
+  "title": "Newsletter",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "cta",
+      "class": "cta",
+      "description": "heading + button band keeping the empty copy slot height"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".newsletter .newsletter-head",
+      "description": "centered heading on ink"
+    },
+    {
+      "part": "copy",
+      "selector": ".newsletter .newsletter-copy",
+      "description": "copy"
+    },
+    {
+      "part": "cta",
+      "selector": ".newsletter .newsletter-cta",
+      "description": "light button"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "richtext",
+      "part": "head",
+      "description": "h2"
+    },
+    {
+      "name": "copy",
+      "type": "richtext",
+      "part": "copy",
+      "description": "paragraphs"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "cta",
+      "description": "bold link paragraph"
+    }
+  ]
+}

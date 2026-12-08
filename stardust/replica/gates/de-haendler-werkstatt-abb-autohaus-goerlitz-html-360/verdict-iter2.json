@@ -1,0 +1,102 @@
+{
+  "round": "iter2",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360/diff-iter2.png",
+    "json": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360/pixel-iter2.json",
+    "pct": 2.82,
+    "alignedPct": 0.81,
+    "alignedUsed": true,
+    "totalShift": 10,
+    "steps": [
+      {
+        "y": 447,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 1278,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 1728,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2051,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 2352,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 3217,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 3284,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4954,
+        "shift": -1,
+        "cumulative": -2
+      },
+      {
+        "y": 5731,
+        "shift": 1,
+        "cumulative": -1
+      },
+      {
+        "y": 9063,
+        "shift": 1,
+        "cumulative": 0
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 10 step(s), 10px total — −1px at y=447, +1px at y=1278, −1px at y=1728, +1px at y=2051, −1px at y=2352, +1px at y=3217, … 4 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-07T14:36:32.140Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360/clip-iter2.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-360/units-iter2.txt"
+    }
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-07T14:38:29.750Z"
+}

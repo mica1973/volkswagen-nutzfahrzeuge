@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "video",
+  "title": "Video",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "has-copy",
+      "class": "has-copy"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "copy",
+      "selector": ".video .video-copy",
+      "description": "h3, text, text link (8 columns from 1280)"
+    },
+    {
+      "part": "player",
+      "selector": ".video .video-player",
+      "description": "muted looping inline video, rounded"
+    },
+    {
+      "part": "control",
+      "selector": ".video .video-bar button",
+      "description": "Animation starten / stoppen toggle"
+    }
+  ],
+  "properties": [
+    {
+      "name": "copy",
+      "type": "richtext",
+      "part": "copy",
+      "description": "optional first cell"
+    },
+    {
+      "name": "video",
+      "type": "link",
+      "part": "player",
+      "description": "link to an .mp4 (root-relative /media/…); link text = accessible description"
+    }
+  ]
+}

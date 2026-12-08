@@ -1,0 +1,191 @@
+{
+  "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "accordion",
+    "teaser",
+    "focus-teaser",
+    "cards",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Ersatzteile &amp; Flüssigkeiten: Für höchste Qualität",
+    "description": "Auf die Volkswagen Original Teile® ist Verlass: Alles über unsere Ersatzteile, Betriebsflüssigkeiten und Pflegemittel.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Ersatzteile &amp; Flüssigkeiten: Für höchste Qualität",
+    "description": "Auf die Volkswagen Original Teile® ist Verlass: Alles über unsere Ersatzteile, Betriebsflüssigkeiten und Pflegemittel.",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html"
+  },
+  "migratedAt": "2026-12-08T00:39:05Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "2c52603a33df",
+  "sourceProposedSha": "9829b776a2a9",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html: strings 62, missing 1 | h 24→20 li 5→5 a 37→22; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: pixel 47.71% > 10%; Δh -778px > 5% of 5733; content MISSING 16 / HIDDEN 0 — 47.71%, height delta -778px, clipped 0, content MISSING 16 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 40.15% > 10%; Δh -1095px > 5% of 8773; content MISSING 7 / HIDDEN 0 — 40.15%, height delta -1095px, clipped 0, content MISSING 7 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 5 P2 (delivery-lint --path /de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "mydealer contact frame (session dealer staff list, Impressum link)",
+      "target": "-",
+      "reason": "session-dealer personalisation (geo/session myDealer), not page content; dynamic-features"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/haendlersuche?services-app=Service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html/__layer/layers/teile_und_zubeh_r/original_teile_und_b/hf-original-teile-und-betriebsfluessigkeiten-karosserieteile/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html/__layer/layers/teile_und_zubeh_r/original_teile_und_b/hf-original-teile-und-betriebsfluessigkeiten-glas-und-scheibenwischer/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html/__layer/layers/teile_und_zubeh_r/original_teile_und_b/hf-original-teile-und-betriebsfluessigkeiten-bremsen/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html/__layer/layers/teile_und_zubeh_r/original_teile_und_b/-hr---original-teile-und-betriebsfluessigkeiten-/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html/__layer/layers/teile_und_zubeh_r/original_teile_und_b/hf-original-teile-und-betriebsfluessigkeiten-motorenoel/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html/__layer/layers/teile_und_zubeh_r/original_teile_und_b/hf-original-teile-und-betriebsfluessigkeiten-adblue/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html/__layer/layers/teile_und_zubeh_r/original_teile_und_b/hf-original-teile-und-betriebsfluessigkeiten-betriebsfluessigkeiten/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche?services-app=SERVICE",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche?services-app=SERVICE",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/haendlersuche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kauf-und-finanzierung/wartungsvertraege",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/reparatur-pflege-und-inspektion.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/reparatur-und-service/servicetermin-anfragen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten.html",
+  "outputPathDefault": null,
+  "sidecar": "de/besitzer-und-service/ersatzteile-und-betriebsfluessigkeiten._meta.json",
+  "driverVersion": "1"
+}

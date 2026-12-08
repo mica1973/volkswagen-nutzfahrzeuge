@@ -1,0 +1,268 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-unternehmen-75-jahre-bulli-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-unternehmen-75-jahre-bulli-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 8657,
+    "mode": "overlap"
+  },
+  "heightDelta": 402,
+  "differingPixels": 10373433,
+  "pct": 46.81,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-unternehmen-75-jahre-bulli-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 81.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 42.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 30.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 54.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 47.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 58.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 74.1
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 62.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 65
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 60.8
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 79
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 81.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 61.2
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 2.1
+    },
+    {
+      "y0": 8500,
+      "y1": 8657,
+      "pct": 1.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 45.43,
+    "differingPixels": 10534678,
+    "compared": {
+      "width": 2560,
+      "height": 9059,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 6669,
+        "shift": -341,
+        "cumulative": -341
+      },
+      {
+        "y": 8163,
+        "shift": -59,
+        "cumulative": -400
+      },
+      {
+        "y": 9057,
+        "shift": -2,
+        "cumulative": -402
+      }
+    ],
+    "maxOffset": 402,
+    "totalShift": 402,
+    "insertedRows": 0,
+    "deletedRows": 402,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 81.4,
+        "unaligned": 81.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 42.5,
+        "unaligned": 42.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 30.9,
+        "unaligned": 30.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 54.6,
+        "unaligned": 54.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 47.1,
+        "unaligned": 47.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 58.3,
+        "unaligned": 58.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 74.1,
+        "unaligned": 74.1
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 62.6,
+        "unaligned": 62.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 65,
+        "unaligned": 65
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 60.8,
+        "unaligned": 60.8
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 95.6,
+        "unaligned": 79
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 60.3,
+        "unaligned": 81.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 65.9,
+        "unaligned": 61.2
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 12.8,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 2.2,
+        "unaligned": null
+      },
+      {
+        "y0": 9000,
+        "y1": 9059,
+        "pct": 3.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-unternehmen-75-jahre-bulli-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 91,
+    "totalShift": 402,
+    "pass": false
+  },
+  "reason": "pixel aligned 45.43% (unaligned 46.81%) > 10%"
+}

@@ -1,0 +1,242 @@
+{
+  "a": "stardust/replica/gates/all-360/de-formulare-probefahrtanfrage-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-formulare-probefahrtanfrage-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3494,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 46,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-formulare-probefahrtanfrage-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0.01,
+  "textBoxes": 86,
+  "textPixels": 252260,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3494,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 46,
+    "compared": {
+      "width": 360,
+      "height": 3494,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3494,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/probefahrtanfrage",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/formulare/probefahrtanfrage",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/probefahrtanfrage.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "269dbe1e8c8f04b9",
+      "archetype": "d01729247f7c16fb",
+      "captures": "f7d9bae10e4c3460",
+      "instruments": "d6218edebfcf3990",
+      "page content": "6ef990cbe3893d3f",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block form": "b84c4e7583126d2e",
+      "block hero": "588ba99ffeb7b3d6"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 3,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 4,
+          "textNodes": 53,
+          "controls": 43,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ol.form-tabs",
+            "path": "div.form-steps-bar > div.form-steps-in > ol.form-tabs > li#form-step-tab-1",
+            "text": "2. händlerauswahl",
+            "cutMin": 63,
+            "cutMax": 63
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ol.form-tabs",
+            "path": "ol.form-tabs > li#form-step-tab-1 > span.form-tab > span.form-pill",
+            "text": "2. händlerauswahl",
+            "cutMin": 47,
+            "cutMax": 47
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "label.form-select.is-disabled > div.form-select-in > div.form-ph > p",
+            "text": "wählen sie die gewünschte ausstattungsvariante",
+            "cutMin": 76,
+            "cutMax": 76
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 4,
+          "textNodes": 183,
+          "controls": 173,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:40:55.547Z"
+  }
+}

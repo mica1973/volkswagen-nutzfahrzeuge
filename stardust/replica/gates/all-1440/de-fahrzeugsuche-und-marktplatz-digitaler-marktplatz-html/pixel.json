@@ -1,0 +1,324 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6133,
+    "mode": "overlap"
+  },
+  "heightDelta": 104,
+  "differingPixels": 2294892,
+  "pct": 25.99,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 22.31,
+  "textBoxes": 168,
+  "textPixels": 1035600,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 19.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 48.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 35.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 47.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 43.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 51.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 33.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 20.1
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.6
+    },
+    {
+      "y0": 6000,
+      "y1": 6133,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.24,
+    "differingPixels": 563839,
+    "compared": {
+      "width": 1440,
+      "height": 6275,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 122,
+        "shift": 22,
+        "cumulative": 22
+      },
+      {
+        "y": 655,
+        "shift": -22,
+        "cumulative": 0
+      },
+      {
+        "y": 1355,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 1924,
+        "shift": -68,
+        "cumulative": -92
+      },
+      {
+        "y": 2982,
+        "shift": -24,
+        "cumulative": -116
+      },
+      {
+        "y": 3047,
+        "shift": -4,
+        "cumulative": -120
+      },
+      {
+        "y": 4588,
+        "shift": 16,
+        "cumulative": -104
+      }
+    ],
+    "maxOffset": 120,
+    "totalShift": 180,
+    "insertedRows": 38,
+    "deletedRows": 142,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 5.8,
+        "unaligned": 19.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5.3,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.3,
+        "unaligned": 1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 51.5,
+        "unaligned": 48.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 35.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.6,
+        "unaligned": 47.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.1,
+        "unaligned": 43.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 51.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.8,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.2,
+        "unaligned": 33.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 20.1
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 6000,
+        "y1": 6237,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 62,
+    "totalShift": 180,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 180px total — +22px at y=122, −22px at y=655, −24px at y=1355, −68px at y=1924, −24px at y=2982, −4px at y=3047, … 1 more (bound 62px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/fahrzeugsuche-und-marktplatz/digitaler-marktplatz.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "0bba9fd1ebfbbe4a",
+      "options": "f6b1d9f79d82e56e",
+      "reference": "22997101b40ad7d8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "fad8fdf304f1ddcd",
+      "instruments": "d6218edebfcf3990",
+      "page content": "0c6b4cc11fe9dc25",
+      "shared code": "f5cdeaeeeb66526e",
+      "block accordion": "dee1df90b7f7b9af",
+      "block action-bar": "92d4db9831d26de8",
+      "block columns": "9baf6446595ef4ab",
+      "block focus-teaser": "1744c536574c9d5f",
+      "block hero": "588ba99ffeb7b3d6",
+      "block newsletter": "61f7bd3eb89f13f8"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 7,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 8,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 128,
+          "controls": 69,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 5,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 9,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 280,
+          "controls": 204,
+          "total": 5
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 4,
+          "within": 12,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-08T08:46:34.375Z"
+  }
+}

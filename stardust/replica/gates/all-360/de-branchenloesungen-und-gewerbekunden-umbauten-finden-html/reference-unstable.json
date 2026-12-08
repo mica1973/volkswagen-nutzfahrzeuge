@@ -1,0 +1,80 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-07T18:19:33.513Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+  "width": 360,
+  "vh": 900,
+  "height": 7910,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 19,
+    "intervals": 4,
+    "chains": 15,
+    "delays": [
+      2000,
+      2500,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7798,
+    "pct": 17.73,
+    "heightDelta": -112
+  },
+  "captures": 2,
+  "heights": [
+    7910,
+    7984
+  ],
+  "noiseFloor": 16.49,
+  "heightSpread": 74,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 552,
+      "h": 4236,
+      "pct": 79.8
+    },
+    {
+      "y": 4812,
+      "h": 3076,
+      "pct": 21.1
+    }
+  ],
+  "variableShare": 92.44,
+  "maskArg": "552:4236,4812:3076",
+  "stable": false,
+  "reason": "heights 7910 vs 7984",
+  "frozenAt": "2026-12-07T18:20:12.703Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

@@ -1,0 +1,8 @@
+Instrument defect (cluster-landing resume, 2026-12-07):
+the all-pages run 2026-12-07T17-52-06-918Z passed --consent 'button:has-text("Alle Akzeptieren")' for de-html,
+whose frozen reference (60f321b, frozenAt 12:07:45, consent null) was taken without it; gate-all logged
+"origin de-html: reference: re-frozen — capture settings changed (consent)" (all-360/_run.log line 170) and the
+new reference held a personalised model-recommendation state (ID. Buzz first, height 21150 vs 21172).
+The served page did not change: eds.png of that run (17:54, edsH 21177) vs the original reference = 4.84 % aligned
+(pixel-compare --align, identical to the archetype's 16:31 row). Fix: original reference restored from git 60f321b
+(commit 0e36b00); /de is gated without --consent from here on.

@@ -1,0 +1,145 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 445 text nodes — 17 headings, 0 eyebrows, 59 CTAs, 369 body; 41 img
+  build: 497 text nodes — 18 headings, 0 eyebrows, 60 CTAs, 419 body; 44 img
+  editable texts (outermost h*/p/ul/ol): source 67 / build 68
+  attributes (placeholder/aria-label/title): source 103 / build 108; icons: source 46 / build 58
+root "header"
+  source: 5 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 2 body; 0 img
+  build: 6 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 3 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 2
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 5 / build 5
+root "footer"
+  source: 88 text nodes — 4 headings, 0 eyebrows, 38 CTAs, 46 body; 0 img
+  build: 88 text nodes — 4 headings, 0 eyebrows, 38 CTAs, 46 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 10 / build 10
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+
+Findings: 125 (4 structural 🔴)
+Tiers: looks-same 🔴 4 · nothing-lost 🟡 2 · accepted 🟢 0 (owner 0, auto 0) · advisory 119
+  🔴 MISSING CTA [main]: source cta "Von attraktiven Angeboten profitieren" → /de/kauf-und-finanzierung/aktionen-und-angebote/privatkunden.html?myDealerId=20315#entdeckerwochen has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Mehr zu den Connect Pro Diensten" → /de/connect-pro-dienste.html?myDealerId=20315 has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [main]: source inline svg 0 0 24 24 / 1 shape(s) (24×24) at "mehr" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [main]: source inline svg 0 0 24 24 / 1 shape(s) (24×24) at "animation starten wechselnde szenen von " has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 EXTRA [main]: build cta "Kontakt" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build heading "suchen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "2 , 9" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main]: build cta "2 , 9" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [main]: source body "Mehr"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Entdeckerwochen für und"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Mehr Überblick, bessere Planung,"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "weniger Standzeit."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Multivan"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Caddy"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Lädt..."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING SR-ONLY TEXT [main]: source body "Trade-in data loaded successfully." (visually hidden, read by assistive tech) not found in build. Visually hidden text the source gives screen readers is gone — restore it (sr-only text or the aria-label it fed).
+  🟡 MISSING BODY [main]: source body "2"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "9"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "2."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "9."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [main]: build body "Chat" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Schnell verfügbare Fahrzeuge" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Neuwagen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Gebrauchtwagen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Modelle" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Preis bis" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "5.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "7.500 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "10.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "12.500 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "15.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "20.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "25.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "30.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "40.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "50.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "60.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "75.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "90.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "105.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "120.000 €" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Postleitzahl, Ort" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Radius" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+10 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+15 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+25 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+50 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+75 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+100 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+125 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+150 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+175 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+200 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+250 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+300 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+350 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+400 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+450 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "+500 km" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Zertifizierte Gebrauchtwagen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "MwSt. ausweisbar für Gewerbekunden" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Online kaufbar" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Online kaufbar" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Keine Treffer" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Detailsuche öffnen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Für alle, die Komfort für die ganze Familie benö" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Wenn Ihr Leben Fahrt aufnimmt: Erleben Sie Model" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "0 Treffer anzeigen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Für alle Outdoor-Enthusiasten" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Abenteuer, Auszeiten, Aktivitäten: Mit diesen Mo" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "0 Treffer anzeigen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Für alle Campingbegeisterte mit Anspruch" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Freiheit auf vier Rädern und überall zuhause – m" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "0 Treffer anzeigen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Für alle, die in schwierigerem Gelände unterwegs" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Fahrzeuge, die Sie stabil auf Kurs halten – auch" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "0 Treffer anzeigen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Für alle, die ihre Flotte erfolgreich elektrisie" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Sie bringen Ihr Geschäft auf Zukunftskurs: leise" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "0 Treffer anzeigen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Für alle, die nach verlässlichen Lösungen suchen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Im Job zählen Ergebnisse: Diese Fahrzeuge packen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "0 Treffer anzeigen" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [main]: build body "Loading trade-in data, please wait..." has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING TITLE [main]: source <a> title="Von attraktiven Angeboten profitieren" has no build <a> with that title (build <a> titles: "Zu der Modellübersicht", "Kontakt", "Relax Paket entdecken"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [main]: source <button> aria-label="Animation starten Wechselnde Szenen von untersch" has no build <button> with that aria-label (build <button> aria-labels: "Pause slide auto advancing", "Mehr Überblick, bessere Planung, weniger", "Das Relax Paket: Puls runter. Produktivi"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA TITLE [main]: build <a> title="Kontakt" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="carousel slide 1" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="carousel slide 2" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="carousel slide 3" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="carousel slide 4" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="carousel slide 5" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [main]: build <button> aria-label="carousel slide 6" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 2 shape(s) (96×96) at "lädt..." is at "keine treffer" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 2 shape(s) (96×96) at "lädt..." is at "0 treffer anzeigen" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [main]: source inline svg 0 0 24 24 / 2 shape(s) (96×96) at "lädt..." is at "0 treffer anzeigen" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 MISSING ICON [main]: source icon-font glyph counter(orderedlistcounter, decimal-leading-zero) (vw-text, 34×24) at "ausfallzeiten reduzieren durch automatis" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source icon-font glyph counter(orderedlistcounter, decimal-leading-zero) (vw-text, 34×24) at "überblick durch gps-ortung mit aktuellen" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source icon-font glyph counter(orderedlistcounter, decimal-leading-zero) (vw-text, 34×24) at "sparpotenziale entdecken durch analyse v" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source icon-font glyph counter(orderedlistcounter, decimal-leading-zero) (vw-text, 34×24) at "ihre flotte im blick dank digitaler fahr" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source icon-font glyph  ""\a  (vw-text, 0×0) at "id. buzz cargo - energieverbrauch kombin" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [main]: source icon-font glyph  ""\a  (vw-text, 0×0) at "id. buzz cargo - energieverbrauch kombin" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 ICON DIFF [main]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) vs build inline svg #main (0×0) at "marke* volkswagen audi cupra porsche sea". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 ICON DIFF [main]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) vs build inline svg #main (0×0) at "modell*". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "chat" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "kontakt" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (12×12) at "neuwagen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (12×12) at "gebrauchtwagen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "modelle" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "preis bis 5.000 € 7.500 € 10.000 € 12.50" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "button#1" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "radius +10 km +15 km +25 km +50 km +75 k" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "zertifizierte gebrauchtwagen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "button#2" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "mwst. ausweisbar für gewerbekunden" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "button#3" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "online kaufbar" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "button#4" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (24×24) at "online kaufbar" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 2 shape(s) (24×24) at "0 treffer anzeigen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 2 shape(s) (24×24) at "0 treffer anzeigen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 2 shape(s) (24×24) at "0 treffer anzeigen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg 0 0 24 24 / 2 shape(s) (24×24) at "0 treffer anzeigen" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build inline svg #main (12×12) at "button#5" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA [header]: build body "ABB Autohaus Görlitz" has no source source — Build copy with no source — invented/placeholder; confirm intended.

@@ -1,0 +1,397 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-08T04:06:44.034Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://cluster-program--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://cluster-program--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-modelle-california-html",
+      "de-modelle-multivan-html"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 0,
+    "pixelOnlyPass": 2,
+    "overridePass": 2,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 2,
+    "failUnits": 2,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 2,
+    "referenceUnstable": 0,
+    "passWithOverrides": 2
+  },
+  "rows": [
+    {
+      "slug": "de-modelle-california-html",
+      "path": "/de/modelle/california",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 30.13,
+      "textPct": 29.38,
+      "heightDelta": 323,
+      "originH": 16112,
+      "edsH": 15789,
+      "alignedPct": 7.93,
+      "alignedUsed": true,
+      "totalShift": 327,
+      "steps": [
+        {
+          "y": 824,
+          "shift": -33,
+          "cumulative": -33
+        },
+        {
+          "y": 1461,
+          "shift": -1,
+          "cumulative": -34
+        },
+        {
+          "y": 1945,
+          "shift": -3,
+          "cumulative": -37
+        },
+        {
+          "y": 1976,
+          "shift": -2,
+          "cumulative": -39
+        },
+        {
+          "y": 2034,
+          "shift": 1,
+          "cumulative": -38
+        },
+        {
+          "y": 2167,
+          "shift": -8,
+          "cumulative": -46
+        },
+        {
+          "y": 2466,
+          "shift": -21,
+          "cumulative": -67
+        },
+        {
+          "y": 2600,
+          "shift": -20,
+          "cumulative": -87
+        },
+        {
+          "y": 2842,
+          "shift": -21,
+          "cumulative": -108
+        },
+        {
+          "y": 3029,
+          "shift": -20,
+          "cumulative": -128
+        },
+        {
+          "y": 3150,
+          "shift": -1,
+          "cumulative": -129
+        },
+        {
+          "y": 4383,
+          "shift": -12,
+          "cumulative": -141
+        }
+      ],
+      "offsetBound": 161,
+      "offsetTolerance": 805,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0",
+        "units off 2 hidden 0 missing 1 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 327px total, largest step 87px (strict bound 161px, tolerance 805px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 21,
+        "hiddenButtons": 1,
+        "findings": 45,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 4,
+        "within": 18,
+        "off": 2,
+        "hidden": 0,
+        "missing": 1,
+        "errors": 1,
+        "requiredOff": 3
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 7.93 %, Δh 323 (2.0 %), clip 0.",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 296,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.27%)",
+      "reference": "stardust/replica/gates/all-360/de-modelle-california-html",
+      "noiseFloor": 1.27,
+      "variableRows": 296,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:33.7%",
+        "2500-3000:41.9%",
+        "3000-3500:62.3%",
+        "3500-4000:24%",
+        "4000-4500:32%",
+        "4500-5000:52.5%",
+        "5000-5500:46.8%",
+        "6500-7000:16.4%",
+        "7000-7500:52.1%",
+        "8000-8500:49.5%",
+        "9000-9500:41.5%",
+        "9500-10000:23%",
+        "10000-10500:27.1%",
+        "10500-11000:87%",
+        "11000-11500:65.1%",
+        "11500-12000:32.9%",
+        "12000-12500:85%",
+        "12500-13000:69.3%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "de-modelle-multivan-html",
+      "path": "/de/modelle/multivan",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 29.63,
+      "textPct": 29.65,
+      "heightDelta": 354,
+      "originH": 19664,
+      "edsH": 19310,
+      "alignedPct": 7.87,
+      "alignedUsed": true,
+      "totalShift": 442,
+      "steps": [
+        {
+          "y": 824,
+          "shift": -33,
+          "cumulative": -33
+        },
+        {
+          "y": 1536,
+          "shift": -1,
+          "cumulative": -34
+        },
+        {
+          "y": 2652,
+          "shift": -7,
+          "cumulative": -41
+        },
+        {
+          "y": 3693,
+          "shift": -89,
+          "cumulative": -130
+        },
+        {
+          "y": 3825,
+          "shift": -3,
+          "cumulative": -133
+        },
+        {
+          "y": 4088,
+          "shift": -21,
+          "cumulative": -154
+        },
+        {
+          "y": 4342,
+          "shift": -3,
+          "cumulative": -157
+        },
+        {
+          "y": 5570,
+          "shift": -5,
+          "cumulative": -162
+        },
+        {
+          "y": 7022,
+          "shift": 33,
+          "cumulative": -129
+        },
+        {
+          "y": 8127,
+          "shift": -20,
+          "cumulative": -149
+        },
+        {
+          "y": 8706,
+          "shift": -87,
+          "cumulative": -236
+        },
+        {
+          "y": 10113,
+          "shift": -23,
+          "cumulative": -259
+        }
+      ],
+      "offsetBound": 197,
+      "offsetTolerance": 983,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 4 / HIDDEN 0",
+        "units off 1 hidden 0 missing 5 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json)"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 442px total, largest step 89px (strict bound 197px, tolerance 983px)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 21,
+        "hiddenButtons": 0,
+        "findings": 45,
+        "variable": []
+      },
+      "unitsDeclared": 3,
+      "unitsRecorded": null,
+      "units": {
+        "units": 6,
+        "within": 35,
+        "off": 1,
+        "hidden": 0,
+        "missing": 5,
+        "errors": 1,
+        "requiredOff": 6
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "reason": "DA transport, probe text-normalisation and personalisation classes shared with the archetype override (de-modelle-transporter-html), not delivery defects — every MISSING heading/link pairs with an EXTRA of the same line (content.json): footnote reference <button>s inside headings and links on the origin are authored as <sup>n</sup> (probe reads \"… ⁠ n\" vs \"…⁠ n\"); TextWithNonBreakingSafewords spans split words on the origin (\"california -modelle\", \"transporter -power\"); the zero-width space in \"erhalten​\"; the focus-teaser category link \"5 Jahre Herstellergarantie\" points at the page itself on the origin and is authored as the eyebrow (archetype encoder). Units: the same safe-word / footnote-pill spans in slide titles (\"details zu\", \"mehr zu\"), and the expand-collapse family has no origin match on pages without Ausstattungslinien (0/0, selector error by design of the template-wide family). Page: pixel 7.87 %, Δh 354 (1.8 %), clip 0; slider headline Ausstattung im Detail restored.",
+        "waives": [
+          "content",
+          "units"
+        ]
+      },
+      "masked": true,
+      "maskedRows": 304,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.02%)",
+      "reference": "stardust/replica/gates/all-360/de-modelle-multivan-html",
+      "noiseFloor": 0.02,
+      "variableRows": 304,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:56%",
+        "4000-4500:43%",
+        "4500-5000:40%",
+        "5000-5500:62.1%",
+        "5500-6000:40.6%",
+        "6000-6500:35.9%",
+        "6500-7000:17.5%",
+        "8000-8500:54.9%",
+        "8500-9000:24.3%",
+        "9000-9500:62%",
+        "9500-10000:76%",
+        "10000-10500:23.3%",
+        "10500-11000:59.2%",
+        "11500-12000:33.9%",
+        "12000-12500:34.3%",
+        "12500-13000:18.8%",
+        "13000-13500:87%",
+        "13500-14000:78.7%",
+        "14000-14500:88.2%",
+        "14500-15000:58.1%"
+      ],
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "usp",
+  "title": "Usp",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".usp .usp-list",
+      "description": "first item on the dark card from 960px, two below; swipe slider of dark panels narrower"
+    },
+    {
+      "part": "item",
+      "selector": ".usp .usp-item",
+      "description": "media + copy item",
+      "repeats": true
+    },
+    {
+      "part": "media",
+      "selector": ".usp .usp-media",
+      "description": "picture with optional disclaimer"
+    },
+    {
+      "part": "text",
+      "selector": ".usp .usp-text",
+      "description": "heading + copy"
+    },
+    {
+      "part": "link",
+      "selector": ".usp .usp-link",
+      "description": "text link"
+    },
+    {
+      "part": "dots",
+      "selector": ".usp .usp-lentils",
+      "description": "slider dots on narrow widths"
+    },
+    {
+      "part": "video",
+      "selector": ".usp .usp-video",
+      "description": "authored .mp4 link played as a muted looping inline video with pause / play"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "part": "item",
+      "description": "one row per item (three)",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "media",
+          "description": "picture"
+        },
+        {
+          "name": "disclaimer",
+          "type": "richtext",
+          "part": "media",
+          "description": "\"<sup>n</sup>\" refs and \"n. text\" lines"
+        },
+        {
+          "name": "heading",
+          "type": "richtext",
+          "part": "text",
+          "description": "h3"
+        },
+        {
+          "name": "copy",
+          "type": "richtext",
+          "part": "text",
+          "description": "paragraphs"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "part": "link",
+          "description": "link paragraph"
+        }
+      ]
+    }
+  ]
+}

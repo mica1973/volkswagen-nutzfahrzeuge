@@ -1,0 +1,271 @@
+{
+  "slug": "de-modelle-caddy-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "tech-data",
+    "teaser",
+    "columns",
+    "single-column",
+    "usp",
+    "feature-app",
+    "focus-teaser",
+    "accordion",
+    "cards",
+    "newsletter",
+    "action-bar",
+    "content-slider",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "36c06429cb0b",
+    "footer": "203076f2a95d",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der neue Caddy | Volkswagen Nutzfahrzeuge",
+    "description": "Entdecken Sie den neuen Caddy mit 32,8 cm großem (12,9 Zoll) Display, weiterentwickelten Assistenzsystemen, neuen Farben, Rädern und flexiblen Sitzlösungen.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der neue Caddy | Volkswagen Nutzfahrzeuge",
+    "description": "Entdecken Sie den neuen Caddy mit 32,8 cm großem (12,9 Zoll) Display, weiterentwickelten Assistenzsystemen, neuen Farben, Rädern und flexiblen Sitzlösungen.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html"
+  },
+  "migratedAt": "2026-12-07T22:12:25Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "66147efcdabc",
+  "sourceProposedSha": "5eb55ac1458c",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "accordion.faq.flat action-bar.release cards.text-teasers.offer columns.wide-first content-slider.no-chips feature-app.band.config feature-app.form.inline feature-app.offers feature-app.visualizer focus-teaser.media-left hero.basic.notes-below teaser.heading"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 1 / HIDDEN 0; units off 1 hidden 0 missing 9 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 3.25% (unaligned 21.64%), offsets 259px, height delta 97px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: content MISSING 1 / HIDDEN 0; units off 1 hidden 0 missing 4 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 6.94% (unaligned 30.52%), offsets 320px, height delta 294px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 3 P2 (delivery-lint --path /de/modelle/caddy)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__ui/technische-daten/showroomNodeId/~~caddy/tenant/commercial.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__layer/layers/angebote_und_finanzp/grossraum_deals/caddy/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Design%20%26amp%3B%20Individualisierung/sectiongroup_copy_co/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Lichtdesign/sectiongroup_copy_co/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/T%C3%BCren%20%26amp%3B%20Heckklappe/sectiongroup_copy_co/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Gep%C3%A4ck%20%26amp%3B%20Transport/sectiongroup_copy_co/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Sitze%20%26amp%3B%20Flexibilit%C3%A4t/sectiongroup_copy_co/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Komfort%20%26amp%3B%20Klimatisierung/sectiongroup_copy_co/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Infotainment%20%26amp%3B%20Bedienung/sectiongroup_copy_co/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Smartphone%20%26amp%3B%20Laden/sectiongroup_copy_co/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Fahrerassistenzsysteme/sectiongroup_copy_co/groupParsys/contentslidersection/9.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Parken%20%26amp%3B%20Rangieren/sectiongroup_copy_co/groupParsys/contentslidersection/10.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Antrieb%20%26amp%3B%20Effizienz/sectiongroup_copy_co/groupParsys/contentslidersection/11.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-modelle-caddy/cdd0100492movclean-30s-16x9-showroom-0x360-730k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Volkswagen%20App/sectiongroup_8504519/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Online-Navigation%20und%20Unterhaltung/sectiongroup_8504519/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Digitale%20Extras/sectiongroup_8504519/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/caddy.html/__cslider/Android%20Auto%20und%20Apple%20CarPlay/sectiongroup_8504519/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/multivan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/leasing/privatkunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/caddy.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/caddy._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,204 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/de-formulare-probefahrtanfrage-html/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/de-formulare-probefahrtanfrage-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3494,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 46,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/de-formulare-probefahrtanfrage-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3494,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 46,
+    "compared": {
+      "width": 360,
+      "height": 3494,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3494,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/de-formulare-probefahrtanfrage-html-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/de-formulare-probefahrtanfrage-html-proposed.html",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/probefahrtanfrage.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "44719c8910f8c1a8",
+      "reference": "74234e98afe7498f",
+      "archetype": "88baffb54c201226",
+      "captures": "9d90c0f6d943589e",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "ecdd552f685b46f4",
+      "page content": "a1ec0b0b4a23454b"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 4,
+          "textNodes": 55,
+          "controls": 43,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ol.pf__tabs",
+            "path": "div.pf__steps-bar > div.pf__steps-in > ol.pf__tabs > li#navbar-tab-1",
+            "text": "2. händlerauswahl",
+            "cutMin": 63,
+            "cutMax": 63
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ol.pf__tabs",
+            "path": "ol.pf__tabs > li#navbar-tab-1 > span.pf__tab > span.pf__pill",
+            "text": "2. händlerauswahl",
+            "cutMin": 47,
+            "cutMax": 47
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "span.pf__ph",
+            "path": "div.pf__fields > label.pf__select.is-disabled > div.pf__select-in > span.pf__ph",
+            "text": "wählen sie die gewünschte ausstattungsvariante",
+            "cutMin": 76,
+            "cutMax": 76
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-07T14:58:28.854Z"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "a": "stardust/replica/gates/all-360/de-rechtliches-eu-data-act-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-rechtliches-eu-data-act-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7657,
+    "mode": "overlap"
+  },
+  "heightDelta": 15,
+  "differingPixels": 177438,
+  "pct": 6.44,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/de-rechtliches-eu-data-act-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.64,
+  "textBoxes": 242,
+  "textPixels": 864940,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 7.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 6.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 6.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 8.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 9.8
+    },
+    {
+      "y0": 7500,
+      "y1": 7657,
+      "pct": 3.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.03,
+    "differingPixels": 138877,
+    "compared": {
+      "width": 360,
+      "height": 7672,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 5492,
+        "shift": -15,
+        "cumulative": -15
+      }
+    ],
+    "maxOffset": 15,
+    "totalShift": 15,
+    "insertedRows": 0,
+    "deletedRows": 15,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.6,
+        "unaligned": 4.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.3,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.4,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 6.3,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 9.1,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.7,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.9,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 5.7,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 5.3,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.2,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 6.8,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.5,
+        "unaligned": 3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.1,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.2,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.7,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 7500,
+        "y1": 7672,
+        "pct": 1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-rechtliches-eu-data-act-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 77,
+    "totalShift": 15,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/eu-data-act",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/eu-data-act",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/eu-data-act.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "84df41d724d35181",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d827313a0eeec331",
+      "instruments": "d6218edebfcf3990",
+      "page content": "e9f968331c8aff3e",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block cards": "8c6f18deba59530f",
+      "block hero": "588ba99ffeb7b3d6",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 86,
+          "controls": 42,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 220,
+          "controls": 172,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T10:15:17.598Z"
+  }
+}

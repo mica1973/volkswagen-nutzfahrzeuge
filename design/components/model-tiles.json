@@ -1,0 +1,184 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "model-tiles",
+  "title": "Model tiles",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "grid",
+      "class": "grid",
+      "description": "model overview: no slider, 1 / 3 / 4 column grid, h1 count head, promo teaser spanning two rows"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".model-tiles .model-tiles-head",
+      "description": "heading + all-models link"
+    },
+    {
+      "part": "list",
+      "selector": ".model-tiles .model-tiles-list",
+      "description": "horizontal scroller, 1/2/3/4/5 per view"
+    },
+    {
+      "part": "tile",
+      "selector": ".model-tiles .model-tile",
+      "description": "white card with shadow; hover shadow",
+      "repeats": true
+    },
+    {
+      "part": "tags",
+      "selector": ".model-tiles .model-tile-tags",
+      "description": "pill tags (bold = highlighted)"
+    },
+    {
+      "part": "prices",
+      "selector": ".model-tiles .model-tile-prices",
+      "description": "price lines"
+    },
+    {
+      "part": "ctas",
+      "selector": ".model-tiles .model-tile-ctas",
+      "description": "small primary + secondary buttons"
+    },
+    {
+      "part": "arrows",
+      "selector": ".model-tiles .model-tiles-arrows",
+      "description": "prev / next"
+    },
+    {
+      "part": "dots",
+      "selector": ".model-tiles .model-tiles-lentils",
+      "description": "lentils below 1280"
+    },
+    {
+      "part": "icon",
+      "selector": ".model-tiles .model-tile-icon",
+      "description": "drive-type icon at the top right (icon paragraph, e.g. :electric:)"
+    },
+    {
+      "part": "cons",
+      "selector": ".model-tiles .model-tile-cons",
+      "description": "combined consumption / CO2 line (list after the prices)"
+    },
+    {
+      "part": "promo",
+      "selector": ".model-tiles .model-promo",
+      "description": "grid: image teaser with scrim, tags, title, clamped copy, text link",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "head",
+      "type": "richtext",
+      "part": "head",
+      "description": "optional first row without picture: heading, link"
+    },
+    {
+      "name": "tiles",
+      "type": "list",
+      "part": "tile",
+      "description": "rows [picture | tags, heading, prices, CTAs]",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "tile",
+          "description": "model cut-out"
+        },
+        {
+          "name": "tag",
+          "type": "text",
+          "part": "tags",
+          "description": "paragraph before heading"
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "part": "tile",
+          "description": "heading"
+        },
+        {
+          "name": "price",
+          "type": "richtext",
+          "part": "prices",
+          "description": "paragraphs (first bold), <sup> footnote refs"
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "part": "ctas",
+          "description": "bold = primary, italic = secondary"
+        },
+        {
+          "name": "icon",
+          "type": "text",
+          "part": "icon",
+          "description": "paragraph holding only an icon (:electric:)"
+        },
+        {
+          "name": "consumption",
+          "type": "list",
+          "part": "cons",
+          "description": "list items after the prices",
+          "of": [
+            {
+              "name": "value",
+              "type": "richtext",
+              "part": "cons",
+              "description": "label + value + <sup> footnote ref"
+            }
+          ]
+        },
+        {
+          "name": "promo-tag",
+          "type": "text",
+          "part": "tags",
+          "description": "italic tag paragraph = yellow promo tag"
+        }
+      ]
+    },
+    {
+      "name": "promo",
+      "type": "list",
+      "part": "promo",
+      "description": "grid only: a row whose text cell has a plain text link = [picture | tags, heading, copy, link]",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "part": "promo",
+          "description": "background picture"
+        },
+        {
+          "name": "tag",
+          "type": "text",
+          "part": "promo",
+          "description": "tag paragraph (bold = Neu)"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "part": "promo",
+          "description": "heading"
+        },
+        {
+          "name": "copy",
+          "type": "richtext",
+          "part": "promo",
+          "description": "paragraph, clamped to 3 lines below 768"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "part": "promo",
+          "description": "plain text link paragraph"
+        }
+      ]
+    }
+  ]
+}

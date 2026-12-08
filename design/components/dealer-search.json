@@ -1,0 +1,138 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dealer-search",
+  "title": "Dealer search",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "is-folded",
+      "class": "is-folded"
+    },
+    {
+      "name": "is-map-view",
+      "class": "is-map-view"
+    },
+    {
+      "name": "app",
+      "class": "app",
+      "description": "dealer search page app shell under the solid bar: panel head (title, search field + suggestion, filter chip, List / Map switch), app cards with ruled sections (address + route, opening state, stars + reviews, bookmark + contact CTA); list view below 960, map 1440×720 with the panel from 960"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "switch",
+      "selector": ".dealer-search .dealer-search-switch",
+      "description": "List / Map switch below 960"
+    },
+    {
+      "part": "canvas",
+      "selector": ".dealer-search .dealer-search-canvas",
+      "description": "live Google map embed + pin"
+    },
+    {
+      "part": "panel",
+      "selector": ".dealer-search .dealer-search-panel",
+      "description": "list panel over the map ≥960, collapsible"
+    },
+    {
+      "part": "head",
+      "selector": ".dealer-search .dealer-search-head",
+      "description": "optional panel head (dealer search page)"
+    },
+    {
+      "part": "card",
+      "selector": ".dealer-search .dealer-search-card",
+      "description": "dealer card; first = selected",
+      "repeats": true
+    },
+    {
+      "part": "title",
+      "selector": ".dealer-search.app .dealer-search-title",
+      "description": "app: page title (h1, 16px bold)"
+    },
+    {
+      "part": "search",
+      "selector": ".dealer-search.app .dealer-search-searchbox",
+      "description": "app: search field (authored label, value = selected dealer) + suggestion list"
+    },
+    {
+      "part": "filter",
+      "selector": ".dealer-search.app .dealer-search-filter",
+      "description": "app: filter chip"
+    },
+    {
+      "part": "section",
+      "selector": ".dealer-search.app .dealer-search-sec",
+      "description": "app: ruled card section (is-addr, is-open, is-rating, is-cta)",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "map",
+      "type": "link",
+      "part": "canvas",
+      "description": "row: one Google Maps link with ll=<lat>,<lng> and z=<zoom>"
+    },
+    {
+      "name": "dealers",
+      "type": "list",
+      "part": "card",
+      "description": "rows [bold name, tag list | address, route link, phone link, website link]",
+      "of": [
+        {
+          "name": "name",
+          "type": "text",
+          "part": "card",
+          "description": "bold paragraph"
+        },
+        {
+          "name": "tags",
+          "type": "list",
+          "part": "card",
+          "description": "list items",
+          "of": [
+            {
+              "name": "tag",
+              "type": "text",
+              "part": "card",
+              "description": "list item"
+            }
+          ]
+        },
+        {
+          "name": "address",
+          "type": "richtext",
+          "part": "card",
+          "description": "paragraph with line break"
+        },
+        {
+          "name": "links",
+          "type": "link",
+          "part": "card",
+          "description": "route (maps), tel:, website"
+        }
+      ]
+    },
+    {
+      "name": "head",
+      "type": "richtext",
+      "part": "head",
+      "description": "any other row, as authored"
+    },
+    {
+      "name": "app-head",
+      "type": "richtext",
+      "part": "title",
+      "description": "app: head row [heading, field label paragraph, suggestion paragraph(s), filter paragraph] in that order"
+    },
+    {
+      "name": "app-dealer",
+      "type": "richtext",
+      "part": "section",
+      "description": "app: dealer row [bold name, tag list | address (br), route link, opening paragraph, score (bare number), reviews (\"n Bewertungen\"), contact link]"
+    }
+  ]
+}

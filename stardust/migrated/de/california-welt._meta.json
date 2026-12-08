@@ -1,0 +1,261 @@
+{
+  "slug": "de-california-welt-html",
+  "type": "landing",
+  "renderBranch": "A'",
+  "template": "de-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "accordion",
+    "single-column",
+    "columns",
+    "mood-gallery",
+    "newsletter",
+    "focus-teaser",
+    "usp",
+    "action-bar"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "45954cd65b0a",
+    "footer": "b1ebc4e1a155",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Die California Welt: Vanlife-Abenteuer neu erleben",
+    "description": "So erlebst du das Vanlife mit dem California: Abenteuer, Freiheit &amp; unvergessliche Erlebnisse. Jetzt mehr entdecken!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Die California Welt: Vanlife-Abenteuer neu erleben",
+    "description": "So erlebst du das Vanlife mit dem California: Abenteuer, Freiheit &amp; unvergessliche Erlebnisse. Jetzt mehr entdecken!",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt.html"
+  },
+  "migratedAt": "2026-12-07T17:02:57Z",
+  "designSha": "a220b72efee3",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "2af280551a35",
+  "sourceProposedSha": "3d325b176907",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-html",
+  "archetypeSha": "3abf171c2286",
+  "variants": [
+    "accordion.faq accordion.teasers columns.cards columns.wide-last focus-teaser.media-left hero.basic newsletter.modellfinder single-column.large teaser.heading"
+  ],
+  "gatesPassed": [
+    "delivery-lint",
+    "variance-probe",
+    "media-reconcile",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: units off 9 hidden 0 missing 33 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 9.71% (unaligned 16.17%), offsets 215px, height delta -129px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: units off 9 hidden 0 missing 33 — 2 selector error(s): [data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches); #lifestylecategoryfilter-gallery li=.carousel .carousel-item — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 5.91% (unaligned 17.63%), offsets 305px, height delta -111px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 3 P2 (delivery-lint --path /de/california-welt)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-landing/variance.json): hero/card/h2 deltas budgeted as variants (hero basic, single-column sizes, mood-gallery counts)",
+    "media-reconcile": "media-reconcile: all content.da.live images hosted in stardust/deploy/media-ledger.json, 0 omit/unresolved",
+    "content-fidelity": "content-presence on the published preview: MISSING 0 / HIDDEN 0 links+headings at 1440 and 360 (gate-all rows stardust/replica/gates/all-1440/runs/2026-12-07T18-42-20-160Z-de-connect-pro-dienste-connect-pro-html.json, stardust/replica/gates/all-360/runs/2026-12-07T18-37-24-160Z-de-california-welt-html.json)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/konfigurator.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/media/california-welt/vwn-cali-universe-homepage-v1-0x720-3000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-club",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-magazin/vanlife/california-fruehlings-check.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/california-welt/vwn-california-universe-1920x1080-de-webseite-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/california.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-grand-california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/grand-california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/caddy-california.app",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/caddy-california.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/cars.app?t_manuf-app=BQ&t_model-app=BQGC&t_model-app=BQGD&t_model-app=BQSG&t_model-app=BQWF&t_model-app=BQDX&t_model-app=BQEZ&priceMode-app=price&viewMode-app=tile&sort-app=DATE_OFFER&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/california-welt/240823-vwn-california-20sec-16x9-de-online-v03-fa-clean-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-magazin",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-magazin",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-club",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-club#club-benefits",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-club#club-benefits",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps/california-app.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-zubehoer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-erlebnisse",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-erlebnisse#coming-soon",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/california-welt/california-erlebnisse#partner",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/fahrzeugabholung#california-camping-area",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/california-welt.html",
+  "outputPathDefault": null,
+  "sidecar": "de/california-welt._meta.json",
+  "driverVersion": "1"
+}

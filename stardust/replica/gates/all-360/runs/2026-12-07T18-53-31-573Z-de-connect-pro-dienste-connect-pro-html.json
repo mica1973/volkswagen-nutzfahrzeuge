@@ -1,0 +1,206 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-07T18:53:31.572Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.volkswagen-nutzfahrzeuge.de",
+    "eds": "https://main--0c262195--aemcoder.aem.page",
+    "edsHostOverride": "https://main--0c262195--aemcoder.aem.page",
+    "only": [
+      "de-connect-pro-dienste-connect-pro-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 1,
+    "unitsNotDeclared": 0,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "de-connect-pro-dienste-connect-pro-html",
+      "path": "/de/connect-pro-dienste/connect-pro",
+      "template": "de-connect-pro-dienste-connect-pro-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.27,
+      "textPct": 13.46,
+      "heightDelta": 54,
+      "originH": 10601,
+      "edsH": 10547,
+      "alignedPct": 3.99,
+      "alignedUsed": true,
+      "totalShift": 70,
+      "steps": [
+        {
+          "y": 1842,
+          "shift": -3,
+          "cumulative": -3
+        },
+        {
+          "y": 2524,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 2905,
+          "shift": -1,
+          "cumulative": -3
+        },
+        {
+          "y": 3919,
+          "shift": 1,
+          "cumulative": -2
+        },
+        {
+          "y": 4924,
+          "shift": -24,
+          "cumulative": -26
+        },
+        {
+          "y": 5180,
+          "shift": -3,
+          "cumulative": -29
+        },
+        {
+          "y": 7631,
+          "shift": -4,
+          "cumulative": -33
+        },
+        {
+          "y": 9525,
+          "shift": -22,
+          "cumulative": -55
+        },
+        {
+          "y": 9609,
+          "shift": 1,
+          "cumulative": -54
+        },
+        {
+          "y": 9746,
+          "shift": -1,
+          "cumulative": -55
+        },
+        {
+          "y": 9787,
+          "shift": 1,
+          "cumulative": -54
+        },
+        {
+          "y": 9915,
+          "shift": -1,
+          "cumulative": -55
+        }
+      ],
+      "offsetBound": 106,
+      "offsetTolerance": 530,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": false,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content",
+        "units"
+      ],
+      "unwaived": [
+        "content",
+        "units"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 4 / HIDDEN 0",
+        "units off 4 hidden 0 missing 7"
+      ],
+      "notes": [],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 7,
+        "hiddenButtons": 0,
+        "findings": 18,
+        "variable": []
+      },
+      "unitsDeclared": 2,
+      "unitsRecorded": null,
+      "units": {
+        "units": 8,
+        "within": 16,
+        "off": 4,
+        "hidden": 0,
+        "missing": 7,
+        "errors": 0,
+        "requiredOff": 11
+      },
+      "unitsRequired": true,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 76,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/de-connect-pro-dienste-connect-pro-html-360",
+      "noiseFloor": 0.01,
+      "variableRows": 76,
+      "hint": null,
+      "hotBands": [
+        "5000-5500:17.7%",
+        "5500-6000:17.7%",
+        "6000-6500:19%",
+        "6500-7000:22%",
+        "7000-7500:51.7%"
+      ],
+      "error": null
+    }
+  ]
+}

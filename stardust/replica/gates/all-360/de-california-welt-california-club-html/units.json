@@ -1,0 +1,740 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T09:30:35.810Z",
+  "tol": 4,
+  "n": 4,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/california-welt/california-club.html",
+  "at": "2026-12-08T07:18:56.734Z",
+  "docH": 8577
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/california-welt/california-club",
+  "at": "2026-12-08T09:30:35.752Z",
+  "docH": 9966
+ },
+ "results": [
+  {
+   "sel": "div[class*=\"accordionSection\"] ul > li=.accordion.faq.flat .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:beim california club steht etwas von vor",
+       "role": "button",
+       "text": "beim california club steht etwas von vorteilen und rabatten,",
+       "edsText": "beim california club steht etwas von vorteilen und rabatten,",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 119
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 119,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:beim california club steht etwas von vor",
+       "role": "heading",
+       "text": "beim california club steht etwas von vorteilen und rabatten,",
+       "edsText": "beim california club steht etwas von vorteilen und rabatten,",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 87
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 87,
+        "sel": "h3#beim-california-club-steht-etwas-von-vorteilen-und-rabatten-aber-ich-kann-sie-nicht-sehen-oder-auswählen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "beim club steht etwas von vorteilen und rabatten, aber ich k",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 234,
+       "h": 87,
+       "absY": 4557,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:beim club steht etwas von vorteilen und "
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 51,
+       "y": 15,
+       "w": 79,
+       "h": 22,
+       "absY": 4557,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 4542,
+       "w": 300,
+       "h": 120
+      },
+      "eds": {
+       "x": 30,
+       "y": 5931,
+       "w": 300,
+       "h": 120
+      },
+      "dx": 0,
+      "dy": 1389,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wo sehe ich, welche vorteile ich im cali",
+       "role": "button",
+       "text": "wo sehe ich, welche vorteile ich im california club habe?",
+       "edsText": "wo sehe ich, welche vorteile ich im california club habe?",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 75
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 75,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:wo sehe ich, welche vorteile ich im cali",
+       "role": "heading",
+       "text": "wo sehe ich, welche vorteile ich im california club habe?",
+       "edsText": "wo sehe ich, welche vorteile ich im california club habe?",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 43
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 43,
+        "sel": "h3#wo-sehe-ich-welche-vorteile-ich-im-california-club-habe",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "wo sehe ich, welche vorteile ich im club habe?",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 235,
+       "h": 44,
+       "absY": 4676,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:wo sehe ich, welche vorteile ich im club"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 57,
+       "y": 37,
+       "w": 79,
+       "h": 22,
+       "absY": 4698,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 4661,
+       "w": 300,
+       "h": 76
+      },
+      "eds": {
+       "x": 30,
+       "y": 6050,
+       "w": 300,
+       "h": 76
+      },
+      "dx": 0,
+      "dy": 1389,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:wo kann ich gutscheine und rabatte aus d",
+       "role": "button",
+       "text": "wo kann ich gutscheine und rabatte aus dem california club e",
+       "edsText": "wo kann ich gutscheine und rabatte aus dem california club e",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 97
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 97,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:wo kann ich gutscheine und rabatte aus d",
+       "role": "heading",
+       "text": "wo kann ich gutscheine und rabatte aus dem california club e",
+       "edsText": "wo kann ich gutscheine und rabatte aus dem california club e",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 65
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 65,
+        "sel": "h3#wo-kann-ich-gutscheine-und-rabatte-aus-dem-california-club-einlösen",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "wo kann ich gutscheine und rabatte aus dem club einlösen?",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 232,
+       "h": 65,
+       "absY": 4753,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:wo kann ich gutscheine und rabatte aus d"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 148,
+       "y": 37,
+       "w": 79,
+       "h": 22,
+       "absY": 4775,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 4738,
+       "w": 300,
+       "h": 98
+      },
+      "eds": {
+       "x": 30,
+       "y": 6127,
+       "w": 300,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": 1389,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-YnwpJ.bDFwOn > ul.sc-kSBllE.crIiyh > li"
+     },
+     "eds": {
+      "path": "div.accordion.faq > ul.accordion-list > li.accordion-item"
+     },
+     "rows": [
+      {
+       "key": "button:brauche ich einen neuen account, wenn ic",
+       "role": "button",
+       "text": "brauche ich einen neuen account, wenn ich die california app",
+       "edsText": "brauche ich einen neuen account, wenn ich die california app",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 119
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 119,
+        "sel": "div.accordion-head",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/18/400",
+        "eds": "16/18/400"
+       }
+      },
+      {
+       "key": "heading:brauche ich einen neuen account, wenn ic",
+       "role": "heading",
+       "text": "brauche ich einen neuen account, wenn ich die california app",
+       "edsText": "brauche ich einen neuen account, wenn ich die california app",
+       "byPosition": false,
+       "origin": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 87
+       },
+       "eds": {
+        "x": 4,
+        "y": 16,
+        "w": 248,
+        "h": 87,
+        "sel": "h3#brauche-ich-einen-neuen-account-wenn-ich-die-california-app-bereits-genutzt-habe",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      },
+      {
+       "key": "image:svg#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24
+       },
+       "eds": {
+        "x": 272,
+        "y": 16,
+        "w": 24,
+        "h": 24,
+        "sel": "svg",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.sc-eyvILC.kPhQGe",
+       "text": "brauche ich einen neuen account, wenn ich die app bereits ge",
+       "boxed": false,
+       "x": 4,
+       "y": 15,
+       "w": 246,
+       "h": 87,
+       "absY": 4851,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:brauche ich einen neuen account, wenn ic"
+      },
+      {
+       "role": "text",
+       "tag": "span",
+       "sel": "span.TextWithNonBreakingSafewords__StyledSafeWord-sc-a153e0f-0.cTSiyk",
+       "text": "california",
+       "boxed": false,
+       "x": 4,
+       "y": 58,
+       "w": 79,
+       "h": 22,
+       "absY": 4894,
+       "hidden": false,
+       "fs": 18,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "static",
+       "key": "text:california"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 30,
+       "y": 4836,
+       "w": 300,
+       "h": 120
+      },
+      "eds": {
+       "x": 30,
+       "y": 6225,
+       "w": 300,
+       "h": 120
+      },
+      "dx": 0,
+      "dy": 1389,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 3,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 8,
+  "errors": 0,
+  "requiredOff": 8
+ }
+}

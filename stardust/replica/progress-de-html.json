@@ -1,0 +1,102 @@
+{
+  "de-html": {
+    "pageType": "landing",
+    "archetype": "de-html",
+    "covers": ["home", "california-welt", "marke", "unternehmen"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de.html",
+    "prototype": "stardust/prototypes/de-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-html-proposed.css"],
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE --hold-timers (reference frozen 2026-12-07T12:06Z, default consent dismissal)",
+    "sourceSpecCompare": {
+      "1440": "0 section(s) with a height delta, total offset 0px (exit 2 only on residual node notes: clone/radius/anchor pairing)",
+      "360": "0 section(s) with a height delta after the stage; stage text differs by capture state (spec session held slide 3, frozen reference holds slide 2)"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 3,
+        "decision": "accept-residual (rounds.mjs, stardust/replica/gates/de-html-1440/rounds.json)",
+        "result": {
+          "pixelPct": 0.48,
+          "pixelPctFinalBuild": 0.05,
+          "heightDelta": 0,
+          "structuralRed": 3,
+          "nothingLostYellow": 1,
+          "clipped": 0,
+          "units": "PASS (15 compared, 0 off)",
+          "chromeParity": "quiet (header 6/6 texts 4/4 icons, footer 88/88)",
+          "overflow": "none (scrollWidth 1440)",
+          "pass": false
+        },
+        "justified": [
+          { "probe": "content", "flag": "🔴 MISSING CTA ×2 'Von attraktiven Angeboten profitieren', 'Mehr zu den Connect Pro Diensten'", "why": "second copies live only in the stage's loop-clone slides; clones carry no text/href (recreation-procedure § Carousels). The real slides carry both links.", "permanent": true },
+          { "probe": "content", "flag": "🔴 MISSING ICON at 'animation starten wechselnde szenen von'", "why": "anchor drift: the live video-toolbar button's accessible name alternates between sessions ('Animation starten' vs the long form); the same single play glyph is present in the build", "permanent": true },
+          { "probe": "content", "flag": "🟡 nothing-lost: hero clone texts ('Entdeckerwochen für und', 'Mehr Überblick…', 'Multivan', 'Caddy')", "why": "duplicate counts from the live loop clones", "permanent": true },
+          { "probe": "clip", "flag": "expand-collapse preview", "why": "the source cuts the collapsed teaser copy at 100px under a fade (design); the build paints the same cut with clip-path: inset(0) instead of an overflow box, so the probe reads 0 — logged so the technique is visible" }
+        ],
+        "residuals": [
+          { "band": "y 1792–2168", "pct": 0, "cause": "brand video playing on live (noise-floor mask from the frozen reference)", "flaggedFor": "delivery" }
+        ],
+        "captureState": [
+          { "what": "stage carousel held on slide 3 'Der neue Caddy Cargo' (reference capture; timers held)", "where": "stage", "restoreAtDelivery": "auto-rotate every 5 s with the active-bullet fill (jUzXzH 5 s linear), pause button, bullets select; implemented in the prototype JS, inert under the capture's timer hold" },
+          { "what": "header dealer state 'ABB Autohaus Görlitz' (geo-resolved myDealerId=20315)", "where": "topbar quick actions", "restoreAtDelivery": "dealer name from the myDealer service; zero state 'Händler auswählen' otherwise" },
+          { "what": "feature apps as settled in the reference session: model recommendations (order + prices), GSL quicksearch 'Keine Treffer' / lifestyle '0 Treffer anzeigen', trade-in form", "where": "MOFA, fahrzeugsuche, featureappsection", "restoreAtDelivery": "live feature-app integrations (counts, personalised order, trade-in submission — not wired, per dynamic-features.md)" },
+          { "what": "floating action bar (Modelle entdecken / Chat / Kontakt; 'Mehr' dropdown <960) kept hidden", "where": "fixed bottom bar", "restoreAtDelivery": "show on scroll as live does (trigger threshold not observed by the instruments)" }
+        ]
+      },
+      "360": {
+        "iterations": 3,
+        "decision": "accept-residual (rounds.mjs, stardust/replica/gates/de-html-360/rounds.json)",
+        "result": {
+          "pixelPct": 1.40,
+          "pixelPctFinalBuild": 1.38,
+          "heightDelta": -1,
+          "structuralRed": 4,
+          "nothingLostYellow": 2,
+          "clipped": 0,
+          "units": "PASS (10 compared, 0 off)",
+          "chromeParity": "quiet (header 1/1 texts 5/5 icons, footer 88/88)",
+          "overflow": "none (scrollWidth 360)",
+          "pass": false
+        },
+        "justified": [
+          { "probe": "content", "flag": "🔴 MISSING CTA ×2 (stage loop clones)", "why": "as at 1440", "permanent": true },
+          { "probe": "content", "flag": "🔴 MISSING ICON at 'animation starten wechselnde szenen von'", "why": "as at 1440 (live session label drift)", "permanent": true },
+          { "probe": "content", "flag": "🔴 MISSING ICON + 🟡 'Mehr' in the floating bar", "why": "the 'Mehr' dropdown appears only in some live sessions; lifted after iter3 (inline glyph, text) inside the hidden fixed bar — no pixel effect" }
+        ],
+        "residuals": [
+          { "band": "y 2500–3000", "pct": 20.3, "cause": "capture-state: brand video frame — live rests paused at ~0.49 s (frame located with a frame search), the capture freeze shows t=0 on the build; 300×169 px", "flaggedFor": "delivery" }
+        ],
+        "captureState": [
+          { "what": "stage carousel held on slide 2 'Das Relax Paket' (reference capture at 360; a different slide than 1440)", "where": "stage", "restoreAtDelivery": "auto-rotate every 5 s (same as 1440)" },
+          { "what": "brand video shown at its first frame", "where": "Marke two-columns", "restoreAtDelivery": "video muted loop playsinline, paused under the 'Animation starten' control as live" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/de-html-2560/cap-iter.json)",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-html-live.json): header 3-state scroll morph (top transparent ≤800px; down: white bar slid −64px keeping a 53px in-page anchor row; up: full 117px; transform 0.3s; restore y≤800), hover card shadow (cartile), hover teaser image scale 1.03 / 2.2s, hover topbar link colour, stage auto-advance (3 unpoked class mutations) + bullet fill jUzXzH 5s, trade-in duration line dwRDPl 3s infinite, expand-collapse height 0.4s, feature-app loader spinners bKULgu/eLxdOb",
+      "implemented": "header state machine + anchor row with scroll-spy (desktop row, mobile current-section button), cartile hover shadow, teaser image hover scale, scrolled-state link hover colour, stage autoplay 5 s + bullet fill (jUzXzH) + pause/bullets, dwRDPl line, expand-collapse height transition, accordion open/close — motion-compare: 10 parity (stardust/replica/motion/de-html-compare.json); pixel re-run returns to the gated values (1440 0.48→0.05 after a rendition fix, 360 1.38)",
+      "dead": [
+        "stage CTA hover (no measured diff)",
+        "widget pokes sampled without motion: bullet click, slider-next, expand button, accordion head (functional state implemented, no animation required)",
+        "feature-app loader spinners bKULgu / eLxdOb (loading state, not reproduced)",
+        "floating action bar reveal (trigger not observed; bar kept hidden)",
+        "100 ms border/visibility transitions on poked controls (not reproduced)"
+      ]
+    },
+    "captureState": [
+      { "what": "stage slide per breakpoint (1440: 3, 360: 2), brand video frame, dealer personalisation, settled feature apps", "where": "see breakpoints", "restoreAtDelivery": "see breakpoints" }
+    ],
+    "residuals": [
+      { "region": "content-diff", "cause": "stage loop clones + live session drift (video toolbar label, 'Mehr' dropdown, GSL/lifestyle apps absent in some live sessions)", "flaggedFor": "user" },
+      { "region": "MOFA 5th card", "cause": "the reference session's offscreen 5th car is not observable; 'Der neue Multivan' from a later live session is used; 4th card 'Mehr erfahren' href not observable (caddy-cargo.html assumed)", "flaggedFor": "delivery" },
+      { "region": "canon", "cause": "first archetype: canon.css authored here (fonts, tokens, base type, topbar incl. scrolled states + anchor row, footer, two-columns, expand-collapse, heading section, newsletter, editorial teasers, lentils, floating bar); icons harvested to stardust/current/assets/icons/", "flaggedFor": "user" }
+    ],
+    "notes": [
+      "Prototype source of truth: stardust/.work/de-html/src.html + build.cjs (inlines the live inline-path icons, resolves captured image URLs); the delivered file is the built static HTML.",
+      "Minimal JS (logged): topbar scroll state machine + scroll-spy, stage autoplay, expand-collapse and accordion toggles.",
+      "Box model: border-box on every replica element (.vwn scope), measured on the source; the pause-button ring is content-box as on the source pseudo-element."
+    ]
+  }
+}

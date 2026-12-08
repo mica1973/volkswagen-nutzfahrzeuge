@@ -1,0 +1,232 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-california-welt-california-club-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-california-welt-california-club-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6270,
+    "mode": "overlap"
+  },
+  "heightDelta": -299,
+  "differingPixels": 3152060,
+  "pct": 34.91,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-california-welt-california-club-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 34.38,
+  "textBoxes": 185,
+  "textPixels": 1101892,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 37.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 56.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 53.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 60.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 61.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 40.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 30.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 52.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 37.2
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6270,
+      "pct": 6.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 12.24,
+    "differingPixels": 1157791,
+    "compared": {
+      "width": 1440,
+      "height": 6571,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1938,
+        "shift": 253,
+        "cumulative": 253
+      },
+      {
+        "y": 2083,
+        "shift": 28,
+        "cumulative": 281
+      },
+      {
+        "y": 3296,
+        "shift": 17,
+        "cumulative": 298
+      },
+      {
+        "y": 4062,
+        "shift": 1,
+        "cumulative": 299
+      },
+      {
+        "y": 4637,
+        "shift": -1,
+        "cumulative": 298
+      },
+      {
+        "y": 5350,
+        "shift": 1,
+        "cumulative": 299
+      },
+      {
+        "y": 5847,
+        "shift": -1,
+        "cumulative": 298
+      },
+      {
+        "y": 5903,
+        "shift": 1,
+        "cumulative": 299
+      }
+    ],
+    "maxOffset": 299,
+    "totalShift": 303,
+    "insertedRows": 301,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 37.4,
+        "unaligned": 37.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 66.2,
+        "unaligned": 56.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 6.4,
+        "unaligned": 53.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 60.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 9.7,
+        "unaligned": 61.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.1,
+        "unaligned": 40.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1.6,
+        "unaligned": 30.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 52.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 37.2
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.5,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6270,
+        "pct": 0.6,
+        "unaligned": 6.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-california-welt-california-club-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 63,
+    "totalShift": 303,
+    "pass": false
+  },
+  "reason": "pixel aligned 12.24% (unaligned 34.91%) > 10%"
+}

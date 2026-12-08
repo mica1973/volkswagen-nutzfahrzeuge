@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T12:39:39.909Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T12:49:16.987Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T13:04:57.859Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cap reached; pixel PASS (1440 0.48%, 360 1.40%), Δh 0/1, clipped 0, units PASS, chrome parity quiet. Remaining content-diff reds are not build defects: (a) 2 MISSING CTA = the live loop-clone slides' links (stage clones carry no text/href by the carousel clone rule); (b) icon anchors that drift with the live session (video toolbar aria-label long/short between sessions; 360 'Mehr' dropdown in the floating bar shown only in some sessions — added after iter3, hidden fixed bar, no pixel effect). nothing-lost yellows = clone texts + session-only 'Mehr'.",
+          "at": "2026-12-07T13:06:39.114Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T16-10-06-869Z",
+          "at": "2026-12-07T16:12:09.981Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T16-17-02-957Z",
+          "at": "2026-12-07T16:19:06.987Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T16-21-29-807Z",
+          "at": "2026-12-07T16:23:31.432Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T16-31-14-684Z",
+          "at": "2026-12-07T16:33:17.167Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T16-55-55-373Z",
+          "at": "2026-12-07T16:58:02.035Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-05-15-404Z",
+          "at": "2026-12-07T17:08:03.355Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-06-25-740Z",
+          "at": "2026-12-07T17:12:20.896Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T17-45-04-408Z",
+          "at": "2026-12-07T17:52:06.628Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-19-58-329Z",
+          "at": "2026-12-07T18:22:51.585Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-08T08-35-36-093Z",
+          "at": "2026-12-08T09:19:48.311Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

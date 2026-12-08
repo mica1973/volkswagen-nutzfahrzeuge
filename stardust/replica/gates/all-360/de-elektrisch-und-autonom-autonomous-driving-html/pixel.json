@@ -1,0 +1,464 @@
+{
+  "a": "stardust/replica/gates/all-360/de-elektrisch-und-autonom-autonomous-driving-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-elektrisch-und-autonom-autonomous-driving-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 10264,
+    "mode": "overlap"
+  },
+  "heightDelta": -5,
+  "differingPixels": 781537,
+  "pct": 21.27,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-elektrisch-und-autonom-autonomous-driving-html/diff.png",
+  "masks": [
+    {
+      "yA": 1672,
+      "h": 56,
+      "yB": 1672
+    }
+  ],
+  "maskedRows": 56,
+  "textPct": 17.85,
+  "textBoxes": 304,
+  "textPixels": 1130053,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 20.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 32.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 37
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 41.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 63.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 29.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 40.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 30
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 18.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 7
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 25.7
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 48.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 2.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 2.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 6.2
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 8.1
+    },
+    {
+      "y0": 10000,
+      "y1": 10264,
+      "pct": 4.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.87,
+    "differingPixels": 328456,
+    "compared": {
+      "width": 360,
+      "height": 10289,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1767,
+        "shift": -7,
+        "cumulative": -7
+      },
+      {
+        "y": 2514,
+        "shift": -48,
+        "cumulative": -55
+      },
+      {
+        "y": 4612,
+        "shift": -1,
+        "cumulative": -56
+      },
+      {
+        "y": 5279,
+        "shift": -19,
+        "cumulative": -75
+      },
+      {
+        "y": 5512,
+        "shift": -1,
+        "cumulative": -76
+      },
+      {
+        "y": 8066,
+        "shift": 81,
+        "cumulative": 5
+      }
+    ],
+    "maxOffset": 76,
+    "totalShift": 157,
+    "insertedRows": 81,
+    "deletedRows": 76,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.8,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 19.5,
+        "unaligned": 20.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.3,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 10.9,
+        "unaligned": 32.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.9,
+        "unaligned": 37
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 41.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 59.9,
+        "unaligned": 63.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 1.2,
+        "unaligned": 29.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4.6,
+        "unaligned": 40.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.3,
+        "unaligned": 30
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.4,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 3.6,
+        "unaligned": 7
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 14.3,
+        "unaligned": 25.7
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 40.9,
+        "unaligned": 48.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 14.2,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.1,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 0,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 10000,
+        "y1": 10264,
+        "pct": 0,
+        "unaligned": 4.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-elektrisch-und-autonom-autonomous-driving-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 103,
+    "totalShift": 157,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 157px total — −7px at y=1767, −48px at y=2514, −1px at y=4612, −19px at y=5279, −1px at y=5512, +81px at y=8066 (bound 103px)",
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/autonomous-driving",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/elektrisch-und-autonom/autonomous-driving",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/elektrisch-und-autonom/autonomous-driving.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "736707657ef670e4",
+      "reference": "b08b382733332bbd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "426c355f776e9639",
+      "instruments": "d6218edebfcf3990",
+      "page content": "34e6a22fc670b93f",
+      "shared code": "f5cdeaeeeb66526e",
+      "block accordion": "dee1df90b7f7b9af",
+      "block cards": "8c6f18deba59530f",
+      "block columns": "9baf6446595ef4ab",
+      "block footnotes": "677ee8bbc08c470a",
+      "block hero": "588ba99ffeb7b3d6",
+      "block mood-gallery": "c4052deb75929a57",
+      "block single-column": "3c70fecf8290ea0f",
+      "block teaser": "178bdaba6ab9d4be"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 1,
+          "extraLinks": 5,
+          "missingButtons": 9,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 16,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 8,
+          "offPage": 8,
+          "textNodes": 106,
+          "controls": 65,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+            "text": "elektromobilität",
+            "cutMin": 69,
+            "cutMax": 209
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "ul.cards-list",
+            "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+            "text": "elektromobilität",
+            "cutMin": 69,
+            "cutMax": 101
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.mood-gallery-media.media",
+            "path": "ul.mood-gallery-list > li.mood-gallery-item > div.mood-gallery-media.media > button.mood-gallery-zoom",
+            "text": "autonomously driven id. buzz is parked in front of a modern ",
+            "cutMin": 273,
+            "cutMax": 273
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.cards-img.media",
+            "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+            "text": "33. id. buzz gtx 4motion kurzer radstand - energieverbrauch ",
+            "cutMin": 255,
+            "cutMax": 255
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.discl-scroll",
+            "path": "div.discl-body > ol > li > p",
+            "text": "3. id. buzz gtx 4motion kurzer radstand - energieverbrauch k",
+            "cutMin": 204,
+            "cutMax": 204
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "ul.cards-list",
+            "path": "div.cards-title > h3#unser-360-ansatz-für-die-elektromobilität > a > strong",
+            "text": "unser 360°-ansatz",
+            "cutMin": 144,
+            "cutMax": 144
+          }
+        ],
+        "origin": {
+          "textClipped": 4,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 9,
+          "scrollHidden": 1,
+          "horizontal": 7,
+          "offPage": 16,
+          "textNodes": 291,
+          "controls": 203,
+          "total": 4
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-08T09:35:32.894Z"
+  }
+}

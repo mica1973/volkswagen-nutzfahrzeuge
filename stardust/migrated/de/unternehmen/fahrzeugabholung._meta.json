@@ -1,0 +1,148 @@
+{
+  "slug": "de-unternehmen-fahrzeugabholung-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "teaser",
+    "single-column",
+    "cards",
+    "columns",
+    "usp",
+    "accordion",
+    "newsletter",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Fahrzeugabholung: So holen Sie Ihr Nutzfahrzeug ab",
+    "description": "So holen Sie Ihr Fahrzeug ab: Alle Informationen zur Abholung Ihres Nutzfahrzeugs auf einen Blick. Schnell &amp; einfach.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Fahrzeugabholung: So holen Sie Ihr Nutzfahrzeug ab",
+    "description": "So holen Sie Ihr Fahrzeug ab: Alle Informationen zur Abholung Ihres Nutzfahrzeugs auf einen Blick. Schnell &amp; einfach.",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/fahrzeugabholung.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "7bf3ec17c3ed",
+  "sourceProposedSha": "ed25656b0ecf",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/unternehmen/fahrzeugabholung.html: strings 75, missing 1 | h 31→27 li 23→13 a 29→17; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-unternehmen-fahrzeugabholung-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: pixel aligned 34.31% (unaligned 35.97%) > 10%; Δh 602px > 5% of 8781; content MISSING 1 / HIDDEN 0; units off 21 hidden 0 missing 14 — aligned 34.31% (unaligned 35.97%), offsets 602px, height delta 602px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel 33.95% > 10%; content MISSING 1 / HIDDEN 0; units off 24 hidden 0 missing 14 — 33.95%, height delta 619px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 4 P2 (delivery-lint --path /de/unternehmen/fahrzeugabholung)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/fahrzeugkauf/fahrzeugabholung/2024/VWN-Kundencenter-Speisekarte.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/fahrzeugkauf/fahrzeugabholung/2024/VWN-Kundencenter-Packliste.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/fahrzeugkauf/fahrzeugabholung/2024/VWN-Kundencenter-Checkliste.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/fahrzeugkauf/fahrzeugabholung/2024/VWN-Kundencenter-Anfahrt.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/id-buzz-storys",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/id-buzz-storys",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/besitzer-und-service/software-konnektivitaet-und-apps.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/unternehmen/fahrzeugabholung.html",
+  "outputPathDefault": null,
+  "sidecar": "de/unternehmen/fahrzeugabholung._meta.json",
+  "driverVersion": "1"
+}

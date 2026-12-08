@@ -1,0 +1,511 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-08T09:12:16.680Z",
+  "tol": 4,
+  "n": 20,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html",
+  "at": "2026-12-07T23:55:19.556Z",
+  "docH": 9092
+ },
+ "eds": {
+  "url": "https://main--0c262195--aemcoder.aem.live/de/modelle/id-california-cruise",
+  "at": "2026-12-08T09:12:16.603Z",
+  "docH": 35544
+ },
+ "results": [
+  {
+   "sel": "div[role=\"group\"][id*=\"__slide-\"]=.content-slider .content-slider-slide",
+   "family": null,
+   "required": true,
+   "originMatches": 14,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the served side (14 / 0 DOM matches)"
+  },
+  {
+   "sel": "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accordion-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": "[data-testid=\"technical-data\"] > li=.tech-data .tech-data-list > li",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.sc-hwFkLi.jfBHBq > ul.sc-lfSXoB.jJgfsB > li.sc-gVcfYu.kTPiOv"
+     },
+     "eds": {
+      "path": "div.tech-data-grid > ul.tech-data-list > li"
+     },
+     "rows": [
+      {
+       "key": "text:reichweite:",
+       "role": "text",
+       "text": "reichweite:",
+       "edsText": "reichweite:",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 289,
+        "h": 21
+       },
+       "eds": {
+        "x": 12,
+        "y": 12,
+        "w": 176,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -113,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:bis zu 498 km",
+       "role": "text",
+       "text": "bis zu 498 km",
+       "edsText": "bis zu 498 km",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 41,
+        "w": 289,
+        "h": 22
+       },
+       "eds": {
+        "x": 12,
+        "y": 41,
+        "w": 176,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -113,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "text",
+       "tag": "sup",
+       "sel": "sup.Richtext__StyledSup-sc-876e0f66-0.bGwcMi",
+       "text": "⁠",
+       "boxed": false,
+       "x": 12,
+       "y": 87,
+       "w": 24,
+       "h": 24,
+       "absY": 1081,
+       "hidden": false,
+       "fs": 12,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "text:⁠"
+      },
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button.sc-kYxDKI.gzKdkM",
+       "text": "3",
+       "boxed": false,
+       "x": 12,
+       "y": 87,
+       "w": 24,
+       "h": 24,
+       "absY": 1081,
+       "hidden": false,
+       "fs": 12,
+       "lh": 12,
+       "fw": "400",
+       "color": "rgb(27, 34, 54)",
+       "bg": null,
+       "position": "relative",
+       "key": "button:3"
+      }
+     ],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 120,
+       "y": 994,
+       "w": 313,
+       "h": 123
+      },
+      "eds": {
+       "x": 120,
+       "y": 954,
+       "w": 200,
+       "h": 75
+      },
+      "dx": 0,
+      "dy": -40,
+      "dw": -113,
+      "dh": -48
+     },
+     "summary": {
+      "elements": 4,
+      "within": 0,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 2,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.sc-hwFkLi.jfBHBq > ul.sc-lfSXoB.jJgfsB > li.sc-gVcfYu.kTPiOv"
+     },
+     "eds": {
+      "path": "div.tech-data-grid > ul.tech-data-list > li"
+     },
+     "rows": [
+      {
+       "key": "text:sitze:",
+       "role": "text",
+       "text": "sitze:",
+       "edsText": "sitze:",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 207,
+        "h": 21
+       },
+       "eds": {
+        "x": 12,
+        "y": 12,
+        "w": 176,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -31,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:5–7",
+       "role": "text",
+       "text": "5–7",
+       "edsText": "5–7",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 41,
+        "w": 207,
+        "h": 22
+       },
+       "eds": {
+        "x": 12,
+        "y": 41,
+        "w": 176,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -31,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 441,
+       "y": 994,
+       "w": 231,
+       "h": 123
+      },
+      "eds": {
+       "x": 328,
+       "y": 954,
+       "w": 200,
+       "h": 75
+      },
+      "dx": -113,
+      "dy": -40,
+      "dw": -31,
+      "dh": -48
+     },
+     "summary": {
+      "elements": 2,
+      "within": 0,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.sc-hwFkLi.jfBHBq > ul.sc-lfSXoB.jJgfsB > li.sc-gVcfYu.kTPiOv"
+     },
+     "eds": {
+      "path": "div.tech-data-grid > ul.tech-data-list > li"
+     },
+     "rows": [
+      {
+       "key": "text:gepäckraumvolumen (bis zu):",
+       "role": "text",
+       "text": "gepäckraumvolumen (bis zu):",
+       "edsText": "gepäckraumvolumen (bis zu):",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 296,
+        "h": 21
+       },
+       "eds": {
+        "x": 12,
+        "y": 12,
+        "w": 182,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -114,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:2.469 l",
+       "role": "text",
+       "text": "2.469 l",
+       "edsText": "2.469 l",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 41,
+        "w": 296,
+        "h": 22
+       },
+       "eds": {
+        "x": 12,
+        "y": 41,
+        "w": 182,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -114,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 680,
+       "y": 994,
+       "w": 320,
+       "h": 123
+      },
+      "eds": {
+       "x": 536,
+       "y": 954,
+       "w": 206,
+       "h": 75
+      },
+      "dx": -144,
+      "dy": -40,
+      "dw": -114,
+      "dh": -48
+     },
+     "summary": {
+      "elements": 2,
+      "within": 0,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.sc-hwFkLi.jfBHBq > ul.sc-lfSXoB.jJgfsB > li.sc-gVcfYu.kTPiOv"
+     },
+     "eds": {
+      "path": "div.tech-data-grid > ul.tech-data-list > li"
+     },
+     "rows": [
+      {
+       "key": "text:herstellergarantie:",
+       "role": "text",
+       "text": "herstellergarantie:",
+       "edsText": "herstellergarantie:",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 12,
+        "w": 288,
+        "h": 21
+       },
+       "eds": {
+        "x": 12,
+        "y": 12,
+        "w": 176,
+        "h": 21,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -112,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "14/21/400"
+       }
+      },
+      {
+       "key": "text:inkl. 5 jahre",
+       "role": "text",
+       "text": "inkl. 5 jahre",
+       "edsText": "inkl. 5 jahre",
+       "byPosition": false,
+       "origin": {
+        "x": 12,
+        "y": 41,
+        "w": 288,
+        "h": 22
+       },
+       "eds": {
+        "x": 12,
+        "y": 41,
+        "w": 176,
+        "h": 22,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": -112,
+       "dh": 0,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "18/22/700",
+        "eds": "18/22/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1008,
+       "y": 994,
+       "w": 312,
+       "h": 123
+      },
+      "eds": {
+       "x": 750,
+       "y": 954,
+       "w": 200,
+       "h": 75
+      },
+      "dx": -258,
+      "dy": -40,
+      "dw": -112,
+      "dh": -48
+     },
+     "summary": {
+      "elements": 2,
+      "within": 0,
+      "off": 2,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": true
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 4,
+  "within": 0,
+  "off": 8,
+  "hidden": 0,
+  "missing": 2,
+  "errors": 2,
+  "requiredOff": 10
+ }
+}

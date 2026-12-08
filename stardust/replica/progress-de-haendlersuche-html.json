@@ -1,0 +1,86 @@
+{
+  "de-haendlersuche-html": {
+    "pageType": "unique",
+    "archetype": "de-haendlersuche-html",
+    "covers": ["unique (dealer search app shell: map + list panel)"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/haendlersuche.html",
+    "prototype": "stardust/prototypes/de-haendlersuche-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-haendlersuche-html-proposed.css"],
+    "builder": "stardust/replica/build/de-haendlersuche-html/build.cjs (src.html + de-html sprite)",
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE (gate.sh default timer hold; references frozen 1440 2026-12-07T14:06:14Z, 360 2026-12-07T14:07:50Z; default consent dismissal; noise floor 0.03% (36 masked rows) at 1440, 0.00% at 360). Live dealer state comes from the shared live jar cookie mydealer-dealer-id=20315 (set by the ABB Autohaus Görlitz dealer page); without it the live app renders its zero state (Hamburg map, empty list) and content-diff measures a different page — the jar was re-seeded from the dealer page before iter2.",
+    "sourceSpecCompare": {
+      "1440": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra",
+      "360": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 4,
+        "decision": "pass (rounds.mjs: iter1 fail (content-diff 4 red / 32 nothing-lost), iter2 pass, iter3 --full pass/confirm, iter4 --full pass/confirm after a display:none font tweak — 2 of 3 counted rounds; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.13,
+          "heightDelta": 0,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a (no unit family declared for this page)",
+          "chromeParity": "quiet (header 5/5 icons, footer 37/37; crop-compare header 99.73%, footer 100%)",
+          "overflow": "none (scrollWidth 1440)",
+          "visualFlags": "none",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "content", "flag": "🟡 EXTRA [main] 'List' / 'Map' text + aria-labels (advisory)", "why": "live renders the List/Map view toggle only in its < 960 tree (present and labelled at 360); the static prototype carries one DOM and hides the toggle ≥ 960 with CSS", "permanent": true },
+          { "probe": "content", "flag": "Google-Maps a11y helpers (keyboard-shortcut table, drag hint, Kartendaten / scale / fullscreen controls) carried verbatim as never-drawn nodes", "why": "live keeps them in the DOM undrawn (display:none or sr-only); the prototype mirrors them so nothing an assistive tech reads is lost; they are EXTRA-advisory on sessions where the live map has not loaded yet", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "dealer-search feature app settled with the geo/cookie-resolved dealer ABB Autohaus Görlitz GmbH selected (search value, one card, rating 4.7 / 7 Bewertungen, 'Geöffnet bis 18:00'), map at zoom 18 on 51.17305,14.96751", "where": "hs-app (map + list panel)", "restoreAtDelivery": "live dealer-search feature app (dynamic-features #3) and the embedded map (#12 dealer-map, embed-passthrough); settled DOM ships as content until then" },
+          { "what": "Google raster tiles referenced by live URL on the captured 6×4 grid; Google logo/attribution/scale as captured", "where": "hs-map", "restoreAtDelivery": "the map embed renders its own tiles and controls" },
+          { "what": "header dealer state 'ABB Autohaus Görlitz' (myDealerId=20315)", "where": "topbar", "restoreAtDelivery": "dealer name from the myDealer service; zero state 'Händler auswählen' otherwise" },
+          { "what": "search-field clear button (12×12 X, inline single-path svg) kept display:none as in the reference session; its glyph is reconstructed from the probe's pixel signature (the live inline path was not captured)", "where": "hs-search", "restoreAtDelivery": "feature-app search field behaviour" }
+        ]
+      },
+      "360": {
+        "iterations": 4,
+        "decision": "pass (rounds.mjs: iter1 fail (content-diff 3 red / 10 nothing-lost), iter2 pass, iter3 --full pass/confirm, iter4 --full pass/confirm — 2 of 3 counted rounds; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.13,
+          "heightDelta": 0,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a (no unit family declared for this page)",
+          "chromeParity": "quiet (crop-compare header 100%, footer 100%)",
+          "overflow": "none (scrollWidth 360)",
+          "visualFlags": "none",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "content", "flag": "🟡/🟠 EXTRA [main] map texts, links and labels (Kurzbefehle, Kartendaten, Nutzungsbedingungen, Karte, einzoomen …) (advisory)", "why": "live's < 960 tree renders no map at all; the prototype keeps the one static map in the DOM laid out at 0 × 0 and visibility:hidden below 960 (not display:none, so its icons read as absent like live)", "permanent": true },
+          { "probe": "content", "flag": "🟡 EXTRA [header] 'ABB Autohaus Görlitz' (advisory tier)", "why": "canon header carries the dealer name, hidden below 960 as on live; canon chrome, not this page (same as de-modelle-html)", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "as at 1440 (settled dealer-search DOM, dealer state); list view active, map hidden", "where": "hs-app, topbar", "restoreAtDelivery": "see 1440" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 3 rows failed (stardust/replica/gates/de-haendlersuche-html-2560/cap-iter.json)",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-haendlersuche-html-live.json): 0 animations, 0 transitions, 0 class mutations, header static; 7 hover probes (breadcrumb link, Routenplanung, Kontaktinformationen, Filterauswahl, zoom, list toggle, suggestion) — none produced a measured diff",
+      "implemented": "nothing new; breadcrumb link hover colour kept (live-measured on de-modelle-html: rgb(41,48,67)→rgb(115,62,1); the hover probe does not see it on this page) — motion-compare: 0 parity, 0 missing, 0 extra, 1 advisory (stardust/replica/motion/de-haendlersuche-html-compare.json)",
+      "dead": ["header scroll-morph (static on both)", "Routenplanung hover", "Kontaktinformationen hover", "Filterauswahl hover", "zoom button hover", "list-toggle hover", "suggestion hover"]
+    },
+    "captureState": [
+      "dealer-search feature app + Google map as settled DOM content (dynamic-features #3, #12)",
+      "live content-diff depends on the shared live jar holding mydealer-dealer-id=20315; a fresh context sees the zero state",
+      "asset added: stardust/current/assets/icons/Filter/small.svg harvested verbatim from the live icon path (served as prototypes/assets/icons/Filter/small.svg)"
+    ],
+    "residuals": [],
+    "evidence": {
+      "1440": "stardust/replica/gates/de-haendlersuche-html-1440/verdict-iter4.json",
+      "360": "stardust/replica/gates/de-haendlersuche-html-360/verdict-iter4.json"
+    }
+  }
+}

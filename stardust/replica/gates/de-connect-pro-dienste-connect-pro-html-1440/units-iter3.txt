@@ -1,0 +1,107 @@
+unit-geometry @ 1440px, tol 4px — https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html vs http://localhost:8791/de-connect-pro-dienste-connect-pro-html-proposed.html
+unit 1 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 130,2231 580×223 vs served 130,2231 580×223 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 580×223 | 0,0 580×223 | 0 | 0 | 0 | 0 | ✓ |
+| heading "flotte zentral im blick" | 24,24 532×31 | 24,24 532×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "behalten sie wichtige fahrzeugdaten " | 24,75 532×96 | 24,75 532×96 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 730,2231 580×223 vs served 730,2231 580×223 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 580×223 | 0,0 580×223 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fahrzeugstatus prüfen" | 24,24 532×31 | 24,24 532×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "erkennen sie wartungsbedarfe frühzei" | 24,75 532×96 | 24,75 532×96 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 130,2474 580×223 vs served 130,2474 580×223 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 580×223 | 0,0 580×223 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fahrzeuge lokalisieren" | 24,24 532×31 | 24,24 532×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "sehen sie fahrzeugstandorte nahezu i" | 24,75 532×96 | 24,75 532×96 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of text-only-teaser (required) [data-testid="teaser-item-container"] > *=.tot__item: origin 730,2474 580×223 vs served 730,2474 580×223 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| box "box:div.sc-hrGSpw.kYhIPR#1" | 0,0 580×223 | 0,0 580×223 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fahrzeugfunktionen zentral steuern" | 24,24 532×31 | 24,24 532×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "aktivieren sie ausgewählte vw connec" | 24,75 532×96 | 24,75 532×96 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 240,4530 960×57 vs served 240,4530 960×57 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "was ist connect pro von volkswagen n" | 0,0 960×56 | 0,0 960×56 | 0 | 0 | 0 | 0 | ✓ |
+| text "was ist connect pro von ?" | 4,15 442×22 | 4,15 442×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "volkswagen" | 206,15 100×22 | 206,15 100×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "nutzfahrzeuge" | 311,15 122×22 | 311,15 122×22 | 0 | 0 | 0 | 0 | ✓ |
+| heading "was ist connect pro von volkswagen n" | 4,16 904×22 | 4,16 904×24 | 0 | 0 | 0 | +2 | ✓ |
+| image "image:svg#1" | 932,16 24×24 | 932,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 240,4587 960×57 vs served 240,4587 960×57 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "für wen eignet sich connect pro?" | 0,0 960×56 | 0,0 960×56 | 0 | 0 | 0 | 0 | ✓ |
+| heading "für wen eignet sich connect pro?" | 4,16 904×22 | 4,16 904×24 | 0 | 0 | 0 | +2 | ✓ |
+| image "image:svg#1" | 932,16 24×24 | 932,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 240,4644 960×57 vs served 240,4644 960×57 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "welche fahrzeugdaten kann ich in con" | 0,0 960×56 | 0,0 960×56 | 0 | 0 | 0 | 0 | ✓ |
+| heading "welche fahrzeugdaten kann ich in con" | 4,16 904×22 | 4,16 904×24 | 0 | 0 | 0 | +2 | ✓ |
+| image "image:svg#1" | 932,16 24×24 | 932,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of accordion-item (required) div[class*="accordionSection"] ul > li=.acc__item: origin 240,4701 960×57 vs served 240,4701 960×57 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "kann ich fahrzeuge in connect pro or" | 0,0 960×56 | 0,0 960×56 | 0 | 0 | 0 | 0 | ✓ |
+| heading "kann ich fahrzeuge in connect pro or" | 4,16 904×22 | 4,16 904×24 | 0 | 0 | 0 | +2 | ✓ |
+| image "image:svg#1" | 932,16 24×24 | 932,16 24×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of editorial-teaser-column (advisory) div[class*="editorial-teaser__StyledColumn"]=.et__col: origin 0,5642 1440×398 vs served 120,5642 387×398 → Δx +120 Δy 0 Δw -1053 Δh 0  ✗ unit size; 24 elements: 0 within 4px, 10 off, 0 hidden, 14 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.image-link__StyledImageLink-s" | 120,0 387×290 | 0,0 387×290 | -120 | 0 | 0 | 0 | ✗ |
+| image "image:picture#1" | 120,0 387×290 | 0,0 387×290 | -120 | 0 | 0 | 0 | ✗ |
+| image "vw connect boxenstopp team tauscht r" | 120,0 387×290 | 0,0 387×290 | -120 | 0 | 0 | 0 | ✗ |
+| link "connect pro dienste" | 120,310 140×24 | 0,310 140×24 | -120 | 0 | 0 | 0 | ✗ |
+| heading "proactive service ⁠ 1 ⁠ 2" | 120,334 387×32 | 0,334 387×32 | -120 | 0 | 0 | 0 | ✗ |
+| text "proactive service" | 120,334 247×32 | 0,334 247×32 | -120 | 0 | 0 | 0 | ✗ |
+| button "1" | 319,334 24×24 | 199,334 24×24 | -120 | 0 | 0 | 0 | ✗ |
+| button "2" | 343,334 24×24 | 223,334 24×24 | -120 | 0 | 0 | 0 | ✗ |
+| text "⁠" | 319,337 24×16 | 199,337 24×16 | -120 | 0 | 0 | 0 | ✗ |
+| link "mehr zu proactive service" | 120,374 177×24 | 0,374 177×24 | -120 | 0 | 0 | 0 | ✗ |
+| link "link:a.image-link__StyledImageLink-s" | 527,0 387×290 | — | | | | | ✗ missing |
+| image "image:picture#2" | 527,0 387×290 | — | | | | | ✗ missing |
+| image "servicekräfte mit tablet und monitor" | 527,0 387×290 | — | | | | | ✗ missing |
+| link "connect pro dienste" | 527,310 140×24 | — | | | | | ✗ missing |
+| heading "fleet interface data" | 527,334 387×31 | — | | | | | ✗ missing |
+| link "mehr zu fleet interface data" | 527,373 196×24 | — | | | | | ✗ missing |
+| link "link:a.image-link__StyledImageLink-s" | 933,0 387×290 | — | | | | | ✗ missing |
+| image "image:picture#3" | 933,0 387×290 | — | | | | | ✗ missing |
+| image "vw connect pro boxenstopp-team arbei" | 933,0 387×290 | — | | | | | ✗ missing |
+| link "connect pro dienste" | 933,310 140×24 | — | | | | | ✗ missing |
+| heading "myvolkswagen business" | 933,334 387×31 | — | | | | | ✗ missing |
+| text "myvolkswagen" | 933,333 179×32 | — | | | | | ✗ missing |
+| text "business" | 1118,333 102×32 | — | | | | | ✗ missing |
+| link "mehr zu myvolkswagen business" | 933,373 227×24 | — | | | | | ✗ missing |
+unit 2 of editorial-teaser-column (advisory) div[class*="editorial-teaser__StyledColumn"]=.et__col: origin 120,5642 387×398 vs served 527,5642 387×398 → Δx +407 Δy 0 Δw 0 Δh 0; 10 elements: 5 within 4px, 0 off, 0 hidden, 5 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.image-link__StyledImageLink-s" | 0,0 387×290 | 0,0 387×290 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 0,0 387×290 | 0,0 387×290 | 0 | 0 | 0 | 0 | ✓ |
+| image "vw connect boxenstopp team tauscht r" | 0,0 387×290 | 0,0 387×290 | 0 | 0 | 0 | 0 | ✓ |
+| link "connect pro dienste" | 0,310 140×24 | 0,310 140×24 | 0 | 0 | 0 | 0 | ✓ |
+| heading "proactive service ⁠ 1 ⁠ 2" ≈ "fleet interface data" (by position) | 0,334 387×32 | 0,334 387×31 | 0 | 0 | 0 | -1 | ✓ |
+| text "proactive service" | 0,334 247×32 | — | | | | | ✗ missing |
+| text "⁠" | 199,337 24×16 | — | | | | | ✗ missing |
+| button "1" | 199,334 24×24 | — | | | | | ✗ missing |
+| button "2" | 223,334 24×24 | — | | | | | ✗ missing |
+| link "mehr zu proactive service" | 0,374 177×24 | — | | | | | ✗ missing |
+| link "mehr zu fleet interface data" | — | 0,373 196×24 | | | | | 🟡 extra |
+unit 3 of editorial-teaser-column (advisory) div[class*="editorial-teaser__StyledColumn"]=.et__col: origin 527,5642 387×398 vs served 933,5642 387×398 → Δx +406 Δy 0 Δw 0 Δh 0; 6 elements: 5 within 4px, 0 off, 0 hidden, 1 missing, 3 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.image-link__StyledImageLink-s" | 0,0 387×290 | 0,0 387×290 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 0,0 387×290 | 0,0 387×290 | 0 | 0 | 0 | 0 | ✓ |
+| image "servicekräfte mit tablet und monitor" | 0,0 387×290 | 0,0 387×290 | 0 | 0 | 0 | 0 | ✓ |
+| link "connect pro dienste" | 0,310 140×24 | 0,310 140×24 | 0 | 0 | 0 | 0 | ✓ |
+| heading "fleet interface data" ≈ "myvolkswagen busines" (by position) | 0,334 387×31 | 0,334 387×31 | 0 | 0 | 0 | 0 | ✓ |
+| link "mehr zu fleet interface data" | 0,373 196×24 | — | | | | | ✗ missing |
+| text "myvolkswagen" | — | 0,333 179×32 | | | | | 🟡 extra |
+| text "business" | — | 184,333 102×32 | | | | | 🟡 extra |
+| link "mehr zu myvolkswagen business" | — | 0,373 227×24 | | | | | 🟡 extra |
+Units: 11 compared; elements within 37, off 10, hidden 0, missing 20 → PASS (advisory deltas)
+json → stardust/replica/gates/de-connect-pro-dienste-connect-pro-html-1440/units-iter3.json

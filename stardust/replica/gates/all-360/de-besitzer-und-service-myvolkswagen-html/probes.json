@@ -1,0 +1,112 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:27:53.246Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 1,
+   "extraLinks": 3,
+   "missingButtons": 1,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 6,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 6,
+   "textNodes": 93,
+   "controls": 62,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "besitzer & service",
+    "cutMin": 79,
+    "cutMax": 238
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "besitzer & service",
+    "cutMin": 18,
+    "cutMax": 79
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#digitale-extras-aktivieren-und-nutzen > a > strong",
+    "text": "digitale extras",
+    "cutMin": 102,
+    "cutMax": 102
+   }
+  ],
+  "origin": {
+   "textClipped": 4,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 7,
+   "textNodes": 275,
+   "controls": 190,
+   "total": 4
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 4,
+   "within": 12,
+   "off": 0,
+   "hidden": 0,
+   "missing": 7,
+   "errors": 0,
+   "requiredOff": 7
+  },
+  "required": true,
+  "errors": []
+ }
+}

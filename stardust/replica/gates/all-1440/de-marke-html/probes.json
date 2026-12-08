@@ -1,0 +1,105 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T08:59:56.974Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 7,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 11,
+   "extraLinks": 13,
+   "missingButtons": 37,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 3,
+   "findings": 70,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 4,
+   "textNodes": 151,
+   "controls": 108,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > a.carousel-link > div.carousel-body > p",
+    "text": "fahrzeuge, die sie stabil auf kurs halten – auch abseits der",
+    "cutMin": 52,
+    "cutMax": 181
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "ul.carousel-list > li.carousel-item.is-off > div.carousel-card > a.carousel-link",
+    "text": "für alle, die in schwierigerem gelände unterwegs sindfahrzeu",
+    "cutMin": 184,
+    "cutMax": 184
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > a.carousel-link > div.carousel-body > h3#für-alle-die-in-schwierigerem-gelände-unterwegs-sind",
+    "text": "für alle, die in schwierigerem gelände unterwegs sind",
+    "cutMin": 136,
+    "cutMax": 136
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 5,
+   "textNodes": 341,
+   "controls": 264,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 5,
+   "within": 21,
+   "off": 0,
+   "hidden": 0,
+   "missing": 3,
+   "errors": 2,
+   "requiredOff": 3
+  },
+  "required": true,
+  "errors": [
+   "[data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches)",
+   "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches)"
+  ]
+ }
+}

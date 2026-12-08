@@ -1,0 +1,12 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.volkswagen-nutzfahrzeuge.de/de/haendler-werkstatt/abb-autohaus-goerlitz.html
+  modules  2 sections: capped 600 ×1, 368 ×1 · full-bleed ×0
+  contentMaxWidth 600px (module) · shellMaxWidth fluid · root div.sc-gQzfVk.kfvPIY > div.sc-ggpjZQ.dNifKf > div.sc-dUevpl.hlZuFz > main.sc-fYXIxC.enZeUu
+build  http://localhost:8791/de-haendler-werkstatt-abb-autohaus-goerlitz-html-proposed.html
+  modules  2 sections: capped 600 ×1, 368 ×1 · full-bleed ×0
+  contentMaxWidth 600px (module) · shellMaxWidth fluid · root body.vwn > main.page-main.dl
+rows
+  ✓ content cap: live 600px = build 600px (±20, shared module cap)
+  ✓ module 1/2: 368px = 368px
+  ✓ module 2/2: 600px = 600px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/de-haendler-werkstatt-abb-autohaus-goerlitz-html-2560/cap-iter.json)

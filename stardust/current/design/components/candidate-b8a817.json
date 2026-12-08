@@ -1,0 +1,21 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-b8a817",
+  "title": "newsletter-teaser",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

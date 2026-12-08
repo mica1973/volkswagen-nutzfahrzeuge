@@ -1,0 +1,218 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 7361,
+    "mode": "overlap"
+  },
+  "heightDelta": 643,
+  "differingPixels": 4587548,
+  "pct": 24.34,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 15.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 29.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 25
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 44.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 17.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 35.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 8.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 13.6
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 6.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 16
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 50.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 55.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 37.8
+    },
+    {
+      "y0": 7000,
+      "y1": 7361,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 24.34,
+    "differingPixels": 4587548,
+    "compared": {
+      "width": 2560,
+      "height": 7361,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.6,
+        "unaligned": 15.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 29.2,
+        "unaligned": 29.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 25,
+        "unaligned": 25
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 44.4,
+        "unaligned": 44.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 17.5,
+        "unaligned": 17.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 35.1,
+        "unaligned": 35.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8.7,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 13.6,
+        "unaligned": 13.6
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.9,
+        "unaligned": 6.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 16,
+        "unaligned": 16
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 50.1,
+        "unaligned": 50.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 55.4,
+        "unaligned": 55.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 37.8,
+        "unaligned": 37.8
+      },
+      {
+        "y0": 7000,
+        "y1": 7361,
+        "pct": 2.1,
+        "unaligned": 2.1
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 30.45,
+      "steps": 3,
+      "totalShift": 643
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 24.34% > 10%"
+}

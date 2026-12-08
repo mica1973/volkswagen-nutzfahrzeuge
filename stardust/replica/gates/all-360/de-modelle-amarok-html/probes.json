@@ -1,0 +1,282 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T09:57:13.199Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 2,
+   "hiddenHeadings": 0,
+   "extraHeadings": 5,
+   "missingLinks": 7,
+   "hiddenLinks": 0,
+   "movedLinks": 1,
+   "extraLinks": 21,
+   "missingButtons": 32,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 2,
+   "findings": 63,
+   "structural": 8,
+   "missing": 9,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 1,
+   "horizontal": 46,
+   "offPage": 153,
+   "textNodes": 339,
+   "controls": 211,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 8,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > ul > li",
+    "text": "\"iq.light\" led-matrix-scheinwerfer",
+    "cutMin": 101,
+    "cutMax": 155
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.ft-list",
+    "path": "li.ft-card > div.ft-body > div.ft-row > p",
+    "text": "ab inkl. mwst.",
+    "cutMin": 15,
+    "cutMax": 155
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der caddy cargo",
+    "cutMin": 69,
+    "cutMax": 247
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "li.cards-card > div.cards-kicker.tlink-wrap > p > a",
+    "text": "der caddy cargo",
+    "cutMin": 69,
+    "cutMax": 215
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-media > a.content-slider-img",
+    "text": "",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.content-slider-track",
+    "path": "div#content-slider-slide-1 > div.content-slider-card > div.content-slider-title > a.content-slider-title-link",
+    "text": "details zum amarok dark label",
+    "cutMin": 286,
+    "cutMax": 286
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "interieur (2)",
+    "cutMin": 37,
+    "cutMax": 149
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.content-slider-chips",
+    "path": "div.content-slider-main > div.content-slider-top > ul.content-slider-chips > li.content-slider-chip",
+    "text": "interieur (2)",
+    "cutMin": 25,
+    "cutMax": 137
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.mood-gallery-media.media",
+    "path": "ul.mood-gallery-list > li.mood-gallery-item > div.mood-gallery-media.media > button.mood-gallery-zoom",
+    "text": "die mittelkonsole des vw amarok in nahaufnahme.",
+    "cutMin": 273,
+    "cutMax": 273
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > p.ft-eff",
+    "text": "verbrauch kombiniert 10,7 - 10,3 l/100km",
+    "cutMin": 134,
+    "cutMax": 138
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#digital-flexibel-und-dennoch-robust > a > strong",
+    "text": "und dennoch robust",
+    "cutMin": 20,
+    "cutMax": 63
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.tech-data-list",
+    "path": "ul.tech-data-list > li > div.tech-data-label > p",
+    "text": "maximale zuladung",
+    "cutMin": 21,
+    "cutMax": 21
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.discl-scroll",
+    "path": "div.discl-body > ol > li > p",
+    "text": "1. amarok aventura - kraftstoffverbrauch kombiniert: 10,4 – ",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zum-amarok-dark-label",
+    "text": "details zum",
+    "cutMin": 80,
+    "cutMax": 80
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-iqlight-led-matrix-scheinwerfern",
+    "text": "details zu",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-title > a.content-slider-title-link > h3#details-zu-iqlight-led-matrix-scheinwerfern > strong",
+    "text": "iq.light led-matrix scheinwerfern",
+    "cutMin": 105,
+    "cutMax": 105
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.content-slider-track",
+    "path": "div.content-slider-card > div.content-slider-title > a.content-slider-title-link > h3#details-zu-vw-connect-navigation9",
+    "text": "details zu",
+    "cutMin": 65,
+    "cutMax": 65
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.vz-row",
+    "path": "div.vz-grp > div.vz-rowwrap > div.vz-row > div.vz-opt",
+    "text": "",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > h3#amarok-aventura",
+    "text": "amarok aventura",
+    "cutMin": 108,
+    "cutMax": 108
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.ft-list",
+    "path": "ul.ft-list > li.ft-card > div.ft-body > div.ft-cta",
+    "text": "serienausstattung anzeigen",
+    "cutMin": 156,
+    "cutMax": 156
+   }
+  ],
+  "origin": {
+   "textClipped": 5,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 25,
+   "scrollHidden": 8,
+   "horizontal": 53,
+   "offPage": 228,
+   "textNodes": 732,
+   "controls": 400,
+   "total": 5
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 10,
+   "within": 64,
+   "off": 10,
+   "hidden": 0,
+   "missing": 17,
+   "errors": 0,
+   "requiredOff": 27
+  },
+  "required": true,
+  "errors": []
+ }
+}

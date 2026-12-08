@@ -1,0 +1,96 @@
+{
+  "slug": "de-rechtliches-digital-service-act-html",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "de-rechtliches-impressum-html",
+  "modules": [
+    "breadcrumb",
+    "feature-app",
+    "hero",
+    "single-column",
+    "teaser"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "bc",
+    "band",
+    "lg__sections"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "31a352c56c49",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der Digital Service Act: Digitale Dienstleistungen",
+    "description": "Der Digital Service Act regelt den Umgang mit digitalen Dienstleistungen. Erfahren Sie, wie Ihre Daten geschützt werden.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der Digital Service Act: Digitale Dienstleistungen",
+    "description": "Der Digital Service Act regelt den Umgang mit digitalen Dienstleistungen. Erfahren Sie, wie Ihre Daten geschützt werden.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/digital-service-act.html"
+  },
+  "migratedAt": "2026-12-07T19:05:26Z",
+  "designSha": "2a37c4b18648",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "d2b1692d5c19",
+  "sourceProposedSha": "1bb0dacc6ad3",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-rechtliches-impressum-html",
+  "archetypeSha": "4636641632f1",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "delivery-lint",
+    "content-count",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-static/variance.json): hero h1 wraps (height), h2/p families = heading sections, lead copy, extra modules — budgeted as block variants (teaser heading, accordion faq flat, cards text-teasers, feature-app form/band, steps, table, hero headline lead)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/rechtliches/digital-service-act)",
+    "content-count": "count.mjs: headings/lists/links equal capture→render; only visually-hidden a11y suffixes (Öffnet einen externen Link / E-Mail) not carried",
+    "pixel-gate-1440": "2.15%, height delta 135px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "4.89%, height delta 137px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/rechtliches/digital-service-act.html",
+  "outputPathDefault": null,
+  "sidecar": "de/rechtliches/digital-service-act._meta.json",
+  "driverVersion": "1"
+}

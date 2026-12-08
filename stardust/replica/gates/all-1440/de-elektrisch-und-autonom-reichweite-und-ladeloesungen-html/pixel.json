@@ -1,0 +1,169 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4776,
+    "mode": "overlap"
+  },
+  "heightDelta": -24,
+  "differingPixels": 1647704,
+  "pct": 23.96,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 18.81,
+  "textBoxes": 180,
+  "textPixels": 786907,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 11.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 30.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 28.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 37.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 37.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 31.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 31.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 13.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4
+    },
+    {
+      "y0": 4500,
+      "y1": 4776,
+      "pct": 5.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.23,
+    "differingPixels": 296027,
+    "compared": {
+      "width": 1440,
+      "height": 4856,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 290,
+        "shift": -56,
+        "cumulative": -56
+      },
+      {
+        "y": 3773,
+        "shift": 80,
+        "cumulative": 24
+      }
+    ],
+    "maxOffset": 56,
+    "totalShift": 136,
+    "insertedRows": 80,
+    "deletedRows": 56,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 11.3,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 30.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.1,
+        "unaligned": 28.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 10.2,
+        "unaligned": 37.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 37.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.3,
+        "unaligned": 31.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 31.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 14.8,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 4500,
+        "y1": 4776,
+        "pct": 0,
+        "unaligned": 5.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 136,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 136px total — −56px at y=290, +80px at y=3773 (bound 48px)"
+}

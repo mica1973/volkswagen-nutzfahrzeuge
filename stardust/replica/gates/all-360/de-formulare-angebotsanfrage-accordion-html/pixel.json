@@ -1,0 +1,135 @@
+{
+  "a": "stardust/replica/gates/all-360/de-formulare-angebotsanfrage-accordion-html/origin.png",
+  "b": "stardust/replica/gates/all-360/de-formulare-angebotsanfrage-accordion-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3353,
+    "mode": "overlap"
+  },
+  "heightDelta": -40,
+  "differingPixels": 78984,
+  "pct": 6.54,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/de-formulare-angebotsanfrage-accordion-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.96,
+  "textBoxes": 88,
+  "textPixels": 251041,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 16
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 10
+    },
+    {
+      "y0": 3000,
+      "y1": 3353,
+      "pct": 7.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.79,
+    "differingPixels": 21821,
+    "compared": {
+      "width": 360,
+      "height": 3393,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 581,
+        "shift": 40,
+        "cumulative": 40
+      }
+    ],
+    "maxOffset": 40,
+    "totalShift": 40,
+    "insertedRows": 40,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 9.5,
+        "unaligned": 16
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 10
+      },
+      {
+        "y0": 3000,
+        "y1": 3353,
+        "pct": 0,
+        "unaligned": 7.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/de-formulare-angebotsanfrage-accordion-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 40,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 40px total — +40px at y=581 (bound 34px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/formulare/angebotsanfrage-accordion"
+  }
+}

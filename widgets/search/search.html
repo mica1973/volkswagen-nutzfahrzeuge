@@ -1,0 +1,19 @@
+<form class="search-form" role="search" action="/search">
+  <label class="search-label" for="search-input">Suche</label>
+  <div class="search-field">
+    <input id="search-input" class="search-input" type="search" name="q" autocomplete="off"
+      placeholder="Wie können wir helfen?">
+    <button class="search-submit" type="submit"
+      aria-label="Schaltfläche, um Suchbegriff abzusenden">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M22.771 21.601l-5.591-5.979a9.06 9.06 0 001.837-5.624 8.723 8.723 0 00-9-9
+          8.699 8.699 0 00-9 9 8.69 8.69 0 009 9 9.18 9.18 0 005.764-1.944l5.53 5.913zm-12.754
+          -4.603a6.697 6.697 0 01-7-7 6.697 6.697 0 017-7 6.697 6.697 0 017 7 6.697 6.697 0 01-7
+          7z"/>
+      </svg>
+    </button>
+  </div>
+</form>
+<p class="search-summary" aria-live="polite"></p>
+<ul class="search-results"></ul>
+<button class="search-more" type="button" hidden>Weitere Ergebnisse</button>

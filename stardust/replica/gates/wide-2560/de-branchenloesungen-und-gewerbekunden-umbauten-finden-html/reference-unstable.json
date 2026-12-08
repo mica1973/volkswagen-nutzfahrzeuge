@@ -1,0 +1,120 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T10:48:57.034Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/branchenloesungen-und-gewerbekunden/umbauten-finden.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 5155,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 19,
+    "intervals": 4,
+    "chains": 15,
+    "delays": [
+      2000,
+      2500,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5217,
+    "pct": 15.7,
+    "heightDelta": 62
+  },
+  "captures": 2,
+  "heights": [
+    5155,
+    5077
+  ],
+  "noiseFloor": 13.32,
+  "heightSpread": 78,
+  "outside": 0.06,
+  "variable": [
+    {
+      "y": 592,
+      "h": 496,
+      "pct": 47.6
+    },
+    {
+      "y": 1272,
+      "h": 36,
+      "pct": 1
+    },
+    {
+      "y": 1412,
+      "h": 1796,
+      "pct": 55.7
+    },
+    {
+      "y": 3312,
+      "h": 36,
+      "pct": 8.2
+    },
+    {
+      "y": 3392,
+      "h": 376,
+      "pct": 8.5
+    },
+    {
+      "y": 3792,
+      "h": 216,
+      "pct": 12
+    },
+    {
+      "y": 4052,
+      "h": 36,
+      "pct": 8.3
+    },
+    {
+      "y": 4132,
+      "h": 36,
+      "pct": 3.8
+    },
+    {
+      "y": 4192,
+      "h": 456,
+      "pct": 6.3
+    },
+    {
+      "y": 4672,
+      "h": 376,
+      "pct": 9.8
+    }
+  ],
+  "variableShare": 76.03,
+  "maskArg": "592:496,1272:36,1412:1796,3312:36,3392:376,3792:216,4052:36,4132:36,4192:456,4672:376",
+  "stable": false,
+  "reason": "heights 5155 vs 5077",
+  "frozenAt": "2026-12-08T10:49:35.333Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

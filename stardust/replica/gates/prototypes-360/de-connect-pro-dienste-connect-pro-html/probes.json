@@ -1,0 +1,87 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T14:58:42.031Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 7,
+   "textNodes": 142,
+   "controls": 69,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.et__viewport",
+    "path": "div.et__kicker.t-body > a.tlink.tlink--plain > span > span",
+    "text": "connect pro dienste",
+    "cutMin": 110,
+    "cutMax": 166
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.et__viewport",
+    "path": "div.et__viewport > div.et__track > div.et__slide > a.et__img",
+    "text": "",
+    "cutMin": 270,
+    "cutMax": 270
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.et__viewport",
+    "path": "div.et__slide > div.et__txt > div.et__kicker.t-body > a.tlink.tlink--plain",
+    "text": "connect pro dienste",
+    "cutMin": 110,
+    "cutMax": 110
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.et__viewport",
+    "path": "div.et__title > h3.t-h3.rt > span > b",
+    "text": "fleet interface data",
+    "cutMin": 169,
+    "cutMax": 169
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.et__viewport",
+    "path": "div.et__track > div.et__slide > div.et__more.t-body > a.tlink",
+    "text": "mehr zu fleet interface data",
+    "cutMin": 166,
+    "cutMax": 166
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ },
+ "units": {
+  "verdict": {
+   "units": 8,
+   "within": 27,
+   "off": 0,
+   "hidden": 0,
+   "missing": 0,
+   "errors": 0,
+   "requiredOff": 0
+  },
+  "required": true,
+  "errors": []
+ }
+}

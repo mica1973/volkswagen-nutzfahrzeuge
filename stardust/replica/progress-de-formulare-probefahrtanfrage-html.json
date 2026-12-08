@@ -1,0 +1,91 @@
+{
+  "de-formulare-probefahrtanfrage-html": {
+    "pageType": "form",
+    "archetype": "de-formulare-probefahrtanfrage-html",
+    "covers": ["form (6 pages; contact and request forms)"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/probefahrtanfrage.html",
+    "prototype": "stardust/prototypes/de-formulare-probefahrtanfrage-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-formulare-probefahrtanfrage-html-proposed.css"],
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE (gate.sh default timer hold; references frozen 1440/360 2026-12-07T13:54:13Z; default consent dismissal; noise floor 1440 0.01% (rows 12-48, header dealer area, masked), 360 0.00%)",
+    "sourceSpecCompare": {
+      "1440": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra",
+      "360": "exit 0 — 0 section(s) with a height delta, total offset 0px, 0 off, 0 missing, 0 extra"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 3,
+        "decision": "pass (rounds.mjs: iter1 fail on content-diff only (pixel 0.00%), iter2 pass, iter3 pass/confirm after motion — 2 of 3 counted rounds; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.0,
+          "heightDelta": 0,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a (no repeated-unit family on this page in units.json)",
+          "chromeParity": "quiet",
+          "overflow": "none (scrollWidth 1440)",
+          "visualFlags": "1 justified",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE ×2 'vw-head' → 'Liberation Sans' (advisory)", "why": "probe reads the declared fallback name; every declared face loaded on both captures — R-01 fonts policy, as de-html/de-modelle-html", "permanent": true },
+          { "probe": "content", "flag": "🟡 EXTRA ARIA-LABEL / EXTRA ICON 'Scroll forward' (advisory)", "why": "step-tab scroll button exists on live only when the tabs overflow (<768); the build ships it in markup and hides it ≥768 with CSS", "permanent": true }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "form feature app settled at step 1 of 4 (Fahrzeugauswahl), no model selected, trim select disabled", "where": "form", "restoreAtDelivery": "wizard steps 2-4, model→trim dependency, dealer/date pickers and submission (hCaptcha + form API) per dynamic-features.md — UI shipped, submission not wired" },
+          { "what": "model option list (19 entries) as served in the reference session", "where": "model select", "restoreAtDelivery": "live model list from the form service" },
+          { "what": "header dealer state 'ABB Autohaus Görlitz' (geo-resolved myDealerId=20315)", "where": "topbar", "restoreAtDelivery": "dealer name from the myDealer service; zero state 'Händler auswählen' otherwise" }
+        ]
+      },
+      "360": {
+        "iterations": 3,
+        "decision": "pass (rounds.mjs: iter1 fail on content-diff only (pixel 0.00%), iter2 pass, iter3 pass/confirm — 2 of 3 counted rounds; no cap decision needed)",
+        "result": {
+          "pixelPct": 0.0,
+          "heightDelta": 0,
+          "structuralRed": 0,
+          "nothingLostYellow": 0,
+          "clipped": 0,
+          "units": "n/a",
+          "chromeParity": "quiet",
+          "overflow": "none (scrollWidth 360)",
+          "visualFlags": "1 justified",
+          "pass": true
+        },
+        "justified": [
+          { "probe": "visual", "flag": "HEADING FACE ×2 (advisory)", "why": "as at 1440", "permanent": true },
+          { "probe": "content", "flag": "🟡 EXTRA ICON car placeholder svg 960×540 (advisory, 0×0)", "why": "live does not render the vehicle placeholder column at 360; the build keeps it in markup with display:none below 768", "permanent": true },
+          { "probe": "content", "flag": "🟡 EXTRA [header] 'ABB Autohaus Görlitz' (advisory)", "why": "canon header carries the dealer name, hidden below 960 as on live — canon chrome, same as de-modelle-html", "permanent": true },
+          { "probe": "clip", "flag": "advisory horizontal 3", "why": "step tabs overflow and scroll horizontally at 360 exactly as on live (scroll-forward button reproduced)" }
+        ],
+        "residuals": [],
+        "captureState": [
+          { "what": "as at 1440", "where": "form, topbar", "restoreAtDelivery": "see 1440" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/de-formulare-probefahrtanfrage-html-2560/cap-iter.json)",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-formulare-probefahrtanfrage-html-live.json): header static (no scroll morph), breadcrumb link hover rgb(41,48,67)→rgb(115,62,1), select field hover ink→rgb(115,62,1) (color 0.3s on select/placeholder/chevron) + ring rgb(161,164,172)→rgb(153,127,103), next-step button hover bg rgb(41,48,67)→rgb(204,189,171), text white→ink (0.1s ease-in-out); step tabs no hover",
+      "implemented": "breadcrumb, select-field and next-button hovers with source durations — motion-compare: 5 parity, 0 missing (stardust/replica/motion/de-formulare-probefahrtanfrage-html-compare.json); confirmation round after implementation 1440 0.00 % / 360 0.00 %",
+      "dead": [
+        "header scroll-morph: static on live for this template — no header JS shipped",
+        "step-tab hover: no measured diff on live"
+      ]
+    },
+    "captureState": [
+      { "what": "form wizard settled at step 1 + dealer personalisation", "where": "see breakpoints", "restoreAtDelivery": "see breakpoints" }
+    ],
+    "residuals": [
+      { "region": "canon header / breadcrumb", "cause": "solid-at-rest header (.topbar--solid) and breadcrumb (.bc) duplicated page-side from de-modelle-html — promotion requested in canon-requests.md", "flaggedFor": "user" },
+      { "region": "form behaviour", "cause": "form ships its UI with submission not wired (dynamic-features.md): steps 2-4, trim dependency, hCaptcha and the request API are delivery work; select name attributes omitted to keep content-probe parity (live selects carry none)", "flaggedFor": "delivery" },
+      { "region": "breakpoints not gated", "cause": "stage gutter, form two-column/vehicle-visual switch, wizard side padding and bar padding switch at 768 and field bottom spacing at 560 are inferred, not measured between 360 and 1440", "flaggedFor": "delivery" }
+    ],
+    "notes": [
+      "Prototype source of truth: stardust/replica/build/de-formulare-probefahrtanfrage-html/src.html + build.cjs (header/footer as de-modelle-html, icon sprite shared with build/de-html/sprite.html; vehicle placeholder svg car.svg and chevron/arrow glyphs extracted verbatim from the captured DOM; model options verbatim).",
+      "No JS on this page. Sticky step bar (top) and sticky action bar (bottom) reproduced in CSS."
+    ]
+  }
+}

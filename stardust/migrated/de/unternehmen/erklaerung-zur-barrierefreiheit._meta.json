@@ -1,0 +1,95 @@
+{
+  "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "de-rechtliches-impressum-html",
+  "modules": [
+    "breadcrumb",
+    "hero",
+    "single-column",
+    "teaser"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "bc",
+    "band",
+    "lg__sections"
+  ],
+  "canonShas": {
+    "header": "53915c4c97d1",
+    "footer": "31a352c56c49",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Erklärung zur Barrierefreiheit: Zugang für alle",
+    "description": "Wir garantieren Barrierefreiheit für alle: Lesen Sie, wie wir den Zugang zu unseren Inhalten für alle möglich machen.",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Erklärung zur Barrierefreiheit: Zugang für alle",
+    "description": "Wir garantieren Barrierefreiheit für alle: Lesen Sie, wie wir den Zugang zu unseren Inhalten für alle möglich machen.",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/erklaerung-zur-barrierefreiheit.html"
+  },
+  "migratedAt": "2026-12-07T19:05:26Z",
+  "designSha": "2a37c4b18648",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "78e968d428d1",
+  "sourceProposedSha": "9a8e65d7fc1c",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-rechtliches-impressum-html",
+  "archetypeSha": "4636641632f1",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "delivery-lint",
+    "content-count",
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-static/variance.json): hero h1 wraps (height), h2/p families = heading sections, lead copy, extra modules — budgeted as block variants (teaser heading, accordion faq flat, cards text-teasers, feature-app form/band, steps, table, hero headline lead)",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /de/unternehmen/erklaerung-zur-barrierefreiheit)",
+    "content-count": "count.mjs: headings/lists/links equal capture→render; only visually-hidden a11y suffixes (Öffnet einen externen Link / E-Mail) not carried",
+    "pixel-gate-1440": "2.60%, height delta 100px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "5.08%, height delta -3px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+  "outputPathDefault": null,
+  "sidecar": "de/unternehmen/erklaerung-zur-barrierefreiheit._meta.json",
+  "driverVersion": "1"
+}

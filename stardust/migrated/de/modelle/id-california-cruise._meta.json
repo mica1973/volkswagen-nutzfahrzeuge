@@ -1,0 +1,221 @@
+{
+  "slug": "de-modelle-id-california-cruise-html",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "tech-data",
+    "teaser",
+    "usp",
+    "content-slider",
+    "focus-teaser",
+    "accordion",
+    "cards",
+    "footnotes",
+    "newsletter"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "36c06429cb0b",
+    "footer": "203076f2a95d",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der ID. California Cruise: der erste vollelektrische California",
+    "description": "Den ID. California Cruise entdecken: der California auf Basis des ID. Buzz – vollelektrisch, mit Schlafsystem für zwei und California-Modus. ",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der ID. California Cruise: der erste vollelektrische California",
+    "description": "Den ID. California Cruise entdecken: der California auf Basis des ID. Buzz – vollelektrisch, mit Schlafsystem für zwei und California-Modus. ",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html"
+  },
+  "migratedAt": "2026-12-07T22:12:25Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8260d65bc60b",
+  "sourceProposedSha": "19eb6cb3b111",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "accordion.faq.flat cards.links content-slider.no-chips focus-teaser.media-left hero.basic.notes-below teaser.heading"
+  ],
+  "gatesPassed": [
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: content MISSING 3 / HIDDEN 0; units off 8 hidden 0 missing 2 — 2 selector error(s): div[role=\"group\"][id*=\"__slide-\"]=.content-slider .content-slider-slide — no visible unit on the served side (14 / 0 DOM matches); li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 3.18% (unaligned 25.82%), offsets 200px, height delta 30px, clipped 0, content MISSING 3 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: content MISSING 3 / HIDDEN 0; units off 2 hidden 0 missing 8 — 1 selector error(s): li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 9.57% (unaligned 27.35%), offsets 300px, height delta 184px, clipped 0, content MISSING 3 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 5 P2 (delivery-lint --path /de/modelle/id-california-cruise)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__layer/layers/id-california-cruise/ausstattung/standklimatisierung/master.layer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Basisfahrzeug%20und%20Bordelektrik/sectiongroup_671463340/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zum%20California-Look/sectiongroup_671463340/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zu%20Sitzbez%C3%BCgen/sectiongroup_671463340/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zu%20Sitzpl%C3%A4tzen%2C%20Schlafsystem%20und%20Campingset/sectiongroup_671463340/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zum%20Cockpit/sectiongroup_671463340/groupParsys/contentslidersection/5.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zum%20Panoramaglasdach%20und%20elektrischen%20Schiebefenstern/sectiongroup_671463340/groupParsys/contentslidersection/6.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zu%20T%C3%BCren%20und%20Heckklappe/sectiongroup_671463340/groupParsys/contentslidersection/7.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zum%20Lichtdesign/sectiongroup_671463340/groupParsys/contentslidersection/8.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zu%20R%C3%A4dern/sectiongroup_671463340/groupParsys/contentslidersection/9.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zum%20innovativen%20Raumkonzept/sectiongroup_671463340/groupParsys/contentslidersection/10.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zur%20California%20App/sectiongroup_copy_12/groupParsys/contentslidersection/1.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zur%20Wellness%20In-Car%20App/sectiongroup_copy_12/groupParsys/contentslidersection/2.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zu%20VW%20Connect%20Diensten/sectiongroup_copy_12/groupParsys/contentslidersection/3.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/id-california-cruise.html/__cslider/Details%20zum%20ID.%20Light/sectiongroup_copy_12/groupParsys/contentslidersection/4.cslider",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/versicherungen-und-garantien/garantien.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/id-buzz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/california",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/multivan.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/vorgaengermodelle/multivan.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/elektrisch-und-autonom/elektromobilitaet",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/aktionen-und-angebote/e-auto-foerderung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/id-california-cruise.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/id-california-cruise._meta.json",
+  "driverVersion": "1"
+}

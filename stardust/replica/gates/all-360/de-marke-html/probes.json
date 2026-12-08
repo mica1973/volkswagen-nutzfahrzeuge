@@ -1,0 +1,115 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T10:21:59.929Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 3,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 1,
+   "extraLinks": 18,
+   "missingButtons": 32,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 54,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 12,
+   "offPage": 52,
+   "textNodes": 144,
+   "controls": 135,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#kühlfahrzeuge > strong > a",
+    "text": "kühlfahrzeuge",
+    "cutMin": 29,
+    "cutMax": 216
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "ul.cards-list",
+    "path": "div.cards-title > h3#kühlfahrzeuge > strong > a",
+    "text": "kühlfahrzeuge",
+    "cutMin": 29,
+    "cutMax": 216
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.mood-gallery-media.media",
+    "path": "ul.mood-gallery-list > li.mood-gallery-item > div.mood-gallery-media.media > button.mood-gallery-zoom",
+    "text": "mehrere bauarbeiter pausieren um einen vw crafter pritschenw",
+    "cutMin": 273,
+    "cutMax": 273
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.cards-img.media",
+    "path": "ul.cards-list > li.cards-card > div.cards-img.media > a.cards-img-link",
+    "text": "",
+    "cutMin": 255,
+    "cutMax": 255
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 13,
+   "offPage": 56,
+   "textNodes": 334,
+   "controls": 291,
+   "total": 0
+  },
+  "source": "content-presence"
+ },
+ "units": {
+  "verdict": {
+   "units": 2,
+   "within": 8,
+   "off": 1,
+   "hidden": 0,
+   "missing": 2,
+   "errors": 2,
+   "requiredOff": 3
+  },
+  "required": true,
+  "errors": [
+   "[data-testid=\"cartile\"]=.model-tiles .model-tile — no visible unit on the origin side (0 / 0 DOM matches)",
+   "li[class*=\"expand-collapse-module__StyledItemWrapper\"]=.accordion.teasers .accor — no visible unit on the origin side (0 / 0 DOM matches)"
+  ]
+ }
+}

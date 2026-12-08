@@ -1,0 +1,46 @@
+/* de-rechtliches-impressum-html — static archetype (legal / information pages). NEW modules only; shared layers come
+   from canon.css. Values lifted from the live layout (source-spec 1440/360). */
+
+/* ---------- header: solid state at rest (as de-modelle-html .topbar--solid — canon back-port requested there) ---------- */
+.topbar--solid .topbar__shim { display: none; }
+.topbar--solid .topbar__nav, .topbar--solid .topbar__wordmark, .topbar--solid .topbar__menu a,
+.topbar--solid .topbar__menu button, .topbar--solid .topbar__btn, .topbar--solid .topbar__logo a { color: var(--c-ink-2); }
+
+/* ---------- page shell: content starts under the 64px fixed bar ---------- */
+.page-main.lg { padding-top: 64px; }
+
+/* ---------- breadcrumb (hidden < 560; as de-modelle-html) ---------- */
+.bc { display: none; padding: 12px var(--g2) 20px; }
+.bc ol { display: flex; flex-wrap: wrap; max-width: 720px; margin: 0; padding: 0; list-style: none; }
+.bc li { display: flex; align-items: baseline; margin: 0 8px 0 0; font-family: var(--font-text); font-size: 0.88rem; line-height: 150%; letter-spacing: var(--ls); color: var(--c-ink); }
+.bc li + li::before { content: ""; align-self: center; width: 0; height: 0; margin-right: 8px; border-style: solid; border-width: 4px 0 4px 6px; border-color: transparent transparent transparent var(--c-ink); }
+.bc a { position: relative; display: inline-grid; color: var(--c-ink-2); text-decoration: none; }
+.bc a span { display: block; text-decoration: underline 1px; text-underline-offset: 0.2em; }
+.bc li[aria-current] span { font-weight: 700; }
+.bc a:hover { color: var(--c-withdraw); }
+@media (min-width: 560px) { .bc { display: block; padding: 20px var(--g2) 24px; } }
+
+/* ---------- headline stage (no media): centred h1, g1 inline / g4 from 560 ---------- */
+.hstage__in { padding: var(--s270) var(--g1) 52px; text-align: center; }
+.hstage .t-h1 { color: var(--c-ink); }
+@media (min-width: 560px) { .hstage__in { padding: var(--s270) var(--g4) var(--s200); } }
+
+/* ---------- section stack (source: one wrapper holding the content sections; band gap s270 above each) ---------- */
+.lg__sections { padding-top: var(--s270); }
+
+/* ---------- single-column copy section (article .scs body model: g2 / 25vw / 29.16vw content pads) ---------- */
+.scs__body { --pad: var(--g2); display: grid; grid-auto-rows: max-content;
+  grid-template-columns: [full-start] var(--pad) [content-start] 1fr [content-end] var(--pad) [full-end]; }
+.scs__text { grid-column: content; min-width: 0; color: var(--c-ink); }
+@media (min-width: 560px) { .scs__body { --pad: min(25vw, 640px); } }
+@media (min-width: 1600px) { .scs__body { --pad: min(29.16vw, 746.66px); } }
+
+/* ---------- two-columns section: stacked < 560 (row gap s100), two equal columns with a g2 gutter from 560 ---------- */
+.tcs { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: var(--s100); padding-inline: var(--g2); }
+.tcs__col { min-width: 0; color: var(--c-ink); }
+@media (min-width: 560px) { .tcs { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--g2); } }
+
+/* ---------- footer disclaimer (as the article: hyphenated copy, underlined inner span) — canon back-port requested ---------- */
+.footer__discl li > div { hyphens: auto; word-break: break-word; }
+.footer__discl li a:has(> span) { text-decoration: none; }
+.footer__discl li a > span { position: relative; text-decoration: underline 1px; text-underline-offset: 0.2em; }

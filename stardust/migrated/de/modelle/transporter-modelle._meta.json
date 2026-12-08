@@ -1,0 +1,233 @@
+{
+  "slug": "de-modelle-transporter-modelle-html",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "de-modelle-html",
+  "modules": [
+    "hero",
+    "single-column",
+    "usp",
+    "columns",
+    "newsletter",
+    "teaser",
+    "default-content",
+    "accordion",
+    "cards",
+    "action-bar",
+    "footnotes"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "45954cd65b0a",
+    "footer": "b1ebc4e1a155",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Der Transporter – alle Varianten im Überblick",
+    "description": "Ob Kastenwagen, Kombi oder Pritschenwagen mit Doppelkabine – finden Sie den Transporter, der perfekt zu Ihren Aufgaben passt. ",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Der Transporter – alle Varianten im Überblick",
+    "description": "Ob Kastenwagen, Kombi oder Pritschenwagen mit Doppelkabine – finden Sie den Transporter, der perfekt zu Ihren Aufgaben passt. ",
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter-modelle.html"
+  },
+  "migratedAt": "2026-12-07T17:23:32Z",
+  "designSha": "b4b54c4404ce",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "96fc83f072d1",
+  "sourceProposedSha": "85dba5c29c1c",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-modelle-html",
+  "archetypeSha": "dc2b69a8bebc",
+  "variants": [
+    "hero basic columns wide-last accordion faq"
+  ],
+  "gatesPassed": [
+    "delivery-lint",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "FAIL: pixel 29.52% > 10%; Δh 628px > 5% of 8433; content MISSING 4 / HIDDEN 0; units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — 29.52%, height delta 628px, clipped 0, content MISSING 4 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "FAIL: pixel aligned 25.04% (unaligned 33.34%) > 10%; Δh 902px > 5% of 11813; content MISSING 1 / HIDDEN 0; units off 0 hidden 0 missing 0 — 1 selector error(s): main div[role=\"button\"][aria-label]=.model-tiles.grid .model-tile — no visible unit on the origin side (0 / 0 DOM matches) (fix the family's selector in stardust/replica/units.json) — aligned 25.04% (unaligned 33.34%), offsets 1286px, height delta 902px, clipped 0, content MISSING 1 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 6 P2 (delivery-lint --path /de/modelle/transporter-modelle)",
+    "content-fidelity": "C-deliver cluster-listing: 14/15 captured body strings on the live .plain.html (breadcrumb item rendered in the hero list); stage CTAs + FAQ heading restored; offers carousel = dynamic-features row 3 residual"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/media/de-transporter-modelle/tr200136-transporter-cut-1920x1080-0x720-3000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/neuer-transporter.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%2522mofa-standalone%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-transporter.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272041-76245-e-Transporter%2BKastenwagen%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/transporter-kombi.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272035-76185-Transporter%2BKombi%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-transporter-kombi.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272043-76315-e-Transporter%2BKombi%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/transporter-pritschenwagen.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272032-75116-Transporter%2BPritschenwagen%2BDoppelkabine%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/e-transporter-pritschenwagen.app?---=%7B%22configuration-step-navigation-service%22%3A%22%2F%3FconfigStep%3D%257B%2522context%2522%253A%252272039-75146-e-Transporter%2BPritschenwagen%2BDoppelkabine%2522%252C%2522selectedStep%2522%253A%2522trim%2522%257D%22%7D",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/umbauten-finden",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/marke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-suche.html/__app/search/.app?t_cartype-app=N&t_manuf-app=BQ&priceMode-app=price&viewMode-app=tile&sort-app=PRICE_SALE&sortdirection-app=ASC",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/kauf-und-finanzierung/gebrauchtwagen/profipartner-fuer-gebrauchtwagen.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/modelle/transporter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/angebotsanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/formulare/probefahrtanfrage",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen/erklaerung-zur-barrierefreiheit.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/kontakt-cyber-security.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/nutzungsbedingungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/datenschutzerklaerungen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/cookie.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/lizenzhinweise-dritter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/digital-service-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/eu-data-act.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/rechtliches/produktsicherheitsinformationen.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/kontakt/hilfe-und-dialogcenter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/de/kontakt/newsletter.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/neuwagengarantie-pdf-download",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/modelle/transporter-modelle.html",
+  "outputPathDefault": null,
+  "sidecar": "de/modelle/transporter-modelle._meta.json",
+  "driverVersion": "1"
+}

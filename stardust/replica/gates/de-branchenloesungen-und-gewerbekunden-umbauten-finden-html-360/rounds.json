@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T18-23-10-826Z",
+          "at": "2026-12-07T18:25:28.378Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-08T09-25-53-521Z",
+          "at": "2026-12-08T10:18:51.679Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "conversion search results are randomised by the source (frozen reference unstable; measured with --live-origin) — conversions feature-app snapshot (dynamic-features row 3); dealer contact panel and load-more list not rebuilt; feature-app is shared with /de quicksearch, so no block rework here",
+          "at": "2026-12-07T18:25:34.583Z",
+          "counted": 1
+        }
+      ]
+    }
+  }
+}

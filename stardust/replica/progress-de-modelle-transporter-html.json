@@ -1,0 +1,107 @@
+{
+  "de-modelle-transporter-html": {
+    "pageType": "program",
+    "archetype": "de-modelle-transporter-html",
+    "covers": ["model pages (13)"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/transporter.html",
+    "prototype": "stardust/prototypes/de-modelle-transporter-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-modelle-transporter-html-proposed.css"],
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE --hold-timers (references force-frozen 2026-12-07T13:50Z: the page is unstable by itself — the custom-solutions feature app shows a random conversion set per visit, heights 21888/21919 at 1440, 31189/31237 at 360; default consent dismissal)",
+    "sourceSpecCompare": {
+      "1440": "page 21904 vs build 21909 (+5); every section above/below the custom-solutions app within 2px; remaining node deltas = the random conversion cards and svg pairing by order",
+      "360": "page 31205 vs build 31230 (+25): +8 custom-solutions cards (different random set), ~+8 visualizer bar, rest within 2px"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 3,
+        "decision": "accept-residual (rounds.mjs, stardust/replica/gates/de-modelle-transporter-html-1440/rounds.json)",
+        "result": {
+          "pixelPct": 0.75,
+          "pixelPctFinalBuild": 0.19,
+          "heightDelta": 10,
+          "structuralRed": 33,
+          "nothingLostYellow": 38,
+          "clipped": 1,
+          "clippedFinalBuild": "0 (360 iter3 with the same technique)",
+          "units": "PASS (19 compared, 0 off: program-content-slide, program-expand-collapse-item, program-tech-data-card)",
+          "chromeParity": "header quiet (6/6 texts, 4/4 icons); footer 82/83 — footnote 4 innerText whitespace only (source breaks via span::after '\\a', build <br>)",
+          "overflow": "none (scrollWidth 1440)",
+          "pass": false
+        },
+        "justified": [
+          { "probe": "content", "flag": "🔴 MISSING HEADING ×3–4 + 🟡 MISSING BODY (conversion titles, specs, partner names)", "why": "custom-solutions feature app orders its conversions at random per visit ('Zufallsprinzip', stated in the module copy); each live navigation (spec, reference, content-diff) shows another set", "permanent": true },
+          { "probe": "content", "flag": "🔴 ROLE SWAP / MISSING CTA 'Der Crafter'", "why": "pairing artefact: the live session had 'Der Crafter' as a conversion vehicle base (body) beside the similar-models kicker link; the build carries the kicker link with the same href", "permanent": true },
+          { "probe": "content", "flag": "🔴 MISSING ICON ×~25 visualizer (0x0 option ticks, a11y bar, option scrollers, disclaimer close)", "why": "iter3 ran on the pre-icon build; icons re-authored from the live buttons afterwards (final build), 0x0 ticks now kept at opacity 0" },
+          { "probe": "content", "flag": "🔴 MISSING ICON 'konfiguration fortführen'", "why": "session-dependent floating-bar variant (shown after a configurator session); not reproduced", "permanent": true },
+          { "probe": "clip", "flag": "conversion title cut after two lines", "why": "the source cuts long conversion titles under an ellipsis (design); the final build paints the cut with clip-path on the title wrapper (no overflow box) — 360 iter3 Clipped 0" }
+        ],
+        "residuals": [
+          { "band": "y 8652–9488 and below (masked)", "pct": 0, "cause": "random conversion set → Δh 10 px; every row below the app is in the reference's own variable mask", "flaggedFor": "delivery" },
+          { "band": "y 11000–11500", "pct": 10.4, "cause": "visualizer rest state (iter3, before the drag-hint scrim/blur was lifted); final build 0.19 % page", "flaggedFor": "delivery" }
+        ],
+        "captureState": [
+          { "what": "custom-solutions conversions: probe-session set (Multivan Kassettenlift, Low-Liner LLT, Kastenwagen Regaleinrichtung with 'Sofort verfügbar') — the badge card placed third as in the reference session", "where": "Branchenlösungen und Umbauten", "restoreAtDelivery": "live customized-solution feature app (random order, links 'Zur Umbaulösung' / 'Zu allen Umbaulösungen' not wired)" },
+          { "what": "e-vehicle advisor teaser and configurator-from-vehicle teaser as settled teaser state", "where": "Modellvergleich, featureappsection_co", "restoreAtDelivery": "feature apps (layer 'Beratung starten', configurator flow) — not wired per dynamic-features.md" },
+          { "what": "360° visualizer first frame (Clear White, 'Le Mans' rims) under the drag hint scrim; option rows static", "where": "Interaktives 360°-Erlebnis", "restoreAtDelivery": "visualizer feature app (rotation, colour/rim/trim switching)" },
+          { "what": "header dealer 'ABB Autohaus Görlitz' (myDealerId=20315)", "where": "topbar", "restoreAtDelivery": "myDealer service" },
+          { "what": "videos at first frame (loop and 0:47 brand film, toolbar shows 0:46)", "where": "USP, single-column", "restoreAtDelivery": "video players (play, sound, transcript, fullscreen)" }
+        ]
+      },
+      "360": {
+        "iterations": 3,
+        "decision": "accept-residual (rounds.mjs, stardust/replica/gates/de-modelle-transporter-html-360/rounds.json)",
+        "result": {
+          "pixelPct": 0.66,
+          "pixelPctFinalBuild": 0.81,
+          "heightDelta": -25,
+          "structuralRed": 25,
+          "nothingLostYellow": 38,
+          "clipped": 0,
+          "units": "PASS (11 compared, 0 off)",
+          "chromeParity": "header quiet; footer: footnote 4 whitespace only (as 1440)",
+          "overflow": "none (scrollWidth 360)",
+          "pass": false
+        },
+        "justified": [
+          { "probe": "content", "flag": "🔴 MISSING HEADING ×3 + 🟡 MISSING BODY (conversions)", "why": "random conversion set (as 1440)", "permanent": true },
+          { "probe": "content", "flag": "🔴 MISSING ICON data:image/gif 1x1 ×3 (mood gallery)", "why": "the live desktop gallery images sit unloaded (1x1 placeholder) in the hidden desktop grid below 960; the build hides that grid", "permanent": true },
+          { "probe": "content", "flag": "🔴 MISSING ICON 0x0 option ticks / 'enter fullscreen mode'", "why": "iter3 build; ticks kept at opacity 0 in the final build; loop-video fullscreen glyph not reproduced" }
+        ],
+        "residuals": [
+          { "band": "y 10712–12800 (masked)", "pct": 0, "cause": "random conversion set → Δh −25 px (three stacked cards)", "flaggedFor": "delivery" }
+        ],
+        "captureState": [
+          { "what": "USP and mood-gallery carousels on slide 1; content sliders on page 1", "where": "Ausstattungshighlights, mood gallery, sliders", "restoreAtDelivery": "swipe/lentil navigation (build JS covers slider arrows and lentil state)" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/de-modelle-transporter-html-2560/cap-iter.json); visualizer option bar capped at 1337px, floating action bar visible at rest as on live",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-modelle-transporter-html-live.json): header 3-state scroll morph (Δ53px, restore y≤800, transform 0.3s), hover image scale 1.03/2.2s (content-slider image links, focus teaser), text-link hover colour rgb(115,62,1) + 2px underline, expand-collapse height 0.4s, slider arrow bg/visibility 0.1s, visualizer entrances (drag-hint scrim fade 0.9s + blur, label rise iSgEvv, option bar gHhsxq, a11y toggle ciAbGt), feature-app loaders and skeleton pulse",
+      "implemented": "header state machine + anchor row (13 in-page anchors from the page's inPageNavigationModel) with scroll-spy, image hover scale, text-link hover, expand-collapse height transition, accordion open/close (scoped per module), content-slider arrows/lentils/dimming, visualizer hint scrim + rise + bar/a11y entrances — motion-compare: 10 parity (stardust/replica/motion/de-modelle-transporter-html-compare.json)",
+      "dead": [
+        "widget pokes sampled without motion on live: slider next, filter chip, accordion head, expand button (functional state implemented, no animation required)",
+        "feature-app loaders bKULgu / eLxdOb / fBxhlL / ctSaHi, e-advisor fadeIn, conversion-card skeleton pulse (loading states, not reproduced)",
+        "visualizer hint fade-out hpbiSt (fires after a drag interaction)",
+        "video toolbar time tooltip 'bottom' 0.3s (hover-only tooltip)",
+        "filter chips do not filter (category per slide not in the capture)"
+      ]
+    },
+    "captureState": [
+      { "what": "random custom-solutions conversions, settled feature apps (e-advisor, configurator teaser, visualizer), dealer personalisation, videos at first frame", "where": "see breakpoints", "restoreAtDelivery": "see breakpoints" }
+    ],
+    "residuals": [
+      { "region": "content-diff", "cause": "custom-solutions random order dominates the red/yellow counts at both widths (headings, specs, partner names change per visit)", "flaggedFor": "user" },
+      { "region": "page height", "cause": "|Δh| 10 / 25 px over the 8 px bar — the reference itself varies by 31/48 px with the conversion set", "flaggedFor": "user" },
+      { "region": "canon", "cause": "4 back-port requests appended to stardust/replica/canon-requests.md (section spacer, band copy grid004, rich-text link span underline + hover, promote .hf with the calc spacer)", "flaggedFor": "user" },
+      { "region": "units.json", "cause": "added families program-content-slide (20), program-expand-collapse-item (3), program-tech-data-card (4) for this page", "flaggedFor": "user" }
+    ],
+    "notes": [
+      "Prototype source of truth: stardust/replica/build/de-modelle-transporter-html/ (src.html + build.cjs + macros.cjs + sprite.html). build.cjs re-authors verbatim text, hrefs and the live <picture> sources/srcset/sizes from the settled live DOM (stardust/.work/de-modelle-transporter-html/live-1440.html); macros generate the repeated units (content slider, highlight feature, conversions, visualizer, editorial teasers, expand-collapse tiles, footnotes) into replica markup — no source classes or DOM copied.",
+      "Icons: nbab glyphs harvested to stardust/current/assets/icons/{ConfiguratorCommercial,Interior,Calc}/default.svg; inline glyphs re-authored from the live paths.",
+      "Below 960 the USP section and the mood gallery render as the source's simple-carousel (track 300 %, slide 29.1667 %); desktop grids hidden, as on live.",
+      "Minimal JS (logged): topbar scroll state machine + scroll-spy, expand-collapse and accordion toggles, content-slider arrows/lentils/dimming."
+    ]
+  }
+}

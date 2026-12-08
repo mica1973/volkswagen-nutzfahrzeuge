@@ -1,0 +1,858 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 100,
+    "selection": "pages",
+    "max": 0,
+    "concurrency": 3,
+    "recaptureRun": {
+      "at": "2026-12-07T10:48:27.367Z",
+      "pages": 11,
+      "wait": "slow",
+      "reason": "Phase 2.5 vision ladder"
+    }
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.volkswagen-nutzfahrzeuge.de/etc.clientlibs/clientlibs/vwa-ngw18/ngw18-frontend/apps/resources/statics/favicons/favicon-32x32.png",
+    "file": "assets/favicon.png"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 120000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 100,
+    "pagesWithSameSiteData": 100,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/de.global-config.json",
+        "contentType": "application/json",
+        "sameSite": true,
+        "pages": 100,
+        "examples": [
+          "de-besitzer-und-service-digitale-extras-html",
+          "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "de-besitzer-und-service-myvolkswagen-business-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/de.feature-apps.json",
+        "contentType": "application/json",
+        "sameSite": true,
+        "pages": 100,
+        "examples": [
+          "de-besitzer-und-service-digitale-extras-html",
+          "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "de-besitzer-und-service-myvolkswagen-business-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/app/authproxy/vwn-de/authenticated",
+        "contentType": "application/json",
+        "sameSite": true,
+        "pages": 100,
+        "examples": [
+          "de-besitzer-und-service-digitale-extras-html",
+          "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "de-besitzer-und-service-myvolkswagen-business-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/de/haendler-werkstatt.mydealer-config.json",
+        "contentType": "application/json",
+        "sameSite": true,
+        "pages": 100,
+        "examples": [
+          "de-besitzer-und-service-digitale-extras-html",
+          "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "de-besitzer-und-service-myvolkswagen-business-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/de.navigation-flyout.json",
+        "contentType": "application/json",
+        "sameSite": true,
+        "pages": 100,
+        "examples": [
+          "de-besitzer-und-service-digitale-extras-html",
+          "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "de-besitzer-und-service-myvolkswagen-business-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/app/authproxy/vwn-de-cidk/authenticated",
+        "contentType": "application/json",
+        "sameSite": true,
+        "pages": 100,
+        "examples": [
+          "de-besitzer-und-service-digitale-extras-html",
+          "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+          "de-besitzer-und-service-myvolkswagen-business-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/app/authproxy/vwn-de/proxy/v2/customers/__userId__/personalData",
+        "contentType": null,
+        "sameSite": true,
+        "pages": 6,
+        "examples": [
+          "de-formulare-angebotsanfrage-accordion-html",
+          "de-formulare-angebotsanfrage-html",
+          "de-formulare-dsa-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.volkswagen-nutzfahrzeuge.de",
+        "path": "/app/authproxy/vwn-de/user",
+        "contentType": null,
+        "sameSite": true,
+        "pages": 6,
+        "examples": [
+          "de-formulare-angebotsanfrage-accordion-html",
+          "de-formulare-angebotsanfrage-html",
+          "de-formulare-dsa-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "js.adsrvr.org",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "service.force.com",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "vw-tam.lighthouselabs.eu",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "cdn.smart-digital-solutions.com",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "cdn4.userzoom.com",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "d.la3-c1-fra.salesforceliveagent.com",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "d.la11-core1.sfdc-yzvdd4.salesforceliveagent.com",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "feature-services.vwonehub.io",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      },
+      {
+        "host": "v1-396-0.mydealer.feature-app.io",
+        "pages": 4,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "de-haendler-werkstatt-auto-haeuser-pohlheim-html"
+        ]
+      },
+      {
+        "host": "v3-99-3.ds.dcc.feature-app.io",
+        "pages": 4,
+        "examples": [
+          "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+          "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+          "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html"
+        ]
+      },
+      {
+        "host": "cdn.cspfa.fan.vwapps.run",
+        "pages": 1,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 11,
+        "examples": [
+          "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+          "de-connect-pro-dienste-connect-pro-html",
+          "de-connect-pro-dienste-fleet-interface-data-html"
+        ]
+      }
+    ],
+    "formTargets": [],
+    "note": "rebuilt over all 100 page records after the 11-page recapture run"
+  },
+  "runs": [
+    {
+      "at": "2026-12-07T10:16:17.614Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 100,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 90000
+      }
+    },
+    {
+      "at": "2026-12-07T10:48:27.367Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 11,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 120000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "de-besitzer-und-service-digitale-extras-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-besitzer-und-service-ersatzteile-und-betriebsfluessigkeiten-html",
+      "verdict": "ok",
+      "notes": "site promo flyout partly covers hero image; H1 visible"
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-business-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-besitzer-und-service-myvolkswagen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-besitzer-und-service-original-zubehoer-und-lifestyle-produkte-html",
+      "verdict": "ok",
+      "notes": "site promo flyout partly covers hero image; H1 visible"
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-auf-und-umbauten-gewerbekunden-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-exklusive-vorteile-fuer-gewerbekunden-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-branchenloesungen-und-gewerbekunden-umbauten-finden-html",
+      "verdict": "recaptured",
+      "notes": "promo modal covered H1 at medium wait; slow-wait recapture shows listing + filters cleanly"
+    },
+    {
+      "slug": "de-california-welt-california-club-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-california-welt-california-erlebnisse-html",
+      "verdict": "ok",
+      "notes": "site promo flyout partly covers hero; H1 visible"
+    },
+    {
+      "slug": "de-california-welt-california-magazin-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-california-welt-california-zubehoer-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-california-welt-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-connect-pro-dienste-connect-pro-html",
+      "verdict": "recaptured",
+      "notes": "promo flyout covered hero/H1; slow-wait recapture clean"
+    },
+    {
+      "slug": "de-connect-pro-dienste-fleet-interface-data-html",
+      "verdict": "recaptured",
+      "notes": "promo flyout covered hero/H1; slow-wait recapture clean"
+    },
+    {
+      "slug": "de-connect-pro-dienste-myvolkswagen-business-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-connect-pro-dienste-proactive-service-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-ecommerce-vielen-dank-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomes-fahren-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-autonomous-driving-html",
+      "verdict": "recaptured",
+      "notes": "promo modal covered hero; slow-wait recapture clean"
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-elektromobilitaet-vwnde-6286-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-id-buzz-storys-html",
+      "verdict": "recaptured",
+      "notes": "promo modal covered hero; slow-wait recapture clean"
+    },
+    {
+      "slug": "de-elektrisch-und-autonom-reichweite-und-ladeloesungen-html",
+      "verdict": "recaptured",
+      "notes": "promo flyout hid hero/H1; slow-wait recapture clean"
+    },
+    {
+      "slug": "de-fahrzeugsuche-und-marktplatz-digitaler-marktplatz-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-formulare-angebotsanfrage-accordion-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-formulare-angebotsanfrage-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-formulare-dsa-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-formulare-haendler-kontakt-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-formulare-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-formulare-probefahrtanfrage-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-abb-autohaus-goerlitz-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-boehlen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-amb-automobile-borna-niederlassung-pegau-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-andreas-witt-berlin-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-asa-autohaus-halle-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-ascari-roettingen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-aswautomobile-weinsberg-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-breitschwert-rothenburg-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-denk-neureichenau-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-doerge-northeim-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-grammer-rottenburg-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-guenther-raschau-markersbach-html",
+      "verdict": "ok",
+      "notes": "dealer hero image broken on source in both captures (alt text shown) — source state, not capture failure"
+    },
+    {
+      "slug": "de-haendler-werkstatt-auto-haeuser-pohlheim-html",
+      "verdict": "ok",
+      "notes": "dealer hero image broken on source in both captures (alt text shown) — source state"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autocenter-burgenland-schoenburg-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-achenbach-bad-laasphe-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-albertsmeyer-nordhausen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-hersbruck-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-amann-stuehlingen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-bojahr-heusweiler-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-finkbeiner-baiersbronn-html",
+      "verdict": "ok",
+      "notes": "dealer hero image broken on source in both captures — source state"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-philipp-bischofswerda-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-autohaus-schmid-schwaig-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-gebr-ahnefeld-parchim-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-kurt-atzinger-nutzfahrzeuge-parsberg-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendler-werkstatt-premiumservice-andreas-pahl-buedelsdorf-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-haendlersuche-details-html",
+      "verdict": "suspect",
+      "notes": "renders header/breadcrumb/footer only in both captures: dealer-detail app needs a dealer id query; no content without it"
+    },
+    {
+      "slug": "de-haendlersuche-html",
+      "verdict": "ok",
+      "notes": "dealer map renders; no H1 in record"
+    },
+    {
+      "slug": "de-html",
+      "verdict": "ok",
+      "notes": "home stage carousel shows a rotating slide (Relax Paket) differing from record H1; spinner placeholders for lazy feature apps"
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-online-fahrzeugbewertung-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-kauf-und-finanzierung-wartungsvertraege-html",
+      "verdict": "ok",
+      "notes": "site promo flyout partly covers hero image; H1 visible"
+    },
+    {
+      "slug": "de-konfigurator-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-kontakt-hilfe-und-dialogcenter-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-kontakt-newsletter-html",
+      "verdict": "ok",
+      "notes": "photo visible though record imgs 0 / cssBackgrounds [] (picture rendered by feature app)"
+    },
+    {
+      "slug": "de-marke-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-meine-bestellungen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-amarok-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-caddy-california-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-caddy-cargo-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-caddy-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-california-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-caravelle-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-crafter-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-grand-california-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-id-buzz-cargo-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-id-buzz-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-id-california-cruise-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-konfiguration-laden-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-multivan-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-schnell-verfuegbare-neu-jahres-und-gebrauchtwagen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-transporter-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-modelle-transporter-modelle-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-promo-multistop-pathfinder-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-cookie-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-datenschutz-html",
+      "verdict": "ok",
+      "notes": "capture capped at 30000px; footer cut"
+    },
+    {
+      "slug": "de-rechtliches-datenschutzerklaerungen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-digital-service-act-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-eu-data-act-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-impressum-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-kontakt-cyber-security-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-lizenzhinweise-dritter-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-nutzungsbedingungen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-rechtliches-produktsicherheitsinformationen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-unternehmen-75-jahre-bulli-html",
+      "verdict": "recaptured",
+      "notes": "promo flyout covered stage; slow-wait recapture clean"
+    },
+    {
+      "slug": "de-unternehmen-erklaerung-zur-barrierefreiheit-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-unternehmen-fahrzeugabholung-html",
+      "verdict": "ok",
+      "notes": "site promo flyout partly covers hero image; H1 visible"
+    },
+    {
+      "slug": "de-unternehmen-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-unternehmen-karriere-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    },
+    {
+      "slug": "de-unternehmen-nachhaltigkeit-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record (hero, headline, imagery, VW logo); no consent wall"
+    }
+  ],
+  "visionCheckSummary": {
+    "at": "2026-12-07T10:49:09.105Z",
+    "ok": 92,
+    "recaptured": 7,
+    "suspect": 1,
+    "method": "thumb.mjs thumbnails read by a vision subagent (one line per page); 11 pages re-captured --wait slow, re-checked",
+    "consentBannerVisible": 0
+  },
+  "siblingCandidates": [
+    {
+      "origin": "https://connect-shop.volkswagen.com",
+      "confidence": "high",
+      "evidence": "footer/nav link on 100/100 pages",
+      "decision": "excluded — replica run scoped to the 100 site-plan pages (--pages); no brand-source widening"
+    },
+    {
+      "origin": "https://www.volkswagen-karriere.de",
+      "confidence": "high",
+      "evidence": "footer/nav link on 100/100 pages",
+      "decision": "excluded — replica run scoped to the 100 site-plan pages (--pages); no brand-source widening"
+    },
+    {
+      "origin": "https://www.volkswagen.de",
+      "confidence": "high",
+      "evidence": "footer/nav link on 100/100 pages",
+      "decision": "excluded — replica run scoped to the 100 site-plan pages (--pages); no brand-source widening"
+    },
+    {
+      "origin": "https://www.volkswagen-newsroom.com",
+      "confidence": "high",
+      "evidence": "footer/nav link on 100/100 pages",
+      "decision": "excluded — replica run scoped to the 100 site-plan pages (--pages); no brand-source widening"
+    },
+    {
+      "origin": "https://www.volkswagen-group.com",
+      "confidence": "high",
+      "evidence": "footer/nav link on 100/100 pages",
+      "decision": "excluded — replica run scoped to the 100 site-plan pages (--pages); no brand-source widening"
+    }
+  ]
+}

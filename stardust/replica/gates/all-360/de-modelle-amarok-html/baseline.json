@@ -1,0 +1,96 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-08T02:23:47.097Z",
+  "url": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/amarok.html",
+  "width": 360,
+  "vh": 900,
+  "height": 22708,
+  "settle": true,
+  "chunks": 26,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 9,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 30,
+    "intervals": 4,
+    "chains": 26,
+    "delays": [
+      2000,
+      2500,
+      3000,
+      5000,
+      60000,
+      600000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 22708,
+    "pct": 0.12,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    22708,
+    22708
+  ],
+  "noiseFloor": 0.18,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 3272,
+      "h": 296,
+      "pct": 32.1
+    },
+    {
+      "y": 3592,
+      "h": 36,
+      "pct": 9.6
+    },
+    {
+      "y": 6292,
+      "h": 56,
+      "pct": 5
+    },
+    {
+      "y": 6452,
+      "h": 36,
+      "pct": 0.9
+    },
+    {
+      "y": 6532,
+      "h": 136,
+      "pct": 4.8
+    }
+  ],
+  "variableShare": 2.47,
+  "maskArg": "3272:296,3592:36,6292:56,6452:36,6532:136",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-08T02:24:58.980Z",
+  "flags": {
+    "consent": "button:has-text(\"Alle Akzeptieren\")",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "de-DE",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

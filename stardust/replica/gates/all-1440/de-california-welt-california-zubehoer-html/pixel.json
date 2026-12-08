@@ -1,0 +1,299 @@
+{
+  "a": "stardust/replica/gates/all-1440/de-california-welt-california-zubehoer-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/de-california-welt-california-zubehoer-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 9757,
+    "mode": "overlap"
+  },
+  "heightDelta": 120,
+  "differingPixels": 3069139,
+  "pct": 21.84,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/de-california-welt-california-zubehoer-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 19.35,
+  "textBoxes": 221,
+  "textPixels": 1339184,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.7
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 12.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 25.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 19.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 20
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 43.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 21
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 28.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 45.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 37.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 50.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 28.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 29.9
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 32.3
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2.9
+    },
+    {
+      "y0": 9500,
+      "y1": 9757,
+      "pct": 6.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.46,
+    "differingPixels": 350591,
+    "compared": {
+      "width": 1440,
+      "height": 9877,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2277,
+        "shift": -20,
+        "cumulative": -20
+      },
+      {
+        "y": 3080,
+        "shift": -20,
+        "cumulative": -40
+      },
+      {
+        "y": 3815,
+        "shift": -20,
+        "cumulative": -60
+      },
+      {
+        "y": 4586,
+        "shift": -20,
+        "cumulative": -80
+      },
+      {
+        "y": 5434,
+        "shift": -20,
+        "cumulative": -100
+      },
+      {
+        "y": 6162,
+        "shift": -20,
+        "cumulative": -120
+      }
+    ],
+    "maxOffset": 120,
+    "totalShift": 120,
+    "insertedRows": 0,
+    "deletedRows": 120,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.7,
+        "unaligned": 8.7
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 12.1,
+        "unaligned": 12.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.2,
+        "unaligned": 7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.1,
+        "unaligned": 9.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.3,
+        "unaligned": 25.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.1,
+        "unaligned": 19.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 20
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 4.1,
+        "unaligned": 43.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 4.1,
+        "unaligned": 21
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 28.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 4.1,
+        "unaligned": 45.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.1,
+        "unaligned": 37.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.1,
+        "unaligned": 50.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.5,
+        "unaligned": 28.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 1.5,
+        "unaligned": 29.9
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.4,
+        "unaligned": 32.3
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 9500,
+        "y1": 9877,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/de-california-welt-california-zubehoer-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 99,
+    "totalShift": 120,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 120px total — −20px at y=2277, −20px at y=3080, −20px at y=3815, −20px at y=4586, −20px at y=5434, −20px at y=6162 (bound 99px)"
+}

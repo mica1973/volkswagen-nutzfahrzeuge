@@ -1,0 +1,199 @@
+{
+  "slug": "de-unternehmen-75-jahre-bulli-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "de-connect-pro-dienste-connect-pro-html",
+  "modules": [
+    "hero",
+    "breadcrumb",
+    "teaser",
+    "single-column",
+    "focus-teaser",
+    "newsletter",
+    "cards",
+    "default-content"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band",
+    "band"
+  ],
+  "canonShas": {
+    "header": "c826eba509b8",
+    "footer": "e1cff238e6f9",
+    "css": "c3f113ea7cfd"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "75 Jahre Bulli-Jubiläum",
+    "description": "Ein Einblick in die Geschichte der Kult-Legende, die schon Generationen begeisterte. Feiern Sie mit uns 75 Jahre Bulli!",
+    "canonical": null,
+    "lang": "de"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "75 Jahre Bulli-Jubiläum",
+    "description": "Ein Einblick in die Geschichte der Kult-Legende, die schon Generationen begeisterte. Feiern Sie mit uns 75 Jahre Bulli!",
+    "mainEntityOfPage": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli.html"
+  },
+  "migratedAt": "2026-12-08T00:39:09Z",
+  "designSha": "652055b7172c",
+  "migrationJsonSha": "9528d382f1b6",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "b2808c9f77d5",
+  "sourceProposedSha": "946e8d0b4200",
+  "fidelityTier": "sibling",
+  "archetypeSource": "de-connect-pro-dienste-connect-pro-html",
+  "archetypeSha": "4f8268ff157c",
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "variance-probe",
+    "content-fidelity",
+    "pixel-gate-360",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "probes/count.mjs capture→content/de/unternehmen/75-jahre-bulli.html: strings 39, missing 0 | h 25→14 li 3→3 a 45→26; misses = logged contentDeviations (dealer frames, empty app mounts, club app states, carousel a11y labels, Mehr-anzeigen buttons)",
+    "variance-probe": "sibling-variance exit 2 (stardust/.work/cluster-article/variance.json): h1 width/height, h2/p counts + families = per-page module mix — budgeted as existing block variants, no per-page fork",
+    "content-fidelity": "gen-sib.mjs verbatim from stardust/current/pages/de-unternehmen-75-jahre-bulli-html.html; block-roundtrip --ew 0 structural except mp4 links rendered as <video> (@ew-exempt video link text)",
+    "pixel-gate-1440": "FAIL: pixel aligned 12.34% (unaligned 24.36%) > 10% — aligned 12.34% (unaligned 24.36%), offsets 104px, height delta -100px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/summary.md) [published regime]",
+    "pixel-gate-360": "aligned 9.12% (unaligned 28.79%), offsets 186px, height delta -138px, clipped 0, content MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-360/summary.md) [published regime]",
+    "delivery-lint": "0 P0 · 0 P1 · 7 P2 (delivery-lint --path /de/unternehmen/75-jahre-bulli)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "drop",
+      "source": "stage carousel clone slides (stage-slide-panel duplicates)",
+      "target": "-",
+      "reason": "loop clones of the 4 distinct slides; the hero carousel row per distinct slide (h1 first, h2 for slides 2-4)"
+    }
+  ],
+  "assetsBundled": 3,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/unternehmen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/media/de-unternehmen-75-jahre-bulli/vwn-75yrs-60sec-16x9-de-100mb-0x540-2000k.mp4",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t1-raupenfuchs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t1-raupenfuchs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t1-draisine.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t1-draisine.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t2-e-bulli.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t2-e-bulli.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t2-elliot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/unternehmen/75-jahre-bulli/bulli-magazin/stories/t2-elliot.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/bulli-historie.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/mietfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/mietfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/werksrestaurierung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/werksrestaurierung.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/showcars.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/showcars.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/mietfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/vorgaengermodelle-und-oldtimer/oldtimer/mietfahrzeuge.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/branchenloesungen-und-gewerbekunden/gross-und-sonderkunden/grosskunden.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/rueckrufe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/de/besitzer-und-service/rueckrufe-und-vorschriften/vorschriften.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.volkswagen-nutzfahrzeuge.de/de/formulare/withdrawal.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "de/unternehmen/75-jahre-bulli.html",
+  "outputPathDefault": null,
+  "sidecar": "de/unternehmen/75-jahre-bulli._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-f819d7",
+  "title": "site-header",
+  "properties": [
+    {
+      "name": "logo",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "nav",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "utility-links",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

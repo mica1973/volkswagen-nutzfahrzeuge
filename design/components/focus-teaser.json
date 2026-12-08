@@ -1,0 +1,78 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "focus-teaser",
+  "title": "Focus teaser",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "media-left",
+      "class": "media-left"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".focus-teaser .focus-teaser-media",
+      "description": "picture, links to the teaser link target; right (default) or left (media-left) from 960px"
+    },
+    {
+      "part": "text",
+      "selector": ".focus-teaser .focus-teaser-text",
+      "description": "text column"
+    },
+    {
+      "part": "kicker",
+      "selector": ".focus-teaser .focus-teaser-kicker",
+      "description": "optional kicker paragraph (plain or link) before the heading"
+    },
+    {
+      "part": "heading",
+      "selector": ".focus-teaser .focus-teaser-heading",
+      "description": "h3, light with bold run"
+    },
+    {
+      "part": "copy",
+      "selector": ".focus-teaser .focus-teaser-copy",
+      "description": "copy paragraphs"
+    },
+    {
+      "part": "link",
+      "selector": ".focus-teaser .focus-teaser-link",
+      "description": "text link after the copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "part": "media",
+      "description": "picture"
+    },
+    {
+      "name": "kicker",
+      "type": "richtext",
+      "part": "kicker",
+      "description": "optional paragraph before the heading"
+    },
+    {
+      "name": "heading",
+      "type": "richtext",
+      "part": "heading",
+      "description": "h2 / h3"
+    },
+    {
+      "name": "copy",
+      "type": "richtext",
+      "part": "copy",
+      "description": "paragraphs"
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "part": "link",
+      "description": "link paragraph after the copy"
+    }
+  ]
+}

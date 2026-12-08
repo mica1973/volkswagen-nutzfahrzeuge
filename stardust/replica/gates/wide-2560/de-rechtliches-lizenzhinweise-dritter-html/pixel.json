@@ -1,0 +1,179 @@
+{
+  "a": "stardust/replica/gates/wide-2560/de-rechtliches-lizenzhinweise-dritter-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/de-rechtliches-lizenzhinweise-dritter-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4232,
+    "mode": "overlap"
+  },
+  "heightDelta": -2,
+  "differingPixels": 91636,
+  "pct": 0.85,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/de-rechtliches-lizenzhinweise-dritter-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4232,
+      "pct": 2.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.54,
+    "differingPixels": 58569,
+    "compared": {
+      "width": 2560,
+      "height": 4234,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3178,
+        "shift": 2,
+        "cumulative": 2
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 2,
+    "insertedRows": 2,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4232,
+        "pct": 0,
+        "unaligned": 2.8
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/de-rechtliches-lizenzhinweise-dritter-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 42,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/lizenzhinweise-dritter",
+    "key": {
+      "v": 3,
+      "build": "https://main--0c262195--aemcoder.aem.live/de/rechtliches/lizenzhinweise-dritter",
+      "source": "https://www.volkswagen-nutzfahrzeuge.de/de/rechtliches/lizenzhinweise-dritter.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f0456dee949cce15",
+      "reference": "74234e98afe7498f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "001aea6018c9da2b",
+      "instruments": "d6218edebfcf3990",
+      "page content": "de17ce42adbec4cf",
+      "shared code": "f5cdeaeeeb66526e",
+      "block breadcrumb": "33775f5585325542",
+      "block hero": "588ba99ffeb7b3d6",
+      "block single-column": "3c70fecf8290ea0f"
+    },
+    "probes": {},
+    "at": "2026-12-08T11:50:11.185Z"
+  }
+}

@@ -1,0 +1,92 @@
+[live-session] waiting to pace live navigations to www.volkswagen-nutzfahrzeuge.de (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 792 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/de-rechtliches-impressum-html-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • HEADING FACE: <h1> "Anbieterkennzeichnung" is 47.712px Liberation Sans in build vs 47.712px vw-head in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1338,
+  "textLen": 1499,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Anbieterkennzeichnung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "vw-head",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "EditableComponent__StyledEditableComponent-sc-ce164f1a-0",
+    "width": 960,
+    "left": 240
+   },
+   {
+    "sel": "sc-hfAwGc",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-dZoequ",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "sc-hfAwGc",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1338,
+  "textLen": 1499,
+  "images": [],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Anbieterkennzeichnung",
+    "color": "rgb(27, 34, 54)",
+    "fontSize": "47.712px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hstage__in",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "scs__body",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "band",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "scs__body",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}

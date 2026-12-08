@@ -1,0 +1,109 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-08T08:49:28.904Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 3,
+   "missingLinks": 3,
+   "hiddenLinks": 0,
+   "movedLinks": 3,
+   "extraLinks": 2,
+   "missingButtons": 4,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 18,
+   "structural": 3,
+   "missing": 3,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 0,
+   "textNodes": 167,
+   "controls": 88,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.carousel-img",
+    "path": "div.carousel-card > div.carousel-link > div.carousel-img > a.carousel-img-link",
+    "text": "",
+    "cutMin": 292,
+    "cutMax": 292
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > div.carousel-link > div.carousel-body > h4#glasreparatur-service-steinschlag-was-nun",
+    "text": "glasreparatur service: steinschlag, was nun?",
+    "cutMin": 157,
+    "cutMax": 157
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-card > div.carousel-link > div.carousel-body > p",
+    "text": "zeit und geld sparen: bei einem steinschlag muss nicht immer",
+    "cutMin": 268,
+    "cutMax": 268
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-actions > div.carousel-action > p > a",
+    "text": "mehr zu glasreparatur service erfahren",
+    "cutMin": 166,
+    "cutMax": 166
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "ul.carousel-list",
+    "path": "div.carousel-actions > div.carousel-action > p > a",
+    "text": "mehr zu glasreparatur service erfahren",
+    "cutMin": 166,
+    "cutMax": 166
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 0,
+   "textNodes": 311,
+   "controls": 226,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

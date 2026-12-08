@@ -1,0 +1,102 @@
+{
+  "de-connect-pro-dienste-connect-pro-html": {
+    "pageType": "article",
+    "archetype": "de-connect-pro-dienste-connect-pro-html",
+    "covers": ["topic and service articles (28 pages)"],
+    "liveUrl": "https://www.volkswagen-nutzfahrzeuge.de/de/connect-pro-dienste/connect-pro.html",
+    "prototype": "stardust/prototypes/de-connect-pro-dienste-connect-pro-html-proposed.html",
+    "css": ["stardust/prototypes/canon.css", "stardust/prototypes/de-connect-pro-dienste-connect-pro-html-proposed.css"],
+    "contentRoot": "main",
+    "captureFlags": "--locale de-DE (timers held by gate.sh default; reference frozen 2026-12-07T13:36Z, default consent dismissal)",
+    "sourceSpecCompare": {
+      "1440": "0 section(s) with a height delta, total offset 0px (exit 2 only on residual node notes: video radius read from an ancestor clip 'none→20px', toolbar time text 0:29 in the spec session vs 0:30)",
+      "360": "0 section(s) with a height delta, total offset 1px (same notes + mobile editorial slide 2 Δx −3 px, inside the 4 px unit bound)"
+    },
+    "breakpoints": {
+      "1440": {
+        "iterations": 3,
+        "decision": "accept-residual (rounds.mjs, stardust/replica/gates/de-connect-pro-dienste-connect-pro-html-1440/rounds.json)",
+        "result": {
+          "pixelPct": 0.33,
+          "pixelPctFinalBuild": 0.33,
+          "heightDelta": 0,
+          "structuralRed": 1,
+          "nothingLostYellow": 1,
+          "clipped": 0,
+          "units": "PASS (text-only-teaser 4/4 and accordion-item 4/4 at 0 px; the advisory editorial-teaser family was removed from units.json after iter3 — its origin selector also matched the columns wrapper)",
+          "chromeParity": "quiet (header 6/6 texts 4/4 icons, footer 46/46)",
+          "overflow": "none (scrollWidth 1440)",
+          "pass": false
+        },
+        "justified": [
+          { "probe": "content", "flag": "🔴 MISSING ICON + 🟡 MISSING ARIA-LABEL at 'Video starten'", "why": "live session drift: the video toolbar play button's aria-label alternates between 'Video starten' (spec capture, probe, iter3) and 'Video starten <video label>' (iter1, iter2); the same play glyph is in the build under the majority label, so whichever form the session shows, the other anchors the icon elsewhere", "permanent": true }
+        ],
+        "residuals": [
+          { "band": "y 1372–1408, 1672–1828", "pct": 0, "cause": "video playing on live (reference noise-floor mask)", "flaggedFor": "delivery" }
+        ],
+        "captureState": [
+          { "what": "header dealer state 'ABB Autohaus Görlitz' (geo-resolved myDealerId=20315); other sessions show 'Premiumservice Andreas Pahl' or the zero state 'Händler auswählen'", "where": "topbar quick actions", "restoreAtDelivery": "dealer name from the myDealer service" },
+          { "what": "video toolbar remaining time 0:30 (first frame); the toolbar fades on idle", "where": "Entdecken video", "restoreAtDelivery": "native video with the toolbar wired to currentTime/duration" },
+          { "what": "accordion: 4 of 6 FAQ rows shown, all closed; 'Mehr anzeigen (2)' reveals the rest", "where": "FAQ", "restoreAtDelivery": "as built (toggle JS)" },
+          { "what": "floating action bar kept in its visually-hidden wrapper at rest", "where": "fixed bottom bar", "restoreAtDelivery": "released on scroll past ~350 px (observed between 300 and 400), as built" }
+        ]
+      },
+      "360": {
+        "iterations": 3,
+        "decision": "accept-residual (rounds.mjs, stardust/replica/gates/de-connect-pro-dienste-connect-pro-html-360/rounds.json)",
+        "result": {
+          "pixelPct": 0.18,
+          "pixelPctUnaligned": 1.30,
+          "pixelPctFinalBuild": 0.18,
+          "heightDelta": -1,
+          "offsets": "3 steps of 1 px (y 6912, 8482, 8909), bound 8",
+          "structuralRed": 2,
+          "nothingLostYellow": 1,
+          "clipped": 0,
+          "units": "PASS on the declared families (8 compared, 0 off); iter3 printed FAIL only on a selector error of the advisory editorial-teaser family (hidden desktop columns at 360) — family removed from units.json",
+          "chromeParity": "quiet (header 1/1 texts 5/5 icons, footer 46/46)",
+          "overflow": "none (scrollWidth 360)",
+          "pass": false
+        },
+        "justified": [
+          { "probe": "content", "flag": "🔴 MISSING ICON at 'Video starten'", "why": "as at 1440 (live label drift)", "permanent": true },
+          { "probe": "content", "flag": "🔴 MISSING ICON + 🟡 'Mehr' in the floating bar", "why": "the 'Mehr' dropdown of the floating action bar appears only in some live sessions (iter1, iter3; not iter2); restored after iter3 (majority), inside the hidden fixed bar — no pixel effect", "permanent": true }
+        ],
+        "residuals": [
+          { "band": "y 1652–1728", "pct": 0, "cause": "video playing on live (reference noise-floor mask)", "flaggedFor": "delivery" },
+          { "region": "editorial teaser carousel slide 2", "cause": "live slide 2 starts at x 333 vs 330 (same lifted slide widths 29.1667% / padding 1.38889%); 3 px, inside the unit bound", "flaggedFor": "delivery" }
+        ],
+        "captureState": [
+          { "what": "editorial teasers as mobile carousel at slide 1", "where": "Das könnte Sie auch interessieren", "restoreAtDelivery": "swipe + lentil pager (not wired in the prototype)" },
+          { "what": "as 1440 (dealer, video, accordion, floating bar)", "where": "see 1440", "restoreAtDelivery": "see 1440" }
+        ]
+      }
+    },
+    "capProbe": "PASS at 2560 — 0 of 5 rows failed (stardust/replica/gates/de-connect-pro-dienste-connect-pro-html-2560/cap-iter.json); first run FAILED 2 rows until the floating bar used the source's visually-hidden-wrapper model (its fixed-width main button is a module cap)",
+    "motion": {
+      "observed": "motion-observe live 1440 (stardust/replica/motion/de-connect-pro-dienste-connect-pro-html-live.json): header 3-state scroll morph (top 64px until the stage is gone — restore between y 500 and 800; down: bar slid −64px keeping a 53px in-page anchor row 'Connect Pro / Vorteile / Produktvorstellung / Zugang / FAQs / Kontakt'; up: 117px; transform 0.3s), floating action bar wrapper released past y 300–400 (class swap jtTrJK→kSJNfq) with opacity/translate 104px 400 ms linear, button hover background/colour 100 ms, text-link hover colour, teaser image hover scale 1.03 / 2.2s, topbar link hover colour, video toolbar fadeClassName enter/exit (opacity 0.3s)",
+      "implemented": "header state machine with threshold = stage bottom + anchor row with scroll-spy (desktop row, mobile current-section button), section ids as live (#connect-pro, #vorteile, #produktvorstellung, #zugang, #faq, #kontakt), floating bar reveal (wrapper release at 350 px + fade/slide), button + text-link hovers, teaser image hover scale, video play/pause + toolbar idle fade (idle delay 3 s not measured), accordion open/close, 'Mehr anzeigen' — motion-compare: 15 parity incl. header scroll-morph (Δheight 53px, restore y≤500, 300ms), 0 out of tolerance (stardust/replica/motion/de-connect-pro-dienste-connect-pro-html-compare.json); final build pixel re-check unchanged (1440 0.33%, 360 0.18% aligned)",
+      "dead": [
+        "widget pokes sampled without motion on live: video play button, accordion head, 'Mehr anzeigen' (functional state implemented, no animation required)",
+        "text-only teaser card hover (no measured diff on live)",
+        "'bottom' 0.3s transition of the empty image-disclaimer reference span in the video toolbar (no visible content)",
+        "remaining 'MISSING class' lines are hashed styled-components class swaps (header/topbar/fab state classes, lazyload) — their effects are covered by the parity rows above"
+      ]
+    },
+    "captureState": [
+      { "what": "dealer personalisation, video at first frame with toolbar shown, FAQ collapsed (4 of 6), floating bar hidden, mobile teaser carousel at slide 1", "where": "see breakpoints", "restoreAtDelivery": "see breakpoints" }
+    ],
+    "residuals": [
+      { "region": "content-diff", "cause": "live session drift: video toolbar aria-label short/long form; floating-bar 'Mehr' dropdown present only in some sessions", "flaggedFor": "user" },
+      { "region": "video toolbar", "cause": "remaining time and progress are static (0:30); idle-fade delay of 3 s is an assumption (fade itself observed)", "flaggedFor": "delivery" },
+      { "region": "canon", "cause": "5 back-port requests appended to stardust/replica/canon-requests.md (footer disclaimer hyphens + span underline, floating bar hidden-wrapper model and layout, header threshold = stage bottom, shared modules .vp / hovers / editorial article variant); compensated in the article CSS", "flaggedFor": "user" },
+      { "region": "units.json", "cause": "families text-only-teaser (n 4) and accordion-item (n 4) declared for the article template", "flaggedFor": "user" }
+    ],
+    "notes": [
+      "Prototype source of truth: stardust/replica/build/de-connect-pro-dienste-connect-pro-html/ (header.html + footer.html lifted from the de-html build, main.html, script.html, sprite.html, imgmap.json, build.cjs); the delivered file is the built static HTML.",
+      "New modules (article CSS): basic stage (65/70/75vh image + title bar), breadcrumb, single-column section (headline/text/media sizing grid), numbered list (decimal-leading-zero counter), video player toolbar, text-only teaser cards, power teaser (named-line grid lifted verbatim), accordion with 'Mehr anzeigen', editorial-teaser article variant, floating action bar reveal.",
+      "Icons harvested to stardust/current/assets/icons/{Mail,CustomerCenter,Timer,Login,Profile}/default.svg.",
+      "Minimal JS (logged): header state machine + scroll-spy, floating bar reveal, accordion + 'Mehr anzeigen', video play/pause + toolbar fade."
+    ]
+  }
+}
